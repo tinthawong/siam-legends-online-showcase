@@ -1,0 +1,4103 @@
+{
+ "_note": "สร้างโดย tools/build_class_sprites.py — อย่าแก้ด้วยมือ (แก้ค่าที่สคริปต์แล้วรันใหม่) · แผ่นสไปรต์ใช้เป็น spritesheet ช่อง cell×cell: เฟรมที่ i ของแถว r = index r×columns+i · events = {เลขเฟรม(นับจาก 1): ชื่อเหตุการณ์ hit|projectile|heal|buff|aoe} · holds = {เลขเฟรม: ms ที่ค้างเพิ่ม} · ทิศฝั่งตะวันตก = กลับภาพทิศตะวันออก (ฝั่งเกม) · ไม่มีทิศเหนือของท่านั้นใช้ north-east",
+ "version": 1,
+ "timing": {
+  "attackFrameMs": 65,
+  "skillFrameMs": 75,
+  "idleFrameMs": 200,
+  "walkFrameMs": 100,
+  "hurtFrameMs": 60,
+  "pickupFrameMs": 90,
+  "dashFrameMs": 50,
+  "comboWindowMs": 600,
+  "skillEventAt": 0.45
+ },
+ "skillPose": {
+  "flurry": "skill_flurry",
+  "golden_fist": "skill_a1",
+  "a1": "skill_a1",
+  "a2": "skill_a2",
+  "a3": "skill_a3",
+  "buff": "skill_buff"
+ },
+ "skillFallback": {
+  "skill_flurry": [
+   "skill_a2",
+   "skill_a1",
+   "skill_a3"
+  ],
+  "skill_a1": [
+   "skill_a3",
+   "skill_buff"
+  ],
+  "skill_a2": [
+   "skill_a1",
+   "skill_a3"
+  ],
+  "skill_a3": [
+   "skill_a1"
+  ],
+  "skill_buff": [
+   "skill_a1"
+  ]
+ },
+ "classes": {
+  "muay": {
+   "art": "muay",
+   "gender": "male",
+   "cell": 64,
+   "columns": 11,
+   "rows": 41,
+   "sheet": "sprites/class/muay/sheet.png",
+   "foot": 53,
+   "head": 10,
+   "melee": 1,
+   "combos": [
+    "combo1",
+    "combo2",
+    "combo3",
+    "combo4"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo4": {
+     "south": {
+      "anim": "combo4",
+      "row": 2,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo4",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo4",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo4",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south-east": {
+      "anim": "hurt",
+      "row": 6,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 24,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south": {
+      "anim": "hurt",
+      "row": 26,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 8,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "north-east": {
+      "anim": "pickup",
+      "row": 9,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south": {
+      "anim": "pickup",
+      "row": 12,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 30,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 10,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 17,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 18,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 29,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 32,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 11,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 13,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 14,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 16,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 19,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 23,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_flurry": {
+     "east": {
+      "anim": "skill_flurry",
+      "row": 25,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 28,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 31,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo3": {
+     "south": {
+      "anim": "combo3",
+      "row": 33,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo3",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo3",
+      "row": 35,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo3",
+      "row": 36,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo2": {
+     "south": {
+      "anim": "combo2",
+      "row": 37,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo2",
+      "row": 38,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo2",
+      "row": 39,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo2",
+      "row": 40,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "twinblade": {
+   "art": "dual",
+   "gender": "male",
+   "cell": 64,
+   "columns": 11,
+   "rows": 42,
+   "sheet": "sprites/class/dual/sheet.png",
+   "foot": 53,
+   "head": 10,
+   "melee": 1,
+   "combos": [
+    "combo1",
+    "combo2",
+    "combo3",
+    "combo4"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "combo4": {
+     "south": {
+      "anim": "combo4",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo4",
+      "row": 2,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo4",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo4",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 5,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 6,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 9,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 12,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 13,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 14,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 16,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 17,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 18,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 19,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo2": {
+     "south": {
+      "anim": "combo2",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo2",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo2",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo2",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 29,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 32,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 35,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 36,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 37,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo3": {
+     "south": {
+      "anim": "combo3",
+      "row": 38,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo3",
+      "row": 39,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo3",
+      "row": 40,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo3",
+      "row": 41,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "mage": {
+   "art": "hermit",
+   "gender": "male",
+   "cell": 68,
+   "columns": 11,
+   "rows": 37,
+   "sheet": "sprites/class/hermit/sheet.png",
+   "foot": 55,
+   "head": 11,
+   "melee": 1,
+   "combos": [
+    "combo1",
+    "combo2",
+    "combo3"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": "combo3"
+   },
+   "reuse": {
+    "skill_a1": "skill_buff",
+    "skill_a2": "combo3"
+   },
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "heal",
+    "a2": "projectile",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 2,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 6,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 9,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo2": {
+     "south": {
+      "anim": "combo2",
+      "row": 12,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo2",
+      "row": 13,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo2",
+      "row": 14,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo2",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 17,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 18,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo3": {
+     "south": {
+      "anim": "combo3",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo3",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo3",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo3",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 29,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 31,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 32,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 35,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "south": {
+      "anim": "dash",
+      "row": 36,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "gun": {
+   "art": "gun",
+   "gender": "male",
+   "cell": 68,
+   "columns": 11,
+   "rows": 37,
+   "sheet": "sprites/class/gun/sheet.png",
+   "foot": 55,
+   "head": 12,
+   "melee": 1,
+   "combos": [
+    "combo1",
+    "combo2",
+    "combo3"
+   ],
+   "comboRules": {
+    "meleeOnly": [
+     "combo3"
+    ],
+    "farRepeat": null
+   },
+   "reuse": {
+    "skill_a1": "skill_a3"
+   },
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 2,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 6,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo3": {
+     "south": {
+      "anim": "combo3",
+      "row": 7,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo3",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo3",
+      "row": 9,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo3",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 11,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 12,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 13,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 14,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 16,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 17,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 18,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 20,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 21,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 22,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 27,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo2": {
+     "south": {
+      "anim": "combo2",
+      "row": 28,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo2",
+      "row": 29,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo2",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo2",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 32,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 35,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 36,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "shaman": {
+   "art": "shaman",
+   "gender": "male",
+   "cell": 64,
+   "columns": 17,
+   "rows": 41,
+   "sheet": "sprites/class/shaman/sheet.png",
+   "foot": 53,
+   "head": 10,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 4,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 6,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 18,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 27,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 30,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 32,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 9,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 12,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 16,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 36,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 29,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "5": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 40,
+      "frames": 15,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "shaman_f": {
+   "art": "shaman",
+   "gender": "female",
+   "cell": 64,
+   "columns": 17,
+   "rows": 41,
+   "sheet": "sprites/class/shaman/sheet.png",
+   "foot": 53,
+   "head": 10,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 4,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 6,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 18,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 27,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 30,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 32,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 34,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 9,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 12,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 16,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 36,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 29,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "5": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 40,
+      "frames": 15,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "muay_f": {
+   "art": "muay_f",
+   "gender": "female",
+   "cell": 68,
+   "columns": 11,
+   "rows": 35,
+   "sheet": "sprites/class/muay_f/sheet.png",
+   "foot": 55,
+   "head": 12,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 2,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 6,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 8,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 9,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 12,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 13,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 14,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 16,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 17,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 20,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 23,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_flurry": {
+     "east": {
+      "anim": "skill_flurry",
+      "row": 26,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 29,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 32,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 33,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 34,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "twinblade_f": {
+   "art": "dual_f",
+   "gender": "female",
+   "cell": 64,
+   "columns": 11,
+   "rows": 36,
+   "sheet": "sprites/class/dual_f/sheet.png",
+   "foot": 53,
+   "head": 10,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 4,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 6,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 7,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "combo1",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 9,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 10,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 12,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 13,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 14,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 15,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 18,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 21,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 23,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 27,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 28,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 29,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 32,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 35,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "mage_f": {
+   "art": "hermit_f",
+   "gender": "female",
+   "cell": 68,
+   "columns": 11,
+   "rows": 33,
+   "sheet": "sprites/class/hermit_f/sheet.png",
+   "foot": 55,
+   "head": 12,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {},
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "heal",
+    "a2": "projectile",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 2,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 9,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 11,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 12,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a1": {
+     "east": {
+      "anim": "skill_a1",
+      "row": 13,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 14,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 15,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 16,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 17,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 18,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 19,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 20,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 21,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 22,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 23,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 28,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 29,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "combo1",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "6": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 32,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  },
+  "gun_f": {
+   "art": "gun_f",
+   "gender": "female",
+   "cell": 68,
+   "columns": 11,
+   "rows": 34,
+   "sheet": "sprites/class/gun_f/sheet.png",
+   "foot": 55,
+   "head": 12,
+   "melee": 1,
+   "combos": [
+    "combo1"
+   ],
+   "comboRules": {
+    "meleeOnly": [],
+    "farRepeat": null
+   },
+   "reuse": {
+    "skill_a1": "skill_a3"
+   },
+   "skillEvents": {
+    "flurry": "hit",
+    "golden_fist": "hit",
+    "a1": "hit",
+    "a2": "hit",
+    "a3": "aoe",
+    "buff": "buff"
+   },
+   "anims": {
+    "pickup": {
+     "south": {
+      "anim": "pickup",
+      "row": 1,
+      "frames": 9,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "pickup",
+      "row": 2,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "pickup",
+      "row": 3,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "pickup",
+      "row": 4,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "pickup",
+      "row": 5,
+      "frames": 11,
+      "frameMs": 90,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "hurt": {
+     "south": {
+      "anim": "hurt",
+      "row": 6,
+      "frames": 9,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "hurt",
+      "row": 7,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "hurt",
+      "row": 8,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "hurt",
+      "row": 9,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "hurt",
+      "row": 10,
+      "frames": 11,
+      "frameMs": 60,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a2": {
+     "east": {
+      "anim": "skill_a2",
+      "row": 12,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "dash": {
+     "east": {
+      "anim": "dash",
+      "row": 13,
+      "frames": 9,
+      "frameMs": 50,
+      "loop": false,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "walk": {
+     "south": {
+      "anim": "walk",
+      "row": 14,
+      "frames": 9,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "walk",
+      "row": 15,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "walk",
+      "row": 16,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "walk",
+      "row": 17,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "walk",
+      "row": 18,
+      "frames": 11,
+      "frameMs": 100,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    },
+    "combo1": {
+     "south": {
+      "anim": "combo1",
+      "row": 22,
+      "frames": 9,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "4": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "combo1",
+      "row": 23,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "combo1",
+      "row": 24,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "combo1",
+      "row": 25,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "combo1",
+      "row": 26,
+      "frames": 11,
+      "frameMs": 65,
+      "loop": false,
+      "events": {
+       "5": "projectile"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_buff": {
+     "east": {
+      "anim": "skill_buff",
+      "row": 27,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "buff"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "skill_a3": {
+     "east": {
+      "anim": "skill_a3",
+      "row": 28,
+      "frames": 9,
+      "frameMs": 75,
+      "loop": false,
+      "events": {
+       "4": "hit"
+      },
+      "holds": {},
+      "move": null
+     }
+    },
+    "idle": {
+     "south": {
+      "anim": "idle",
+      "row": 29,
+      "frames": 9,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "south-east": {
+      "anim": "idle",
+      "row": 30,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "east": {
+      "anim": "idle",
+      "row": 31,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north-east": {
+      "anim": "idle",
+      "row": 32,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     },
+     "north": {
+      "anim": "idle",
+      "row": 33,
+      "frames": 11,
+      "frameMs": 200,
+      "loop": true,
+      "events": {},
+      "holds": {},
+      "move": null
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "frameWidth": 50,
+ "frameHeight": 91,
+ "anchor": {
+  "x": 25,
+  "y": 89,
+  "note": "จุดกึ่งกลางเท้า วางตรงตำแหน่ง NPC ในเกม"
+ },
+ "animations": {
+  "idle": {
+   "frames": [
+    "idle_0.png"
+   ],
+   "frameMs": 200,
+   "loop": true
+  }
+ },
+ "scale": 2
+}

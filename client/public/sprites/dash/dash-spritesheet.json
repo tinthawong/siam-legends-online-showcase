@@ -1,0 +1,35 @@
+{
+  "animation": "dash",
+  "spritesheet": {
+    "path": "dash-spritesheet.png",
+    "cell_size": {
+      "width": 64,
+      "height": 64
+    },
+    "columns": 9,
+    "pivot": "cell-center",
+    "rows": [
+      {
+        "row": 0,
+        "direction": "south",
+        "frame_count": 9
+      },
+      {
+        "row": 1,
+        "direction": "east",
+        "frame_count": 8
+      },
+      {
+        "row": 2,
+        "direction": "north",
+        "frame_count": 9
+      },
+      {
+        "row": 3,
+        "direction": "west",
+        "frame_count": 8,
+        "mirrored_from": "east"
+      }
+    ]
+  }
+}
