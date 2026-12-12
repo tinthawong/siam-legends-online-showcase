@@ -1,0 +1,21 @@
+// เลือกอาชีพตอนอยู่คนละแมพกับครู: บอทพาข้ามแมพก่อน ถึงแล้วค่อยส่ง talk · ต้องเปิด vite: npx vite --config client/vite.config.ts --port 5304
+import { launch, sleep, counter } from "./cdp_helper.mjs";
+const port = process.argv[2] ?? "5304";
+const b = await launch(9460), { ok, done } = counter();
+await b.call("Page.navigate", { url: `http://localhost:${port}/class-pick-preview.html?map=rainforest-waterfall&step=guide&sel=muay` });
+await sleep(2500);
+const cp = (expr) => b.ev(`(()=>{const c=window.__cp;return ${expr}})()`);
+ok(JSON.stringify(await cp("c.travels")) === '["ban-pak-ao"]', "คนละแมพ: สั่งเดินทางไปแมพของครู (ban-pak-ao)", await cp("c.travels"));
+ok((await cp("c.sent.filter(m=>m.t==='talk').length")) === 0, "ยังไม่ส่ง talk ก่อนถึงแมพครู");
+const bar = await b.ev("document.getElementById('class-pick-bar')?.innerText ?? ''");
+ok(bar.includes("ข้ามแมพ") && bar.includes("บ้านปากอ่าว"), "แถบนำทางบอกว่ากำลังข้ามแมพ ไปบ้านปากอ่าว", bar);
+await cp("c.pick.reset()"); await sleep(100);
+ok(await b.ev("!!document.getElementById('class-pick-bar')"), "เข้าแมพใหม่ระหว่างเดินทาง (reset) ไม่เลิกนำทาง");
+await cp("c.arrive()"); await sleep(200);
+ok((await cp("c.sent.filter(m=>m.t==='talk').length")) === 1, "ถึงแมพครูแล้ว ส่ง talk ให้เดินไปคุยครู");
+const bar2 = await b.ev("document.getElementById('class-pick-bar')?.innerText ?? ''");
+ok(bar2.includes("คุยกับครู"), "แถบเปลี่ยนเป็นนำไปคุยครู", bar2);
+await b.call("Page.navigate", { url: `http://localhost:${port}/class-pick-preview.html?map=rainforest-waterfall&step=guide&sel=muay` }); await sleep(2000);
+await b.ev("document.querySelector('#class-pick-bar .navy').click()"); await sleep(200);
+ok((await cp("c.stops()")) === 1 && await b.ev("!document.getElementById('class-pick-bar')"), "กดหยุดนำทาง: หยุดการเดินทางข้ามแมพ + แถบหาย");
+done();

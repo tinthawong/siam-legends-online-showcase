@@ -1,0 +1,28 @@
+// เอาหินสี T ออกจากเกม (ผู้ใช้สั่ง 2026-10-30): ของเดิม 20 เม็ด (รวมทุกสีทุก T) = หินแดง 1 · กระเป๋า + คลัง (บัญชี/รายตัวละคร แยกต่อ owner) · ของอื่นไม่โดน
+import { DatabaseSync } from "node:sqlite";
+import { readdirSync, readFileSync } from "node:fs";
+import { convertTierStones, T_STONES_PER_RED } from "../server/src/stoneConvert";
+let pass = 0, fail = 0;
+const ok = (c: boolean, m: string, ...x: unknown[]) => { if (c) pass++; else { fail++; console.log("  ✗", m, ...x); } };
+const sq = new DatabaseSync(":memory:");
+for (const f of readdirSync("migrations").filter((x) => x.endsWith(".sql")).sort()) sq.exec(readFileSync(`migrations/${f}`, "utf8"));
+type S = { sql: string; params: unknown[]; bind(...v: unknown[]): S; all<T>(): Promise<{ results: T[] }> };
+const mk = (sql: string, params: unknown[] = []): S => ({ sql, params, bind: (...v) => mk(sql, v), all: async <T,>() => ({ results: sq.prepare(sql).all(...(params as never[])) as T[] }) });
+const db = { prepare: (sql: string) => mk(sql), batch: async (st: S[]) => { sq.exec("BEGIN"); try { for (const x of st) sq.prepare(x.sql).run(...(x.params as never[])); sq.exec("COMMIT"); } catch (e) { sq.exec("ROLLBACK"); throw e; } } };
+const put = (u: string, item: string, n: number) => sq.prepare("INSERT INTO inventory (user_id, item, count) VALUES (?, ?, ?)").run(u, item, n);
+const st = (u: string, item: string, n: number) => sq.prepare("INSERT INTO account_storage (user_id, kind, item, qty, created_at) VALUES (?, 'stack', ?, ?, 0)").run(u, item, n);
+put("u1", "stone_green_t1", 15); put("u1", "stone_orange_t9", 30); put("u1", "stone_red", 2); put("u1", "potion_red", 7);
+st("u1", "stone_blue_t3", 25); st("u1#2", "stone_purple_t5", 19); st("u1#2", "stone_red", 1); st("u2", "stone_green_t1", 40);
+const inv = sq.prepare("SELECT item, count FROM inventory WHERE user_id = 'u1'").all() as { item: string; count: number }[];
+const out = await convertTierStones(db as never, "u1", inv);
+const get = (sql: string, ...a: unknown[]) => sq.prepare(sql).all(...(a as never[])) as Record<string, unknown>[];
+ok(T_STONES_PER_RED === 20, "20 เม็ด = หินแดง 1");
+ok(out.find((r) => r.item === "stone_red")?.count === 4 && !out.some((r) => /_t\d/.test(r.item)) && out.find((r) => r.item === "potion_red")?.count === 7, "กระเป๋า: 45 เม็ด → แดง +2 (มี 2 เดิม = 4) · หินสีหาย · ของอื่นอยู่ครบ", out);
+ok(get("SELECT * FROM inventory WHERE user_id='u1' AND item GLOB 'stone_*_t*'").length === 0 && get("SELECT count FROM inventory WHERE user_id='u1' AND item='stone_red'")[0].count === 4, "ฐานข้อมูลกระเป๋าตรงกับที่คืน");
+ok(get("SELECT qty FROM account_storage WHERE user_id='u1' AND item='stone_red'")[0]?.qty === 1 && get("SELECT * FROM account_storage WHERE user_id='u1' AND item GLOB 'stone_*_t*'").length === 0, "คลังบัญชี: 25 เม็ด → แดง 1 (เศษ 5 หาย)");
+ok(get("SELECT qty FROM account_storage WHERE user_id='u1#2' AND item='stone_red'")[0]?.qty === 1 && get("SELECT * FROM account_storage WHERE user_id='u1#2' AND item GLOB 'stone_*_t*'").length === 0, "คลังตัวละคร: 19 เม็ด ไม่ครบ 20 → หินสีหาย หินแดงเดิมคงอยู่");
+ok(get("SELECT qty FROM account_storage WHERE user_id='u2'")[0]?.qty === 40, "บัญชีอื่นไม่โดน");
+const again = await convertTierStones(db as never, "u1", out);
+ok(again === out && get("SELECT count FROM inventory WHERE user_id='u1' AND item='stone_red'")[0].count === 4, "เข้าเกมซ้ำ: ไม่แปลงซ้ำ");
+console.log(`ผ่าน ${pass} · ไม่ผ่าน ${fail}`);
+if (fail) process.exit(1);

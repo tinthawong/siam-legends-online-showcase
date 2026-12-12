@@ -1,0 +1,62 @@
+// เทสต์ยาใหญ่ (ยาแดงใหญ่ 300 HP / ยาฟ้าใหญ่ 150 SP · 250 เบี้ย · คูลดาวน์เฉพาะชนิด 5 วิ)
+import { MapRoom } from "../server/src/MapRoom";
+import { getMap } from "../shared/map";
+import { derive, newStats } from "../shared/game";
+import { gearOf } from "../shared/equipment";
+import { equipOf, type ItemInst } from "../server/src/gearStore";
+import { ITEMS } from "../shared/items";
+import { POTION_COOLDOWN_MS } from "../shared/constants";
+let pass = 0, fail = 0;
+const ok = (c: boolean, n: string, info?: unknown) => { if (c) { pass++; console.log(`PASS ${n}`); } else { fail++; console.log(`  ✗ ${n}`, info ?? ""); } };
+ok(ITEMS.potion_red_big.heal === 300 && ITEMS.potion_red_big.price === 250 && ITEMS.potion_red_big.cdMs === 2000 && ITEMS.potion_sky_big.sp === 150 && ITEMS.potion_sky_big.price === 250 && ITEMS.potion_sky_big.cdMs === 2000, "ข้อมูลยาใหญ่");
+const room = new MapRoom({ getWebSockets: () => [] } as never, { DB: {}, CHAT_HUB: { idFromName: () => "w", get: () => new Proxy({}, { get: () => () => Promise.resolve() }) } } as never) as unknown as Record<string, any>;
+room.map = getMap("ban-pak-ao");
+const log: Record<string, any>[] = []; const ws = { send: (s: string) => log.push(JSON.parse(s)), deserializeAttachment: () => ({ id: "p1" }), close: () => {} };
+const items: ItemInst[] = []; const st = newStats(), gear = gearOf(equipOf(items), {}), der = derive(30, st, gear);
+const p: Record<string, any> = { id: "p1", kind: "player", name: "x", userId: "u", x: 5, y: 5, hp: 10, maxHp: der.maxHp, sp: 0, maxSp: der.maxSp, level: 30, dead: false, ws, der, st: { ...st }, points: 0, gear, money: 0, quests: { active: {}, done: [] }, inv: new Map([["potion_red_big", 3], ["potion_red", 5], ["potion_sky_big", 2]]), equip: equipOf(items), items, gearV: 1, gearRemoved: new Set(), exp: 0, path: [], target: null, auto: false, skillReady: {}, skill: null, mapId: "ban-pak-ao", cls: null, party: null, dashEndAt: 0, nextPotionAt: 0 };
+room.players.set("p1", p);
+const T0 = 1_000_000;
+ok(room.usePotion(p, "potion_red_big", T0) && p.hp === 10 + 300 && p.inv.get("potion_red_big") === 2, "ยาแดงใหญ่ฟื้น HP 300", p.hp);
+ok(!room.usePotion(p, "potion_red_big", T0 + 1000) && p.inv.get("potion_red_big") === 2, "ใช้ซ้ำชนิดเดิมก่อน 2 วิ ไม่ได้ (พ้นคูลดาวน์ยารวม 1 วิแล้วก็ยังไม่ได้)");
+ok(room.usePotion(p, "potion_red", T0 + POTION_COOLDOWN_MS + 10), "ยาแดงเล็กใช้ได้ (คูลดาวน์เฉพาะของยาใหญ่ไม่กระทบชนิดอื่น)");
+ok(room.usePotion(p, "potion_red_big", T0 + 2001 + POTION_COOLDOWN_MS * 2) && p.inv.get("potion_red_big") === 1, "ครบ 2 วิ ใช้ยาแดงใหญ่ได้อีกขวด");
+p.nextPotionAt = 0; ok(room.usePotion(p, "potion_sky_big", T0 + 20_000) && p.sp === Math.min(150, p.maxSp), "ยาฟ้าใหญ่เติม SP 150 (ไม่เกิน SP สูงสุด)", p.sp);
+p.nextPotionAt = 0; ok(!room.usePotion(p, "potion_sky_big", T0 + 21_000), "ยาฟ้าใหญ่ก็มีคูลดาวน์ 2 วิ");
+// ---- บอทเลือกขวดยา ----
+const ord = (pref: string | undefined) => { p.potionPref = pref; return room.potionOrder(p, "heal").join(); };
+p.inv = new Map([["potion_red_big", 3], ["potion_red", 5], ["potion_sky", 2], ["potion_sky_big", 2]]);
+ok(ord(undefined) === "potion_red,potion_red_big", "ค่าเริ่มต้น: ขวดเล็กก่อน แล้วค่อยขวดใหญ่", ord(undefined));
+ok(ord("small_first") === "potion_red,potion_red_big" && ord("big_first") === "potion_red_big,potion_red" && ord("small") === "potion_red" && ord("big") === "potion_red_big", "ตัวเลือก: เล็กก่อน/ใหญ่ก่อน/เฉพาะเล็ก/เฉพาะใหญ่");
+p.potionPref = undefined;
+ok(room.potionOrder(p, "sp").join() === "potion_sky,potion_sky_big", "ยา SP: เล็กก่อนใหญ่เช่นกัน (ไม่ปนยาแดง)", room.potionOrder(p, "sp"));
+p.inv = new Map([["potion_red_big", 3]]); ok(ord("small") === "", "เลือกเฉพาะเล็กแต่ไม่มีขวดเล็ก: ไม่ใช้อะไร (ไม่แตะขวดใหญ่)");
+// ใช้จริงผ่านบอท: เล็กก่อนใหญ่
+p.inv = new Map([["potion_red_big", 3], ["potion_red", 1]]); p.potionPref = undefined; p.hp = 5; p.potionAt = 90; p.nextPotionAt = 0; p.potionCd = {};
+room.autoPotion(p, 9_000_000);
+ok(p.inv.get("potion_red") === 0 && p.inv.get("potion_red_big") === 3, "บอทใช้ขวดเล็กก่อน (ขวดใหญ่ยังอยู่ครบ)", [...p.inv]);
+p.nextPotionAt = 0; p.hp = 5; room.autoPotion(p, 9_010_000);
+ok(p.inv.get("potion_red_big") === 2, "ขวดเล็กหมดแล้วบอทใช้ขวดใหญ่ต่อ", [...p.inv]);
+// ใหญ่ก่อน: ขวดที่ฟื้นมากสุดก่อน (โถยา → พิเศษ → ใหญ่) · ยาม่วง (HP+SP) หลังสุด (ผู้ใช้แจ้ง 2026-10-27 บอทไม่กินโถยา)
+p.inv = new Map([["potion_red_big", 3], ["potion_red_xl", 3], ["potion_red_jar", 3], ["potion_purple", 2], ["potion_red", 5]]);
+ok(ord("big_first") === "potion_red_jar,potion_red_xl,potion_red_big,potion_purple,potion_red", "ใหญ่ก่อน: โถยา → พิเศษ → ใหญ่ → ยาม่วง → เล็ก", ord("big_first"));
+ok(ord("big") === "potion_red_jar,potion_red_xl,potion_red_big,potion_purple", "เฉพาะใหญ่: โถยาก่อน ยาม่วงหลังสุด", ord("big"));
+ok(ord("small_first") === "potion_red,potion_red_big,potion_red_xl,potion_red_jar,potion_purple", "เล็กก่อน: เล็ก → ใหญ่ → พิเศษ → โถยา → ยาม่วง", ord("small_first"));
+p.potionPref = "big_first"; p.hp = 5; p.nextPotionAt = 0; p.potionCd = {};
+room.autoPotion(p, 9_100_000);
+ok(p.inv.get("potion_red_jar") === 2, "บอท (ใหญ่ก่อน) กินโถยาแดง", [...p.inv]);
+p.inv = new Map([["potion_sky_big", 3], ["potion_sky_jar", 3]]);
+ok(room.potionOrder(p, "sp").join() === "potion_sky_jar,potion_sky_big", "ยา SP ใหญ่ก่อน: โถยาฟ้าก่อน", room.potionOrder(p, "sp"));
+// ใหญ่ก่อน: โถยาติดคูลดาวน์ของขวด = รอ ไม่กินยาแดงใหญ่/พิเศษแทน (ผู้เล่นแจ้ง 2026-10-28)
+p.inv = new Map([["potion_red_big", 3], ["potion_red_xl", 3], ["potion_red_jar", 3]]); p.potionPref = "big_first"; p.potionCd = {}; p.hp = 5; p.nextPotionAt = 0;
+room.autoPotion(p, 9_200_000);
+ok(p.inv.get("potion_red_jar") === 2, "กินโถยาก่อน", [...p.inv]);
+p.hp = 5; p.nextPotionAt = 0; room.autoPotion(p, 9_201_100);
+ok(p.inv.get("potion_red_jar") === 2 && p.inv.get("potion_red_xl") === 3 && p.inv.get("potion_red_big") === 3, "โถยาติดคูลดาวน์ 2 วิ = รอ ไม่กินขวดเล็กกว่า", [...p.inv]);
+p.hp = 5; p.nextPotionAt = 0; room.autoPotion(p, 9_202_100);
+ok(p.inv.get("potion_red_jar") === 1, "พ้นคูลดาวน์ กินโถยาต่อ", [...p.inv]);
+p.inv.set("potion_red_jar", 0); p.hp = 5; p.nextPotionAt = 0; p.potionCd = {}; room.autoPotion(p, 9_300_000);
+ok(p.inv.get("potion_red_xl") === 2, "โถยาหมด = กินยาพิเศษถัดไป", [...p.inv]);
+p.potionPref = "small_first"; p.inv = new Map([["potion_red_big", 3], ["potion_red_jar", 3]]); p.potionCd = { potion_red_big: 9_999_999 }; p.hp = 5; p.nextPotionAt = 0;
+room.autoPotion(p, 9_400_000);
+ok(p.inv.get("potion_red_jar") === 2, "เล็กก่อน: ขวดติดคูลดาวน์ข้ามไปขวดถัดไปได้เหมือนเดิม", [...p.inv]);
+console.log(`ผ่าน ${pass} · ไม่ผ่าน ${fail}`);
