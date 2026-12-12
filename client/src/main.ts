@@ -1090,7 +1090,7 @@ async function startGame(ch: Character, session: Session) {
     addEventListener("focus", () => ui.sync());   // กลับมาจากหน้าชำระเงิน
     document.getElementById("set-topup")?.addEventListener("click", () => ui.open());
     document.addEventListener("open-topup", () => ui.open());   // ปุ่ม เติมเงิน ในเมนูเพิ่มเติม
-    void import("./ui/siamPack").then((sp) => {   // Siam Pack ฿35 (ผู้ใช้สั่ง 2026-11-01): ปุ่ม HUD แสดงเมื่อ server บอกว่าเปิดขายและตัวละครนี้ยังไม่ซื้อ · ชำระด้วยหน้า QR/สลิปของหน้าเติมเงิน
+    void import("./ui/siamPack").then((sp) => {   // Siam Pack (ผู้ใช้สั่ง 2026-11-01): ปุ่ม HUD แสดงเมื่อ server บอกว่าเปิดขายและตัวละครนี้ยังไม่ซื้อ · ชำระด้วยหน้า QR/สลิปของหน้าเติมเงิน
       const spk = sp.mountSiamPack({
         getToken: () => tokens.token(), toast: (t) => chat.sys(t), myClass: () => lastStats?.cls ?? null,
         pay: (ref, pp, onPaid) => ui.payOrder(ref, pp, { title: "ชำระเงิน Siam Pack", doneStep: "ระบบตรวจสลิปแล้วส่งของเข้าจดหมายทันที", doneToast: "ซื้อ Siam Pack สำเร็จ ของเข้าจดหมายแล้ว", onPaid }),

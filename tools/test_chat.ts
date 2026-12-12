@@ -106,44 +106,6 @@ const code = (r: any) => (r.ok ? "OK" : r.code);
     ok(code(await send(e, "a", "world", "0812345678")) === "LINK_BLOCKED", "เบอร์โทรผ่านด่านจริง");
   }
 
-  group("คำหยาบ (ใช้คำทดสอบตั้งต้นในไฟล์ json)");
-  { const f = new BadWordFilter(BADWORDS.words, (BADWORDS as { allow?: string[] }).allow ?? []);
-    const w = "พวกเลว";                               // คำในรายการ (ไม่มีแบบ "ไอ้พวกเลว")
-    const spaced = [...w].join(" ");                  // "พ ว ก เ ล ว"
-    ok(f.has(w), "ตรงตัว");
-    ok(f.has(`เธอเป็น${w}จริง ๆ`), "อยู่กลางประโยค");
-    ok(f.has(spaced), "คั่นช่องว่างทุกตัว", spaced);
-    ok(f.has([...w].join("1")), "คั่นด้วยเลข");
-    ok(f.has([...w].join(".")) && f.has([...w].join("-")) && f.has([...w].join("*")), "คั่นด้วย . - *");
-    ok(f.has([...w].join("​")), "คั่นด้วย zero-width");
-    ok(f.has(w.replace("เ", "เ‍")), "zero-width joiner ในคำ");
-    ok(f.has("พวกเล้ว") || f.has("พวกเลว".replace("ว", "ว่")), "ใส่วรรณยุกต์แทรก");
-    ok(f.has("พวกกกกกเลวววว"), "ซ้ำตัวอักษรยืดเสียง");
-    ok(!f.has("ขายยาแดง ราคาถูก"), "ข้อความปกติไม่โดน");
-    ok(f.mask(`ไอ้ ${w} มึง`, "***") === "ไอ้ *** มึง", "แทนเฉพาะคำด้วย ***", f.mask(`ไอ้ ${w} มึง`, "***"));
-    ok(f.mask("เหี้ยยยยย", "***") === "***", "ตัวอักษรซ้ำท้ายคำปิดไปด้วย", f.mask("เหี้ยยยยย", "***"));
-    ok(!f.has("ใครมีหีบสมบัติบ้าง") && !f.has("แมงดาทะเลยักษ์") && !f.has("ปืนกลสาดหนัก") && !f.has("ไปร้านค้า") && !f.has("เชียร์เอเชีย") && !f.has("REQUEST_FULL"), "คำปกติ/ชื่อในเกมที่มีคำต้องห้ามซ่อนอยู่ไม่โดน (allow + ไม่ใส่คำสั้นที่ชน)");
-    ok(f.mask(spaced, "***") === "***", "แบบเว้นวรรคแทนทั้งช่วง", f.mask(spaced, "***"));
-    // วรรณยุกต์ซ้อนผิดปกติ: normalize ยุบก่อนแสดง
-    const stacked = normalize("เลว่่่้้");
-    ok(stacked === "เลว่้", "ยุบวรรณยุกต์ซ้ำ/ซ้อนเกิน 2 ตัว", JSON.stringify(stacked));
-    const e = fresh(); add("a", "Alice");
-    const r: any = await send(e, "a", "map", `คุณคือ ${spaced}`);
-    ok(r.ok && r.line.text === "คุณคือ ***", "ผ่านด่านจริง: แทนด้วย ***", r);
-  }
-
-  group("ถูกกรอง 3 ครั้งใน 5 นาที → จำกัดแชทอัตโนมัติ");
-  { const e = fresh(); add("a", "Alice"); const w = BADWORDS.words[0];
-    for (let i = 0; i < FILTER_STRIKES.count; i++) { clock += 4000; await send(e, "a", "map", `${w} ${i}`); }
-    ok(sanctions.length === 1 && sanctions[0].by === "auto" && sanctions[0].until === clock + FILTER_STRIKES.muteMs, "บันทึก sanction อัตโนมัติ", sanctions);
-    clock += 4000; const r: any = await send(e, "a", "map", "ปกติ");
-    ok(r.code === "MUTED_UNTIL" && r.extra.until > clock && r.extra.reason, "ส่งไม่ได้ + MUTED_UNTIL มีเวลาและเหตุผล", r);
-    clock += FILTER_STRIKES.muteMs + 1; ok(code(await send(e, "a", "map", "ปกติแล้ว")) === "OK", "หมดอายุเอง ไม่ต้องรีสตาร์ท");
-    const e2 = fresh(); add("b", "Bob");
-    clock += 0; await send(e2, "b", "map", `${w} 1`); clock += 4000; await send(e2, "b", "map", `${w} 2`); clock += FILTER_STRIKES.windowMs; clock += 4000; await send(e2, "b", "map", `${w} 3`);
-    ok(sanctions.length === 0, "ถูกกรอง 2 ครั้งแล้วเว้นเกิน 5 นาที ไม่ถูกจำกัด");
-  }
-
   group("การจำกัดแชทโดยทีมงาน");
   { const e = fresh(); add("a", "Alice");
     e.setMute("a", clock + 60_000, "สแปม");

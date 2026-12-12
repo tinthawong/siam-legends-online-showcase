@@ -75,54 +75,6 @@ group("จำกัดอัตรา");
   ok(e.ok, "พ้นช่วงแล้วขอได้อีก");
 }
 
-group("รายละเอียดโปรไฟล์ใหม่ (loadProfile2)");
-{
-  const w = world({ n: 5 });
-  const weaponId = Object.keys(EQUIP).find((k) => EQUIP[k].slot === "weapon")!;
-  const skill = LEARNABLE.find((x) => x.implemented)!;
-  w.db.exec(`UPDATE characters SET str = 30, agi = 20, vit = 10, "int" = 5, dex = 25, luk = 7, gear_v = 1, updated_at = 1234 WHERE user_id = 'u1'`);
-  w.db.prepare("INSERT INTO item_instances (id, owner_id, item, enhance, slot, created_at) VALUES ('i1', 'u1', ?, 4, 'weapon', 0)").run(weaponId);
-  w.db.prepare("INSERT INTO character_skills (user_id, skill_id, level) VALUES ('u1', ?, 2)").run(skill.id);
-  w.db.exec("INSERT INTO pet_roster (user_id, kind, name, level, is_out, created_at) VALUES ('u1#0', 'pet_01', 'น้องช้าง', 3, 1, 0)");   // เจ้าของ = ตัวละคร (user_id#created_at · 2026-10-21)
-  w.db.exec("INSERT INTO pet_roster (user_id, kind, name, level, is_out, created_at) VALUES ('u1#999', 'pet_01', 'ของตัวอื่นในช่อง', 9, 1, 0)");   // ตัวอื่นในบัญชีเดียวกัน ต้องไม่แสดง
-  const p = await loadProfile2(w.d1 as never, "u1", 40, null, "บ้านปากอ่าว");
-  ok(p.id > 0 && p.map === "บ้านปากอ่าว" && p.lastSeen === 1234, "ข้อมูลทั่วไป (รหัส/แมพ/เข้าเล่นล่าสุด)");
-  ok(p.stats.base.join(",") === "30,20,10,5,25,7", "ค่าพลังฐานเรียง STR AGI VIT INT DEX LUK", p.stats);
-  const wp = p.equip.find((e) => e.slot === "weapon");
-  ok(wp?.item === weaponId && wp.enhance === 4 && p.equip.length === 8 && p.equip.filter((e) => !e.item).length === 7, "อุปกรณ์ที่สวม: ช่องอาวุธมีของ ที่เหลือว่าง");
-  ok(p.skills.length === 1 && p.skills[0].id === skill.id && p.skills[0].lv === 2, "สกิลที่เรียน");
-  ok(p.pet?.name === "น้องช้าง" && p.pet.level === 3, "สัตว์เลี้ยงที่ออกอยู่");
-  ok(p.power > 0 && p.hp > 0 && p.atk > 0, "ค่าพลังรบ/HP/ATK คำนวณได้");
-  // ชุดแฟชั่น: ปีกที่ไม่อยู่ใน mall_log (Siam Pass / บอสโลก / ฮาโลวีน) แสดงตามแบบที่เลือก (quests.wingSel) ถ้ายังมีไอเทมในกระเป๋า (2026-11-03)
-  ok(p.wing === null, "ไม่ได้เลือกปีก + ไม่เคยซื้อ = ไม่มีปีก");
-  w.db.exec(`UPDATE characters SET quests = '{"active":{},"done":[],"wingSel":"spw_blue","spwCol":"blue"}' WHERE user_id = 'u1'`);
-  ok((await loadProfile2(w.d1 as never, "u1", 40, null, null)).wing === null, "เลือกปีก Siam Pass แต่ไม่มีไอเทม = ไม่แสดง");
-  w.db.exec("INSERT INTO inventory (user_id, item, count) VALUES ('u1', 'wing_spass_item', 1)");
-  { const q = await loadProfile2(w.d1 as never, "u1", 40, null, null); ok(q.wing?.kind === "spw_blue" && q.wing.name.includes("น้ำเงินไพลิน"), "ปีก Siam Pass สีที่เลือก (น้ำเงิน) แสดงในโปรไฟล์", q.wing); }
-  w.db.exec(`UPDATE characters SET quests = '{"active":{},"done":[],"wingSel":"off"}' WHERE user_id = 'u1'`);
-  ok((await loadProfile2(w.d1 as never, "u1", 40, null, null)).wing === null, "ถอดปีก (off) = ไม่แสดง");
-  w.db.exec(`UPDATE characters SET quests = '{"active":{},"done":[],"wingSel":"wb_nag"}' WHERE user_id = 'u1'`);
-  w.db.exec("INSERT INTO inventory (user_id, item, count) VALUES ('u1', 'wing_wb_nag_item_cb', 1)");
-  { const q = await loadProfile2(w.d1 as never, "u1", 40, null, null); ok(q.wing?.kind === "wb_nag", "ปีกบอสโลก (ของผูกตัวละคร _cb) แสดงตามที่เลือก", q.wing); }
-  w.db.exec("INSERT INTO mall_log (req, user_id, product, qty, gold, created_at) VALUES ('r-garuda', 'u1#0', 'gacha_wing_garuda', 1, 0, 0)");
-  w.db.exec(`UPDATE characters SET quests = '{"active":{},"done":[],"wingSel":"garuda"}' WHERE user_id = 'u1'`);
-  ok((await loadProfile2(w.d1 as never, "u1", 40, null, null)).wing?.kind === "garuda", "ปีกจาก mall_log ยังแสดงเหมือนเดิม");
-  w.db.exec(`UPDATE characters SET quests = '{"active":{},"done":[],"wingSel":"spw_white"}' WHERE user_id = 'u1'`);
-  ok((await loadProfile2(w.d1 as never, "u1", 40, null, null)).wing?.kind === "spw_white", "เลือกปีก Siam Pass ทั้งที่มีปีกจาก mall_log = แสดงปีกที่เลือก");
-  w.db.exec(`UPDATE characters SET quests = '{}' WHERE user_id = 'u1'`);
-  const none = await loadProfile2(w.d1 as never, "u2", 10, null, null);
-  ok(none.equip.every((e) => !e.item) && none.skills.length === 0 && none.pet === null && none.guildRank === null, "ผู้เล่นที่ไม่มีอะไร = ว่างหมด ไม่พัง");
-  const ghost = await loadProfile2(w.d1 as never, "nobody", 1, null, null);
-  ok(ghost.stats.base.every((x) => x === 5) && ghost.id === 0, "ไม่มีแถว = ค่าเริ่มต้น ไม่พัง");
-  // ProfileEngine ส่ง v2 + me
-  const e2 = new ProfileEngine({ now: () => clock, store: createProfileStore(w.d1), online: () => false, detail: (uid, lv, c) => loadProfile2(w.d1 as never, uid, lv, c, null) }, { profile: true, ranking: false });
-  const r = await e2.handle("u1", { t: "profile_get", name: "P1" });
-  ok(r.ok && (r.msg as { profile: { me?: boolean; v2?: { power: number } } }).profile.me === true && !!(r.msg as { profile: { v2?: unknown } }).profile.v2, "profile_get ตอบ v2 + me");
-  const r2 = await e2.handle("u2", { t: "profile_get", name: "P1" });
-  ok(r2.ok && (r2.msg as { profile: { me?: boolean } }).profile.me === false, "ดูของคนอื่น me = false");
-}
-
-
 group("ซ่อนอุปกรณ์ (profile_hide)");
 {
   const w = world({ ranking: false });

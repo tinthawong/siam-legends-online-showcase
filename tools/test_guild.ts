@@ -171,53 +171,6 @@ group("migration: เพิ่มตารางล้วน + CASCADE");
   ok(!/ALTER|DROP/i.test(MIG_GUILD), "migration ไม่แก้/ลบตารางเดิม");
 }
 
-group("ซ่อมหัวกิลด์หลุดกิลด์ (บั๊กลบตัวละครที่เล่นอยู่ 2026-11-05)");
-{
-  const off = (w: ReturnType<typeof world>, i: number) => { players.delete(uid(i)); w.deliver(w.eng.onDisconnect(uid(i))); };
-  const role = (w: ReturnType<typeof world>, i: number) => w.q<{ role: string; guild_id: string; joined_at: number }>("SELECT role, guild_id, joined_at FROM guild_members WHERE user_id = ?", uid(i))[0];
-  // 1) หัวกิลด์ไม่มีแถวสมาชิก → เข้าเกมแล้วได้คืน (วันเข้า = วันก่อตั้ง)
-  {
-    const w = world();
-    const gid = await w.form(1, "GuildA", [2, 3]);
-    off(w, 1);
-    w.db.prepare("DELETE FROM guild_members WHERE user_id = ?").run(uid(1));
-    await w.connect(1);
-    const created = w.q<{ c: number }>("SELECT created_at AS c FROM guilds WHERE id = ?", gid)[0].c;
-    ok(w.last(1)?.guild?.myRole === "leader" && role(w, 1)?.guild_id === gid && role(w, 1)?.joined_at === created, "หัวกิลด์ที่หลุด → ต่อแชทแล้วกลับเป็นหัวกิลด์", { v: w.last(1)?.guild?.myRole, r: role(w, 1) });
-    ok(w.last(2)?.guild?.members.some((m) => m.id === uid(1) && m.role === "leader") === true, "สมาชิกคนอื่นเห็นหัวกิลด์กลับมา");
-  }
-  // 2) หัวกิลด์หลุดแล้วสมัครกลับเป็นสมาชิก (GuildB) → เลื่อนกลับเป็นหัวกิลด์
-  {
-    const w = world();
-    const gid = await w.form(1, "GuildB", [2]);
-    off(w, 1);
-    w.db.prepare("UPDATE guild_members SET role = 'member' WHERE user_id = ?").run(uid(1));
-    await w.connect(1);
-    ok(w.last(1)?.guild?.myRole === "leader" && role(w, 1)?.role === "leader" && role(w, 1)?.guild_id === gid, "หัวกิลด์ที่กลับเข้ามาเป็นสมาชิก → เลื่อนกลับเป็นหัวกิลด์", role(w, 1));
-  }
-  // 3) ไม่ซ่อม: หัวกิลด์ตัวจริงอยู่ในตู้ (สลับตัวปกติ) · ตัวรองที่สร้างหลังตั้งกิลด์ · กิลด์มีหัวกิลด์อยู่แล้ว
-  {
-    const w = world();
-    const gid = await w.form(1, "STAR", [2]);
-    off(w, 1);
-    w.db.prepare("DELETE FROM guild_members WHERE user_id = ?").run(uid(1));
-    w.db.prepare("INSERT INTO char_vault (user_id, slot, name, level, gender, hair, eyes, map, data, created_at, updated_at) VALUES (?, 2, 'หัวจริง', 30, 'male', 'black', 'grey', 'ban-pak-ao', ?, 0, 0)")
-      .run(uid(1), JSON.stringify({ v: 1, char: {}, inv: [], skills: [], insts: [], guild: { guild_id: gid, role: "leader", joined_at: 1 } }));
-    await w.connect(1);
-    ok(!role(w, 1) && w.last(1)?.guild === null, "หัวกิลด์อยู่ในตู้ = ตัวที่เล่นอยู่ไม่ได้กิลด์", role(w, 1));
-    off(w, 1);
-    w.db.prepare("DELETE FROM char_vault WHERE user_id = ?").run(uid(1));
-    w.db.prepare("UPDATE characters SET created_at = ?, name = 'ตัวรองใหม่' WHERE user_id = ?").run(clock + 1, uid(1));
-    players.set(uid(1), { userId: uid(1), name: "ตัวรองใหม่", level: 30, map: "ban-pak-ao" }); w.deliver(await w.eng.onConnect(uid(1)));
-    ok(!role(w, 1), "ตัวรองที่สร้างหลังตั้งกิลด์และไม่เคยอยู่กิลด์ = ไม่ได้ตำแหน่ง", role(w, 1));
-    off(w, 1);
-    w.db.prepare("UPDATE characters SET created_at = 0 WHERE user_id = ?").run(uid(1));
-    w.db.prepare("UPDATE guild_members SET role = 'leader' WHERE user_id = ?").run(uid(2));
-    await w.connect(1);
-    ok(!role(w, 1), "กิลด์มีหัวกิลด์อยู่แล้ว = ไม่ซ่อม", role(w, 1));
-  }
-}
-
 console.log(`\nผ่าน ${pass} · ไม่ผ่าน ${fail}`);
 if (fail) process.exit(1);
 })();

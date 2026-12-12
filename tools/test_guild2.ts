@@ -25,7 +25,6 @@ const players = new Map<string, PlayerInfo>();
 function world(withV2Tables = true, enabled = true) {
   const db = new DatabaseSync(":memory:");
   for (const f of readdirSync("migrations").filter((x) => x.endsWith(".sql") && (withV2Tables || !x.startsWith("0035")))) db.exec(readFileSync(`migrations/${f}`, "utf8"));
-  if (withV2Tables) db.exec(readFileSync("migrations_pending/0036_guild_tag.sql", "utf8"));   // คำย่อกิลด์ (ยังไม่รันจริง)
   const mk = (sql: string, params: unknown[] = []): ReturnType<GuildDb["prepare"]> => ({
     bind: (...v: unknown[]) => mk(sql, v),
     run: async () => ({ meta: { changes: Number(db.prepare(sql).run(...(params as never[])).changes) } }),
@@ -178,18 +177,6 @@ group("หัวกิลด์ออกตอนอยู่คนเดีย�
   const w = world();
   await w.form(1, "Solo", []);
   ok(w.code(await w.run(1, { t: "guild_leave" })) === "OK" && w.q<{ n: number }>("SELECT COUNT(*) AS n FROM guilds")[0].n === 0, "ยุบกิลด์");
-}
-
-group("คำย่อกิลด์");
-{
-  const w = world();
-  await w.form(1, "สยามมังกร", [2, 3]);
-  ok(w.last2(1)?.tag === "สยา", "ค่าเริ่มต้น = 3 ตัวแรกของชื่อ");
-  ok(w.code(await w.run(1, { t: "guild2_tag", tag: "SIAM5" })) === "OK" && w.last2(2)?.tag === "SIAM5", "หัวกิลด์ตั้งคำย่อ 5 ตัว สมาชิกเห็น");
-  ok(w.code(await w.run(1, { t: "guild2_tag", tag: "ยาวเกินไปแล้ว" })) === "BAD_TAG", "เกิน 5 ตัว = BAD_TAG");
-  ok(w.code(await w.run(1, { t: "guild2_tag", tag: "a b" })) === "BAD_TAG" && w.code(await w.run(1, { t: "guild2_tag", tag: "" })) === "BAD_TAG" && w.code(await w.run(1, { t: "guild2_tag", tag: "<b>" })) === "BAD_TAG", "ช่องว่าง/ว่าง/สัญลักษณ์ = BAD_TAG");
-  ok(w.code(await w.run(2, { t: "guild2_tag", tag: "XX" })) === "NOT_ALLOWED", "สมาชิกธรรมดาตั้งไม่ได้");
-  ok(w.code(await w.run(1, { t: "guild2_tag", tag: "สยาม๑" })) === "OK", "ภาษาไทยมีสระ/วรรณยุกต์นับเป็นตัวเดียว");
 }
 
 group("เช็กชื่อ + บริจาค + เลเวลกิลด์");

@@ -15,7 +15,7 @@ group("ข้อมูลแมพ");
 ok(!!MAPS[ID] && M.id === ID && M.name === "ป่าดิบชื้นน้ำตก" && M.W === 64 && M.H === 45, "ลงทะเบียน · ชื่อ · 64×45 (ผัง v2)", [M.id, M.name, M.W, M.H]);
 ok(M.props.length === 153 && Object.keys(M.npcPos).join() === "npc_forest_keeper", "ของตกแต่ง 153 ชิ้น (จาก 250 ในผัง: อีก 97 ชิ้น 24 ชนิดยังไม่มีภาพในเกม) · NPC เควสประจำแมพ 1 ตัว (2026-10-30)", M.props.length);
 ok(M.props.every((p) => !!PROP_SET_OF[p.kind]), "ของตกแต่งทุกชิ้นมีภาพในชุด prop ของเกม");
-ok(["", "tones/comfort/", "tones/soft/"].every((d) => existsSync(`client/public/${d}maps/${ID}/ground.webp`)), "มีภาพพื้นครบ 3 โทน");
+ok(existsSync(`client/public/maps/${ID}/ground.webp`), "มีภาพพื้น");
 ok(M.isWalkable(M.spawn.x, M.spawn.y), "จุดเกิดเดินได้", M.spawn);
 ok(ZONE_MAP.fall === ID, "โซน fall บนแผนที่โลกผูกกับแมพนี้");
 

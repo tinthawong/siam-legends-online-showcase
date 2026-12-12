@@ -71,9 +71,8 @@ for (const set of readdirSync(P).filter((d) => d !== "thungna" && d !== "hires" 
     if (!existsSync(hf)) { hiBad.push(`${tn}: ไม่มี ${hf}`); continue; }
     const h = decodePng(hf), rw = h.w / mt.width, rh = h.h / mt.height;
     if (rw < 2 || Math.abs(rw / rh - 1) > 0.05) hiBad.push(`${tn}: hires ${h.w}×${h.h} เทียบ base ${mt.width}×${mt.height}`);
-    for (const tone of ["comfort", "soft"]) if (!existsSync(`client/public/tones/${tone}/sprites/props/hires/${hiresFileOf(tn)}.png`)) hiBad.push(`${tn}: ไม่มีไฟล์โทน ${tone}`);
   }
-  ok(hiBad.length === 0, "hires ของทั้ง 17 คู่: มีไฟล์ · ละเอียด ≥ 2 เท่าของ base · สัดส่วนเดียวกัน (±5% — torch ต่าง 4% เหมือนของเดิมใน ban-pak-ao) · มีไฟล์โทน comfort/soft", hiBad);
+  ok(hiBad.length === 0, "hires ของทั้ง 17 คู่: มีไฟล์ · ละเอียด ≥ 2 เท่าของ base · สัดส่วนเดียวกัน (±5% — torch ต่าง 4% เหมือนของเดิมใน ban-pak-ao)", hiBad);
 
   group("ทุ่งนา: จำนวนชิ้นที่ใช้ hires");
   const TN = MAPS["thung-na"];

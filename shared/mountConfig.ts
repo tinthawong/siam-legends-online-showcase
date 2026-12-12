@@ -27,7 +27,7 @@ export const saddleProduct = (k: SaddleKey): string => `saddle_${k}`;
 export const saddleSource = (k: SaddleKey): string => (k === SADDLE_FREE ? "ได้พร้อมควายศึก" : `ร้านทอง ${SADDLE_PRICE} ทอง`);
 
 /** ไก่ชนยักษ์ (ผู้ใช้สั่ง 2026-11-01 · แพ็ก ไก่ชนยักษ์ pack): สัตว์ขี่เช่า · เร็วขึ้น 15% · ไม่มีชุดอานหลายสี
- *  ได้จาก: ร้านทอง เช่า 7 วัน 300 ทอง · แจกครั้งเดียว 7 วันให้คนที่ยอดเติมสะสมช่วง CBT ตั้งแต่ 1,000 บาท (ส่งจดหมายหลัง deploy) · ได้เป็นตั๋ว ROOSTER_RENT_ITEM กดใช้ = ต่ออายุ 7 วัน (ต่อตัวละคร) */
+ *  ได้จาก: ร้านทอง เช่า 7 วัน 300 ทอง · แจกครั้งเดียว 7 วันให้คนที่ยอดเติมสะสมช่วง CBT ตั้งแต่ยอดที่กำหนด (ส่งจดหมายหลัง deploy) · ได้เป็นตั๋ว ROOSTER_RENT_ITEM กดใช้ = ต่ออายุ 7 วัน (ต่อตัวละคร) */
 export const ROOSTER_ID = "rooster";
 export const ROOSTER_NAME = "ไก่ชนยักษ์";
 export const ROOSTER_SPEED_PCT = 15;
@@ -58,7 +58,7 @@ export const ELEPH_GIFT_MAIL = { title: "แจกฟรี: ช้างเผ�
 export const MONKEY_ID = "monkey";
 export const MONKEY_NAME = "ลิงศึก";
 export const MONKEY_SPEED_PCT = 10;
-export const MONKEY_SOURCE = "โปรเติมลอยกระทง ฿10,000";
+export const MONKEY_SOURCE = "โปรเติมลอยกระทง ขั้น 7";
 /** ปลาอานนท์ (แพ็ก anon_mount 2026-12-03): ถาวร · เร็วขึ้น 20% (speedBonusPct ในแพ็ก) · ได้จาก Siam Pass ฤดูกาล 2 พรีเมียมขั้น 1 (ไอเทม ANON_ITEM กดใช้ = QuestLog.anon)
  *  ชีต sprites/mount/anon/ (เซลล์ต้นฉบับ 176 วาดย่อ 0.65 แบบเรียบ) · วางผู้ขี่แบบลิง/ไก่ ไม่มีชั้นหัวทับ · มีเงาวงรีของตัวเอง ปลาลอยเหนือพื้นเล็กน้อย */
 export const ANON_ID = "anon";

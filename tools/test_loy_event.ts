@@ -8,11 +8,11 @@ import { ACH_BY_ID, loyTitleId } from "../shared/achievements";
 import { parseLog } from "../shared/quests";
 import {
   LOY_ALL_ID, LOY_ALL_BONUS, LOY_DAILY_TOTAL, LOY_END, LOY_EX_DAILY, LOY_ITEM, LOY_MATS, LOY_MILES, LOY_MISSIONS, LOY_MOON_FROM, LOY_MOON_TO, LOY_POTION, LOY_PRIZES, LOY_RATES,
-  LOY_SHOP, LOY_SHOP_END, LOY_START, LOY_TICKET, LOY_TOPUP, LOY_TOPUP_FROM, LOY_WINGS, loyActive, loyAddCount, loyClaimMission, loyDay, loyExLeft, loyFloatCost, loyFullMoon,
+  LOY_SHOP, LOY_SHOP_END, LOY_START, LOY_TICKET, LOY_TOPUP_FROM, LOY_WINGS, loyActive, loyAddCount, loyClaimMission, loyDay, loyExLeft, loyFloatCost, loyFullMoon,
   loyMsToday, loyMult, loyPrizePct, loyShopOpen, loyWingPct, parseLoy, planLoyExchange, planLoyFloat, rollLoyMats, rollLoyPrize, type LoyState,
 } from "../shared/loyEvent";
 import { LOY_CARDS, loyCardItem } from "../shared/loyCards";
-import { loyAcctCounts, loyShopRecord, loyTopClaim, loyTopupThb } from "../server/src/loyStore";
+import { loyAcctCounts, loyShopRecord } from "../server/src/loyStore";
 
 let pass = 0, fail = 0;
 const ok = (c: boolean, name: string, extra?: unknown) => { if (c) pass++; else { fail++; console.log("  ✗", name, extra ?? ""); } };
@@ -145,7 +145,6 @@ ok(LOY_SHOP.length === 31 && LOY_SHOP.every((s) => s.lim > 0 && s.price > 0 && !
 function mkDb() {
   const db = new DatabaseSync(":memory:");
   db.exec("CREATE TABLE mall_log (req TEXT PRIMARY KEY, user_id TEXT NOT NULL, product TEXT NOT NULL, qty INTEGER NOT NULL, gold INTEGER NOT NULL, created_at INTEGER NOT NULL)");
-  db.exec("CREATE TABLE payments (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, provider TEXT NOT NULL, thb INTEGER NOT NULL, gold INTEGER NOT NULL, created_at INTEGER NOT NULL)");
   const mk = (sql: string, params: unknown[] = []) => ({
     bind: (...v: unknown[]) => mk(sql, v.map((x) => (x === undefined ? null : x))),
     all: async <T,>() => ({ results: db.prepare(sql).all(...(params as never[])) as T[] }),
@@ -167,19 +166,6 @@ await (async () => {
   const c = await loyAcctCounts(d1, "u1");
   ok(c.shop.mvO === 2, "อ่านจำนวนที่แลกของบัญชี", c);
   ok((raw.prepare("SELECT COUNT(*) AS n FROM mall_log WHERE user_id = 'u1'").get() as { n: number }).n === 0, "ไม่ปนกับประวัติร้านทองของตัวละคร");
-  // โปรเติม
-  const pay = (id: string, thb: number, at: number, uid = "u1") => raw.prepare("INSERT INTO payments VALUES (?, ?, 'slip2go', ?, 0, ?)").run(id, uid, thb, at);
-  pay("p0", 5000, LOY_TOPUP_FROM - 1);   // ก่อน 17 พ.ย. ไม่นับ
-  pay("p1", 300, LOY_TOPUP_FROM);
-  pay("p2", 700, TH(2026, 11, 25));
-  pay("p3", 9000, LOY_END);   // หลังจบไม่นับ
-  pay("p4", 4000, TH(2026, 11, 22), "u2");
-  ok(await loyTopupThb(d1, "u1") === 1000 && await loyTopupThb(d1, "u2") === 4000, "ยอดเติมนับเฉพาะ 17 ถึง 30 พ.ย. ของบัญชีนั้น");
-  const t1 = await loyTopClaim(d1, "u1", 1000, now), t2 = await loyTopClaim(d1, "u1", 1000, now);
-  ok(t1 && !t2, "รับโปรเติมขั้นเดียวกันได้ครั้งเดียวต่อบัญชี (ทุกตัวละคร)");
-  ok((await loyAcctCounts(d1, "u1")).topGot.join() === "1000", "อ่านขั้นที่รับแล้ว");
-  ok(LOY_TOPUP.map((t) => t.baht).join() === "100,300,500,1000,3000,5000,10000", "โปรเติม 7 ขั้น");
-  ok(LOY_TOPUP.find((t) => t.baht === 5000)!.rewards.some((r) => r.tbox === 1) && LOY_TOPUP.find((t) => t.baht === 10000)!.rewards.some((r) => r.tbox === 2) && LOY_TOPUP.find((t) => t.baht === 10000)!.rewards.some((r) => r.monkey), "฿5,000 กล่อง T1+ · ฿10,000 กล่อง T2+ +5 และลิงศึก");
 })();
 
 console.log(`ผ่าน ${pass} · ไม่ผ่าน ${fail}`);

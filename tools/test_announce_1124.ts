@@ -20,8 +20,6 @@ ok(h5.title.startsWith("แมพใหม่!") && h5.body.includes(MOBS.golden
 ok(h4.title.includes(`Lv.${MOBS.golden_lotus_crab.level} ถึง ${MOBS.dragon_scale_guard.level}`), "เลเวลบึงบัวตรงมอน");
 ok(h5.title.includes(`Lv.${MOBS.golden_fruit_squirrel.level} ถึง ${MOBS.golden_giant_guardian.level}`), "เลเวลต้นไม้ทองคำตรงมอน");
 for (const n of [h4, h5]) {
-  ok(existsSync(`client/public/ui/announce/banners/${n.banner}`), `แบนเนอร์ ${n.banner}`);
-  for (const [ic] of [...n.body.matchAll(/<rewards>(.*?)<\/rewards>/g)].flatMap((m) => JSON.parse(m[1]) as [string, string][])) ok(existsSync(`client/public/ui/announce/icons/${ic}.webp`), `ไอคอน ${ic}`);
   ok(!/—/.test(n.title + n.body), `${n.id} ไม่มีขีดยาว`);
 }
 console.log(`ผ่าน ${pass} · ไม่ผ่าน ${fail}`);

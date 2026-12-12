@@ -1,4 +1,4 @@
-/* หน้าต่าง Siam Pack ฿35 (ดีไซน์ผู้ใช้ siam_pack_35/design-reference.html 2026-11-01) · คลาส spack- ขอบเขตอยู่ใน #spack-ov ทั้งหมด
+/* หน้าต่าง Siam Pack (ดีไซน์ผู้ใช้ siam_pack/design-reference.html 2026-11-01) · คลาส spack- ขอบเขตอยู่ใน #spack-ov ทั้งหมด
    index.html มีตัวเลือกทั่วไป (button h3 p ...) จึงรีเซ็ตใต้ #spack-ov ก่อน · กรอบ/ปุ่มใช้ภาพชุดเดิมของเกม (/ui/mount, /ui/smith) · ภาพเฉพาะแพ็ก /ui/siampack */
 #spack-ov{--fg:#f6ead2;--red-0:#3a0a0c;--red-1:#6e1417;--red-2:#a3231f;--red-3:#c9382c;--gold-0:#7a4d14;--gold-1:#c8932f;--gold-2:#e9bd55;--gold-3:#fbe6a0;
   --cream:#f8eed6;--paper:#fffaf0;--ink:#3b1f14;--ink-2:#6a4630;--ok:#2f8f5b;

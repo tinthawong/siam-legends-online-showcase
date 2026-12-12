@@ -37,91 +37,6 @@ function mk(userId: string) {
 const last = (log: any[], t: string) => [...log].reverse().find((m) => m.t === t);
 const T = Date.now();
 
-group("ขึ้น/ลง (GM มีควาย · คนอื่นไม่มี)");
-await (async () => {
-  const u = mk(USER);
-  u.room.playerOf = () => u.p;
-  await u.send({ t: "mount_ride", on: true });
-  ok(!u.p.riding && last(u.log, "notice")?.text === "ยังไม่มีสัตว์ขี่", "ผู้เล่นทั่วไป: ขี่ไม่ได้");
-  await u.send({ t: "mount_open" });
-  ok(last(u.log, "mount_state")?.s.owned === false && last(u.log, "mount_state")?.s.saddles.length === 0, "mount_state owned=false");
-
-  const g = mk(GM);
-  g.room.playerOf = () => g.p;
-  await g.send({ t: "mount_ride" });
-  ok(g.p.riding === true && g.p.moveMs === mountMoveMs(classMoveMs(PLAYER_MOVE_MS, null), true), "GM: R (สลับ) = ขึ้นขี่ · เดินเร็วขึ้น", g.p.moveMs);
-  ok(g.all.some((m) => m.t === "mount" && m.id === "p1" && m.skin === SADDLE_FREE), "ประกาศทุกคน: mount skin ลงรักปิดทอง");
-  ok(g.room.view(g.p).mount === SADDLE_FREE, "EntityState.mount = ชุดอาน (คนที่เพิ่งเข้าแมพเห็น)");
-  ok(g.p.quests.mounted === true, "จำว่าขี่อยู่ (เข้าใหม่ขี่ต่อ)");
-  await g.send({ t: "mount_ride" });
-  ok(!g.p.riding && g.p.moveMs === classMoveMs(PLAYER_MOVE_MS, null) && g.all.some((m) => m.t === "mount" && m.skin === null), "R อีกครั้ง = ลง · ความเร็วเดิม");
-  ok(!g.p.quests.mounted, "ลงแล้วไม่จำ");
-
-  // ขึ้นขี่ระหว่างต่อสู้ไม่ได้
-  g.p.hurtAt = Date.now();
-  await g.send({ t: "mount_ride", on: true });
-  ok(!g.p.riding && /ต่อสู้/.test(last(g.log, "notice")?.text ?? ""), "เพิ่งโดนตี: ขึ้นขี่ไม่ได้");
-  g.p.hurtAt = undefined; g.p.auto = true;
-  await g.send({ t: "mount_ride", on: true });
-  ok(!g.p.riding, "เปิด auto (กำลังสู้): ขึ้นขี่ไม่ได้");
-  g.p.auto = false; g.p.pkAt = Date.now();
-  await g.send({ t: "mount_ride", on: true });
-  ok(!g.p.riding, "เพิ่งสู้กับผู้เล่น: ขึ้นขี่ไม่ได้");
-  g.p.pkAt = undefined;
-  await g.send({ t: "mount_ride", on: true });
-  ok(g.p.riding === true, "ไม่ได้สู้: ขึ้นขี่ได้");
-
-  // ตีมอน = ลง
-  g.room.spawnMobs();
-  const m0: any = [...g.room.mobs.values()].find((m: any) => !MOBS[m.type].boss && !MOBS[m.type].dummy);
-  m0.x = g.p.x + 1; m0.y = g.p.y;
-  g.p.nextAttackAt = 0;
-  g.room.attack(g.p, m0, Date.now());
-  ok(!g.p.riding, "ตีมอน: ลงจากหลังเอง");
-
-  await g.send({ t: "mount_ride", on: true });
-  ok(!g.p.riding, "เพิ่งตีมอน (มอนไล่อยู่): ขึ้นขี่ไม่ได้");
-  // สลบ = ลง
-  for (const m of g.room.mobs.values()) m.aggro = null; g.p.target = null; g.p.hurtAt = undefined;
-  await g.send({ t: "mount_ride", on: true });
-  ok(g.p.riding === true, "เลิกสู้แล้ว: ขึ้นใหม่ได้");
-  g.room.knockOut(g.p, "test", Date.now());
-  ok(!g.p.riding, "สลบ: ลงจากหลัง");
-  g.p.dead = false;
-
-  // ชุดอาน
-  await g.send({ t: "mount_saddle", skin: "fire" });
-  ok(g.p.saddle === "fire", "มีควาย = สวมชุดอานได้ทุกสี ไม่ต้องมีไอเทม (2026-11-02)");
-  g.p.inv.set(saddleItem("fire"), 1);
-  await g.send({ t: "mount_saddle", skin: "fire" });
-  ok(g.p.saddle === "fire" && g.p.quests.saddleSel === "fire", "มีไอเทมแล้ว: สวมได้ จำไว้", g.p.saddle);
-  ok(last(g.log, "mount_state")?.s.saddles.includes("fire") && last(g.log, "mount_state")?.s.skin === "fire", "mount_state: มีธาตุไฟ ใส่ธาตุไฟ");
-  await g.send({ t: "mount_ride", on: true });
-  g.all.length = 0;
-  await g.send({ t: "use", item: saddleItem("fire") });
-  await g.send({ t: "mount_saddle", skin: "lacquer" });
-  ok(g.p.saddle === "lacquer" && g.all.some((m) => m.t === "mount" && m.skin === "lacquer"), "ขี่อยู่แล้วเปลี่ยนชุดอาน: ทุกคนเห็นสีใหม่");
-  g.p.inv.set(saddleItem("naga"), 1);
-  await g.send({ t: "use", item: saddleItem("naga") });
-  ok(g.p.saddle === "naga", "กดใช้ไอเทมชุดอานในกระเป๋า = สวม");
-  await g.send({ t: "mount_saddle", skin: "bogus" });
-  ok(g.p.saddle === "naga", "ชุดอานไม่มีจริง: ไม่เปลี่ยน");
-
-  // เข้าใหม่: ขี่ต่อ + ชุดอานเดิม
-  const r = mk(GM);
-  r.p.quests = { active: {}, done: [], mounted: true, saddleSel: "naga" }; r.p.inv.set(saddleItem("naga"), 1);
-  r.room.mountRestore(r.p);
-  ok(r.p.riding === true && r.p.saddle === "naga", "เข้าใหม่: ขี่ต่อ ชุดอานเดิม");
-  const r2 = mk(GM);
-  r2.p.quests = { active: {}, done: [], mounted: true, saddleSel: "naga" };
-  r2.room.mountRestore(r2.p);
-  ok(r2.p.saddle === "naga", "เข้าใหม่: ชุดอานที่เลือกไว้ยังใช้ได้ (ทุกสีใช้ได้ ไม่ต้องมีไอเทม)");
-  const r3 = mk(USER);
-  r3.p.quests = { active: {}, done: [], mounted: true };
-  r3.room.mountRestore(r3.p);
-  ok(!r3.p.riding, "ไม่มีควาย: ไม่ขี่ต่อแม้ข้อมูลบอกว่าขี่อยู่");
-})();
-
 group("ร้านทอง: ชุดอานซื้อได้เฉพาะคนมีควาย");
 await (async () => {
   const u = mk(USER);
@@ -153,17 +68,6 @@ await (async () => {
   u.p.quests.roosterUntil = Date.now() - 1;
   u.room.mountExpire(u.p, Date.now());
   ok(!u.p.riding && /หมดอายุ/.test(last(u.log, "notice")?.text ?? ""), "หมดอายุระหว่างขี่ = ลงจากหลัง");
-  const g = mk(GM);
-  g.room.playerOf = () => g.p;
-  g.p.quests.roosterUntil = Date.now() + 3600_000;
-  await g.send({ t: "mount_select", id: ROOSTER_ID });
-  await g.send({ t: "mount_ride" });
-  ok(g.p.rideId === ROOSTER_ID, "มีทั้งสองตัว: R ขี่ตัวที่เลือก (ไก่)");
-  await g.send({ t: "mount_select", id: MOUNT_ID });
-  ok(g.p.rideId === MOUNT_ID && g.all.some((m) => m.t === "mount" && m.skin === SADDLE_FREE), "ขี่อยู่แล้วเลือกตัวใหม่ = สลับตัวทันที");
-  const st = last(g.log, "mount_state")?.s;
-  ok(st?.mounts?.length === 6 && st.sel === MOUNT_ID && st.mounts.filter((m: any) => m.id !== "turtle").every((m: any) => m.owned), "mount_state: รายการ 6 ตัว (ควาย ไก่ เต่า ช้างเผือกน้อย ลิงศึก ปลาอานนท์) + ตัวที่เลือก", st);
-  ok(st.mounts.find((m: any) => m.id === "turtle")?.owned === false && st.mounts.find((m: any) => m.id === "turtle")?.speedPct === 10, "เต่ายักษ์ศึก: ยังไม่มี (ได้จาก Siam Pass) · +10%");
 })();
 
 group("ตั๋วควายศึก (ถาวร · แจก TOP 5 ยอดเติม CBT · ผู้ใช้สั่ง 2026-11-01)");

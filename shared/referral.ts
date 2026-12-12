@@ -7,7 +7,7 @@
 //  · โค้ด A-Z 0-9 ยาว 4–12 ตัว (ตัวใหญ่) ไม่ซ้ำ ไม่มีคำหยาบ · เปลี่ยนได้ 1 ครั้งต่อ REF_RENAME_DAYS วัน · โค้ดเก่ายังพาเพื่อนมาหาเราได้
 // ความเป็นเจ้าของ = บัญชี (user_id) เหมือนทองและยอดเติม · ของรางวัลเข้ากระเป๋าตัวละครที่กำลังเล่นตอนกดรับ (ผูกตัวละคร)
 export const REF_ENABLED = true;
-export const REF_NEED_THB = 600;
+export const REF_NEED_THB = 0;
 export const REF_TOPUP_DAYS = 30;
 export const REF_BIND_DAYS = 7;
 export const REF_RENAME_DAYS = 30;

@@ -67,9 +67,9 @@ All numbers were measured from this repository (non-blank lines, data files excl
 |---|---:|---:|
 | Client (`client/src`) | 437 | 73,791 |
 | Server (`server/src`) | 67 | 21,148 |
-| Shared game logic (`shared`) | 156 | 15,794 |
+| Shared game logic (`shared`) | 156 | 15,783 |
 | Database migrations (SQL) | 44 | 570 |
-| Tools and tests (`tools`) | 598 | 51,016 |
+| Tools and tests (`tools`) | 591 | 50,103 |
 
 Game content and systems:
 
@@ -80,8 +80,8 @@ Game content and systems:
 - 33 maps
 - 44 database tables in the included migrations
 - About 480 distinct client/server message types
-- 244 automated test files
-- About 18,500 image files
+- 239 automated test files
+- About 18,400 image files
 
 ## Architecture
 

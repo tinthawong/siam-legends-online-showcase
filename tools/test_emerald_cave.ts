@@ -14,7 +14,7 @@ const M = getMap(ID);
 group("ข้อมูลแมพ");
 ok(!!MAPS[ID] && M.id === ID && M.name === "เขาหินปูนถ้ำมรกต" && M.W === 64 && M.H === 45, "ลงทะเบียน · ชื่อ · 64×45 (ผังใหม่ของผู้ใช้ 2026-10-11)", [M.id, M.name, M.W, M.H]);
 ok(M.props.length === 86 && Object.keys(M.npcPos).join() === "npc_cave_explorer", "ของตกแต่ง 86 ชิ้น (จาก 104: อีก 18 ชิ้นยังไม่มีภาพ) · NPC เควสประจำแมพ 1 ตัว (2026-10-30)", M.props.length);
-ok(existsSync("client/public/maps/emerald-cave/ground.webp") && existsSync("client/public/tones/comfort/maps/emerald-cave/ground.webp") && existsSync("client/public/tones/soft/maps/emerald-cave/ground.webp"), "มีภาพพื้นครบ 3 โทน");
+ok(existsSync("client/public/maps/emerald-cave/ground.webp"), "มีภาพพื้น");
 ok(M.isWalkable(M.spawn.x, M.spawn.y), "จุดเกิดเดินได้", M.spawn);
 ok(ZONE_MAP.cave === ID, "โซน cave บนแผนที่โลกผูกกับแมพนี้");
 
