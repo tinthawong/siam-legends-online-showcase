@@ -83,6 +83,20 @@ Game content and systems:
 - 239 automated test files
 - About 18,400 image files
 
+## Media
+
+Gameplay videos and reviews of the game by independent YouTube creators:
+
+- Shorty Bluejova: [Siam Legends Online เกมแนว MMO สไตล์ เไธีมไทยยุคโบราณแฟนตาซี มี 4 อาชีพ มีนักมวยด้วยนะ](https://www.youtube.com/watch?v=ohucpA525XI)
+- NIT10SOP: [เกม MMORPG ฝีมือคนไทย 100% เนื้อเรื่องดีภาพสวย !!! | Siam Legends Online](https://www.youtube.com/watch?v=8Nd6NZ-GwuA)
+- SaMeHo Tv: [Siam Legends Online | เกมคนไทยสร้าง โคตรจะน่าเล่นเลย Bro !!! รีบมาเล่นกันเร็ววววว](https://www.youtube.com/watch?v=w2rSa8WloM0)
+- TakoyakiCh: [ลองเกมใหม่ ฝีมือคนไทย สยาม Legends MMORPG ตีมไทย !! [Siam Legends]](https://www.youtube.com/watch?v=l4lqK7kZrE0)
+- DirenmaTV: [Siam Legends Online ( สู่จุดสูงสุดของเกมส์ ) ปะทะ บอสเซิพเวอร์ตัวโหด](https://www.youtube.com/watch?v=VdlInPzGivs)
+- Peeplay: [เกมใหม่น่าเล่น พรีวิว Siam Legends Online เล่นง่ายเวลาง่ายเพลินๆโครตดี!](https://www.youtube.com/watch?v=_dKktzuXWUw)
+- GrizkornCN: [มา.ลอง.เล่น : Siam Legends Online - OBTเเล้วจร้าาา!! ไปสายไหนดี](https://www.youtube.com/watch?v=K26vV7ih94E)
+- NotReal XI: [Siam Legends Online - เปิด OBT วันแรก เกม MMO สร้างจากคนไทย! มีแจกของ!](https://www.youtube.com/watch?v=4mmVv6rFnqY)
+- เล่นไปเรื่อยX1: [Siam Legends เปิดจริงแล้วลุย นักดาบหัวทอง](https://www.youtube.com/watch?v=qz_UG1-N6sM)
+
 ## Architecture
 
 See [docs/architecture.md](docs/architecture.md) for a diagram of how the client, Worker, Durable Objects and D1 connect, and the main design decisions.
