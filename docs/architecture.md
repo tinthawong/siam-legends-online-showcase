@@ -53,3 +53,7 @@ flowchart LR
 - **Shared code for both sides.** Formulas, map data, pathfinding and the message protocol live in a `shared/` folder imported by both the client and the server, so both agree on the rules.
 - **Data-driven balance.** Levels, monsters and equipment stats are maintained in a spreadsheet and exported to JSON that the game reads at build time.
 - **Portable runtime.** The server code targets the Workers, Durable Objects and D1 APIs. It can also run on a self-hosted Node.js process through a thin layer that implements those same APIs.
+
+## Parts not included in this copy
+
+Token verification in the Worker, admin routes, payment handling, rate limiting, message flood guards and chat filtering are replaced with stubs that keep the same function signatures. The rest of the request flow above is unchanged.
