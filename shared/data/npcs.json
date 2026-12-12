@@ -1,0 +1,258 @@
+[
+  {
+    "id": "npc_monk",
+    "name": "หลวงพี่",
+    "map": "ban-pak-ao",
+    "x": 0, "y": 0,
+    "sprite": "npcs/monk",
+    "quests": []
+  },
+  {
+    "id": "npc_headman",
+    "name": "ผู้ใหญ่ทองดี",
+    "map": "ban-pak-ao",
+    "x": 0, "y": 0,
+    "sprite": "npcs/headman",
+    "quests": []
+  },
+  {
+    "id": "npc_thit",
+    "name": "ลุงทิศ",
+    "map": "ban-pak-ao",
+    "x": 0, "y": 0,
+    "sprite": "npcs/uncle-thit",
+    "quests": ["q101"]
+  },
+  {
+    "id": "npc_muay",
+    "name": "ครูมวย",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/muay-master",
+    "quests": []
+  },
+  {
+    "id": "npc_dual_sword",
+    "name": "ครูดาบคู่",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/dual-sword-master",
+    "quests": []
+  },
+  {
+    "id": "npc_hermit",
+    "name": "ฤๅษี",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/hermit",
+    "quests": []
+  },
+  {
+    "id": "npc_shaman",
+    "name": "ครูหมอผี",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/shaman-master",
+    "quests": []
+  },
+  {
+    "id": "npc_gunner",
+    "name": "ครูแม่นปืน",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/gunner-master",
+    "quests": []
+  },
+  {
+    "id": "npc_potion",
+    "name": "แม่ค้ายา",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/potion-seller",
+    "quests": []
+  },
+  {
+    "id": "npc_weapon",
+    "name": "พ่อค้าอาวุธ",
+    "map": "ban-pak-ao",
+    "x": 0, "y": 0,
+    "sprite": "npcs/weapon-seller",
+    "quests": []
+  },
+  {
+    "id": "npc_smith",
+    "name": "ช่างตีบวก",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/blacksmith",
+    "quests": []
+  },
+  {
+    "id": "npc_storage",
+    "name": "ยักษ์เฝ้าคลัง",
+    "map": "nakhon-suwan",
+    "x": 0,
+    "y": 0,
+    "sprite": "npcs/storage-orc",
+    "quests": []
+  },
+  {
+    "id": "npc_farmer",
+    "name": "ลุงบุญ",
+    "map": "thung-na",
+    "x": 0, "y": 0,
+    "sprite": "npcs/farmer",
+    "quests": [],
+    "greeting": "ปีนี้น้ำดี ข้าวงามนะพ่อหนุ่ม แต่ระวังควายคลั่งกับตะขาบแถวนาโน้นไว้ด้วยล่ะ"
+  },
+  {
+    "id": "npc_newbie",
+    "name": "ชาวบ้าน",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/farmer",
+    "quests": [],
+    "greeting": "มาใหม่ใช่ไหม รับชุดมือใหม่ไปใช้ก่อนนะ"
+  },
+  {
+    "id": "npc_dungeon_guide",
+    "name": "ผู้นำทางดันเจี้ยน",
+    "map": "nakhon-suwan",
+    "x": 0,
+    "y": 0,
+    "sprite": "npcs/uncle-thit",
+    "quests": []
+    },
+  {
+    "id": "npc_dungeon_keeper",
+    "name": "ยักษ์เฝ้าดันเจี้ยน",
+    "map": "dungeon-lobby",
+    "x": 0, "y": 0,
+    "sprite": "npcs/dungeon-keeper",
+    "quests": [],
+    "greeting": "ประตูดันเจี้ยนยังไม่เปิด ข้าจะเฝ้าไว้จนกว่าจะถึงเวลา เตรียมตัวให้พร้อมเถิด"
+  },
+  {
+    "id": "npc_lobby_potion",
+    "name": "แม่ค้ายา",
+    "map": "dungeon-lobby",
+    "x": 0, "y": 0,
+    "sprite": "npcs/lobby-potion",
+    "quests": []
+  },
+  {
+    "id": "npc_lobby_smith",
+    "name": "ช่างซ่อม",
+    "map": "dungeon-lobby",
+    "x": 0, "y": 0,
+    "sprite": "npcs/lobby-smith",
+    "quests": [],
+    "greeting": "อาวุธชุดเกราะของเจ้ายังดีอยู่ ไว้สึกหรอเมื่อไหร่ค่อยมาหาข้า"
+  },
+  {
+    "id": "npc_scale_hunter",
+    "name": "พรานเฒ่าเกล็ดเพชร",
+    "map": "dungeon-lobby",
+    "x": 0, "y": 0,
+    "sprite": "npcs/scale-hunter",
+    "quests": [],
+    "greeting": "เอาเกล็ดของพญาชาละวันมาให้ข้า แล้วเลือกเอาเลยว่าจะได้ชิ้นไหน"
+  },
+  {
+    "id": "npc_yai_thip",
+    "name": "ยายทิพย์",
+    "map": "lotus-landing",
+    "x": 0, "y": 0,
+    "sprite": "npcs/yai-thip",
+    "quests": [],
+    "greeting": "มาเถอะหลาน นั่งพักที่ลานบัวทิพย์นี้ก่อน กลีบบัวพวกนี้ยายเก็บไว้ให้คนเดินทางไกลอย่างหลาน"
+  },
+  {
+    "id": "npc_demon_smith",
+    "name": "ยักษ์ช่างทอง",
+    "map": "lotus-landing",
+    "x": 0, "y": 0,
+    "sprite": "npcs/demon-smith",
+    "quests": [],
+    "greeting": "ของจุติแข็งเกินกว่าเหล็กเมืองมนุษย์ ต้องตีด้วยบาร์รุ้งเท่านั้น เอาแร่รุ้งมาให้ข้าหลอมก่อน แล้วค่อยมาตี"
+  },
+  {
+    "id": "npc_yak_kind",
+    "name": "นางยักษ์นพมาศ",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/yak-kind",
+    "quests": [],
+    "greeting": "คืนเพ็ญเดือนสิบสองมาถึงแล้ว เก็บใบตอง ดอกไม้ ธูปเทียนจากมอนมาให้ข้า ข้าจะแปลงเป็นแต้มบุญให้เจ้าไปลอยกระทง"
+  },
+  {
+    "id": "npc_hw_yaksha",
+    "name": "ยักษ์แจกขนม",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/hw-yaksha",
+    "quests": [],
+    "greeting": "ฮ่า ๆ ข้าเฝ้าถุงขนมฮาโลวีนอยู่ กิจกรรมฮาโลวีนเร็ว ๆ นี้ รอแลกขนมกับข้าได้เลย!"
+  },
+  {
+    "id": "npc_deva",
+    "name": "เทพธิดา",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/deva",
+    "quests": []
+  },
+  {
+    "id": "npc_monk_ns",
+    "name": "หลวงพี่",
+    "map": "nakhon-suwan",
+    "x": 0, "y": 0,
+    "sprite": "npcs/monk-v2",
+    "quests": []
+  },
+  {
+    "id": "npc_mangrove_fisher",
+    "name": "ป้าแจ่ม ชาวประมง",
+    "map": "pa-chai-len",
+    "x": 0, "y": 0,
+    "sprite": "npcs/lobby-potion",
+    "quests": [],
+    "greeting": "น้ำขึ้นทีไร ปูแสมก็ขึ้นมาเต็มป่าโกงกาง ระวังตัวด้วยนะ"
+  },
+  {
+    "id": "npc_peat_hunter",
+    "name": "พรานเหิน",
+    "map": "peat",
+    "x": 0, "y": 0,
+    "sprite": "npcs/gunner-master",
+    "quests": [],
+    "greeting": "ป่าพรุนี่เหยียบผิดทีจมโคลนถึงเอว เดินตามข้าไว้"
+  },
+  {
+    "id": "npc_cave_explorer",
+    "name": "นายแก้ว นักสำรวจถ้ำ",
+    "map": "emerald-cave",
+    "x": 0, "y": 0,
+    "sprite": "npcs/blacksmith",
+    "quests": [],
+    "greeting": "หินในถ้ำนี้มันเรืองแสงเอง ข้าว่ามีอะไรซ่อนอยู่ข้างในแน่"
+  },
+  {
+    "id": "npc_forest_keeper",
+    "name": "ตาเทพ ผู้เฝ้าป่า",
+    "map": "rainforest-waterfall",
+    "x": 0, "y": 0,
+    "sprite": "npcs/dual-sword-master",
+    "quests": [],
+    "greeting": "เสียงน้ำตกกลบเสียงฝีเท้าสัตว์ร้าย อย่าเผลอ"
+  },
+  {
+    "id": "npc_red_general",
+    "name": "ขุนศึกเฒ่า",
+    "map": "red-field",
+    "x": 0, "y": 0,
+    "sprite": "npcs/muay-master",
+    "quests": [],
+    "greeting": "ดินแดงผืนนี้เคยเป็นสนามรบ ตอนนี้มีแต่สัตว์ป่ากับยักษ์"
+  }
+]

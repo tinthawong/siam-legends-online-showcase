@@ -1,0 +1,1775 @@
+[
+ {
+  "id": "twin_raja_a1",
+  "slot": "s_twin_raja_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "ฟันอสุราผ่าครึ่ง",
+  "iconId": "icon_path_twin_raja_a1",
+  "short": "ฟันคู่หนักผ่าเป้าหมายเดียว",
+  "desc": "ฟันคู่หนักผ่าเป้าหมายเดียว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 585,
+    "perLevel": 45,
+    "values": [
+     585,
+     630,
+     675,
+     720,
+     765,
+     810,
+     855,
+     900,
+     945,
+     990
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_a2",
+  "slot": "s_twin_raja_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "ดาบคู่ปีศาจกรีดเลือด",
+  "iconId": "icon_path_twin_raja_a2",
+  "short": "กรีดคู่ทะลวงเกราะเป้าหมายเดียว ลด DEF ชั่วคราว",
+  "desc": "กรีดคู่ทะลวงเกราะเป้าหมายเดียว ลด DEF ชั่วคราว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 70,
+  "cooldownSec": 12,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_raja_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 900,
+    "perLevel": 70,
+    "values": [
+     900,
+     970,
+     1040,
+     1110,
+     1180,
+     1250,
+     1320,
+     1390,
+     1460,
+     1530
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 1.33,
+    "values": [
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 0.44,
+    "values": [
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_a3",
+  "slot": "s_twin_raja_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "อสุราสวมร่าง",
+  "iconId": "icon_path_twin_raja_a3",
+  "short": "พุ่งฟันเดี่ยวหนัก ติดมึน",
+  "desc": "พุ่งฟันเดี่ยวหนัก ติดมึน",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 18,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_raja_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1800,
+    "perLevel": 130,
+    "values": [
+     1800,
+     1930,
+     2060,
+     2190,
+     2320,
+     2450,
+     2580,
+     2710,
+     2840,
+     2970
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_u1",
+  "slot": "s_twin_raja_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "เทพอสุราล้างเลือด",
+  "iconId": "icon_path_twin_raja_u1",
+  "short": "ไม้ตาย: ฟันล้างเลือดใส่เป้าหมายเดียวหนักมาก",
+  "desc": "ไม้ตาย: ฟันล้างเลือดใส่เป้าหมายเดียวหนักมาก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 220,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_raja_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 5850,
+    "perLevel": 562.5,
+    "values": [
+     5850,
+     6413,
+     6975,
+     7538,
+     8100
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_t1",
+  "slot": "s_twin_raja_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "ฟันกวาดสองสาย",
+  "iconId": "icon_path_twin_raja_t1",
+  "short": "เหวี่ยงดาบคู่รอบตัว ตีศัตรูรอบข้างเบา ๆ",
+  "desc": "เหวี่ยงดาบคู่รอบตัว ตีศัตรูรอบข้างเบา ๆ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 50,
+  "cooldownSec": 12,
+  "target": "area",
+  "radius": 2,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "twin_raja_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 270,
+    "perLevel": 49.5,
+    "values": [
+     270,
+     320,
+     369,
+     419,
+     468
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_t2",
+  "slot": "s_twin_raja_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "อสุราถล่มพื้น",
+  "iconId": "icon_path_twin_raja_t2",
+  "short": "ปักดาบถล่มวงรอบเป้าหมาย",
+  "desc": "ปักดาบถล่มวงรอบเป้าหมาย",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 90,
+  "cooldownSec": 15,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "twin_raja_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 342,
+    "perLevel": 72,
+    "values": [
+     342,
+     414,
+     486,
+     558,
+     630
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_b1",
+  "slot": "s_twin_raja_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "บ้าคลั่งอสุรา",
+  "iconId": "icon_path_twin_raja_b1",
+  "short": "บัฟตัวเอง: ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "บัฟตัวเอง: ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 45,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_raja_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 18,
+    "perLevel": 2.5,
+    "values": [
+     18,
+     21,
+     23,
+     26,
+     28
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -6,
+    "perLevel": 0,
+    "values": [
+     -6,
+     -6,
+     -6,
+     -6,
+     -6
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_p1",
+  "slot": "s_twin_raja_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "เลือดอสุรา",
+  "iconId": "icon_path_twin_raja_p1",
+  "short": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง VIT เป็น ATK",
+  "desc": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง VIT เป็น ATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_p2",
+  "slot": "s_twin_raja_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "คมดาบอสุรา",
+  "iconId": "icon_path_twin_raja_p2",
+  "short": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "desc": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_raja_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_raja_p3",
+  "slot": "s_twin_raja_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_raja",
+  "implemented": true,
+  "name": "สองมือพิโรธ",
+  "iconId": "icon_path_twin_raja_p3",
+  "short": "พาสซีฟ: ATK เพิ่ม",
+  "desc": "พาสซีฟ: ATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_raja_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายราชสีห์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_a1",
+  "slot": "s_twin_garuda_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ฟันหมุนวายุ",
+  "iconId": "icon_path_twin_garuda_a1",
+  "short": "หมุนฟันคู่ศัตรูรอบตัว",
+  "desc": "หมุนฟันคู่ศัตรูรอบตัว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 55,
+  "cooldownSec": 10,
+  "target": "area",
+  "radius": 2,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 359,
+    "perLevel": 39.89,
+    "values": [
+     359,
+     399,
+     439,
+     479,
+     519,
+     558,
+     598,
+     638,
+     678,
+     718
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_a2",
+  "slot": "s_twin_garuda_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "พายุดาบสองสาย",
+  "iconId": "icon_path_twin_garuda_a2",
+  "short": "พายุดาบกวาดศัตรูรอบเป้าหมาย",
+  "desc": "พายุดาบกวาดศัตรูรอบเป้าหมาย",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 13,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "twin_garuda_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 580,
+    "perLevel": 58.22,
+    "values": [
+     580,
+     638,
+     696,
+     755,
+     813,
+     871,
+     929,
+     988,
+     1046,
+     1104
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_a3",
+  "slot": "s_twin_garuda_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ทอร์นาโดดาบคู่",
+  "iconId": "icon_path_twin_garuda_a3",
+  "short": "เกลียวพายุตั้งอยู่บนพื้น ฟันต่อเนื่องศัตรูในวง",
+  "desc": "เกลียวพายุตั้งอยู่บนพื้น ฟันต่อเนื่องศัตรูในวง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 120,
+  "cooldownSec": 18,
+  "durationSec": 6,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "hits": 6,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "zone",
+  "requires": [
+   {
+    "skill": "twin_garuda_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ/ครั้ง",
+    "base": 131,
+    "perLevel": 12.22,
+    "values": [
+     131,
+     144,
+     156,
+     168,
+     181,
+     192,
+     204,
+     217,
+     229,
+     241
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_u1",
+  "slot": "s_twin_garuda_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "วายุสังหารหมื่นดาบ",
+  "iconId": "icon_path_twin_garuda_u1",
+  "short": "ไม้ตาย: ดาบนับหมื่นกวาดทุกตัวรอบตัว",
+  "desc": "ไม้ตาย: ดาบนับหมื่นกวาดทุกตัวรอบตัว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 260,
+  "cooldownSec": 60,
+  "target": "area",
+  "radius": 4,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "twin_garuda_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 3588,
+    "perLevel": 345,
+    "values": [
+     3588,
+     3933,
+     4278,
+     4623,
+     4968
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_t1",
+  "slot": "s_twin_garuda_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ฟันลมเฉียบ",
+  "iconId": "icon_path_twin_garuda_t1",
+  "short": "ฟันเดี่ยวรวดเร็ว",
+  "desc": "ฟันเดี่ยวรวดเร็ว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_garuda_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 469,
+    "perLevel": 76,
+    "values": [
+     469,
+     545,
+     621,
+     697,
+     773
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_t2",
+  "slot": "s_twin_garuda_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ลมกรรโชก",
+  "iconId": "icon_path_twin_garuda_t2",
+  "short": "ลมกรรโชกรอบตัว ศัตรูมึนชะงัก",
+  "desc": "ลมกรรโชกรอบตัว ศัตรูมึนชะงัก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "twin_garuda_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 276,
+    "perLevel": 55.25,
+    "values": [
+     276,
+     331,
+     386,
+     442,
+     497
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_b1",
+  "slot": "s_twin_garuda_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "จิตวายุพัด",
+  "iconId": "icon_path_twin_garuda_b1",
+  "short": "บัฟตัวเอง: ความเร็วโจมตีสูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "บัฟตัวเอง: ความเร็วโจมตีสูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_garuda_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "aspdPct",
+    "label": "ความเร็วโจมตี",
+    "base": 14,
+    "perLevel": 2.5,
+    "values": [
+     14,
+     17,
+     19,
+     22,
+     24
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -8,
+    "perLevel": 0,
+    "values": [
+     -8,
+     -8,
+     -8,
+     -8,
+     -8
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_p1",
+  "slot": "s_twin_garuda_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ลมใต้เท้า",
+  "iconId": "icon_path_twin_garuda_p1",
+  "short": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง AGI เป็น ATK",
+  "desc": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง AGI เป็น ATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_p2",
+  "slot": "s_twin_garuda_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ปีกครุฑ",
+  "iconId": "icon_path_twin_garuda_p2",
+  "short": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "desc": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_garuda_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_garuda_p3",
+  "slot": "s_twin_garuda_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_garuda",
+  "implemented": true,
+  "name": "ข้อมือวายุ",
+  "iconId": "icon_path_twin_garuda_p3",
+  "short": "พาสซีฟ: ความเร็วโจมตีเพิ่ม",
+  "desc": "พาสซีฟ: ความเร็วโจมตีเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_garuda_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายครุฑ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "aspdPct",
+    "label": "ความเร็วโจมตี",
+    "base": 2,
+    "perLevel": 1.5,
+    "values": [
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_a1",
+  "slot": "s_twin_naga_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "แทงเงาพิษ",
+  "iconId": "icon_path_twin_naga_a1",
+  "short": "แทงเงาพิษเป้าหมายเดียว ติดพิษ",
+  "desc": "แทงเงาพิษเป้าหมายเดียว ติดพิษ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 45,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 460,
+    "perLevel": 35.78,
+    "values": [
+     460,
+     496,
+     532,
+     568,
+     604,
+     638,
+     674,
+     710,
+     746,
+     782
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 14,
+    "perLevel": 1.56,
+    "values": [
+     14,
+     16,
+     17,
+     19,
+     20,
+     22,
+     23,
+     25,
+     26,
+     28
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 6,
+    "perLevel": 0.33,
+    "values": [
+     6,
+     6,
+     7,
+     7,
+     7,
+     8,
+     8,
+     8,
+     9,
+     9
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_a2",
+  "slot": "s_twin_naga_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ฟันเลือดไหลไม่หยุด",
+  "iconId": "icon_path_twin_naga_a2",
+  "short": "ฟันให้เลือดไหลต่อเนื่องเป้าหมายเดียว",
+  "desc": "ฟันให้เลือดไหลต่อเนื่องเป้าหมายเดียว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 12,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_naga_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 414,
+    "perLevel": 35.78,
+    "values": [
+     414,
+     450,
+     486,
+     522,
+     558,
+     592,
+     628,
+     664,
+     700,
+     736
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 22,
+    "perLevel": 2.44,
+    "values": [
+     22,
+     24,
+     27,
+     29,
+     32,
+     34,
+     37,
+     39,
+     42,
+     44
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 8,
+    "perLevel": 0.44,
+    "values": [
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_a3",
+  "slot": "s_twin_naga_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ลอบสังหารหลังเงา",
+  "iconId": "icon_path_twin_naga_a3",
+  "short": "โผล่หลังเงาฟันหนักเป้าหมายเดียว",
+  "desc": "โผล่หลังเงาฟันหนักเป้าหมายเดียว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 16,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "twin_naga_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 828,
+    "perLevel": 61.33,
+    "values": [
+     828,
+     890,
+     950,
+     1012,
+     1074,
+     1134,
+     1196,
+     1258,
+     1318,
+     1380
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_u1",
+  "slot": "s_twin_naga_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "เงาพิษแปดทิศ",
+  "iconId": "icon_path_twin_naga_u1",
+  "short": "ไม้ตาย: เงาพิษพุ่งแปดทิศรอบตัว ศัตรูติดพิษหนัก",
+  "desc": "ไม้ตาย: เงาพิษพุ่งแปดทิศรอบตัว ศัตรูติดพิษหนัก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 250,
+  "cooldownSec": 60,
+  "target": "area",
+  "radius": 4,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "twin_naga_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1748,
+    "perLevel": 184,
+    "values": [
+     1748,
+     1932,
+     2116,
+     2300,
+     2484
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 40,
+    "perLevel": 7.5,
+    "values": [
+     40,
+     48,
+     55,
+     63,
+     70
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 8,
+    "perLevel": 1,
+    "values": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_t1",
+  "slot": "s_twin_naga_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ปาดเงาชะลอ",
+  "iconId": "icon_path_twin_naga_t1",
+  "short": "ปาดรอบตัว ศัตรูโดนชะลอ",
+  "desc": "ปาดรอบตัว ศัตรูโดนชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 50,
+  "cooldownSec": 12,
+  "target": "area",
+  "radius": 2,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "twin_naga_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 221,
+    "perLevel": 41.25,
+    "values": [
+     221,
+     262,
+     304,
+     345,
+     386
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 20,
+    "perLevel": 3.75,
+    "values": [
+     20,
+     24,
+     28,
+     31,
+     35
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 5,
+    "perLevel": 0.75,
+    "values": [
+     5,
+     6,
+     7,
+     7,
+     8
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_t2",
+  "slot": "s_twin_naga_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ตรึงเงาศัตรู",
+  "iconId": "icon_path_twin_naga_t2",
+  "short": "ตรึงเงาศัตรูในวง ลดเกราะและชะลอ",
+  "desc": "ตรึงเงาศัตรูในวง ลดเกราะและชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "twin_naga_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 184,
+    "perLevel": 36.75,
+    "values": [
+     184,
+     221,
+     258,
+     294,
+     331
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 20,
+    "perLevel": 3.75,
+    "values": [
+     20,
+     24,
+     28,
+     31,
+     35
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 6,
+    "perLevel": 0,
+    "values": [
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 3,
+    "values": [
+     12,
+     15,
+     18,
+     21,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 1,
+    "values": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_b1",
+  "slot": "s_twin_naga_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "เงากลืนกาย",
+  "iconId": "icon_path_twin_naga_b1",
+  "short": "บัฟตัวเอง: หลบและคริสูงขึ้น",
+  "desc": "บัฟตัวเอง: หลบและคริสูงขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 50,
+  "durationSec": 18,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_naga_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 18,
+    "perLevel": 2,
+    "values": [
+     18,
+     20,
+     22,
+     24,
+     26
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "flee",
+    "label": "FLEE",
+    "base": 30,
+    "perLevel": 10,
+    "values": [
+     30,
+     40,
+     50,
+     60,
+     70
+    ],
+    "unit": "",
+    "prefix": "+"
+   },
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 6,
+    "perLevel": 2,
+    "values": [
+     6,
+     8,
+     10,
+     12,
+     14
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_p1",
+  "slot": "s_twin_naga_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "เงาพิษ",
+  "iconId": "icon_path_twin_naga_p1",
+  "short": "พาสซีฟประจำสาย: พิษ/เลือดไหลแรงขึ้น และแปลง LUK เป็นพลังพิษ",
+  "desc": "พาสซีฟประจำสาย: พิษ/เลือดไหลแรงขึ้น และแปลง LUK เป็นพลังพิษ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "dotPct",
+    "label": "พิษ/ดาเมจต่อเนื่อง",
+    "base": 4,
+    "perLevel": 4,
+    "values": [
+     4,
+     8,
+     12,
+     16,
+     20
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_p2",
+  "slot": "s_twin_naga_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ก้าวงู",
+  "iconId": "icon_path_twin_naga_p2",
+  "short": "พาสซีฟ: หลบเพิ่ม",
+  "desc": "พาสซีฟ: หลบเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_naga_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "flee",
+    "label": "FLEE",
+    "base": 8,
+    "perLevel": 8,
+    "values": [
+     8,
+     16,
+     24,
+     32,
+     40
+    ],
+    "unit": "",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "twin_naga_p3",
+  "slot": "s_twin_naga_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "twinblade",
+  "path": "twin_naga",
+  "implemented": true,
+  "name": "ฟันบางเฉียบ",
+  "iconId": "icon_path_twin_naga_p3",
+  "short": "พาสซีฟ: ATK เพิ่ม",
+  "desc": "พาสซีฟ: ATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "twin_naga_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายดาบคู่",
+   "สายนาคา · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

@@ -1,0 +1,215 @@
+[
+ {
+  "id": "gun_v2_a1",
+  "slot": "a4",
+  "tier": 2,
+  "kind": "active",
+  "class": "gun",
+  "implemented": true,
+  "name": "ห่ากระสุนฟ้าถล่ม",
+  "iconId": "icon_gunner_v2_3",
+  "short": "ยิงขึ้นฟ้า 5 นัดรัว แล้วกระสุนตกเป็นห่าฝนรอบศัตรูทุกตัว นัดสุดท้ายเป็นกระสุนยักษ์ถล่มปิด",
+  "desc": "ยิงขึ้นฟ้า 5 นัดรัว แล้วกระสุนตกเป็นห่าฝนรอบศัตรูทุกตัว นัดสุดท้ายเป็นกระสุนยักษ์ถล่มปิด",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 32,
+  "cooldownSec": 11,
+  "target": "mob",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ห่าฝน 6 ชุด ชุดละ 5% + กระสุนยักษ์ 70% · ตัวอื่นได้ 80%"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1200,
+    "perLevel": 130.0,
+    "values": [
+     1200,
+     1330,
+     1460,
+     1590,
+     1720
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_v2_a2",
+  "slot": "a5",
+  "tier": 2,
+  "kind": "active",
+  "class": "gun",
+  "implemented": true,
+  "name": "กระสุนทะลวงพสุธา",
+  "iconId": "icon_gunner_v2_1",
+  "short": "กระสุนยักษ์เร็วจัดพุ่งทะลุทั้งแถว ระเบิดใส่ศัตรูทุกตัวที่ผ่าน",
+  "desc": "กระสุนยักษ์เร็วจัดพุ่งทะลุทั้งแถว ระเบิดใส่ศัตรูทุกตัวที่ผ่าน",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 36,
+  "cooldownSec": 14,
+  "target": "mob",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ตัวอื่นที่กระสุนผ่านได้ 80% · ระยะไกลโดนช้ากว่าตามความเร็วกระสุน"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1500,
+    "perLevel": 150.0,
+    "values": [
+     1500,
+     1650,
+     1800,
+     1950,
+     2100
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_v2_a3",
+  "slot": "a6",
+  "tier": 2,
+  "kind": "active",
+  "class": "gun",
+  "implemented": true,
+  "name": "ล็อกเป้าสังหาร",
+  "iconId": "icon_gunner_v2_5",
+  "short": "เป้าล็อกหุบเข้าหาศัตรูทุกตัว (สูงสุด 6) ลั่นไกครั้งเดียว ลำแสงทองตกจากฟ้าใส่ทุกเป้า (ท่าปิดเกม)",
+  "desc": "เป้าล็อกหุบเข้าหาศัตรูทุกตัว (สูงสุด 6) ลั่นไกครั้งเดียว ลำแสงทองตกจากฟ้าใส่ทุกเป้า (ท่าปิดเกม)",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 3,
+  "sp": 72,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ตัวอื่นได้ 80% · เวลาล็อกเป้า 0.3–0.7 วิ ตามจำนวนศัตรู"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 3600,
+    "perLevel": 400.0,
+    "values": [
+     3600,
+     4000,
+     4400,
+     4800,
+     5200
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_v2_b1",
+  "slot": "b2",
+  "tier": 2,
+  "kind": "buff",
+  "class": "gun",
+  "implemented": true,
+  "name": "เพลิงพิโรธ",
+  "iconId": "icon_gunner_v2_4",
+  "short": "ปืนและตัวเรืองไฟ กระสุนทองลอยวนรอบตัว ยิงพุ่งไปข้างหน้าทุกวินาที",
+  "desc": "ปืนและตัวเรืองไฟ กระสุนทองลอยวน 8 นัด ยิงพุ่งไปข้างหน้าใส่ศัตรูทุก 1 วินาที",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 45,
+  "target": "self",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว"
+  ],
+  "effects": [
+   {
+    "stat": "spiritPct",
+    "label": "กระสุนทองยิงซ้ำ (เท่าของ ATK)",
+    "base": 80,
+    "perLevel": 10.0,
+    "values": [
+     80,
+     90,
+     100,
+     110,
+     120
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_v2_p1",
+  "slot": "p4",
+  "tier": 2,
+  "kind": "passive",
+  "class": "gun",
+  "implemented": true,
+  "name": "ถุงดินปืนพกติดตัว",
+  "iconId": "icon_gunner_v2_6",
+  "short": "พกกระบอกดินปืนและกระสุนสำรองครบมือ SP สูงสุดเพิ่มขึ้น ยิงท่าหนักได้ต่อเนื่องขึ้น",
+  "desc": "พกกระบอกดินปืนและกระสุนสำรองครบมือ SP สูงสุดเพิ่มขึ้น ยิงท่าหนักได้ต่อเนื่องขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "พาสซีฟขั้น 2 · ค่าสูงสุด +15% (ต่ำกว่าพาสซีฟขั้น 1)"
+  ],
+  "effects": [
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

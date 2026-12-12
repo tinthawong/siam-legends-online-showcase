@@ -1,0 +1,1629 @@
+{
+ "_note": "สร้างด้วย python tools/gen_gear_sets_t11_20.py จาก balance/gear-sets-t11-20.src.json ห้ามแก้ด้วยมือ · ข้อมูลเตรียมไว้ เกมยังไม่อ่าน (ไม่ดรอป ไม่ขาย)",
+ "maps": [
+  {
+   "id": "rainforest-waterfall",
+   "name": "ป่าดิบชื้นน้ำตก",
+   "minLv": 60,
+   "maxLv": 80,
+   "tiers": [
+    11,
+    12
+   ]
+  },
+  {
+   "id": "red-field",
+   "name": "ทุ่งดินแดง",
+   "minLv": 80,
+   "maxLv": 100,
+   "tiers": [
+    13,
+    14
+   ],
+   "planned": true
+  },
+  {
+   "id": "ruined-city",
+   "name": "เมืองโบราณร้าง",
+   "minLv": 100,
+   "maxLv": 120,
+   "tiers": [
+    15,
+    16
+   ],
+   "planned": true
+  },
+  {
+   "id": "mist-mountain",
+   "name": "ดอยหมอก",
+   "minLv": 120,
+   "maxLv": 140,
+   "tiers": [
+    17,
+    18
+   ],
+   "planned": true
+  },
+  {
+   "id": "naga-river",
+   "name": "แม่น้ำนาคา",
+   "minLv": 140,
+   "maxLv": 160,
+   "tiers": [
+    19,
+    20
+   ],
+   "planned": true
+  }
+ ],
+ "stats": [
+  "hpPct",
+  "spPct",
+  "atkPct",
+  "matkPct",
+  "hit",
+  "flee",
+  "crit",
+  "def",
+  "mdef"
+ ],
+ "iconTiersReady": [
+  11
+ ],
+ "tiers": {
+  "11": {
+   "name": "ชุดสำริดบรรพกาล",
+   "id": "bronze_ancient",
+   "short": "สำริด",
+   "map": "rainforest-waterfall",
+   "wearLevel": 70,
+   "b2": {
+    "hpPct": 11,
+    "def": 24
+   },
+   "b4": {
+    "atkPct": 12,
+    "matkPct": 12,
+    "flee": 24
+   },
+   "score": 45.8,
+   "items": [
+    {
+     "id": "helm_t11",
+     "name": "หมวกสำริด",
+     "slot": "head_top",
+     "grade": "T11",
+     "level": 70,
+     "classes": "all",
+     "icon": "helm-t11",
+     "unobtainable": true,
+     "draftDef": 122,
+     "draftMdef": 61
+    },
+    {
+     "id": "armor_t11",
+     "name": "เกราะสำริด",
+     "slot": "armor",
+     "grade": "T11",
+     "level": 70,
+     "classes": "all",
+     "icon": "armor-t11",
+     "unobtainable": true,
+     "draftDef": 245,
+     "draftMdef": 122
+    },
+    {
+     "id": "cloak_t11",
+     "name": "ผ้าคลุมสำริด",
+     "slot": "garment",
+     "grade": "T11",
+     "level": 70,
+     "classes": "all",
+     "icon": "cloak-t11",
+     "unobtainable": true,
+     "draftDef": 98,
+     "draftMdef": 98
+    },
+    {
+     "id": "shoes_t11",
+     "name": "รองเท้าสำริด",
+     "slot": "shoes",
+     "grade": "T11",
+     "level": 70,
+     "classes": "all",
+     "icon": "shoes-t11",
+     "unobtainable": true,
+     "draftDef": 74,
+     "draftFlee": 11
+    },
+    {
+     "id": "wpn_muay_wrap_t11",
+     "name": "ผ้าพันมือ (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "muay",
+     "icon": "wrap-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_muay_knuckle_t11",
+     "name": "สนับมือ (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "muay",
+     "icon": "knuckle-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_gun_pistol_t11",
+     "name": "ปืนพก (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "gun",
+     "icon": "pistol-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_gun_rifle_t11",
+     "name": "ปืนยาว (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "gun",
+     "icon": "rifle-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t11",
+     "name": "กระบี่คู่ (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "twinblade",
+     "icon": "twin-sword-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t11",
+     "name": "กริชคู่ (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t11",
+     "unobtainable": true,
+     "draftAtk": 570
+    },
+    {
+     "id": "wpn_mage_staff_t11",
+     "name": "ไม้เท้า (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "mage",
+     "icon": "staff-t11",
+     "unobtainable": true,
+     "draftMatk": 570
+    },
+    {
+     "id": "wpn_mage_scripture_t11",
+     "name": "คัมภีร์ใบลาน (สำริด)",
+     "slot": "weapon",
+     "grade": "T11",
+     "level": 70,
+     "classes": "mage",
+     "icon": "scripture-t11",
+     "unobtainable": true,
+     "draftMatk": 570
+    }
+   ]
+  },
+  "12": {
+   "name": "ชุดเหมันต์ธารา",
+   "id": "frost_glacier",
+   "short": "เหมันต์",
+   "map": "rainforest-waterfall",
+   "wearLevel": 80,
+   "b2": {
+    "mdef": 24,
+    "spPct": 8
+   },
+   "b4": {
+    "matkPct": 13,
+    "flee": 24,
+    "hpPct": 6
+   },
+   "score": 48.7,
+   "items": [
+    {
+     "id": "helm_t12",
+     "name": "หมวกเหมันต์",
+     "slot": "head_top",
+     "grade": "T12",
+     "level": 80,
+     "classes": "all",
+     "icon": "helm-t12",
+     "unobtainable": true,
+     "draftDef": 147,
+     "draftMdef": 73
+    },
+    {
+     "id": "armor_t12",
+     "name": "เกราะเหมันต์",
+     "slot": "armor",
+     "grade": "T12",
+     "level": 80,
+     "classes": "all",
+     "icon": "armor-t12",
+     "unobtainable": true,
+     "draftDef": 295,
+     "draftMdef": 147
+    },
+    {
+     "id": "cloak_t12",
+     "name": "ผ้าคลุมเหมันต์",
+     "slot": "garment",
+     "grade": "T12",
+     "level": 80,
+     "classes": "all",
+     "icon": "cloak-t12",
+     "unobtainable": true,
+     "draftDef": 118,
+     "draftMdef": 118
+    },
+    {
+     "id": "shoes_t12",
+     "name": "รองเท้าเหมันต์",
+     "slot": "shoes",
+     "grade": "T12",
+     "level": 80,
+     "classes": "all",
+     "icon": "shoes-t12",
+     "unobtainable": true,
+     "draftDef": 90,
+     "draftFlee": 12
+    },
+    {
+     "id": "wpn_muay_wrap_t12",
+     "name": "ผ้าพันมือ (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "muay",
+     "icon": "wrap-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_muay_knuckle_t12",
+     "name": "สนับมือ (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "muay",
+     "icon": "knuckle-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_gun_pistol_t12",
+     "name": "ปืนพก (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "gun",
+     "icon": "pistol-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_gun_rifle_t12",
+     "name": "ปืนยาว (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "gun",
+     "icon": "rifle-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t12",
+     "name": "กระบี่คู่ (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "twinblade",
+     "icon": "twin-sword-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t12",
+     "name": "กริชคู่ (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t12",
+     "unobtainable": true,
+     "draftAtk": 660
+    },
+    {
+     "id": "wpn_mage_staff_t12",
+     "name": "ไม้เท้า (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "mage",
+     "icon": "staff-t12",
+     "unobtainable": true,
+     "draftMatk": 660
+    },
+    {
+     "id": "wpn_mage_scripture_t12",
+     "name": "คัมภีร์ใบลาน (เหมันต์)",
+     "slot": "weapon",
+     "grade": "T12",
+     "level": 80,
+     "classes": "mage",
+     "icon": "scripture-t12",
+     "unobtainable": true,
+     "draftMatk": 660
+    }
+   ]
+  },
+  "13": {
+   "name": "ชุดมุกทะเลลึก",
+   "id": "coral_pearl",
+   "short": "มุกทะเล",
+   "map": "red-field",
+   "wearLevel": 90,
+   "b2": {
+    "spPct": 12,
+    "mdef": 26
+   },
+   "b4": {
+    "matkPct": 14,
+    "hpPct": 6,
+    "flee": 14
+   },
+   "score": 51.2,
+   "items": [
+    {
+     "id": "helm_t13",
+     "name": "หมวกมุกทะเล",
+     "slot": "head_top",
+     "grade": "T13",
+     "level": 90,
+     "classes": "all",
+     "icon": "helm-t13",
+     "unobtainable": true,
+     "draftDef": 175,
+     "draftMdef": 87
+    },
+    {
+     "id": "armor_t13",
+     "name": "เกราะมุกทะเล",
+     "slot": "armor",
+     "grade": "T13",
+     "level": 90,
+     "classes": "all",
+     "icon": "armor-t13",
+     "unobtainable": true,
+     "draftDef": 350,
+     "draftMdef": 175
+    },
+    {
+     "id": "cloak_t13",
+     "name": "ผ้าคลุมมุกทะเล",
+     "slot": "garment",
+     "grade": "T13",
+     "level": 90,
+     "classes": "all",
+     "icon": "cloak-t13",
+     "unobtainable": true,
+     "draftDef": 140,
+     "draftMdef": 140
+    },
+    {
+     "id": "shoes_t13",
+     "name": "รองเท้ามุกทะเล",
+     "slot": "shoes",
+     "grade": "T13",
+     "level": 90,
+     "classes": "all",
+     "icon": "shoes-t13",
+     "unobtainable": true,
+     "draftDef": 108,
+     "draftFlee": 13
+    },
+    {
+     "id": "wpn_muay_wrap_t13",
+     "name": "ผ้าพันมือ (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "muay",
+     "icon": "wrap-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_muay_knuckle_t13",
+     "name": "สนับมือ (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "muay",
+     "icon": "knuckle-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_gun_pistol_t13",
+     "name": "ปืนพก (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "gun",
+     "icon": "pistol-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_gun_rifle_t13",
+     "name": "ปืนยาว (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "gun",
+     "icon": "rifle-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t13",
+     "name": "กระบี่คู่ (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "twinblade",
+     "icon": "twin-sword-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t13",
+     "name": "กริชคู่ (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t13",
+     "unobtainable": true,
+     "draftAtk": 750
+    },
+    {
+     "id": "wpn_mage_staff_t13",
+     "name": "ไม้เท้า (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "mage",
+     "icon": "staff-t13",
+     "unobtainable": true,
+     "draftMatk": 750
+    },
+    {
+     "id": "wpn_mage_scripture_t13",
+     "name": "คัมภีร์ใบลาน (มุกทะเล)",
+     "slot": "weapon",
+     "grade": "T13",
+     "level": 90,
+     "classes": "mage",
+     "icon": "scripture-t13",
+     "unobtainable": true,
+     "draftMatk": 750
+    }
+   ]
+  },
+  "14": {
+   "name": "ชุดอัสนีบาต",
+   "id": "storm_thunder",
+   "short": "อัสนี",
+   "map": "red-field",
+   "wearLevel": 100,
+   "b2": {
+    "hit": 30,
+    "crit": 6
+   },
+   "b4": {
+    "atkPct": 17,
+    "crit": 8,
+    "flee": 24
+   },
+   "score": 55.7,
+   "items": [
+    {
+     "id": "helm_t14",
+     "name": "หมวกอัสนี",
+     "slot": "head_top",
+     "grade": "T14",
+     "level": 100,
+     "classes": "all",
+     "icon": "helm-t14",
+     "unobtainable": true,
+     "draftDef": 205,
+     "draftMdef": 102
+    },
+    {
+     "id": "armor_t14",
+     "name": "เกราะอัสนี",
+     "slot": "armor",
+     "grade": "T14",
+     "level": 100,
+     "classes": "all",
+     "icon": "armor-t14",
+     "unobtainable": true,
+     "draftDef": 410,
+     "draftMdef": 205
+    },
+    {
+     "id": "cloak_t14",
+     "name": "ผ้าคลุมอัสนี",
+     "slot": "garment",
+     "grade": "T14",
+     "level": 100,
+     "classes": "all",
+     "icon": "cloak-t14",
+     "unobtainable": true,
+     "draftDef": 164,
+     "draftMdef": 164
+    },
+    {
+     "id": "shoes_t14",
+     "name": "รองเท้าอัสนี",
+     "slot": "shoes",
+     "grade": "T14",
+     "level": 100,
+     "classes": "all",
+     "icon": "shoes-t14",
+     "unobtainable": true,
+     "draftDef": 128,
+     "draftFlee": 14
+    },
+    {
+     "id": "wpn_muay_wrap_t14",
+     "name": "ผ้าพันมือ (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "muay",
+     "icon": "wrap-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_muay_knuckle_t14",
+     "name": "สนับมือ (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "muay",
+     "icon": "knuckle-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_gun_pistol_t14",
+     "name": "ปืนพก (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "gun",
+     "icon": "pistol-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_gun_rifle_t14",
+     "name": "ปืนยาว (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "gun",
+     "icon": "rifle-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t14",
+     "name": "กระบี่คู่ (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "twinblade",
+     "icon": "twin-sword-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t14",
+     "name": "กริชคู่ (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t14",
+     "unobtainable": true,
+     "draftAtk": 840
+    },
+    {
+     "id": "wpn_mage_staff_t14",
+     "name": "ไม้เท้า (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "mage",
+     "icon": "staff-t14",
+     "unobtainable": true,
+     "draftMatk": 840
+    },
+    {
+     "id": "wpn_mage_scripture_t14",
+     "name": "คัมภีร์ใบลาน (อัสนี)",
+     "slot": "weapon",
+     "grade": "T14",
+     "level": 100,
+     "classes": "mage",
+     "icon": "scripture-t14",
+     "unobtainable": true,
+     "draftMatk": 840
+    }
+   ]
+  },
+  "15": {
+   "name": "ชุดอำพันกาล",
+   "id": "amber_resin",
+   "short": "อำพัน",
+   "map": "ruined-city",
+   "wearLevel": 110,
+   "b2": {
+    "hpPct": 12,
+    "def": 30
+   },
+   "b4": {
+    "atkPct": 16,
+    "hpPct": 4,
+    "flee": 20
+   },
+   "score": 58.0,
+   "items": [
+    {
+     "id": "helm_t15",
+     "name": "หมวกอำพัน",
+     "slot": "head_top",
+     "grade": "T15",
+     "level": 110,
+     "classes": "all",
+     "icon": "helm-t15",
+     "unobtainable": true,
+     "draftDef": 237,
+     "draftMdef": 118
+    },
+    {
+     "id": "armor_t15",
+     "name": "เกราะอำพัน",
+     "slot": "armor",
+     "grade": "T15",
+     "level": 110,
+     "classes": "all",
+     "icon": "armor-t15",
+     "unobtainable": true,
+     "draftDef": 475,
+     "draftMdef": 237
+    },
+    {
+     "id": "cloak_t15",
+     "name": "ผ้าคลุมอำพัน",
+     "slot": "garment",
+     "grade": "T15",
+     "level": 110,
+     "classes": "all",
+     "icon": "cloak-t15",
+     "unobtainable": true,
+     "draftDef": 190,
+     "draftMdef": 190
+    },
+    {
+     "id": "shoes_t15",
+     "name": "รองเท้าอำพัน",
+     "slot": "shoes",
+     "grade": "T15",
+     "level": 110,
+     "classes": "all",
+     "icon": "shoes-t15",
+     "unobtainable": true,
+     "draftDef": 150,
+     "draftFlee": 15
+    },
+    {
+     "id": "wpn_muay_wrap_t15",
+     "name": "ผ้าพันมือ (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "muay",
+     "icon": "wrap-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_muay_knuckle_t15",
+     "name": "สนับมือ (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "muay",
+     "icon": "knuckle-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_gun_pistol_t15",
+     "name": "ปืนพก (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "gun",
+     "icon": "pistol-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_gun_rifle_t15",
+     "name": "ปืนยาว (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "gun",
+     "icon": "rifle-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t15",
+     "name": "กระบี่คู่ (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "twinblade",
+     "icon": "twin-sword-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t15",
+     "name": "กริชคู่ (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t15",
+     "unobtainable": true,
+     "draftAtk": 930
+    },
+    {
+     "id": "wpn_mage_staff_t15",
+     "name": "ไม้เท้า (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "mage",
+     "icon": "staff-t15",
+     "unobtainable": true,
+     "draftMatk": 930
+    },
+    {
+     "id": "wpn_mage_scripture_t15",
+     "name": "คัมภีร์ใบลาน (อำพัน)",
+     "slot": "weapon",
+     "grade": "T15",
+     "level": 110,
+     "classes": "mage",
+     "icon": "scripture-t15",
+     "unobtainable": true,
+     "draftMatk": 930
+    }
+   ]
+  },
+  "16": {
+   "name": "ชุดพรายกระดูก",
+   "id": "bone_spirit",
+   "short": "พรายกระดูก",
+   "map": "ruined-city",
+   "wearLevel": 120,
+   "b2": {
+    "matkPct": 8,
+    "spPct": 12
+   },
+   "b4": {
+    "matkPct": 18,
+    "mdef": 20,
+    "hit": 15
+   },
+   "score": 61.1,
+   "items": [
+    {
+     "id": "helm_t16",
+     "name": "หมวกพรายกระดูก",
+     "slot": "head_top",
+     "grade": "T16",
+     "level": 120,
+     "classes": "all",
+     "icon": "helm-t16",
+     "unobtainable": true,
+     "draftDef": 272,
+     "draftMdef": 136
+    },
+    {
+     "id": "armor_t16",
+     "name": "เกราะพรายกระดูก",
+     "slot": "armor",
+     "grade": "T16",
+     "level": 120,
+     "classes": "all",
+     "icon": "armor-t16",
+     "unobtainable": true,
+     "draftDef": 545,
+     "draftMdef": 272
+    },
+    {
+     "id": "cloak_t16",
+     "name": "ผ้าคลุมพรายกระดูก",
+     "slot": "garment",
+     "grade": "T16",
+     "level": 120,
+     "classes": "all",
+     "icon": "cloak-t16",
+     "unobtainable": true,
+     "draftDef": 218,
+     "draftMdef": 218
+    },
+    {
+     "id": "shoes_t16",
+     "name": "รองเท้าพรายกระดูก",
+     "slot": "shoes",
+     "grade": "T16",
+     "level": 120,
+     "classes": "all",
+     "icon": "shoes-t16",
+     "unobtainable": true,
+     "draftDef": 174,
+     "draftFlee": 16
+    },
+    {
+     "id": "wpn_muay_wrap_t16",
+     "name": "ผ้าพันมือ (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "muay",
+     "icon": "wrap-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_muay_knuckle_t16",
+     "name": "สนับมือ (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "muay",
+     "icon": "knuckle-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_gun_pistol_t16",
+     "name": "ปืนพก (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "gun",
+     "icon": "pistol-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_gun_rifle_t16",
+     "name": "ปืนยาว (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "gun",
+     "icon": "rifle-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t16",
+     "name": "กระบี่คู่ (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "twinblade",
+     "icon": "twin-sword-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t16",
+     "name": "กริชคู่ (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t16",
+     "unobtainable": true,
+     "draftAtk": 1020
+    },
+    {
+     "id": "wpn_mage_staff_t16",
+     "name": "ไม้เท้า (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "mage",
+     "icon": "staff-t16",
+     "unobtainable": true,
+     "draftMatk": 1020
+    },
+    {
+     "id": "wpn_mage_scripture_t16",
+     "name": "คัมภีร์ใบลาน (พรายกระดูก)",
+     "slot": "weapon",
+     "grade": "T16",
+     "level": 120,
+     "classes": "mage",
+     "icon": "scripture-t16",
+     "unobtainable": true,
+     "draftMatk": 1020
+    }
+   ]
+  },
+  "17": {
+   "name": "ชุดจักรกลสยาม",
+   "id": "clockwork_brass",
+   "short": "จักรกล",
+   "map": "mist-mountain",
+   "wearLevel": 130,
+   "b2": {
+    "hit": 36,
+    "def": 34
+   },
+   "b4": {
+    "atkPct": 18,
+    "crit": 4,
+    "hit": 20,
+    "flee": 8
+   },
+   "score": 63.8,
+   "items": [
+    {
+     "id": "helm_t17",
+     "name": "หมวกจักรกล",
+     "slot": "head_top",
+     "grade": "T17",
+     "level": 130,
+     "classes": "all",
+     "icon": "helm-t17",
+     "unobtainable": true,
+     "draftDef": 310,
+     "draftMdef": 155
+    },
+    {
+     "id": "armor_t17",
+     "name": "เกราะจักรกล",
+     "slot": "armor",
+     "grade": "T17",
+     "level": 130,
+     "classes": "all",
+     "icon": "armor-t17",
+     "unobtainable": true,
+     "draftDef": 620,
+     "draftMdef": 310
+    },
+    {
+     "id": "cloak_t17",
+     "name": "ผ้าคลุมจักรกล",
+     "slot": "garment",
+     "grade": "T17",
+     "level": 130,
+     "classes": "all",
+     "icon": "cloak-t17",
+     "unobtainable": true,
+     "draftDef": 248,
+     "draftMdef": 248
+    },
+    {
+     "id": "shoes_t17",
+     "name": "รองเท้าจักรกล",
+     "slot": "shoes",
+     "grade": "T17",
+     "level": 130,
+     "classes": "all",
+     "icon": "shoes-t17",
+     "unobtainable": true,
+     "draftDef": 200,
+     "draftFlee": 17
+    },
+    {
+     "id": "wpn_muay_wrap_t17",
+     "name": "ผ้าพันมือ (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "muay",
+     "icon": "wrap-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_muay_knuckle_t17",
+     "name": "สนับมือ (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "muay",
+     "icon": "knuckle-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_gun_pistol_t17",
+     "name": "ปืนพก (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "gun",
+     "icon": "pistol-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_gun_rifle_t17",
+     "name": "ปืนยาว (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "gun",
+     "icon": "rifle-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t17",
+     "name": "กระบี่คู่ (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "twinblade",
+     "icon": "twin-sword-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t17",
+     "name": "กริชคู่ (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t17",
+     "unobtainable": true,
+     "draftAtk": 1110
+    },
+    {
+     "id": "wpn_mage_staff_t17",
+     "name": "ไม้เท้า (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "mage",
+     "icon": "staff-t17",
+     "unobtainable": true,
+     "draftMatk": 1110
+    },
+    {
+     "id": "wpn_mage_scripture_t17",
+     "name": "คัมภีร์ใบลาน (จักรกล)",
+     "slot": "weapon",
+     "grade": "T17",
+     "level": 130,
+     "classes": "mage",
+     "icon": "scripture-t17",
+     "unobtainable": true,
+     "draftMatk": 1110
+    }
+   ]
+  },
+  "18": {
+   "name": "ชุดพงไพรชีวา",
+   "id": "living_forest",
+   "short": "พงไพร",
+   "map": "mist-mountain",
+   "wearLevel": 140,
+   "b2": {
+    "hpPct": 14,
+    "flee": 30
+   },
+   "b4": {
+    "atkPct": 18,
+    "matkPct": 18,
+    "spPct": 10,
+    "hit": 28
+   },
+   "score": 66.4,
+   "items": [
+    {
+     "id": "helm_t18",
+     "name": "หมวกพงไพร",
+     "slot": "head_top",
+     "grade": "T18",
+     "level": 140,
+     "classes": "all",
+     "icon": "helm-t18",
+     "unobtainable": true,
+     "draftDef": 350,
+     "draftMdef": 175
+    },
+    {
+     "id": "armor_t18",
+     "name": "เกราะพงไพร",
+     "slot": "armor",
+     "grade": "T18",
+     "level": 140,
+     "classes": "all",
+     "icon": "armor-t18",
+     "unobtainable": true,
+     "draftDef": 700,
+     "draftMdef": 350
+    },
+    {
+     "id": "cloak_t18",
+     "name": "ผ้าคลุมพงไพร",
+     "slot": "garment",
+     "grade": "T18",
+     "level": 140,
+     "classes": "all",
+     "icon": "cloak-t18",
+     "unobtainable": true,
+     "draftDef": 280,
+     "draftMdef": 280
+    },
+    {
+     "id": "shoes_t18",
+     "name": "รองเท้าพงไพร",
+     "slot": "shoes",
+     "grade": "T18",
+     "level": 140,
+     "classes": "all",
+     "icon": "shoes-t18",
+     "unobtainable": true,
+     "draftDef": 228,
+     "draftFlee": 18
+    },
+    {
+     "id": "wpn_muay_wrap_t18",
+     "name": "ผ้าพันมือ (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "muay",
+     "icon": "wrap-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_muay_knuckle_t18",
+     "name": "สนับมือ (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "muay",
+     "icon": "knuckle-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_gun_pistol_t18",
+     "name": "ปืนพก (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "gun",
+     "icon": "pistol-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_gun_rifle_t18",
+     "name": "ปืนยาว (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "gun",
+     "icon": "rifle-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t18",
+     "name": "กระบี่คู่ (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "twinblade",
+     "icon": "twin-sword-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t18",
+     "name": "กริชคู่ (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t18",
+     "unobtainable": true,
+     "draftAtk": 1200
+    },
+    {
+     "id": "wpn_mage_staff_t18",
+     "name": "ไม้เท้า (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "mage",
+     "icon": "staff-t18",
+     "unobtainable": true,
+     "draftMatk": 1200
+    },
+    {
+     "id": "wpn_mage_scripture_t18",
+     "name": "คัมภีร์ใบลาน (พงไพร)",
+     "slot": "weapon",
+     "grade": "T18",
+     "level": 140,
+     "classes": "mage",
+     "icon": "scripture-t18",
+     "unobtainable": true,
+     "draftMatk": 1200
+    }
+   ]
+  },
+  "19": {
+   "name": "ชุดศิลาเพลิง",
+   "id": "lava_obsidian",
+   "short": "ศิลาเพลิง",
+   "map": "naga-river",
+   "wearLevel": 150,
+   "b2": {
+    "def": 38,
+    "mdef": 38
+   },
+   "b4": {
+    "atkPct": 20,
+    "crit": 8,
+    "hit": 10
+   },
+   "score": 71.4,
+   "items": [
+    {
+     "id": "helm_t19",
+     "name": "หมวกศิลาเพลิง",
+     "slot": "head_top",
+     "grade": "T19",
+     "level": 150,
+     "classes": "all",
+     "icon": "helm-t19",
+     "unobtainable": true,
+     "draftDef": 392,
+     "draftMdef": 196
+    },
+    {
+     "id": "armor_t19",
+     "name": "เกราะศิลาเพลิง",
+     "slot": "armor",
+     "grade": "T19",
+     "level": 150,
+     "classes": "all",
+     "icon": "armor-t19",
+     "unobtainable": true,
+     "draftDef": 785,
+     "draftMdef": 392
+    },
+    {
+     "id": "cloak_t19",
+     "name": "ผ้าคลุมศิลาเพลิง",
+     "slot": "garment",
+     "grade": "T19",
+     "level": 150,
+     "classes": "all",
+     "icon": "cloak-t19",
+     "unobtainable": true,
+     "draftDef": 314,
+     "draftMdef": 314
+    },
+    {
+     "id": "shoes_t19",
+     "name": "รองเท้าศิลาเพลิง",
+     "slot": "shoes",
+     "grade": "T19",
+     "level": 150,
+     "classes": "all",
+     "icon": "shoes-t19",
+     "unobtainable": true,
+     "draftDef": 258,
+     "draftFlee": 19
+    },
+    {
+     "id": "wpn_muay_wrap_t19",
+     "name": "ผ้าพันมือ (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "muay",
+     "icon": "wrap-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_muay_knuckle_t19",
+     "name": "สนับมือ (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "muay",
+     "icon": "knuckle-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_gun_pistol_t19",
+     "name": "ปืนพก (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "gun",
+     "icon": "pistol-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_gun_rifle_t19",
+     "name": "ปืนยาว (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "gun",
+     "icon": "rifle-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t19",
+     "name": "กระบี่คู่ (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "twinblade",
+     "icon": "twin-sword-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t19",
+     "name": "กริชคู่ (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t19",
+     "unobtainable": true,
+     "draftAtk": 1290
+    },
+    {
+     "id": "wpn_mage_staff_t19",
+     "name": "ไม้เท้า (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "mage",
+     "icon": "staff-t19",
+     "unobtainable": true,
+     "draftMatk": 1290
+    },
+    {
+     "id": "wpn_mage_scripture_t19",
+     "name": "คัมภีร์ใบลาน (ศิลาเพลิง)",
+     "slot": "weapon",
+     "grade": "T19",
+     "level": 150,
+     "classes": "mage",
+     "icon": "scripture-t19",
+     "unobtainable": true,
+     "draftMatk": 1290
+    }
+   ]
+  },
+  "20": {
+   "name": "ชุดรุ้งสวรรค์",
+   "id": "prism_opal",
+   "short": "รุ้งสวรรค์",
+   "map": "naga-river",
+   "wearLevel": 160,
+   "b2": {
+    "hpPct": 12,
+    "spPct": 10,
+    "def": 20
+   },
+   "b4": {
+    "atkPct": 22,
+    "matkPct": 22,
+    "crit": 8,
+    "flee": 20
+   },
+   "score": 75.0,
+   "items": [
+    {
+     "id": "helm_t20",
+     "name": "หมวกรุ้งสวรรค์",
+     "slot": "head_top",
+     "grade": "T20",
+     "level": 160,
+     "classes": "all",
+     "icon": "helm-t20",
+     "unobtainable": true,
+     "draftDef": 437,
+     "draftMdef": 218
+    },
+    {
+     "id": "armor_t20",
+     "name": "เกราะรุ้งสวรรค์",
+     "slot": "armor",
+     "grade": "T20",
+     "level": 160,
+     "classes": "all",
+     "icon": "armor-t20",
+     "unobtainable": true,
+     "draftDef": 875,
+     "draftMdef": 437
+    },
+    {
+     "id": "cloak_t20",
+     "name": "ผ้าคลุมรุ้งสวรรค์",
+     "slot": "garment",
+     "grade": "T20",
+     "level": 160,
+     "classes": "all",
+     "icon": "cloak-t20",
+     "unobtainable": true,
+     "draftDef": 350,
+     "draftMdef": 350
+    },
+    {
+     "id": "shoes_t20",
+     "name": "รองเท้ารุ้งสวรรค์",
+     "slot": "shoes",
+     "grade": "T20",
+     "level": 160,
+     "classes": "all",
+     "icon": "shoes-t20",
+     "unobtainable": true,
+     "draftDef": 290,
+     "draftFlee": 20
+    },
+    {
+     "id": "wpn_muay_wrap_t20",
+     "name": "ผ้าพันมือ (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "muay",
+     "icon": "wrap-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_muay_knuckle_t20",
+     "name": "สนับมือ (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "muay",
+     "icon": "knuckle-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_gun_pistol_t20",
+     "name": "ปืนพก (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "gun",
+     "icon": "pistol-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_gun_rifle_t20",
+     "name": "ปืนยาว (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "gun",
+     "icon": "rifle-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_twinblade_twinsword_t20",
+     "name": "กระบี่คู่ (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "twinblade",
+     "icon": "twin-sword-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_twinblade_twindagger_t20",
+     "name": "กริชคู่ (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "twinblade",
+     "icon": "twin-dagger-t20",
+     "unobtainable": true,
+     "draftAtk": 1380
+    },
+    {
+     "id": "wpn_mage_staff_t20",
+     "name": "ไม้เท้า (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "mage",
+     "icon": "staff-t20",
+     "unobtainable": true,
+     "draftMatk": 1380
+    },
+    {
+     "id": "wpn_mage_scripture_t20",
+     "name": "คัมภีร์ใบลาน (รุ้งสวรรค์)",
+     "slot": "weapon",
+     "grade": "T20",
+     "level": 160,
+     "classes": "mage",
+     "icon": "scripture-t20",
+     "unobtainable": true,
+     "draftMatk": 1380
+    }
+   ]
+  }
+ }
+}

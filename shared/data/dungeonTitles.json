@@ -1,0 +1,131 @@
+{
+ "rule": "นับจำนวนรอบที่เคลียร์ระดับนรกของแต่ละดันเจี้ยน (สะสมตลอด ไม่รีเซ็ต)",
+ "titles": [
+  {
+   "id": "chalawan_1",
+   "dungeon": "ชาละวันเกล็ดเพชร",
+   "tier": 1,
+   "name": "ผู้ล่าจระเข้",
+   "clearsHell": 100,
+   "plate": "plates/title_chalawan_1.png",
+   "textColor": "#e9fff6",
+   "shine": "none"
+  },
+  {
+   "id": "chalawan_2",
+   "dungeon": "ชาละวันเกล็ดเพชร",
+   "tier": 2,
+   "name": "ผู้ปราบชาละวัน",
+   "clearsHell": 500,
+   "plate": "plates/title_chalawan_2.png",
+   "textColor": "#fff4c8",
+   "shine": "slow"
+  },
+  {
+   "id": "chalawan_3",
+   "dungeon": "ชาละวันเกล็ดเพชร",
+   "tier": 3,
+   "name": "เจ้าแห่งบึงเพชร",
+   "clearsHell": 1000,
+   "plate": "plates/title_chalawan_3.png",
+   "textColor": "#ffffff",
+   "shine": "fast"
+  },
+  {
+   "id": "tiger_1",
+   "dungeon": "เจ้าพยัคฆ์ยันต์ทอง",
+   "tier": 1,
+   "name": "ผู้ล่าพยัคฆ์",
+   "clearsHell": 100,
+   "plate": "plates/title_tiger_1.png",
+   "textColor": "#e9fff6",
+   "shine": "none"
+  },
+  {
+   "id": "tiger_2",
+   "dungeon": "เจ้าพยัคฆ์ยันต์ทอง",
+   "tier": 2,
+   "name": "ผู้ปราบเสือยันต์",
+   "clearsHell": 500,
+   "plate": "plates/title_tiger_2.png",
+   "textColor": "#fff4c8",
+   "shine": "slow"
+  },
+  {
+   "id": "tiger_3",
+   "dungeon": "เจ้าพยัคฆ์ยันต์ทอง",
+   "tier": 3,
+   "name": "ราชันย์พยัคฆ์ทอง",
+   "clearsHell": 1000,
+   "plate": "plates/title_tiger_3.png",
+   "textColor": "#ffffff",
+   "shine": "fast"
+  },
+  {
+   "id": "mirror_1",
+   "dungeon": "ถ้ำกระจกมายา",
+   "tier": 1,
+   "name": "ผู้ทะลุกระจก",
+   "clearsHell": 100,
+   "plate": "plates/title_mirror_1.png",
+   "textColor": "#e9fff6",
+   "shine": "none"
+  },
+  {
+   "id": "mirror_2",
+   "dungeon": "ถ้ำกระจกมายา",
+   "tier": 2,
+   "name": "ผู้ทำลายมายา",
+   "clearsHell": 500,
+   "plate": "plates/title_mirror_2.png",
+   "textColor": "#fff4c8",
+   "shine": "slow"
+  },
+  {
+   "id": "mirror_3",
+   "dungeon": "ถ้ำกระจกมายา",
+   "tier": 3,
+   "name": "เจ้าแห่งภาพลวง",
+   "clearsHell": 1000,
+   "plate": "plates/title_mirror_3.png",
+   "textColor": "#ffffff",
+   "shine": "fast"
+  },
+  {
+   "id": "puroi_1",
+   "dungeon": "ตำหนักปู่ร้อยพระ",
+   "tier": 1,
+   "name": "ผู้ฝ่าตำหนัก",
+   "clearsHell": 100,
+   "plate": "plates/title_puroi_1.png",
+   "textColor": "#e9fff6",
+   "shine": "none"
+  },
+  {
+   "id": "puroi_2",
+   "dungeon": "ตำหนักปู่ร้อยพระ",
+   "tier": 2,
+   "name": "ผู้สยบปู่ร้อยพระ",
+   "clearsHell": 500,
+   "plate": "plates/title_puroi_2.png",
+   "textColor": "#fff4c8",
+   "shine": "slow"
+  },
+  {
+   "id": "puroi_3",
+   "dungeon": "ตำหนักปู่ร้อยพระ",
+   "tier": 3,
+   "name": "เจ้าแห่งร้อยพระ",
+   "clearsHell": 1000,
+   "plate": "plates/title_puroi_3.png",
+   "textColor": "#ffffff",
+   "shine": "fast"
+  }
+ ],
+ "master": {
+  "id": "dungeon_master",
+  "name": "จอมราชันย์ดันเจี้ยน",
+  "plate": "plates/title_master.png",
+  "require": "มีฉายาระดับ 3 ครบทั้ง 4 ดันเจี้ยน"
+ }
+}

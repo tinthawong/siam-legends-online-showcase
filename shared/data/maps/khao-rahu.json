@@ -1,0 +1,672 @@
+{
+ "id": "khao-rahu",
+ "name": "เขาราหู",
+ "width": 64,
+ "height": 45,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWW",
+  "WGGWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWW",
+  "WGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWW",
+  "WGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWGGGGGGGGGGGGGGWWWWGGGGGGGWWWWWGGGGGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGWWWWWGGGGGGGGGGGGWWWGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGWWWWGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "rh-obsidian-spire",
+   "x": 408,
+   "y": 816,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 448,
+   "y": 824,
+   "scale": 0.35,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 248,
+   "y": 976,
+   "scale": 0.3,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 288,
+   "y": 992,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 336,
+   "y": 1000,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 352,
+   "y": 816,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 504,
+   "y": 848,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 216,
+   "y": 952,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 368,
+   "y": 1008,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 416,
+   "y": 1000,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 456,
+   "y": 984,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 536,
+   "y": 880,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 544,
+   "y": 904,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 536,
+   "y": 936,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 296,
+   "y": 816,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 264,
+   "y": 840,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 232,
+   "y": 880,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 248,
+   "y": 856,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-lava-pool-large",
+   "x": 352,
+   "y": 952,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-lava-puddle",
+   "x": 472,
+   "y": 848,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 872,
+   "y": 968,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 912,
+   "y": 960,
+   "scale": 0.7
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 984,
+   "y": 976,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 848,
+   "y": 968,
+   "scale": 0.35,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 824,
+   "y": 992,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1016,
+   "y": 1016,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 872,
+   "y": 1128,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1016,
+   "y": 1096,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1048,
+   "y": 1072,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 784,
+   "y": 1080,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 808,
+   "y": 1104,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 800,
+   "y": 1000,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 176,
+   "y": 880,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 168,
+   "y": 936,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1560,
+   "y": 1048,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1512,
+   "y": 992,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 1496,
+   "y": 936,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 1384,
+   "y": 896,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1320,
+   "y": 904,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1280,
+   "y": 928,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 1256,
+   "y": 976,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 1328,
+   "y": 1040,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1384,
+   "y": 1048,
+   "scale": 0.6,
+   "solid": false
+  },
+  {
+   "name": "decor-rh-lava-stream-straight",
+   "x": 1440,
+   "y": 968,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1216,
+   "y": 992,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1560,
+   "y": 592,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 1504,
+   "y": 608,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1688,
+   "y": 672,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1648,
+   "y": 624,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "rh-war-banner",
+   "x": 24,
+   "y": 832,
+   "scale": 0.5
+  },
+  {
+   "name": "rh-broken-pillar",
+   "x": 872,
+   "y": 976,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-broken-pillar",
+   "x": 904,
+   "y": 1120,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-fallen-pillar",
+   "x": 952,
+   "y": 1008,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 1464,
+   "y": 696,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1496,
+   "y": 712,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-iron-brazier",
+   "x": 952,
+   "y": 592,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "rh-shards",
+   "x": 936,
+   "y": 560,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 888,
+   "y": 568,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 896,
+   "y": 648,
+   "scale": 0.6,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 928,
+   "y": 664,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 1064,
+   "y": 568,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1112,
+   "y": 592,
+   "scale": 0.6,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 1080,
+   "y": 664,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1032,
+   "y": 672,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "decor-rh-stepping-slab",
+   "x": 976,
+   "y": 560,
+   "scale": 0.5,
+   "solid": false
+  },
+  {
+   "name": "rh-obsidian-spire",
+   "x": 920,
+   "y": 200,
+   "scale": 0.6
+  },
+  {
+   "name": "rh-shards",
+   "x": 1048,
+   "y": 96,
+   "scale": 1.25
+  },
+  {
+   "name": "rh-rock-small",
+   "x": 1152,
+   "y": 88,
+   "scale": 1.4
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 984,
+   "y": 136,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "rh-spike-cluster",
+   "x": 952,
+   "y": 256,
+   "scale": 0.75
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1224,
+   "y": 320,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1000,
+   "y": 296,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "rh-war-banner",
+   "x": 1120,
+   "y": 320,
+   "scale": 0.6
+  },
+  {
+   "name": "rh-spire-medium",
+   "x": 1424,
+   "y": 208,
+   "scale": 0.85
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1376,
+   "y": 144
+  },
+  {
+   "name": "rh-shards",
+   "x": 1272,
+   "y": 104,
+   "scale": 1.6
+  },
+  {
+   "name": "rh-rubble",
+   "x": 1312,
+   "y": 304,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "rh-rock-pair",
+   "x": 1368,
+   "y": 256,
+   "scale": 1.05
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 144,
+  "y": 880
+ },
+ "entries": [
+  {
+   "name": "west",
+   "x": 144,
+   "y": 880
+  }
+ ],
+ "exits": [
+  {
+   "to": "phu-pha-yak",
+   "entry": "east",
+   "label": "ภูผายักษ์",
+   "x": 32,
+   "y": 832,
+   "w": 32,
+   "h": 96
+  }
+ ],
+ "npcs": [],
+ "spawns": [
+  {
+   "monster": "shadow-wisp",
+   "count": 8,
+   "x": 192,
+   "y": 768,
+   "w": 384,
+   "h": 256
+  },
+  {
+   "monster": "eclipse-specter",
+   "count": 8,
+   "x": 736,
+   "y": 928,
+   "w": 320,
+   "h": 224
+  },
+  {
+   "monster": "lava-golem",
+   "count": 8,
+   "x": 1216,
+   "y": 832,
+   "w": 352,
+   "h": 256
+  },
+  {
+   "monster": "shadow-asura",
+   "count": 8,
+   "x": 1408,
+   "y": 544,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "volcanic-demon",
+   "count": 8,
+   "x": 864,
+   "y": 480,
+   "w": 320,
+   "h": 224
+  },
+  {
+   "monster": "rahu-asura",
+   "count": 1,
+   "x": 896,
+   "y": 32,
+   "w": 544,
+   "h": 320
+  }
+ ]
+}

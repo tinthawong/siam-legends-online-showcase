@@ -1,0 +1,1737 @@
+[
+ {
+  "id": "mage_arch_a1",
+  "slot": "s_mage_arch_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "ลูกแก้วสุริยันจันทรา",
+  "iconId": "icon_path_mage_arch_a1",
+  "short": "ยิงลูกแก้วเวทหนักใส่เป้าหมายเดียว",
+  "desc": "ยิงลูกแก้วเวทหนักใส่เป้าหมายเดียว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 56,
+  "cooldownSec": 6.5,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 9 → 6.5 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 741,
+    "perLevel": 57,
+    "values": [
+     741,
+     798,
+     855,
+     912,
+     969,
+     1026,
+     1083,
+     1140,
+     1197,
+     1254
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_a2",
+  "slot": "s_mage_arch_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "สายฟ้าพิโรธ",
+  "iconId": "icon_path_mage_arch_a2",
+  "short": "ฟ้าผ่าเป้าหมายเดียว ติดมึนสั้น",
+  "desc": "ฟ้าผ่าเป้าหมายเดียว ติดมึนสั้น",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 96,
+  "cooldownSec": 10.5,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "mage_arch_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 15 → 10.5 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1197,
+    "perLevel": 88.67,
+    "values": [
+     1197,
+     1286,
+     1375,
+     1463,
+     1552,
+     1640,
+     1729,
+     1817,
+     1906,
+     1995
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 0.6,
+    "perLevel": 0.1,
+    "values": [
+     0.6,
+     0.7,
+     0.8,
+     0.9,
+     1,
+     1.1,
+     1.2,
+     1.3,
+     1.4,
+     1.5
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_a3",
+  "slot": "s_mage_arch_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "ดาบเวทแยกฟ้า",
+  "iconId": "icon_path_mage_arch_a3",
+  "short": "ชาร์จเวทแล้วฟันแยกฟ้า ดาเมจเดี่ยวสูง",
+  "desc": "ชาร์จเวทแล้วฟันแยกฟ้า ดาเมจเดี่ยวสูง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 150,
+  "cooldownSec": 14,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "mage_arch_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 20 → 14 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 2280,
+    "perLevel": 164.67,
+    "values": [
+     2280,
+     2444,
+     2609,
+     2774,
+     2939,
+     3103,
+     3268,
+     3433,
+     3598,
+     3762
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_u1",
+  "slot": "s_mage_arch_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "มหาอัสนีบาต",
+  "iconId": "icon_path_mage_arch_u1",
+  "short": "ไม้ตาย: อสนีบาตลงเป้าหมายเดียวหนักมาก",
+  "desc": "ไม้ตาย: อสนีบาตลงเป้าหมายเดียวหนักมาก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 280,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "mage_arch_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 7410,
+    "perLevel": 712.5,
+    "values": [
+     7410,
+     8122,
+     8835,
+     9548,
+     10260
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_t1",
+  "slot": "s_mage_arch_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "เวทผนึกเป้า",
+  "iconId": "icon_path_mage_arch_t1",
+  "short": "ผนึกเวทใส่เป้าหมาย ชะลอการเคลื่อนไหว",
+  "desc": "ผนึกเวทใส่เป้าหมาย ชะลอการเคลื่อนไหว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 40,
+  "cooldownSec": 8.5,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "mage_arch_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 12 → 8.5 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 399,
+    "perLevel": 57,
+    "values": [
+     399,
+     456,
+     513,
+     570,
+     627
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 25,
+    "perLevel": 5,
+    "values": [
+     25,
+     30,
+     35,
+     40,
+     45
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 6,
+    "perLevel": 1,
+    "values": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_t2",
+  "slot": "s_mage_arch_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "วงเวทกวาดฟ้า",
+  "iconId": "icon_path_mage_arch_t2",
+  "short": "วงเวทรอบเป้าหมาย กวาดศัตรูหลายตัวเบา ๆ",
+  "desc": "วงเวทรอบเป้าหมาย กวาดศัตรูหลายตัวเบา ๆ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 90,
+  "cooldownSec": 10,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "mage_arch_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 14 → 10 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 433,
+    "perLevel": 91.25,
+    "values": [
+     433,
+     524,
+     616,
+     707,
+     798
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_b1",
+  "slot": "s_mage_arch_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "สมาธิเวทสูงสุด",
+  "iconId": "icon_path_mage_arch_b1",
+  "short": "บัฟตัวเอง: MATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "บัฟตัวเอง: MATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 45,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_arch_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 18,
+    "perLevel": 2.5,
+    "values": [
+     18,
+     21,
+     23,
+     26,
+     28
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -6,
+    "perLevel": 0,
+    "values": [
+     -6,
+     -6,
+     -6,
+     -6,
+     -6
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_p1",
+  "slot": "s_mage_arch_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "ปัญญาจอมเวท",
+  "iconId": "icon_path_mage_arch_p1",
+  "short": "พาสซีฟประจำสาย: MATK เพิ่ม และแปลง DEX เป็น MATK",
+  "desc": "พาสซีฟประจำสาย: MATK เพิ่ม และแปลง DEX เป็น MATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_p2",
+  "slot": "s_mage_arch_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "สมาธิลึกซึ้ง",
+  "iconId": "icon_path_mage_arch_p2",
+  "short": "พาสซีฟ: SP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: SP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_arch_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_arch_p3",
+  "slot": "s_mage_arch_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_arch",
+  "implemented": true,
+  "name": "เวทเฉียบคม",
+  "iconId": "icon_path_mage_arch_p3",
+  "short": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "desc": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_arch_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายจอมเวท · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "cdrPct",
+    "label": "ลดคูลดาวน์",
+    "base": 1,
+    "perLevel": 1,
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_a1",
+  "slot": "s_mage_dark_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "หมอกพิษมรณะ",
+  "iconId": "icon_path_mage_dark_a1",
+  "short": "วงหมอกพิษที่พื้น ดาเมจต่อเนื่องกว้าง ติดกลุ่ม",
+  "desc": "วงหมอกพิษที่พื้น ดาเมจต่อเนื่องกว้าง ติดกลุ่ม",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 70,
+  "cooldownSec": 14,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 259,
+    "perLevel": 32,
+    "values": [
+     259,
+     291,
+     323,
+     355,
+     387,
+     419,
+     451,
+     483,
+     516,
+     547
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_a2",
+  "slot": "s_mage_dark_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "คำสาปทุกข์ทรมาน",
+  "iconId": "icon_path_mage_dark_a2",
+  "short": "สาปศัตรูในวง ดาเมจและพิษต่อเนื่อง",
+  "desc": "สาปศัตรูในวง ดาเมจและพิษต่อเนื่อง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 12,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "mage_dark_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 229,
+    "perLevel": 25.44,
+    "values": [
+     229,
+     254,
+     280,
+     305,
+     331,
+     356,
+     381,
+     407,
+     432,
+     458
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 18,
+    "perLevel": 2,
+    "values": [
+     18,
+     20,
+     22,
+     24,
+     26,
+     28,
+     30,
+     32,
+     34,
+     36
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 8,
+    "perLevel": 0.44,
+    "values": [
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_a3",
+  "slot": "s_mage_dark_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "วิญญาณหิวกระหาย",
+  "iconId": "icon_path_mage_dark_a3",
+  "short": "วิญญาณไล่กัดศัตรูหลายตัว ดูดเลือดคืนผู้ร่าย",
+  "desc": "วิญญาณไล่กัดศัตรูหลายตัว ดูดเลือดคืนผู้ร่าย",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 120,
+  "cooldownSec": 16,
+  "target": "area",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "mage_dark_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 422,
+    "perLevel": 41.11,
+    "values": [
+     422,
+     464,
+     504,
+     546,
+     587,
+     627,
+     669,
+     710,
+     751,
+     792
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 8,
+    "perLevel": 0.78,
+    "values": [
+     8,
+     9,
+     10,
+     10,
+     11,
+     12,
+     13,
+     13,
+     14,
+     15
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_u1",
+  "slot": "s_mage_dark_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "พิธีสังเวยวิญญาณ",
+  "iconId": "icon_path_mage_dark_u1",
+  "short": "ไม้ตาย: พิธีกวาดทุกตัวรอบตัวผู้ร่าย",
+  "desc": "ไม้ตาย: พิธีกวาดทุกตัวรอบตัวผู้ร่าย",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 260,
+  "cooldownSec": 60,
+  "target": "area",
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "matk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "mage_dark_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1950,
+    "perLevel": 187.5,
+    "values": [
+     1950,
+     2138,
+     2325,
+     2513,
+     2700
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_t1",
+  "slot": "s_mage_dark_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "เวทกลืนกิน",
+  "iconId": "icon_path_mage_dark_t1",
+  "short": "เวทดูดชีวิตเป้าหมายเดียว ฟื้นเลือดตัวเอง",
+  "desc": "เวทดูดชีวิตเป้าหมายเดียว ฟื้นเลือดตัวเอง",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 45,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "mage_dark_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 510,
+    "perLevel": 76.5,
+    "values": [
+     510,
+     587,
+     663,
+     740,
+     816
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 25,
+    "perLevel": 3.75,
+    "values": [
+     25,
+     29,
+     33,
+     36,
+     40
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_t2",
+  "slot": "s_mage_dark_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "ตรึงวิญญาณ",
+  "iconId": "icon_path_mage_dark_t2",
+  "short": "ตรึงศัตรูในวง ลดเกราะและชะลอ",
+  "desc": "ตรึงศัตรูในวง ลดเกราะและชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "mage_dark_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 170,
+    "perLevel": 34,
+    "values": [
+     170,
+     204,
+     238,
+     272,
+     306
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 20,
+    "perLevel": 3.75,
+    "values": [
+     20,
+     24,
+     28,
+     31,
+     35
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 6,
+    "perLevel": 0,
+    "values": [
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 3,
+    "values": [
+     12,
+     15,
+     18,
+     21,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 1,
+    "values": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_b1",
+  "slot": "s_mage_dark_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "พิธีกรรมต้องห้าม",
+  "iconId": "icon_path_mage_dark_b1",
+  "short": "บัฟตัวเอง: MATK สูงขึ้น แลกกับ HP สูงสุดลด",
+  "desc": "บัฟตัวเอง: MATK สูงขึ้น แลกกับ HP สูงสุดลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_dark_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 14,
+    "perLevel": 2,
+    "values": [
+     14,
+     16,
+     18,
+     20,
+     22
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": -10,
+    "perLevel": 0,
+    "values": [
+     -10,
+     -10,
+     -10,
+     -10,
+     -10
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_p1",
+  "slot": "s_mage_dark_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "พลังต้องห้าม",
+  "iconId": "icon_path_mage_dark_p1",
+  "short": "พาสซีฟประจำสาย: พิษแรงขึ้น และแปลง LUK เป็นพลังพิษ",
+  "desc": "พาสซีฟประจำสาย: พิษแรงขึ้น และแปลง LUK เป็นพลังพิษ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "dotPct",
+    "label": "พิษ/ดาเมจต่อเนื่อง",
+    "base": 4,
+    "perLevel": 4,
+    "values": [
+     4,
+     8,
+     12,
+     16,
+     20
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_p2",
+  "slot": "s_mage_dark_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "ดูดซับวิญญาณ",
+  "iconId": "icon_path_mage_dark_p2",
+  "short": "พาสซีฟ: ดูดเลือดจากดาเมจสกิล",
+  "desc": "พาสซีฟ: ดูดเลือดจากดาเมจสกิล",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_dark_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด",
+    "base": 1,
+    "perLevel": 1,
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_dark_p3",
+  "slot": "s_mage_dark_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_dark",
+  "implemented": true,
+  "name": "คำสาปแน่นหนา",
+  "iconId": "icon_path_mage_dark_p3",
+  "short": "พาสซีฟ: MATK เพิ่ม",
+  "desc": "พาสซีฟ: MATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_dark_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายมนตร์ดำ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_a1",
+  "slot": "s_mage_elem_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "เปลวผนึกธาตุ",
+  "iconId": "icon_path_mage_elem_a1",
+  "short": "เปลวไฟธาตุไฟใส่เป้าหมาย ติดผลธาตุ",
+  "desc": "เปลวไฟธาตุไฟใส่เป้าหมาย ติดผลธาตุ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 54,
+  "cooldownSec": 7,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "element": "fire",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 8 → 7 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 560,
+    "perLevel": 43.56,
+    "values": [
+     560,
+     604,
+     647,
+     691,
+     735,
+     777,
+     821,
+     865,
+     908,
+     952
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_a2",
+  "slot": "s_mage_elem_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "คลื่นธาตุประสาน",
+  "iconId": "icon_path_mage_elem_a2",
+  "short": "คลื่นธาตุน้ำรอบเป้าหมาย ประสานผลธาตุ",
+  "desc": "คลื่นธาตุน้ำรอบเป้าหมาย ประสานผลธาตุ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 90,
+  "cooldownSec": 11,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "element": "water",
+  "requires": [
+   {
+    "skill": "mage_elem_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 13 → 11 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 470,
+    "perLevel": 41.11,
+    "values": [
+     470,
+     512,
+     552,
+     594,
+     635,
+     675,
+     717,
+     758,
+     799,
+     840
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_a3",
+  "slot": "s_mage_elem_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "เกลียวลมธาตุ",
+  "iconId": "icon_path_mage_elem_a3",
+  "short": "เกลียวลมธาตุลมพุ่งทะลุเป็นเส้น",
+  "desc": "เกลียวลมธาตุลมพุ่งทะลุเป็นเส้น",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 120,
+  "cooldownSec": 13.5,
+  "target": "line",
+  "range": 7,
+  "maxTargets": 6,
+  "basis": "matk",
+  "shape": "line",
+  "element": "wind",
+  "requires": [
+   {
+    "skill": "mage_elem_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 16 → 13.5 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 672,
+    "perLevel": 49.78,
+    "values": [
+     672,
+     721,
+     772,
+     821,
+     871,
+     921,
+     971,
+     1020,
+     1071,
+     1120
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_u1",
+  "slot": "s_mage_elem_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "มหาปฐมธาตุ",
+  "iconId": "icon_path_mage_elem_u1",
+  "short": "ไม้ตาย: ธาตุดินถล่มกว้าง ดาเมจตามธาตุที่ศัตรูแพ้",
+  "desc": "ไม้ตาย: ธาตุดินถล่มกว้าง ดาเมจตามธาตุที่ศัตรูแพ้",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 270,
+  "cooldownSec": 60,
+  "target": "area",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "element": "earth",
+  "requires": [
+   {
+    "skill": "mage_elem_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 2688,
+    "perLevel": 252,
+    "values": [
+     2688,
+     2940,
+     3192,
+     3444,
+     3696
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_t1",
+  "slot": "s_mage_elem_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "วงเวทหน่วงธาตุ",
+  "iconId": "icon_path_mage_elem_t1",
+  "short": "วงธาตุน้ำหน่วงศัตรูในวง ชะลอ",
+  "desc": "วงธาตุน้ำหน่วงศัตรูในวง ชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 12,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "matk",
+  "shape": "aoe_target",
+  "element": "water",
+  "requires": [
+   {
+    "skill": "mage_elem_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 14 → 12 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 224,
+    "perLevel": 39.25,
+    "values": [
+     224,
+     263,
+     302,
+     342,
+     381
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 30,
+    "perLevel": 5,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 6,
+    "perLevel": 1,
+    "values": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_t2",
+  "slot": "s_mage_elem_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "ผนึกธาตุแสง",
+  "iconId": "icon_path_mage_elem_t2",
+  "short": "ธาตุแสงเป้าหมายเดียว ชนะศัตรูธาตุมืด",
+  "desc": "ธาตุแสงเป้าหมายเดียว ชนะศัตรูธาตุมืด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "shape": "single",
+  "element": "light",
+  "requires": [
+   {
+    "skill": "mage_elem_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง",
+   "คูลดาวน์ 12 → 10 วิ (ผู้ใช้สั่ง 2026-10-29: ช่องสกิลจำกัด ใช้วนแล้วมีช่วงว่าง · จอมเวท ×0.7 ธาตุ ×0.85 · ดาเมจเท่าเดิม)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 560,
+    "perLevel": 98,
+    "values": [
+     560,
+     659,
+     756,
+     855,
+     952
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_b1",
+  "slot": "s_mage_elem_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "จิตผู้ควบคุมธาตุ",
+  "iconId": "icon_path_mage_elem_b1",
+  "short": "บัฟปาร์ตี้: MATK และ SP สูงสุดเพิ่ม",
+  "desc": "บัฟปาร์ตี้: MATK และ SP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 25,
+  "target": "party",
+  "radius": 6,
+  "requires": [
+   {
+    "skill": "mage_elem_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 25,
+    "perLevel": 2.5,
+    "values": [
+     25,
+     28,
+     30,
+     33,
+     35
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 10,
+    "perLevel": 2,
+    "values": [
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 8,
+    "perLevel": 2,
+    "values": [
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_p1",
+  "slot": "s_mage_elem_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "หัวใจธาตุ",
+  "iconId": "icon_path_mage_elem_p1",
+  "short": "พาสซีฟประจำสาย: ดาเมจธาตุตรงข้ามแรงขึ้น และแปลง AGI เป็นพลังธาตุ",
+  "desc": "พาสซีฟประจำสาย: ดาเมจธาตุตรงข้ามแรงขึ้น และแปลง AGI เป็นพลังธาตุ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "elemPct",
+    "label": "ดาเมจธาตุที่ศัตรูแพ้",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_p2",
+  "slot": "s_mage_elem_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "กายาธาตุ",
+  "iconId": "icon_path_mage_elem_p2",
+  "short": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_elem_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "mage_elem_p3",
+  "slot": "s_mage_elem_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "mage",
+  "path": "mage_elem",
+  "implemented": true,
+  "name": "ธาตุประสานพลัง",
+  "iconId": "icon_path_mage_elem_p3",
+  "short": "พาสซีฟ: MATK เพิ่ม",
+  "desc": "พาสซีฟ: MATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "mage_elem_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · เฟส 1 สายฤาษี",
+   "สายผู้ควบคุมธาตุ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

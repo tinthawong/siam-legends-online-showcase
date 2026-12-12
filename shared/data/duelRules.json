@@ -1,0 +1,158 @@
+{
+ "open": {
+  "daily": "18:00-23:00",
+  "note": "นอกเวลานี้ยังท้าเพื่อนได้ แต่ไม่คิดแต้มแรงก์"
+ },
+ "rankedPerDay": 10,
+ "match": {
+  "rounds": "best_of_3",
+  "roundSec": 90,
+  "countdownSec": 3,
+  "potionsPerRound": 5,
+  "potionCooldownMs": 2000,
+  "timeUp": "ฝ่ายที่เหลือเลือดเป็น % มากกว่าชนะยกนั้น เท่ากันให้ยกนั้นเสมอ (ไม่นับแต้มยก)",
+  "buffs": "ล้างบัฟ/ดีบัฟและเติมเลือด/SP เต็มทุกต้นยก",
+  "pkRules": "ใช้ค่าเดียวกับช่อง PK (ยันต์สายแรงลดครึ่ง)"
+ },
+ "maps": [
+  {
+   "id": "duel-1",
+   "name": "ลานบัวทองลอยฟ้า"
+  },
+  {
+   "id": "duel-2",
+   "name": "เวทีมวยโบราณริมน้ำ"
+  },
+  {
+   "id": "duel-3",
+   "name": "ซากปราสาทหินกลางป่า"
+  }
+ ],
+ "mapPick": "สุ่ม 1 ใน 3 ต่อแมตช์",
+ "spawn": {
+  "red": "entry red (ฝั่งซ้าย)",
+  "blue": "entry blue (ฝั่งขวา)"
+ },
+ "matchmaking": {
+  "by": "แต้มแรงก์",
+  "range": [
+   100,
+   200,
+   400
+  ],
+  "widenEverySec": 15,
+  "avoidSameOpponentInRow": 3,
+  "timeoutSec": 120
+ },
+ "points": {
+  "start": 1000,
+  "win": 25,
+  "lose": -15,
+  "streakBonus": {
+   "from": 3,
+   "add": 5,
+   "max": 15
+  },
+  "floor": 0,
+  "tierProtect": "ไม่ตกแรงก์ทันทีที่แต้มต่ำกว่าเกณฑ์ ต้องแพ้อีก 2 ครั้งติด"
+ },
+ "ranks": [
+  {
+   "id": 1,
+   "name": "ทองแดง",
+   "min": 0,
+   "icon": "rank1_bronze",
+   "frame": "frame1",
+   "chest": "chest1"
+  },
+  {
+   "id": 2,
+   "name": "เงิน",
+   "min": 1000,
+   "icon": "rank2_silver",
+   "frame": "frame2",
+   "chest": "chest2"
+  },
+  {
+   "id": 3,
+   "name": "ทอง",
+   "min": 1600,
+   "icon": "rank3_gold",
+   "frame": "frame3",
+   "chest": "chest3"
+  },
+  {
+   "id": 4,
+   "name": "เพชร",
+   "min": 2400,
+   "icon": "rank4_diamond",
+   "frame": "frame4",
+   "chest": "chest4"
+  },
+  {
+   "id": 5,
+   "name": "ราชันย์",
+   "min": 2800,
+   "icon": "rank5_king",
+   "frame": "frame5",
+   "chest": "chest5"
+  }
+ ],
+ "tokens": {
+  "win": 30,
+  "lose": 10,
+  "dailyCap": 300,
+  "note": "เหรียญดวล ใช้ในร้านสนามดวล (ทำร้านทีหลัง)"
+ },
+ "season": {
+  "lengthDays": 30,
+  "resetTo": "แต้ม = 1000 + (แต้มเดิม - 1000) / 2 ไม่ต่ำกว่า 1000",
+  "rewards": [
+   {
+    "rank": 1,
+    "items": [
+     "เหรียญดวล 300"
+    ]
+   },
+   {
+    "rank": 2,
+    "items": [
+     "เหรียญดวล 800",
+     "หินตีบวก 5"
+    ]
+   },
+   {
+    "rank": 3,
+    "items": [
+     "เหรียญดวล 1,500",
+     "กรอบโปรไฟล์ทอง (frame3)"
+    ]
+   },
+   {
+    "rank": 4,
+    "items": [
+     "เหรียญดวล 3,000",
+     "กรอบโปรไฟล์เพชร (frame4)",
+     "ฉายา นักดวลเพชร"
+    ]
+   },
+   {
+    "rank": 5,
+    "items": [
+     "กรอบโปรไฟล์ราชันย์ (frame5)",
+     "ฉายา ราชันย์ดวล",
+     "สกินอาวุธ (ส่งแยก)"
+    ]
+   }
+  ],
+  "by": "แรงก์สูงสุดที่ทำได้ในฤดูกาล"
+ },
+ "leaderboard": {
+  "tabs": [
+   "ทั้งเซิร์ฟ",
+   "เพื่อน",
+   "อาชีพเดียวกัน"
+  ],
+  "show": 100
+ }
+}

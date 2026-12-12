@@ -1,0 +1,520 @@
+[
+  {
+    "id": "q100",
+    "npc": "npc_newbie",
+    "name": "ของฝากชาวบ้าน",
+    "minLevel": 1,
+    "requires": [],
+    "type": "talk",
+    "target": "npc_newbie",
+    "count": 1,
+    "text": {
+      "offer": "ยินดีต้อนรับสู่นครสุวรรณ! ชาวบ้านที่ลานหน้าวังเตรียมของจำเป็นไว้ให้มือใหม่ ไปรับก่อนออกผจญภัยนะ",
+      "progress": "ชาวบ้านยืนรออยู่ที่ลานหน้าวัง ระหว่างน้ำพุ",
+      "done": "มาใหม่ใช่ไหม รับของพวกนี้ไปใช้ก่อนนะ แล้วไปช่วยลุงทิศที่บ้านปากอ่าวล่าปูนาหน่อย"
+    },
+    "reward": { "exp": 1, "money": 0, "items": [] },
+    "auto_offer": true,
+    "need_npc": false,
+    "claim_remote": false,
+    "offer_when": { "map": "nakhon-suwan", "min_level": 1 }
+  },
+  {
+    "id": "q101",
+    "npc": "npc_thit",
+    "name": "ปูนาป่วนนา",
+    "minLevel": 1,
+    "requires": ["q100"],
+    "autoAccept": true,
+    "type": "kill",
+    "target": "rice-crab",
+    "count": 6,
+    "text": {
+      "offer": "ฮ่า ๆ มือใหม่สินะ ลุงทิศนี่ล่ามอนมาครึ่งชีวิตแล้ว เดินขึ้นบันไดทางเหนือไปที่ทุ่งนา เจอปูนาก็คลิกที่ตัวมันแล้วตีเลย ล่าให้ครบ 6 ตัวแล้วกลับมาหาลุง",
+      "progress": "ยังไม่ครบนะหนู ปูนามันตีกลับด้วย คอยดูหลอดเลือดตัวเองไว้",
+      "done": "เก่งนี่! เห็นไหม ไม่ยากเลย เดี๋ยวลุงสอนเรื่องของที่มอนมันทิ้งไว้ต่อ"
+    },
+    "reward": {
+      "exp": 1,
+      "money": 20,
+      "items": []
+    },
+    "claim": "popup"
+  },
+  {
+    "id": "q102",
+    "npc": "npc_thit",
+    "name": "ก้ามปูของดี",
+    "minLevel": 1,
+    "requires": [
+      "q101"
+    ],
+    "type": "collect",
+    "target": "crab_claw",
+    "count": 3,
+    "text": {
+      "offer": "ปูนามันทิ้งก้ามไว้ตรงที่มันตาย ต้องคลิกที่ก้ามเองนะ มันไม่เก็บให้ เอามาให้ลุง 3 อัน",
+      "progress": "ก้ามต้องอยู่ในกระเป๋าถึงจะนับนะหนู ลองเปิดกระเป๋าดู",
+      "done": "ก้ามปูนาของดีเลย ลุงให้ยาแดงไป 2 ขวด เอาไว้กินตอนเลือดใกล้หมด"
+    },
+    "reward": {
+      "exp": 2,
+      "money": 30,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 2
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q103",
+    "npc": "npc_thit",
+    "name": "กบบัวในบึง",
+    "minLevel": 2,
+    "requires": [
+      "q102"
+    ],
+    "type": "kill",
+    "target": "lotus-frog",
+    "count": 8,
+    "text": {
+      "offer": "ไปที่บึงบัวทางตะวันตกเลย เจอกบบัวตัวใหญ่กว่าปูนา ตีแรงกว่าด้วยนะ ล่าให้ได้ 8 ตัว เลือดเหลือน้อยก็กินยาก่อนอย่าฝืน",
+      "progress": "อดทนหน่อยหนู ถ้าเจ็บมากก็ถอยออกมาพักก่อนได้",
+      "done": "ไม่เลวเลย! ขึ้นเลเวลแล้วใช่ไหม ขึ้นเลเวลทุกครั้งจะได้แต้มค่าพลัง อย่าลืมเปิดหน้าสถานะแล้วแจกด้วยนะ"
+    },
+    "reward": {
+      "exp": 5,
+      "money": 80,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q104",
+    "npc": "npc_thit",
+    "name": "ใบบัวห่อของ",
+    "minLevel": 4,
+    "requires": [
+      "q103"
+    ],
+    "type": "collect",
+    "target": "lotus",
+    "count": 5,
+    "text": {
+      "offer": "กบบัวมันทิ้งใบบัวพับไว้ เอามาให้ลุง 5 ใบ ลุงจะเอาไปห่อของ",
+      "progress": "ใบบัวต้องเก็บจากพื้นเองนะ ไปดูตรงที่กบตายซิ",
+      "done": "ใบบัวสวยดี ลุงจะเอาไปห่อก้ามปูไว้ขาย ขอบใจนะหนู"
+    },
+    "reward": {
+      "exp": 5,
+      "money": 70,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q105",
+    "npc": "npc_thit",
+    "name": "บึงบัวยังไม่หมด",
+    "minLevel": 4,
+    "requires": [
+      "q104"
+    ],
+    "type": "kill",
+    "target": "lotus-frog",
+    "count": 12,
+    "text": {
+      "offer": "บึงบัวยังมีกบอีกเยอะ ล่าอีก 12 ตัว ฝึกมือไว้ก่อน เพราะตัวต่อไปจะแรงขึ้นแล้วนะ",
+      "progress": "ใกล้แล้วหนู อีกนิดเดียว",
+      "done": "พอแล้วล่ะ มือหนูเริ่มเก๋าแล้ว ลุงให้ยาไป 3 ขวด"
+    },
+    "reward": {
+      "exp": 12,
+      "money": 110,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 3
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q107",
+    "npc": "npc_thit",
+    "name": "ตั๊กแตนใบมีด",
+    "minLevel": 5,
+    "requires": [
+      "q105"
+    ],
+    "type": "kill",
+    "target": "grasshopper",
+    "count": 6,
+    "text": {
+      "offer": "ทางทุ่งหญ้าเหนือฝั่งตะวันออก มีตั๊กแตนที่แขนเป็นใบมีด คมนะตัวนี้ ล่าให้ได้ 6 ตัว",
+      "progress": "ระวังใบมีดมันหน่อย อย่าลืมกินยาตอนเลือดต่ำ",
+      "done": "หนูนี่ใช้ได้เลย ตั๊กแตนตัวนี้ไม่ใช่ของง่ายนะ"
+    },
+    "reward": {
+      "exp": 25,
+      "money": 230,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 3
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q108",
+    "npc": "npc_thit",
+    "name": "ใบมีดตั๊กแตนของแท้",
+    "minLevel": 6,
+    "requires": [
+      "q107"
+    ],
+    "type": "collect",
+    "target": "grasshopper_blade",
+    "count": 4,
+    "text": {
+      "offer": "ใบมีดที่มันทิ้งไว้เอามาให้ลุง 4 อัน ลุงจะเอาไปลับให้คม",
+      "progress": "ใบมีดต้องเก็บจากพื้นนะหนู",
+      "done": "ใบมีดคมกริบเลย ขอบใจนะ"
+    },
+    "reward": {
+      "exp": 25,
+      "money": 200,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q109",
+    "npc": "npc_thit",
+    "name": "ตั๊กแตนฝูงใหญ่",
+    "minLevel": 6,
+    "requires": [
+      "q108"
+    ],
+    "type": "kill",
+    "target": "grasshopper",
+    "count": 10,
+    "text": {
+      "offer": "ทุ่งหญ้ายังมีตั๊กแตนอีกเยอะ ล่าเพิ่มอีก 10 ตัว ฝึกฝีมือให้แน่น",
+      "progress": "อีกนิดเดียว สู้ ๆ นะหนู",
+      "done": "ฝีมือหนูไปไกลกว่าที่ลุงคิดแล้ว ยานี่เอาไป 3 ขวด"
+    },
+    "reward": {
+      "exp": 45,
+      "money": 380,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 3
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q110",
+    "npc": "npc_thit",
+    "name": "เก็บใบมีดให้ครบ",
+    "minLevel": 7,
+    "requires": [
+      "q109"
+    ],
+    "type": "collect",
+    "target": "grasshopper_blade",
+    "count": 7,
+    "text": {
+      "offer": "ลุงขอใบมีดตั๊กแตนอีก 7 อัน",
+      "progress": "ยังไม่ครบนะ ไปเก็บเพิ่มอีกหน่อย",
+      "done": "เยอะดีจริง ๆ ลุงมีของไว้ขายอีกเยอะ"
+    },
+    "reward": {
+      "exp": 45,
+      "money": 330,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q111",
+    "npc": "npc_thit",
+    "name": "ปลาตีนบนโคลน",
+    "minLevel": 7,
+    "requires": [
+      "q110"
+    ],
+    "type": "kill",
+    "target": "mudskipper",
+    "count": 4,
+    "text": {
+      "offer": "ไปที่ป่าชายเลนทางตะวันออก มีปลาตีนที่โคลน ตัวลื่นแต่แรงนะ ล่าให้ได้ 4 ตัว",
+      "progress": "ระวังโคลนลื่น ๆ นะหนู",
+      "done": "ปลาตีนไม่ง่ายเลยใช่ไหมล่ะ ทำได้ก็เก่งแล้ว"
+    },
+    "reward": {
+      "exp": 70,
+      "money": 500,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 3
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q112",
+    "npc": "npc_thit",
+    "name": "ครีบปลาตีน",
+    "minLevel": 8,
+    "requires": [
+      "q111"
+    ],
+    "type": "collect",
+    "target": "mudskipper_fin",
+    "count": 3,
+    "text": {
+      "offer": "ครีบปลาตีนที่มันทิ้งไว้ เอามาให้ลุง 3 อัน",
+      "progress": "ไปหาที่พื้นตรงที่ปลาตีนตายนะ",
+      "done": "ครีบสวยดี ลุงเอาไปทำของฝากได้"
+    },
+    "reward": {
+      "exp": 70,
+      "money": 450,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q113",
+    "npc": "npc_thit",
+    "name": "ปลาตีนฝูงใหญ่",
+    "minLevel": 8,
+    "requires": [
+      "q112"
+    ],
+    "type": "kill",
+    "target": "mudskipper",
+    "count": 6,
+    "text": {
+      "offer": "ปลาตีนยังมีอีกเยอะ ล่าเพิ่มอีก 6 ตัว ฝีมือหนูตอนนี้ไหวแน่",
+      "progress": "อีกนิดหนา อย่าเพิ่งท้อ",
+      "done": "ใช้ได้เลยหนู ลุงให้ยา 4 ขวดนะ"
+    },
+    "reward": {
+      "exp": 120,
+      "money": 740,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 4
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q114",
+    "npc": "npc_thit",
+    "name": "ครีบปลาตีนกองโต",
+    "minLevel": 9,
+    "requires": [
+      "q113"
+    ],
+    "type": "collect",
+    "target": "mudskipper_fin",
+    "count": 4,
+    "text": {
+      "offer": "ขอครีบปลาตีนอีก 4 อัน",
+      "progress": "ยังไม่ครบนะ",
+      "done": "ครบแล้ว ขอบใจนะหนู"
+    },
+    "reward": {
+      "exp": 120,
+      "money": 650,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q115",
+    "npc": "npc_thit",
+    "name": "ปูก้ามดาบ",
+    "minLevel": 9,
+    "requires": [
+      "q114"
+    ],
+    "type": "kill",
+    "target": "fiddler-crab",
+    "count": 3,
+    "text": {
+      "offer": "ที่ป่าชายเลนเหนือมีปูก้ามดาบ ก้ามใหญ่เบิ้มอันตรายกว่าที่เห็น ล่าให้ได้ 3 ตัว",
+      "progress": "อย่าลืมกินยานะ ก้ามมันหนักเอาเรื่อง",
+      "done": "ผ่านปูก้ามดาบมาได้ ลุงยกนิ้วให้เลย"
+    },
+    "reward": {
+      "exp": 160,
+      "money": 610,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 4
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q116",
+    "npc": "npc_thit",
+    "name": "ก้ามดาบปูเล่มแรก",
+    "minLevel": 9,
+    "requires": [
+      "q115"
+    ],
+    "type": "collect",
+    "target": "cutlass_claw",
+    "count": 2,
+    "text": {
+      "offer": "เก็บก้ามดาบปูมาให้ลุงดู 2 อัน",
+      "progress": "ก้ามต้องเก็บจากพื้นนะหนู",
+      "done": "ก้ามคมสมชื่อจริง ๆ"
+    },
+    "reward": {
+      "exp": 160,
+      "money": 550,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q117",
+    "npc": "npc_thit",
+    "name": "ปูก้ามดาบฝูงใหญ่",
+    "minLevel": 9,
+    "requires": [
+      "q116"
+    ],
+    "type": "kill",
+    "target": "fiddler-crab",
+    "count": 5,
+    "text": {
+      "offer": "อีกครั้งนะหนู ล่าปูก้ามดาบอีก 5 ตัว ผ่านนี้แล้วหนูเก๋าพอที่จะไปเจอตัวสุดท้ายแล้ว",
+      "progress": "เหนื่อยก็พักแป๊บนึง แล้วลุยต่อ",
+      "done": "หนูโตขึ้นเยอะเลย ลุงให้ยา 5 ขวด เก็บไว้ใช้กับตัวสุดท้าย"
+    },
+    "reward": {
+      "exp": 220,
+      "money": 1000,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 5
+        }
+      ]
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q118",
+    "npc": "npc_thit",
+    "name": "ก้ามดาบปูครบชุด",
+    "minLevel": 10,
+    "requires": [
+      "q117"
+    ],
+    "type": "collect",
+    "target": "cutlass_claw",
+    "count": 3,
+    "text": {
+      "offer": "เอาก้ามดาบปูมาให้ลุงอีก 3 อัน",
+      "progress": "ยังขาดอีกนิดนะ",
+      "done": "ครบแล้ว หนูถึงเลเวล 10 แล้วนะ ใกล้ถึงตัวสุดท้ายแล้ว"
+    },
+    "reward": {
+      "exp": 220,
+      "money": 900,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q119",
+    "npc": "npc_thit",
+    "name": "ตะกวดเฒ่าแห่งลานหิน",
+    "minLevel": 10,
+    "requires": [
+      "q118"
+    ],
+    "type": "kill",
+    "target": "monitor-lizard",
+    "count": 1,
+    "text": {
+      "offer": "ตัวสุดท้ายแล้ว ตะกวดเฒ่าอยู่บนลานหินริมผาทางตะวันออกเฉียงใต้ ตัวใหญ่ที่สุดในแถบนี้ เอายากินให้พอ ทำได้ลุงถือว่าหนูโตแล้ว",
+      "progress": "ถ้าสู้ไม่ไหวก็ถอยก่อน ลุงไม่ว่า กินยาแล้วค่อยกลับไปใหม่",
+      "done": "ฮ่า ๆ หนูทำได้จริง ๆ! ไปเก็บหนังมันมาให้ลุงดูหน่อย"
+    },
+    "reward": {
+      "exp": 0,
+      "money": 0,
+      "items": []
+    },
+    "claim": "popup",
+    "autoAccept": true
+  },
+  {
+    "id": "q120",
+    "npc": "npc_thit",
+    "name": "หนังตะกวดเฒ่า",
+    "minLevel": 10,
+    "requires": [
+      "q119"
+    ],
+    "type": "collect",
+    "target": "monitor_hide",
+    "count": 1,
+    "text": {
+      "offer": "เอาหนังตะกวดเฒ่ามาให้ลุงดูหน่อย",
+      "progress": "หนังมันต้องเก็บจากพื้นตรงที่มันตายนะ",
+      "done": "โอ้โห หนูโตเกินลุงแล้ว ลุงไม่มีอะไรสอนหนูแล้ว ไปเดินดูหมู่บ้านและพบครูสำนักต่าง ๆ ได้เลย ขอบใจที่ให้ลุงได้ภูมิใจนะ"
+    },
+    "reward": {
+      "exp": 0,
+      "money": 3000,
+      "items": [
+        {
+          "id": "potion_red",
+          "count": 5
+        }
+      ]
+    },
+    "claim": "popup"
+  }
+]

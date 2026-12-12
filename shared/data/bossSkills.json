@@ -1,0 +1,290 @@
+{
+ "_note": "ตารางสกิลบอสถ้ำกระจกมายา · ค่าชั่วคราว แก้ได้โดยไม่ต้องแก้ลอจิก · เวลา ms นับจาก startAt · พิกัด/รัศมี px ของโลกเกม (ช่อง 32px) · dmgPct = % ของ HP สูงสุดผู้เล่น · รูปทรงตัดสินแบบดีโม (วงรี/ระนาบ y÷0.62)",
+ "mob": "mirror_boss",
+ "planeY": 0.62,
+ "firstCastMs": 3000,
+ "gapMs": 1500,
+ "transformMs": 4000,
+ "aggroTiles": 14,
+ "elementOrder": [
+  "fire",
+  "water",
+  "wind",
+  "earth",
+  "light",
+  "dark"
+ ],
+ "arena": {
+  "x0": 160,
+  "y0": 128,
+  "x1": 1376,
+  "y1": 896
+ },
+ "bossOffsetY": 10,
+ "forms": [
+  {
+   "hp": 8000000,
+   "skills": [
+    "quake",
+    "whirl",
+    "rock"
+   ]
+  },
+  {
+   "hp": 14000000,
+   "skills": [
+    "rake",
+    "spike",
+    "shift"
+   ]
+  },
+  {
+   "hp": 22000000,
+   "skills": [
+    "twin",
+    "rain",
+    "nova"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "quake",
+   "form": 0,
+   "th": "ทุบพื้นระเบิด",
+   "en": "Quake Smash",
+   "el": "fire",
+   "tele": {
+    "shape": "circle",
+    "radius": 130,
+    "sec": 1.0
+   },
+   "cd": 7,
+   "dmgPct": 39,
+   "hits": 1,
+   "dur": 1.9,
+   "desc": "บอสเงื้อค้อน รอยแยกไฟวิ่งไปหาจุดที่ผู้เล่นยืน แล้วระเบิดเป็นเสาไฟ",
+   "srv": "ล็อกตำแหน่งเป้า ณ วินาทีเริ่มร่าย ตัดสินโดนตอนครบเวลาเตือน",
+   "spec": {
+    "kind": "quake",
+    "windupMs": 1000,
+    "hitsAt": [
+     1000
+    ],
+    "radius": 130
+   }
+  },
+  {
+   "id": "whirl",
+   "form": 0,
+   "th": "พายุค้อนหมุน",
+   "en": "Hammer Whirlwind",
+   "el": "fire",
+   "tele": {
+    "shape": "circle",
+    "radius": 200,
+    "sec": 1.2
+   },
+   "cd": 10,
+   "dmgPct": 25,
+   "hits": 2,
+   "dur": 2.8,
+   "desc": "บอสหมุนตัวเป็นวงรอบตัว ต้องถอยออกนอกวง โดน 2 จังหวะ",
+   "srv": "วงติดตามบอส ตัดสินโดน 2 ครั้ง (เริ่มหมุน และหลังหมุน 0.5 วิ)",
+   "spec": {
+    "kind": "whirl",
+    "windupMs": 1200,
+    "hitsAt": [
+     1200,
+     2200
+    ],
+    "radius": 200
+   }
+  },
+  {
+   "id": "rock",
+   "form": 0,
+   "th": "เศษหินร่วง",
+   "en": "Rockfall",
+   "el": "fire",
+   "tele": {
+    "shape": "circle x7",
+    "radius": 70,
+    "sec": 1.1
+   },
+   "cd": 12,
+   "dmgPct": 22,
+   "hits": 1,
+   "dur": 2.4,
+   "desc": "วงเตือนสุ่ม 7 จุด หินไฟตกทีละก้อน จุดแรกอยู่ใต้ผู้เล่นเสมอ",
+   "srv": "เซิร์ฟเวอร์สุ่มจุดด้วย seed เดียวกับที่ส่งให้ทุกไคลเอนต์",
+   "spec": {
+    "kind": "rock",
+    "windupMs": 1100,
+    "count": 7,
+    "staggerMs": 130,
+    "radius": 70,
+    "spreadX": 300,
+    "spreadY": 130
+   }
+  },
+  {
+   "id": "rake",
+   "form": 1,
+   "th": "กรงเล็บฉีกปริซึม",
+   "en": "Prism Rake",
+   "el": "prism",
+   "tele": {
+    "shape": "strip x3",
+    "radius": 74,
+    "sec": 0.9
+   },
+   "cd": 8,
+   "dmgPct": 31,
+   "hits": 3,
+   "dur": 2.1,
+   "desc": "ริ้วฉีกเฉียง 3 เส้นเรียงกัน แต่ละเส้นลงต่างเวลา 0.14 วิ",
+   "srv": "แต่ละเส้นมีเวลาตัดสินของตัวเอง ผู้เล่นโดนได้หลายเส้นในการร่ายเดียว",
+   "spec": {
+    "kind": "rake",
+    "windupMs": 900,
+    "count": 3,
+    "staggerMs": 140,
+    "len": 820,
+    "width": 74,
+    "spacing": 125,
+    "angle": -0.5
+   }
+  },
+  {
+   "id": "spike",
+   "form": 1,
+   "th": "คริสตัลพุ่งทะลุ",
+   "en": "Crystal Eruption",
+   "el": "element",
+   "tele": {
+    "shape": "strip",
+    "radius": 100,
+    "sec": 1.0
+   },
+   "cd": 9,
+   "dmgPct": 36,
+   "hits": 1,
+   "dur": 2.4,
+   "desc": "แนวผลึกพุ่งจากเท้าบอสไปหาผู้เล่น สีผลึกตามธาตุปัจจุบันของบอส",
+   "srv": "สีบอกธาตุของชั้นเลือดที่เปิดอยู่ ใช้กำหนดว่าธาตุไหนทำดาเมจเต็ม",
+   "spec": {
+    "kind": "spike",
+    "windupMs": 1000,
+    "len": 620,
+    "width": 100,
+    "crystals": 11,
+    "crystalStaggerMs": 50
+   }
+  },
+  {
+   "id": "shift",
+   "form": 1,
+   "th": "ปริซึมเปลี่ยนธาตุ",
+   "en": "Prism Shift",
+   "el": "element",
+   "tele": {
+    "shape": "none",
+    "radius": 0,
+    "sec": 1.6
+   },
+   "cd": 20,
+   "dmgPct": 0,
+   "hits": 0,
+   "dur": 3.4,
+   "desc": "ลูกแก้วหกสีโคจรเข้าหาตัวบอสแล้วระเบิด ชั้นเลือดเปลี่ยนธาตุ ผู้เล่นต้องสลับธาตุ",
+   "srv": "เปลี่ยนธาตุตามลำดับชั้นเลือด ส่งเหตุการณ์ boss.element ให้ทุกคนในห้อง",
+   "spec": {
+    "kind": "shift",
+    "windupMs": 1600
+   }
+  },
+  {
+   "id": "twin",
+   "form": 2,
+   "th": "สองกรงเล็บกระแทก",
+   "en": "Twin Claw Crash",
+   "el": "prism",
+   "tele": {
+    "shape": "circle x2",
+    "radius": 110,
+    "sec": 1.1
+   },
+   "cd": 9,
+   "dmgPct": 42,
+   "hits": 2,
+   "dur": 2.2,
+   "desc": "วงเตือนสองจุด จุดหนึ่งอยู่ใต้ผู้เล่น อีกจุดสะท้อนข้ามตัวบอส ลงห่างกัน 0.2 วิ",
+   "srv": "จุดที่สองคำนวณจากจุดแรกฝั่งเซิร์ฟเวอร์ ไม่ให้ไคลเอนต์สุ่มเอง",
+   "spec": {
+    "kind": "twin",
+    "windupMs": 1100,
+    "secondDelayMs": 200,
+    "radius": 110,
+    "minGap": 210,
+    "altOffset": 260
+   }
+  },
+  {
+   "id": "rain",
+   "form": 2,
+   "th": "ฝนคริสตัล",
+   "en": "Crystal Rain",
+   "el": "prism",
+   "tele": {
+    "shape": "arena + safe",
+    "radius": 100,
+    "sec": 1.7
+   },
+   "cd": 16,
+   "dmgPct": 20,
+   "hits": 3,
+   "dur": 3.9,
+   "desc": "ทั้งฉากเป็นเขตอันตราย เหลือวงปลอดภัยเดียว ต้องวิ่งเข้าไปก่อนฝนลง โดน 3 จังหวะ",
+   "srv": "เซิร์ฟเวอร์ส่งตำแหน่งวงปลอดภัย ตัดสินโดน 3 ครั้งห่างกัน 0.5 วิ",
+   "spec": {
+    "kind": "rain",
+    "windupMs": 1700,
+    "tickAt": [
+     2200,
+     2700,
+     3200
+    ],
+    "safeRadius": 150,
+    "safeMinDist": 190,
+    "safeSpreadX": 280,
+    "safeSpreadY": 110
+   }
+  },
+  {
+   "id": "nova",
+   "form": 2,
+   "th": "ระเบิดแกนรุ้ง",
+   "en": "Core Nova",
+   "el": "prism",
+   "tele": {
+    "shape": "circle",
+    "radius": 330,
+    "sec": 2.2
+   },
+   "cd": 30,
+   "dmgPct": 84,
+   "hits": 1,
+   "dur": 4.2,
+   "desc": "ชาร์จพลังเข้าแกนกลางอก 2.2 วิ แล้วระเบิดคลื่นรุ้งทั้งฉาก ต้องหนีออกนอกวง หรือทำดาเมจแกนอกให้ครบเพื่อตัดชาร์จ",
+   "srv": "เกจตัดชาร์จนับดาเมจที่ลงแกนอก ถ้าครบก่อนครบเวลา บอสติดสตัน 1.6 วิ",
+   "spec": {
+    "kind": "nova",
+    "windupMs": 2200,
+    "radius": 200,
+    "cutNeed": 8000,
+    "stunMs": 1600
+   }
+  }
+ ]
+}

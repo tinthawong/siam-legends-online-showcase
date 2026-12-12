@@ -1,0 +1,410 @@
+{
+ "_note": "ค่าทั้งหมดเป็นข้อเสนอ ปรับได้ แต่ต้องคำนวณฝั่งเซิร์ฟเวอร์ | tier: c ธรรมดา r หายาก e ล้ำค่า l ตำนาน d เทพ",
+ "tiers": {
+  "c": "ธรรมดา",
+  "r": "หายาก",
+  "e": "ล้ำค่า",
+  "l": "ตำนาน",
+  "d": "เทพ"
+ },
+ "banners": {
+  "coin": {
+   "name": "ตู้เบี้ย",
+   "currency": "bia",
+   "cost1": 1000000,
+   "cost10": 10000000,
+   "dailyCap": 50,
+   "rates": {
+    "c": 81.9,
+    "r": 15,
+    "e": 2.5,
+    "l": 0.5,
+    "d": 0.1
+   },
+   "guarantee10": "r",
+   "pityLegendPlus": 200,
+   "pityDeva": 800,
+   "featured": "indra"
+  },
+  "gold": {
+   "name": "ตู้ทอง",
+   "currency": "gold",
+   "cost1": 100,
+   "cost10": 900,
+   "dailyCap": null,
+   "rates": {
+    "c": 63.8,
+    "r": 30,
+    "e": 5,
+    "l": 1,
+    "d": 0.2
+   },
+   "guarantee10": "e",
+   "pityLegendPlus": 100,
+   "pityDeva": 400,
+   "featured": "indra"
+  }
+ },
+ "pityRules": [
+  "ตัวนับแยกต่อตู้ ต่อตัวละคร(หรือบัญชี) ไม่รีเซ็ตเมื่อจบรอบการ์ดเด่น",
+  "pityLegendPlus: ครบ N ครั้งโดยไม่ได้ตำนานหรือเทพ ครั้งที่ N ได้ตำนานขึ้นไป (สุ่มระหว่าง l กับ d ตามสัดส่วนอัตรา) ได้ l หรือ d เมื่อไรรีเซ็ต",
+  "pityDeva: ครบ N ครั้งโดยไม่ได้เทพ ครั้งที่ N ได้เทพ ได้ d เมื่อไรรีเซ็ตทั้งสองตัวนับ",
+  "guarantee10: ในการสุ่ม 10 ครั้ง ถ้า 9 ใบแรกไม่มีระดับนี้ขึ้นไป ใบที่ 10 ยกระดับเป็นระดับนี้",
+  "featured 50/50: ได้เทพ 50% เป็นการ์ดเด่น พลาดแล้วเทพใบถัดไปในตู้นั้นเป็นการ์ดเด่นแน่นอน (แยกสถานะต่อตู้)"
+ ],
+ "effectiveRateInfo": {
+  "coin": {
+   "l": "~0.7%",
+   "d": "~0.2%"
+  },
+  "gold": {
+   "l": "~1.35%",
+   "d": "~0.43%"
+  }
+ },
+ "cards": [
+  {
+   "id": "nangkwak",
+   "name": "นางกวัก",
+   "tier": "c",
+   "stars": 1,
+   "slot": "acc",
+   "equipFx": [
+    "เบี้ยที่ได้ +8%",
+    "ดรอป +3%"
+   ],
+   "img": "assets/cards/card_nangkwak.png"
+  },
+  {
+   "id": "kumarn",
+   "name": "กุมารทอง",
+   "tier": "c",
+   "stars": 1,
+   "slot": "weapon",
+   "equipFx": [
+    "ATK +5%",
+    "คริ +3%"
+   ],
+   "img": "assets/cards/card_kumarn.png"
+  },
+  {
+   "id": "pusom",
+   "name": "ปู่โสม",
+   "tier": "c",
+   "stars": 1,
+   "slot": "armor",
+   "equipFx": [
+    "HP สูงสุด +6%",
+    "DEF +4%"
+   ],
+   "img": "assets/cards/card_pusom.png"
+  },
+  {
+   "id": "phosop",
+   "name": "แม่โพสพ",
+   "tier": "c",
+   "stars": 1,
+   "slot": "helm",
+   "equipFx": [
+    "EXP +8%",
+    "ฟื้น HP +3%"
+   ],
+   "img": "assets/cards/card_phosop.png"
+  },
+  {
+   "id": "tani",
+   "name": "นางตานี",
+   "tier": "r",
+   "stars": 2,
+   "slot": "cloak",
+   "equipFx": [
+    "หลบหลีก +6%",
+    "ATK/MATK +5%",
+    "ต้านมืด +10%"
+   ],
+   "img": "assets/cards/card_tani.png"
+  },
+  {
+   "id": "takhian",
+   "name": "นางตะเคียน",
+   "tier": "r",
+   "stars": 2,
+   "slot": "acc",
+   "equipFx": [
+    "ATK/MATK +7%",
+    "ดูดเลือดเวท 2%",
+    "ลดคูลดาวน์ 3%"
+   ],
+   "img": "assets/cards/card_takhian.png"
+  },
+  {
+   "id": "sithanon",
+   "name": "ศรีธนญชัย",
+   "tier": "r",
+   "stars": 2,
+   "slot": "shoes",
+   "equipFx": [
+    "คริ +6%",
+    "ดาเมจคริ +10%",
+    "หลบหลีก +3%"
+   ],
+   "img": "assets/cards/card_sithanon.png"
+  },
+  {
+   "id": "ruesi",
+   "name": "พระฤๅษี",
+   "tier": "r",
+   "stars": 2,
+   "slot": "helm",
+   "equipFx": [
+    "MP สูงสุด +10%",
+    "ATK/MATK +6%",
+    "ลดคูลดาวน์ 4%"
+   ],
+   "img": "assets/cards/card_ruesi.png"
+  },
+  {
+   "id": "khunphaen",
+   "name": "ขุนแผน",
+   "tier": "e",
+   "stars": 3,
+   "slot": "weapon",
+   "equipFx": [
+    "ATK +10%",
+    "คริ +5%",
+    "ดาเมจกับบอส +8%"
+   ],
+   "img": "assets/cards/card_khunphaen.png"
+  },
+  {
+   "id": "manora",
+   "name": "นางมโนราห์",
+   "tier": "e",
+   "stars": 3,
+   "slot": "shoes",
+   "equipFx": [
+    "ATK/MATK +10%",
+    "SPD +6%",
+    "ฮีลที่ได้รับ +8%"
+   ],
+   "img": "assets/cards/card_manora.png"
+  },
+  {
+   "id": "ngueak",
+   "name": "นางเงือก",
+   "tier": "e",
+   "stars": 3,
+   "slot": "acc",
+   "equipFx": [
+    "ฮีล +12%",
+    "HP สูงสุด +8%",
+    "ต้านน้ำ +15%"
+   ],
+   "img": "assets/cards/card_ngueak.png"
+  },
+  {
+   "id": "ngoh",
+   "name": "เจ้าเงาะ",
+   "tier": "e",
+   "stars": 3,
+   "slot": "armor",
+   "equipFx": [
+    "HP สูงสุด +10%",
+    "DEF +8%",
+    "สะท้อนดาเมจ 4%"
+   ],
+   "img": "assets/cards/card_ngoh.png"
+  },
+  {
+   "id": "aphai",
+   "name": "พระอภัยมณี",
+   "tier": "l",
+   "stars": 4,
+   "slot": "weapon",
+   "equipFx": [
+    "ATK/MATK +14%",
+    "ลดคูลดาวน์ 6%",
+    "ดาเมจสกิล +8%"
+   ],
+   "img": "assets/cards/card_aphai.png"
+  },
+  {
+   "id": "phisuea",
+   "name": "ผีเสื้อสมุทร",
+   "tier": "l",
+   "stars": 4,
+   "slot": "cloak",
+   "equipFx": [
+    "ATK +14%",
+    "HP สูงสุด +8%",
+    "ดูดเลือด 4%"
+   ],
+   "img": "assets/cards/card_phisuea.png"
+  },
+  {
+   "id": "sudsakhon",
+   "name": "สุดสาคร",
+   "tier": "l",
+   "stars": 4,
+   "slot": "shoes",
+   "equipFx": [
+    "ATK +10%",
+    "คริ +8%",
+    "ดาเมจคริ +18%"
+   ],
+   "img": "assets/cards/card_sudsakhon.png"
+  },
+  {
+   "id": "wessuwan",
+   "name": "ท้าวเวสสุวรรณ",
+   "tier": "l",
+   "stars": 4,
+   "slot": "armor",
+   "equipFx": [
+    "DEF +14%",
+    "HP สูงสุด +12%",
+    "ลดดาเมจที่ได้รับ 6%"
+   ],
+   "img": "assets/cards/card_wessuwan.png"
+  },
+  {
+   "id": "indra",
+   "name": "พระอินทร์",
+   "tier": "d",
+   "stars": 5,
+   "slot": "weapon",
+   "equipFx": [
+    "ATK/MATK +18%",
+    "คริ +8%",
+    "ดาเมจกับบอส +15%",
+    "ดาเมจสกิล +10%"
+   ],
+   "img": "assets/cards/card_indra.png"
+  },
+  {
+   "id": "narai",
+   "name": "พระนารายณ์",
+   "tier": "d",
+   "stars": 5,
+   "slot": "armor",
+   "equipFx": [
+    "DEF +18%",
+    "HP สูงสุด +15%",
+    "ลดดาเมจ 8%",
+    "ต้านทุกธาตุ +10%"
+   ],
+   "img": "assets/cards/card_narai.png"
+  },
+  {
+   "id": "thorani",
+   "name": "แม่พระธรณี",
+   "tier": "d",
+   "stars": 5,
+   "slot": "acc",
+   "equipFx": [
+    "ฮีล +20%",
+    "MP สูงสุด +15%",
+    "ฮีลทั้งปาร์ตี้ +10%",
+    "ฟื้น HP +8%"
+   ],
+   "img": "assets/cards/card_thorani.png"
+  },
+  {
+   "id": "brahma",
+   "name": "พระพรหม",
+   "tier": "d",
+   "stars": 5,
+   "slot": "helm",
+   "equipFx": [
+    "ATK/MATK +20%",
+    "คริเวท +8%",
+    "ลดคูลดาวน์ 10%",
+    "ใช้ MP -10%"
+   ],
+   "img": "assets/cards/card_brahma.png"
+  }
+ ],
+ "bookEmbed": {
+  "needPerStar": [
+   1,
+   1,
+   2,
+   3,
+   5
+  ],
+  "statAtStar5": {
+   "c": {
+    "ATK%": 4,
+    "HP%": 3
+   },
+   "r": {
+    "ATK%": 5,
+    "CRIT%": 2.5,
+    "HP%": 4
+   },
+   "e": {
+    "ATK%": 7,
+    "CRIT%": 3.5,
+    "HP%": 5
+   },
+   "l": {
+    "ATK%": 10,
+    "CRIT%": 5,
+    "HP%": 7,
+    "BossDmg%": 5
+   },
+   "d": {
+    "ATK%": 15,
+    "CRIT%": 7,
+    "HP%": 10,
+    "BossDmg%": 10
+   }
+  },
+  "statFormula": "ค่า ★s = statAtStar5 * s / 5",
+  "bookExpPerCard": {
+   "c": 3,
+   "r": 6,
+   "e": 10,
+   "l": 20,
+   "d": 40
+  },
+  "pageBonus": {
+   "rule": "ใช้ pageBonusRule เดิมของสมุด (ครบหน้า / ครบ ★3 จาก pageBonusCycle ตาม mapIndex) แต่ฉายาครบ ★5 ใช้ titles",
+   "titles": {
+    "c": "นักสะสมสามัญ",
+    "r": "นักสะสมนิทาน",
+    "e": "นักสะสมวรรณคดี",
+    "l": "นักสะสมตำนาน",
+    "d": "นักสะสมเทวา"
+   }
+  }
+ },
+ "dustPerCard": {
+  "c": 5,
+  "r": 15,
+  "e": 40,
+  "l": 100,
+  "d": 300
+ },
+ "dustBuyCard": {
+  "c": 40,
+  "r": 150,
+  "e": 400,
+  "l": 1500,
+  "d": 5000
+ },
+ "equip": {
+  "slots": [
+   "weapon",
+   "armor",
+   "helm",
+   "shoes",
+   "acc",
+   "cloak"
+  ],
+  "perSlot": 1,
+  "devaLimitPerChar": 2,
+  "unequipCostBia": 100000,
+  "unequipReturnsCard": true
+ }
+}

@@ -1,0 +1,213 @@
+[
+ {
+  "id": "hermit_v2_a1",
+  "slot": "a4",
+  "tier": 2,
+  "kind": "active",
+  "class": "mage",
+  "implemented": true,
+  "name": "วิญญาณพงไพรพุ่งล่า",
+  "iconId": "icon_hermit_v2_1",
+  "short": "ปล่อยดวงวิญญาณเรืองแสงโค้งไล่ล่าศัตรูทุกตัว แล้วดวงใหญ่ซัดปิดท้าย ระเบิดเป็นใบไม้และแสง",
+  "desc": "ปล่อยดวงวิญญาณเรืองแสงโค้งไล่ล่าศัตรูทุกตัว แล้วดวงใหญ่ซัดปิดท้าย ระเบิดเป็นใบไม้และแสง",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 128,
+  "cooldownSec": 11,
+  "target": "mob",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "matk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ดาเมจเวท (MATK) · ดวงเล็ก 10 ดวง ดวงละ 3% + ดวงใหญ่ 70% · ตัวอื่นได้ 80% (ดวงเล็ก 5 ดวง)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 600,
+    "perLevel": 65.0,
+    "values": [
+     600,
+     665,
+     730,
+     795,
+     860
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "hermit_v2_a2",
+  "slot": "a5",
+  "tier": 2,
+  "kind": "active",
+  "class": "mage",
+  "implemented": true,
+  "name": "รากพงไพรกลืนพสุธา",
+  "iconId": "icon_hermit_v2_2",
+  "short": "ตัวเรืองเขียวทอง ดวงวิญญาณลอยวน คลื่นฮีลแผ่ที่พื้นรอบตัว 3 รอบ ฟื้นเลือดตัวเองและเพื่อนในปาร์ตี้ที่อยู่ในวงรัศมี 5 ช่อง",
+  "desc": "ตัวเรืองเขียวทอง ดวงวิญญาณลอยวน คลื่นฮีลแผ่ที่พื้นรอบตัว 3 รอบ ฟื้นเลือดตัวเองและเพื่อนในปาร์ตี้ที่อยู่ในวงรัศมี 5 ช่อง",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 38,
+  "cooldownSec": 12,
+  "target": "party",
+  "radius": 5,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "สกิลฮีลทั้งวง: ฟื้น HP = MATK × ค่า% ตามระดับ แบ่ง 3 คลื่น (0.8 / 1.8 / 2.8 วิ) · ตัวเอง + เพื่อนปาร์ตี้ในวง"
+  ],
+  "effects": [
+   {
+    "stat": "healPct",
+    "label": "ฟื้น HP (เท่าของ MATK)",
+    "base": 360,
+    "perLevel": 40,
+    "values": [
+     360,
+     400,
+     440,
+     480,
+     520
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "hermit_v2_a3",
+  "slot": "a6",
+  "tier": 2,
+  "kind": "active",
+  "class": "mage",
+  "implemented": true,
+  "name": "พายุป่าหมื่นใบ",
+  "iconId": "icon_hermit_v2_3",
+  "short": "ฟ้าเขียวมืด พายุใบไม้ยักษ์เกลียวหมุนที่ศัตรูทุกตัว ตัดซ้ำรัว ๆ แล้วระเบิดปิด (ท่าปิดเกม)",
+  "desc": "ฟ้าเขียวมืด พายุใบไม้ยักษ์เกลียวหมุนที่ศัตรูทุกตัว ตัดซ้ำรัว ๆ แล้วระเบิดปิด (ท่าปิดเกม)",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 3,
+  "sp": 216,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 6,
+  "basis": "matk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ดาเมจเวท · ตัดซ้ำ 8 ครั้ง ครั้งละ 5% + ระเบิดปิด 60% · ตัวอื่นได้ 80%"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 3600,
+    "perLevel": 400.0,
+    "values": [
+     3600,
+     4000,
+     4400,
+     4800,
+     5200
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "hermit_v2_b1",
+  "slot": "b2",
+  "tier": 2,
+  "kind": "buff",
+  "class": "mage",
+  "implemented": true,
+  "name": "ลมปราณพงไพร",
+  "iconId": "icon_hermit_v2_4",
+  "short": "ตัวเรืองเขียวทอง ดวงวิญญาณลอยวน ทุกวินาทีมีคลื่นฮีลแผ่ที่พื้น",
+  "desc": "ตัวเรืองเขียวทอง ดวงวิญญาณ 6 ดวงลอยวน ทุก 1 วินาทีมีคลื่นฮีลแผ่รอบตัว ฟื้นเลือดตัวเองและเพื่อนในปาร์ตี้ที่อยู่ในวง",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 90,
+  "target": "party",
+  "radius": 7,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว"
+  ],
+  "effects": [
+   {
+    "stat": "pulseHealPct",
+    "label": "คลื่นฮีลทุก 1 วิ (เท่าของ MATK)",
+    "base": 18,
+    "perLevel": 3.0,
+    "values": [
+     18,
+     21,
+     24,
+     27,
+     30
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "hermit_v2_p1",
+  "slot": "p4",
+  "tier": 2,
+  "kind": "passive",
+  "class": "mage",
+  "implemented": true,
+  "name": "แก่นไม้พงไพร",
+  "iconId": "icon_hermit_v2_5",
+  "short": "ร่างกายแกร่งดั่งแก่นไม้ในป่าลึก HP สูงสุดเพิ่มขึ้น",
+  "desc": "ร่างกายแกร่งดั่งแก่นไม้ในป่าลึก HP สูงสุดเพิ่มขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "พาสซีฟขั้น 2 · ค่าสูงสุด +15% (ต่ำกว่าพาสซีฟขั้น 1)"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

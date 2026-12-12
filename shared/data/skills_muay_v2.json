@@ -1,0 +1,215 @@
+[
+ {
+  "id": "muay_v2_a1",
+  "slot": "a4",
+  "tier": 2,
+  "kind": "active",
+  "class": "muay",
+  "implemented": true,
+  "name": "เข่าเหินทะลุฟ้า",
+  "iconId": "icon_muay_v2_1",
+  "short": "ย่อตัวกระโดดพุ่งเข่าใส่เป้าหมาย เกิดเสาลมวงแหวนทะลุฟ้า สายฟ้าผ่าขึ้นฟ้า ศัตรูรอบข้างโดนคลื่นกระแทก",
+  "desc": "ย่อตัวกระโดดพุ่งเข่าใส่เป้าหมาย เกิดเสาลมวงแหวนทะลุฟ้า สายฟ้าผ่าขึ้นฟ้า ศัตรูรอบข้างโดนคลื่นกระแทก",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 30,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ตัวอื่นรอบเป้าได้ดาเมจ 70%"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1100,
+    "perLevel": 100.0,
+    "values": [
+     1100,
+     1200,
+     1300,
+     1400,
+     1500
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_v2_a2",
+  "slot": "a5",
+  "tier": 2,
+  "kind": "active",
+  "class": "muay",
+  "implemented": true,
+  "name": "ศอกคู่ผ่าภูผา",
+  "iconId": "icon_muay_v2_2",
+  "short": "ยกศอกคู่ฟาดลงพื้น รอยแยกวิ่งไปข้างหน้า เสาหินพุ่งไล่ตามรอยแยกใต้ศัตรูทุกตัว",
+  "desc": "ยกศอกคู่ฟาดลงพื้น รอยแยกวิ่งไปข้างหน้า เสาหินพุ่งไล่ตามรอยแยกใต้ศัตรูทุกตัว",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 38,
+  "cooldownSec": 14,
+  "target": "mob",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "ตัวอื่นได้ดาเมจ 80% · เสาหินถึงศัตรูไกลช้ากว่าใกล้ตามความเร็วรอยแยก"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1600,
+    "perLevel": 175.0,
+    "values": [
+     1600,
+     1775,
+     1950,
+     2125,
+     2300
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_v2_a3",
+  "slot": "a6",
+  "tier": 2,
+  "kind": "active",
+  "class": "muay",
+  "implemented": true,
+  "name": "หมัดสุริยันทลายโลก",
+  "iconId": "icon_muay_v2_3",
+  "short": "รวมแสงที่กำปั้น ดวงอาทิตย์ทองขึ้นกลางฟ้า หมัดทองยักษ์ทุบลงเป้าหมาย หลุมระเบิด คลื่น 3 ชั้น (ท่าปิดเกม)",
+  "desc": "รวมแสงที่กำปั้น ดวงอาทิตย์ทองขึ้นกลางฟ้า หมัดทองยักษ์ทุบลงเป้าหมาย หลุมระเบิด คลื่น 3 ชั้น (ท่าปิดเกม)",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 3,
+  "sp": 75,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "atk",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว",
+   "หมัดทุบ 70% + คลื่น 3 ชั้น ชั้นละ 10% · ตัวอื่นได้ 70%"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 3800,
+    "perLevel": 400.0,
+    "values": [
+     3800,
+     4200,
+     4600,
+     5000,
+     5400
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_v2_b1",
+  "slot": "b2",
+  "tier": 2,
+  "kind": "buff",
+  "class": "muay",
+  "implemented": true,
+  "name": "ร่างอสุราแดง",
+  "iconId": "icon_muay_v2_4",
+  "short": "ร่างเรืองแดงทอง กำปั้นวิญญาณ 6 ลูกลอยวน ต่อยซ้ำเป้าหมายทุกวินาที",
+  "desc": "ร่างเรืองแดงทอง กำปั้นวิญญาณ 6 ลูกลอยวนด้านหลัง ต่อยซ้ำใส่ศัตรูทุก 1 วินาที",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 42,
+  "cooldownSec": 45,
+  "target": "self",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว"
+  ],
+  "effects": [
+   {
+    "stat": "spiritPct",
+    "label": "กำปั้นวิญญาณต่อยซ้ำ (เท่าของ ATK)",
+    "base": 80,
+    "perLevel": 10.0,
+    "values": [
+     80,
+     90,
+     100,
+     110,
+     120
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_v2_p1",
+  "slot": "p4",
+  "tier": 2,
+  "kind": "passive",
+  "class": "muay",
+  "implemented": true,
+  "name": "ปราณสังเวียน",
+  "iconId": "icon_muay_v2_5",
+  "short": "หายใจลึกตามลมปราณนักมวยโบราณ SP สูงสุดเพิ่มขึ้น ใช้ท่าต่อเนื่องได้นานขึ้น",
+  "desc": "หายใจลึกตามลมปราณนักมวยโบราณ SP สูงสุดเพิ่มขึ้น ใช้ท่าต่อเนื่องได้นานขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "พาสซีฟขั้น 2 · ค่าสูงสุด +15% (ต่ำกว่าพาสซีฟขั้น 1)"
+  ],
+  "effects": [
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

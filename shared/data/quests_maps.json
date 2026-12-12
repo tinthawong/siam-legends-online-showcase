@@ -1,0 +1,1939 @@
+[
+ {
+  "id": "mq_tn_01",
+  "npc": "npc_farmer",
+  "name": "ล่าหนูนาตัวโต",
+  "minLevel": 10,
+  "type": "kill",
+  "target": "field_rat",
+  "count": 10,
+  "text": {
+   "offer": "หนูนาตัวโตในทุ่งนาชุมขึ้นทุกวัน ช่วยลุงบุญล่าให้ 10 ตัวได้ไหม",
+   "progress": "หนูนาตัวโตยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งนาสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 1500,
+   "money": 230,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_02",
+  "npc": "npc_farmer",
+  "name": "ฟันหนูของหนูนาตัวโต",
+  "minLevel": 10,
+  "type": "collect",
+  "target": "rat_tooth",
+  "count": 6,
+  "text": {
+   "offer": "ฟันหนูจากหนูนาตัวโตเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "หนูนาตัวโตไม่ได้ทิ้งฟันหนูทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ฟันหนูครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 1500,
+   "money": 207,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_03",
+  "npc": "npc_farmer",
+  "name": "ล่าหุ่นไล่กาผีสิง",
+  "minLevel": 12,
+  "type": "kill",
+  "target": "haunted_scarecrow",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าหุ่นไล่กาผีสิงทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ หุ่นไล่กาผีสิงมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ลุงบุญฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 2592,
+   "money": 280,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_tn_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_04",
+  "npc": "npc_farmer",
+  "name": "ฟางผีสิงของหุ่นไล่กาผีสิง",
+  "minLevel": 12,
+  "type": "collect",
+  "target": "haunted_straw",
+  "count": 6,
+  "text": {
+   "offer": "ฟางผีสิงจากหุ่นไล่กาผีสิงเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "หุ่นไล่กาผีสิงไม่ได้ทิ้งฟางผีสิงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ฟางผีสิงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 2592,
+   "money": 252,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_05",
+  "npc": "npc_farmer",
+  "name": "ล่างูสามเหลี่ยม",
+  "minLevel": 13,
+  "type": "kill",
+  "target": "banded_krait",
+  "count": 10,
+  "text": {
+   "offer": "งูสามเหลี่ยมในทุ่งนาชุมขึ้นทุกวัน ช่วยลุงบุญล่าให้ 10 ตัวได้ไหม",
+   "progress": "งูสามเหลี่ยมยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งนาสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 3296,
+   "money": 300,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_tn_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_06",
+  "npc": "npc_farmer",
+  "name": "หนังงูสามเหลี่ยมของงูสามเหลี่ยม",
+  "minLevel": 13,
+  "type": "collect",
+  "target": "krait_hide",
+  "count": 6,
+  "text": {
+   "offer": "หนังงูสามเหลี่ยมจากงูสามเหลี่ยมเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "งูสามเหลี่ยมไม่ได้ทิ้งหนังงูสามเหลี่ยมทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หนังงูสามเหลี่ยมครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 3296,
+   "money": 270,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_07",
+  "npc": "npc_farmer",
+  "name": "ล่าควายคลั่ง",
+  "minLevel": 15,
+  "type": "kill",
+  "target": "water_buffalo",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าควายคลั่งทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ ควายคลั่งมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ลุงบุญฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 5063,
+   "money": 330,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_tn_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_08",
+  "npc": "npc_farmer",
+  "name": "เขาควายของควายคลั่ง",
+  "minLevel": 15,
+  "type": "collect",
+  "target": "buffalo_horn",
+  "count": 6,
+  "text": {
+   "offer": "เขาควายจากควายคลั่งเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ควายคลั่งไม่ได้ทิ้งเขาควายทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เขาควายครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 5063,
+   "money": 297,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_09",
+  "npc": "npc_farmer",
+  "name": "ล่าตะขาบยักษ์",
+  "minLevel": 16,
+  "type": "kill",
+  "target": "giant_centipede",
+  "count": 10,
+  "text": {
+   "offer": "ตะขาบยักษ์ในทุ่งนาชุมขึ้นทุกวัน ช่วยลุงบุญล่าให้ 10 ตัวได้ไหม",
+   "progress": "ตะขาบยักษ์ยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งนาสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 6144,
+   "money": 350,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_tn_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_10",
+  "npc": "npc_farmer",
+  "name": "ปล้องตะขาบของตะขาบยักษ์",
+  "minLevel": 16,
+  "type": "collect",
+  "target": "centipede_segment",
+  "count": 6,
+  "text": {
+   "offer": "ปล้องตะขาบจากตะขาบยักษ์เอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ตะขาบยักษ์ไม่ได้ทิ้งปล้องตะขาบทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ปล้องตะขาบครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 6144,
+   "money": 315,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_11",
+  "npc": "npc_farmer",
+  "name": "ปราบพญาจระเข้ท่าคลอง",
+  "minLevel": 16,
+  "type": "kill",
+  "target": "river_crocodile",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของทุ่งนาคือพญาจระเข้ท่าคลอง ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "พญาจระเข้ท่าคลองยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบพญาจระเข้ท่าคลองได้จริง ๆ! ทั้งทุ่งนาต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 6144,
+   "money": 1200,
+   "items": [
+    {
+     "id": "potion_red",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_tn_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_tn_12",
+  "npc": "npc_farmer",
+  "name": "เดินทางไปป่าชายเลน",
+  "minLevel": 16,
+  "type": "talk",
+  "target": "npc_mangrove_fisher",
+  "count": 1,
+  "text": {
+   "offer": "ทุ่งนาไม่มีอะไรท้าทายเจ้าแล้ว เดินทางต่อไปป่าชายเลน ไปหาป้าแจ่ม เขากำลังต้องการคนช่วย",
+   "progress": "ป้าแจ่มรออยู่ที่ป่าชายเลน",
+   "done": "ลุงบุญส่งเจ้ามาสินะ ดีเลย ข้ามีงานให้ช่วยพอดี"
+  },
+  "reward": {
+   "exp": 6144,
+   "money": 0,
+   "items": []
+  },
+  "requires": [
+   "mq_tn_11"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_01",
+  "npc": "npc_mangrove_fisher",
+  "name": "ล่าลิงแสม",
+  "minLevel": 18,
+  "type": "kill",
+  "target": "macaque",
+  "count": 10,
+  "text": {
+   "offer": "ลิงแสมในป่าโกงกางชุมขึ้นทุกวัน ช่วยป้าแจ่มล่าให้ 10 ตัวได้ไหม",
+   "progress": "ลิงแสมยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าโกงกางสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 8748,
+   "money": 400,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_02",
+  "npc": "npc_mangrove_fisher",
+  "name": "เมล็ดโกงกางของลิงแสม",
+  "minLevel": 18,
+  "type": "collect",
+  "target": "mangrove_pod",
+  "count": 6,
+  "text": {
+   "offer": "เมล็ดโกงกางจากลิงแสมเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ลิงแสมไม่ได้ทิ้งเมล็ดโกงกางทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เมล็ดโกงกางครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 8748,
+   "money": 360,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_03",
+  "npc": "npc_mangrove_fisher",
+  "name": "ล่าปูแสมเกราะเหล็ก",
+  "minLevel": 20,
+  "type": "kill",
+  "target": "mangrove_crab",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าปูแสมเกราะเหล็กทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ ปูแสมเกราะเหล็กมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ป้าแจ่มฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 12000,
+   "money": 430,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_pcl_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_04",
+  "npc": "npc_mangrove_fisher",
+  "name": "กระดองปูม่วงของปูแสมเกราะเหล็ก",
+  "minLevel": 20,
+  "type": "collect",
+  "target": "purple_crab_shell",
+  "count": 6,
+  "text": {
+   "offer": "กระดองปูม่วงจากปูแสมเกราะเหล็กเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ปูแสมเกราะเหล็กไม่ได้ทิ้งกระดองปูม่วงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "กระดองปูม่วงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 12000,
+   "money": 387,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_05",
+  "npc": "npc_mangrove_fisher",
+  "name": "ล่าแมงดาทะเลยักษ์",
+  "minLevel": 22,
+  "type": "kill",
+  "target": "horseshoe_crab",
+  "count": 10,
+  "text": {
+   "offer": "แมงดาทะเลยักษ์ในป่าโกงกางชุมขึ้นทุกวัน ช่วยป้าแจ่มล่าให้ 10 ตัวได้ไหม",
+   "progress": "แมงดาทะเลยักษ์ยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าโกงกางสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 15972,
+   "money": 480,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_pcl_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_06",
+  "npc": "npc_mangrove_fisher",
+  "name": "หางแมงดาของแมงดาทะเลยักษ์",
+  "minLevel": 22,
+  "type": "collect",
+  "target": "horseshoe_tail",
+  "count": 6,
+  "text": {
+   "offer": "หางแมงดาจากแมงดาทะเลยักษ์เอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "แมงดาทะเลยักษ์ไม่ได้ทิ้งหางแมงดาทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หางแมงดาครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 15972,
+   "money": 432,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_07",
+  "npc": "npc_mangrove_fisher",
+  "name": "ล่าเสือปลา",
+  "minLevel": 24,
+  "type": "kill",
+  "target": "fishing_tiger",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าเสือปลาทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ เสือปลามันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ป้าแจ่มฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 20736,
+   "money": 520,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_pcl_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_08",
+  "npc": "npc_mangrove_fisher",
+  "name": "เขี้ยวเสือปลาของเสือปลา",
+  "minLevel": 24,
+  "type": "collect",
+  "target": "fishcat_fang",
+  "count": 6,
+  "text": {
+   "offer": "เขี้ยวเสือปลาจากเสือปลาเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "เสือปลาไม่ได้ทิ้งเขี้ยวเสือปลาทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เขี้ยวเสือปลาครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 20736,
+   "money": 468,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_09",
+  "npc": "npc_mangrove_fisher",
+  "name": "ล่างูเหลือมโกงกาง",
+  "minLevel": 26,
+  "type": "kill",
+  "target": "mangrove_python",
+  "count": 10,
+  "text": {
+   "offer": "งูเหลือมโกงกางในป่าโกงกางชุมขึ้นทุกวัน ช่วยป้าแจ่มล่าให้ 10 ตัวได้ไหม",
+   "progress": "งูเหลือมโกงกางยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าโกงกางสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 26364,
+   "money": 550,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_pcl_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_10",
+  "npc": "npc_mangrove_fisher",
+  "name": "หนังงูเหลือมของงูเหลือมโกงกาง",
+  "minLevel": 26,
+  "type": "collect",
+  "target": "python_hide",
+  "count": 6,
+  "text": {
+   "offer": "หนังงูเหลือมจากงูเหลือมโกงกางเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "งูเหลือมโกงกางไม่ได้ทิ้งหนังงูเหลือมทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หนังงูเหลือมครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 26364,
+   "money": 495,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_11",
+  "npc": "npc_mangrove_fisher",
+  "name": "ปราบพรายน้ำ",
+  "minLevel": 26,
+  "type": "kill",
+  "target": "water_spirit",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของป่าโกงกางคือพรายน้ำ ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "พรายน้ำยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบพรายน้ำได้จริง ๆ! ทั้งป่าโกงกางต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 26364,
+   "money": 1800,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_pcl_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_pcl_12",
+  "npc": "npc_mangrove_fisher",
+  "name": "เดินทางไปป่าพรุสวนยาง",
+  "minLevel": 26,
+  "type": "talk",
+  "target": "npc_peat_hunter",
+  "count": 1,
+  "text": {
+   "offer": "ป่าโกงกางไม่มีอะไรท้าทายเจ้าแล้ว เดินทางต่อไปป่าพรุสวนยาง ไปหาพรานเหิน เขากำลังต้องการคนช่วย",
+   "progress": "พรานเหินรออยู่ที่ป่าพรุสวนยาง",
+   "done": "ป้าแจ่มส่งเจ้ามาสินะ ดีเลย ข้ามีงานให้ช่วยพอดี"
+  },
+  "reward": {
+   "exp": 26364,
+   "money": 0,
+   "items": []
+  },
+  "requires": [
+   "mq_pcl_11"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_01",
+  "npc": "npc_peat_hunter",
+  "name": "ล่ายุงยักษ์",
+  "minLevel": 28,
+  "type": "kill",
+  "target": "giant_mosquito",
+  "count": 10,
+  "text": {
+   "offer": "ยุงยักษ์ในป่าพรุชุมขึ้นทุกวัน ช่วยพรานเหินล่าให้ 10 ตัวได้ไหม",
+   "progress": "ยุงยักษ์ยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าพรุสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 32928,
+   "money": 600,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_02",
+  "npc": "npc_peat_hunter",
+  "name": "ปากเข็มยุงของยุงยักษ์",
+  "minLevel": 28,
+  "type": "collect",
+  "target": "mosquito_proboscis",
+  "count": 6,
+  "text": {
+   "offer": "ปากเข็มยุงจากยุงยักษ์เอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ยุงยักษ์ไม่ได้ทิ้งปากเข็มยุงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ปากเข็มยุงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 32928,
+   "money": 540,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_03",
+  "npc": "npc_peat_hunter",
+  "name": "ล่าค้างคาวกินผล",
+  "minLevel": 31,
+  "type": "kill",
+  "target": "fruit_bat",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าค้างคาวกินผลทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ ค้างคาวกินผลมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว พรานเหินฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 89373,
+   "money": 650,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_peat_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_04",
+  "npc": "npc_peat_hunter",
+  "name": "ปีกค้างคาวของค้างคาวกินผล",
+  "minLevel": 31,
+  "type": "collect",
+  "target": "bat_wing",
+  "count": 6,
+  "text": {
+   "offer": "ปีกค้างคาวจากค้างคาวกินผลเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ค้างคาวกินผลไม่ได้ทิ้งปีกค้างคาวทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ปีกค้างคาวครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 89373,
+   "money": 585,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_05",
+  "npc": "npc_peat_hunter",
+  "name": "ล่าหมูป่าพรุ",
+  "minLevel": 34,
+  "type": "kill",
+  "target": "swamp_boar",
+  "count": 10,
+  "text": {
+   "offer": "หมูป่าพรุในป่าพรุชุมขึ้นทุกวัน ช่วยพรานเหินล่าให้ 10 ตัวได้ไหม",
+   "progress": "หมูป่าพรุยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าพรุสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 117912,
+   "money": 720,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_peat_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_06",
+  "npc": "npc_peat_hunter",
+  "name": "เขี้ยวหมูป่าของหมูป่าพรุ",
+  "minLevel": 34,
+  "type": "collect",
+  "target": "boar_tusk",
+  "count": 6,
+  "text": {
+   "offer": "เขี้ยวหมูป่าจากหมูป่าพรุเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "หมูป่าพรุไม่ได้ทิ้งเขี้ยวหมูป่าทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เขี้ยวหมูป่าครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 117912,
+   "money": 648,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_07",
+  "npc": "npc_peat_hunter",
+  "name": "ล่างูจงอาง",
+  "minLevel": 37,
+  "type": "kill",
+  "target": "king_cobra",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่างูจงอางทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ งูจงอางมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว พรานเหินฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 151959,
+   "money": 780,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_peat_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_08",
+  "npc": "npc_peat_hunter",
+  "name": "เขี้ยวจงอางของงูจงอาง",
+  "minLevel": 37,
+  "type": "collect",
+  "target": "cobra_fang",
+  "count": 6,
+  "text": {
+   "offer": "เขี้ยวจงอางจากงูจงอางเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "งูจงอางไม่ได้ทิ้งเขี้ยวจงอางทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เขี้ยวจงอางครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 151959,
+   "money": 702,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_09",
+  "npc": "npc_peat_hunter",
+  "name": "ล่ากระสือ",
+  "minLevel": 40,
+  "type": "kill",
+  "target": "krasue",
+  "count": 10,
+  "text": {
+   "offer": "กระสือในป่าพรุชุมขึ้นทุกวัน ช่วยพรานเหินล่าให้ 10 ตัวได้ไหม",
+   "progress": "กระสือยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าพรุสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 192000,
+   "money": 830,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_peat_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_10",
+  "npc": "npc_peat_hunter",
+  "name": "แสงกระสือของกระสือ",
+  "minLevel": 40,
+  "type": "collect",
+  "target": "krasue_orb",
+  "count": 6,
+  "text": {
+   "offer": "แสงกระสือจากกระสือเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "กระสือไม่ได้ทิ้งแสงกระสือทุกตัว ล่าต่ออีกหน่อย",
+   "done": "แสงกระสือครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 192000,
+   "money": 747,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_11",
+  "npc": "npc_peat_hunter",
+  "name": "ปราบเสือสมิง",
+  "minLevel": 41,
+  "type": "kill",
+  "target": "were_tiger",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของป่าพรุคือเสือสมิง ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "เสือสมิงยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบเสือสมิงได้จริง ๆ! ทั้งป่าพรุต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 206763,
+   "money": 2700,
+   "items": [
+    {
+     "id": "potion_red_mid",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_peat_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_peat_12",
+  "npc": "npc_peat_hunter",
+  "name": "เดินทางไปเขาหินปูนถ้ำมรกต",
+  "minLevel": 41,
+  "type": "talk",
+  "target": "npc_cave_explorer",
+  "count": 1,
+  "text": {
+   "offer": "ป่าพรุไม่มีอะไรท้าทายเจ้าแล้ว เดินทางต่อไปเขาหินปูนถ้ำมรกต ไปหานายแก้ว เขากำลังต้องการคนช่วย",
+   "progress": "นายแก้วรออยู่ที่เขาหินปูนถ้ำมรกต",
+   "done": "พรานเหินส่งเจ้ามาสินะ ดีเลย ข้ามีงานให้ช่วยพอดี"
+  },
+  "reward": {
+   "exp": 206763,
+   "money": 0,
+   "items": []
+  },
+  "requires": [
+   "mq_peat_11"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_01",
+  "npc": "npc_cave_explorer",
+  "name": "ล่าค้างคาวถ้ำ",
+  "minLevel": 43,
+  "type": "kill",
+  "target": "cave_bat",
+  "count": 10,
+  "text": {
+   "offer": "ค้างคาวถ้ำในถ้ำมรกตชุมขึ้นทุกวัน ช่วยนายแก้วล่าให้ 10 ตัวได้ไหม",
+   "progress": "ค้างคาวถ้ำยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ถ้ำมรกตสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 238521,
+   "money": 900,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_02",
+  "npc": "npc_cave_explorer",
+  "name": "เศษมรกตของค้างคาวถ้ำ",
+  "minLevel": 43,
+  "type": "collect",
+  "target": "emerald_shard",
+  "count": 6,
+  "text": {
+   "offer": "เศษมรกตจากค้างคาวถ้ำเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ค้างคาวถ้ำไม่ได้ทิ้งเศษมรกตทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เศษมรกตครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 238521,
+   "money": 810,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_03",
+  "npc": "npc_cave_explorer",
+  "name": "ล่าแมงมุมหินปูน",
+  "minLevel": 46,
+  "type": "kill",
+  "target": "limestone_spider",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าแมงมุมหินปูนทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ แมงมุมหินปูนมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว นายแก้วฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 292008,
+   "money": 950,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_cave_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_04",
+  "npc": "npc_cave_explorer",
+  "name": "ใยผลึกของแมงมุมหินปูน",
+  "minLevel": 46,
+  "type": "collect",
+  "target": "crystal_silk",
+  "count": 6,
+  "text": {
+   "offer": "ใยผลึกจากแมงมุมหินปูนเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "แมงมุมหินปูนไม่ได้ทิ้งใยผลึกทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ใยผลึกครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 292008,
+   "money": 855,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_05",
+  "npc": "npc_cave_explorer",
+  "name": "ล่าค่างถ้ำ",
+  "minLevel": 49,
+  "type": "kill",
+  "target": "cave_langur",
+  "count": 10,
+  "text": {
+   "offer": "ค่างถ้ำในถ้ำมรกตชุมขึ้นทุกวัน ช่วยนายแก้วล่าให้ 10 ตัวได้ไหม",
+   "progress": "ค่างถ้ำยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ถ้ำมรกตสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 352947,
+   "money": 1020,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_cave_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_06",
+  "npc": "npc_cave_explorer",
+  "name": "คบไฟค่างของค่างถ้ำ",
+  "minLevel": 49,
+  "type": "collect",
+  "target": "langur_torch",
+  "count": 6,
+  "text": {
+   "offer": "คบไฟค่างจากค่างถ้ำเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ค่างถ้ำไม่ได้ทิ้งคบไฟค่างทุกตัว ล่าต่ออีกหน่อย",
+   "done": "คบไฟค่างครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 352947,
+   "money": 918,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_07",
+  "npc": "npc_cave_explorer",
+  "name": "ล่าหินงอกอสูร",
+  "minLevel": 52,
+  "type": "kill",
+  "target": "stalagmite_golem",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าหินงอกอสูรทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ หินงอกอสูรมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว นายแก้วฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 421824,
+   "money": 1080,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_cave_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_08",
+  "npc": "npc_cave_explorer",
+  "name": "หินงอกของหินงอกอสูร",
+  "minLevel": 52,
+  "type": "collect",
+  "target": "stalagmite",
+  "count": 6,
+  "text": {
+   "offer": "หินงอกจากหินงอกอสูรเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "หินงอกอสูรไม่ได้ทิ้งหินงอกทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หินงอกครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 421824,
+   "money": 972,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_09",
+  "npc": "npc_cave_explorer",
+  "name": "ล่าเปรตถ้ำ",
+  "minLevel": 55,
+  "type": "kill",
+  "target": "hungry_ghost",
+  "count": 10,
+  "text": {
+   "offer": "เปรตถ้ำในถ้ำมรกตชุมขึ้นทุกวัน ช่วยนายแก้วล่าให้ 10 ตัวได้ไหม",
+   "progress": "เปรตถ้ำยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ถ้ำมรกตสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 499125,
+   "money": 1130,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_cave_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_10",
+  "npc": "npc_cave_explorer",
+  "name": "หม้อดินแตกของเปรตถ้ำ",
+  "minLevel": 55,
+  "type": "collect",
+  "target": "cracked_pot",
+  "count": 6,
+  "text": {
+   "offer": "หม้อดินแตกจากเปรตถ้ำเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "เปรตถ้ำไม่ได้ทิ้งหม้อดินแตกทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หม้อดินแตกครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 499125,
+   "money": 1017,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_11",
+  "npc": "npc_cave_explorer",
+  "name": "ปราบพญาแมงป่องมรกต",
+  "minLevel": 56,
+  "type": "kill",
+  "target": "emerald_scorpion",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของถ้ำมรกตคือพญาแมงป่องมรกต ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "พญาแมงป่องมรกตยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบพญาแมงป่องมรกตได้จริง ๆ! ทั้งถ้ำมรกตต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 526848,
+   "money": 3600,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_cave_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_cave_12",
+  "npc": "npc_cave_explorer",
+  "name": "เดินทางไปป่าดิบชื้นน้ำตก",
+  "minLevel": 56,
+  "type": "talk",
+  "target": "npc_forest_keeper",
+  "count": 1,
+  "text": {
+   "offer": "ถ้ำมรกตไม่มีอะไรท้าทายเจ้าแล้ว เดินทางต่อไปป่าดิบชื้นน้ำตก ไปหาตาเทพ เขากำลังต้องการคนช่วย",
+   "progress": "ตาเทพรออยู่ที่ป่าดิบชื้นน้ำตก",
+   "done": "นายแก้วส่งเจ้ามาสินะ ดีเลย ข้ามีงานให้ช่วยพอดี"
+  },
+  "reward": {
+   "exp": 526848,
+   "money": 0,
+   "items": []
+  },
+  "requires": [
+   "mq_cave_11"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_01",
+  "npc": "npc_forest_keeper",
+  "name": "ล่าปลิงป่ายักษ์",
+  "minLevel": 58,
+  "type": "kill",
+  "target": "forest_leech",
+  "count": 10,
+  "text": {
+   "offer": "ปลิงป่ายักษ์ในป่าน้ำตกชุมขึ้นทุกวัน ช่วยตาเทพล่าให้ 10 ตัวได้ไหม",
+   "progress": "ปลิงป่ายักษ์ยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าน้ำตกสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 585336,
+   "money": 1200,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_02",
+  "npc": "npc_forest_keeper",
+  "name": "ขวดปลิงของปลิงป่ายักษ์",
+  "minLevel": 58,
+  "type": "collect",
+  "target": "leech_vial",
+  "count": 6,
+  "text": {
+   "offer": "ขวดปลิงจากปลิงป่ายักษ์เอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ปลิงป่ายักษ์ไม่ได้ทิ้งขวดปลิงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ขวดปลิงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 585336,
+   "money": 1080,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_03",
+  "npc": "npc_forest_keeper",
+  "name": "ล่าผีเสื้อพิษ",
+  "minLevel": 62,
+  "type": "kill",
+  "target": "poison_butterfly",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าผีเสื้อพิษทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ ผีเสื้อพิษมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ตาเทพฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 1072476,
+   "money": 1280,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_fall_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_04",
+  "npc": "npc_forest_keeper",
+  "name": "ผงปีกพิษของผีเสื้อพิษ",
+  "minLevel": 62,
+  "type": "collect",
+  "target": "poison_dust",
+  "count": 6,
+  "text": {
+   "offer": "ผงปีกพิษจากผีเสื้อพิษเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ผีเสื้อพิษไม่ได้ทิ้งผงปีกพิษทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ผงปีกพิษครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 1072476,
+   "money": 1152,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_05",
+  "npc": "npc_forest_keeper",
+  "name": "ล่าลิงกังป่า",
+  "minLevel": 66,
+  "type": "kill",
+  "target": "pig_tailed_macaque",
+  "count": 10,
+  "text": {
+   "offer": "ลิงกังป่าในป่าน้ำตกชุมขึ้นทุกวัน ช่วยตาเทพล่าให้ 10 ตัวได้ไหม",
+   "progress": "ลิงกังป่ายังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าน้ำตกสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 1293732,
+   "money": 1350,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_fall_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_06",
+  "npc": "npc_forest_keeper",
+  "name": "กระบองลิงของลิงกังป่า",
+  "minLevel": 66,
+  "type": "collect",
+  "target": "monkey_club",
+  "count": 6,
+  "text": {
+   "offer": "กระบองลิงจากลิงกังป่าเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ลิงกังป่าไม่ได้ทิ้งกระบองลิงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "กระบองลิงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 1293732,
+   "money": 1215,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_07",
+  "npc": "npc_forest_keeper",
+  "name": "ล่าเสือดาว",
+  "minLevel": 70,
+  "type": "kill",
+  "target": "leopard",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าเสือดาวทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ เสือดาวมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ตาเทพฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 1543500,
+   "money": 1430,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_fall_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_08",
+  "npc": "npc_forest_keeper",
+  "name": "หนังเสือดาวของเสือดาว",
+  "minLevel": 70,
+  "type": "collect",
+  "target": "leopard_pelt",
+  "count": 6,
+  "text": {
+   "offer": "หนังเสือดาวจากเสือดาวเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "เสือดาวไม่ได้ทิ้งหนังเสือดาวทุกตัว ล่าต่ออีกหน่อย",
+   "done": "หนังเสือดาวครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 1543500,
+   "money": 1287,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_09",
+  "npc": "npc_forest_keeper",
+  "name": "ล่ากระทิงดุ",
+  "minLevel": 74,
+  "type": "kill",
+  "target": "gaur",
+  "count": 10,
+  "text": {
+   "offer": "กระทิงดุในป่าน้ำตกชุมขึ้นทุกวัน ช่วยตาเทพล่าให้ 10 ตัวได้ไหม",
+   "progress": "กระทิงดุยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ป่าน้ำตกสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 1823508,
+   "money": 1520,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_fall_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_10",
+  "npc": "npc_forest_keeper",
+  "name": "เขากระทิงของกระทิงดุ",
+  "minLevel": 74,
+  "type": "collect",
+  "target": "gaur_horn",
+  "count": 6,
+  "text": {
+   "offer": "เขากระทิงจากกระทิงดุเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "กระทิงดุไม่ได้ทิ้งเขากระทิงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เขากระทิงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 1823508,
+   "money": 1368,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_11",
+  "npc": "npc_forest_keeper",
+  "name": "ปราบพลายคลั่ง",
+  "minLevel": 76,
+  "type": "kill",
+  "target": "musth_elephant",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของป่าน้ำตกคือพลายคลั่ง ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "พลายคลั่งยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบพลายคลั่งได้จริง ๆ! ทั้งป่าน้ำตกต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 1975392,
+   "money": 4800,
+   "items": [
+    {
+     "id": "potion_red_big",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_fall_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_fall_12",
+  "npc": "npc_forest_keeper",
+  "name": "เดินทางไปทุ่งดินแดง",
+  "minLevel": 76,
+  "type": "talk",
+  "target": "npc_red_general",
+  "count": 1,
+  "text": {
+   "offer": "ป่าน้ำตกไม่มีอะไรท้าทายเจ้าแล้ว เดินทางต่อไปทุ่งดินแดง ไปหาขุนศึกเฒ่า เขากำลังต้องการคนช่วย",
+   "progress": "ขุนศึกเฒ่ารออยู่ที่ทุ่งดินแดง",
+   "done": "ตาเทพส่งเจ้ามาสินะ ดีเลย ข้ามีงานให้ช่วยพอดี"
+  },
+  "reward": {
+   "exp": 1975392,
+   "money": 0,
+   "items": []
+  },
+  "requires": [
+   "mq_fall_11"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_01",
+  "npc": "npc_red_general",
+  "name": "ล่าปลวกยักษ์",
+  "minLevel": 78,
+  "type": "kill",
+  "target": "giant_termite",
+  "count": 10,
+  "text": {
+   "offer": "ปลวกยักษ์ในทุ่งดินแดงชุมขึ้นทุกวัน ช่วยขุนศึกเฒ่าล่าให้ 10 ตัวได้ไหม",
+   "progress": "ปลวกยักษ์ยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งดินแดงสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 2135484,
+   "money": 1600,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [],
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_02",
+  "npc": "npc_red_general",
+  "name": "กรามปลวกของปลวกยักษ์",
+  "minLevel": 78,
+  "type": "collect",
+  "target": "termite_mandible",
+  "count": 6,
+  "text": {
+   "offer": "กรามปลวกจากปลวกยักษ์เอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ปลวกยักษ์ไม่ได้ทิ้งกรามปลวกทุกตัว ล่าต่ออีกหน่อย",
+   "done": "กรามปลวกครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 2135484,
+   "money": 1440,
+   "items": []
+  },
+  "requires": [
+   "mq_red_01"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_03",
+  "npc": "npc_red_general",
+  "name": "ล่าหมาไนดุ",
+  "minLevel": 82,
+  "type": "kill",
+  "target": "dhole",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าหมาไนดุทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ หมาไนดุมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ขุนศึกเฒ่าฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 2481156,
+   "money": 1680,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_red_02"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_04",
+  "npc": "npc_red_general",
+  "name": "กระดูกหมาไนของหมาไนดุ",
+  "minLevel": 82,
+  "type": "collect",
+  "target": "dhole_bone",
+  "count": 6,
+  "text": {
+   "offer": "กระดูกหมาไนจากหมาไนดุเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "หมาไนดุไม่ได้ทิ้งกระดูกหมาไนทุกตัว ล่าต่ออีกหน่อย",
+   "done": "กระดูกหมาไนครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 2481156,
+   "money": 1512,
+   "items": []
+  },
+  "requires": [
+   "mq_red_03"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_05",
+  "npc": "npc_red_general",
+  "name": "ล่าตะกวดเกราะแดง",
+  "minLevel": 86,
+  "type": "kill",
+  "target": "red_armored_monitor",
+  "count": 10,
+  "text": {
+   "offer": "ตะกวดเกราะแดงในทุ่งดินแดงชุมขึ้นทุกวัน ช่วยขุนศึกเฒ่าล่าให้ 10 ตัวได้ไหม",
+   "progress": "ตะกวดเกราะแดงยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งดินแดงสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 2862252,
+   "money": 1750,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_red_04"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_06",
+  "npc": "npc_red_general",
+  "name": "เกราะดินแดงของตะกวดเกราะแดง",
+  "minLevel": 86,
+  "type": "collect",
+  "target": "laterite_plate",
+  "count": 6,
+  "text": {
+   "offer": "เกราะดินแดงจากตะกวดเกราะแดงเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "ตะกวดเกราะแดงไม่ได้ทิ้งเกราะดินแดงทุกตัว ล่าต่ออีกหน่อย",
+   "done": "เกราะดินแดงครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 2862252,
+   "money": 1575,
+   "items": []
+  },
+  "requires": [
+   "mq_red_05"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_07",
+  "npc": "npc_red_general",
+  "name": "ล่าแร้งทุ่ง",
+  "minLevel": 90,
+  "type": "kill",
+  "target": "field_vulture",
+  "count": 10,
+  "text": {
+   "offer": "ได้ยินว่าแร้งทุ่งทำร้ายคนผ่านทางบ่อย ไปจัดการมันสัก 10 ตัว",
+   "progress": "ยังไม่ครบนะ แร้งทุ่งมันตีกลับแรงกว่าที่คิด",
+   "done": "ฝีมือไม่เลว ขุนศึกเฒ่าฝากงานต่อไปได้แล้ว"
+  },
+  "reward": {
+   "exp": 3280500,
+   "money": 1830,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_red_06"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_08",
+  "npc": "npc_red_general",
+  "name": "ขนแร้งของแร้งทุ่ง",
+  "minLevel": 90,
+  "type": "collect",
+  "target": "vulture_feather",
+  "count": 6,
+  "text": {
+   "offer": "ขนแร้งจากแร้งทุ่งเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "แร้งทุ่งไม่ได้ทิ้งขนแร้งทุกตัว ล่าต่ออีกหน่อย",
+   "done": "ขนแร้งครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 3280500,
+   "money": 1647,
+   "items": []
+  },
+  "requires": [
+   "mq_red_07"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_09",
+  "npc": "npc_red_general",
+  "name": "ล่าโกเลมดินลูกรัง",
+  "minLevel": 94,
+  "type": "kill",
+  "target": "laterite_golem",
+  "count": 10,
+  "text": {
+   "offer": "โกเลมดินลูกรังในทุ่งดินแดงชุมขึ้นทุกวัน ช่วยขุนศึกเฒ่าล่าให้ 10 ตัวได้ไหม",
+   "progress": "โกเลมดินลูกรังยังเหลืออีกเยอะ ค่อย ๆ ล่าไป อย่าลืมกินยา",
+   "done": "ดีมาก! ทุ่งดินแดงสงบลงเยอะเลย"
+  },
+  "reward": {
+   "exp": 3737628,
+   "money": 1920,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 5
+    }
+   ]
+  },
+  "requires": [
+   "mq_red_08"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_10",
+  "npc": "npc_red_general",
+  "name": "แกนดินลูกรังของโกเลมดินลูกรัง",
+  "minLevel": 94,
+  "type": "collect",
+  "target": "laterite_core",
+  "count": 6,
+  "text": {
+   "offer": "แกนดินลูกรังจากโกเลมดินลูกรังเอาไปใช้ทำของได้หลายอย่าง เก็บมาให้ 6 ชิ้นนะ",
+   "progress": "โกเลมดินลูกรังไม่ได้ทิ้งแกนดินลูกรังทุกตัว ล่าต่ออีกหน่อย",
+   "done": "แกนดินลูกรังครบแล้ว ขอบใจมาก นี่ค่าแรงของเจ้า"
+  },
+  "reward": {
+   "exp": 3737628,
+   "money": 1728,
+   "items": []
+  },
+  "requires": [
+   "mq_red_09"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ },
+ {
+  "id": "mq_red_11",
+  "npc": "npc_red_general",
+  "name": "ปราบยักษ์นักมวย",
+  "minLevel": 96,
+  "type": "kill",
+  "target": "muay_thai_giant",
+  "count": 1,
+  "text": {
+   "offer": "ตัวการใหญ่ของทุ่งดินแดงคือยักษ์นักมวย ชวนเพื่อนไปด้วยจะดีกว่า เตรียมยาให้พร้อม",
+   "progress": "ยักษ์นักมวยยังอยู่ ถ้าสู้ไม่ไหวถอยมาก่อน ไม่มีใครว่า",
+   "done": "เจ้าปราบยักษ์นักมวยได้จริง ๆ! ทั้งทุ่งดินแดงต้องขอบใจเจ้า"
+  },
+  "reward": {
+   "exp": 3981312,
+   "money": 6000,
+   "items": [
+    {
+     "id": "potion_red_xl",
+     "count": 10
+    }
+   ]
+  },
+  "requires": [
+   "mq_red_10"
+  ],
+  "autoAccept": true,
+  "claim": "popup",
+  "level_frac": 0.5
+ }
+]

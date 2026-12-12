@@ -1,0 +1,826 @@
+{
+ "season": 2,
+ "id": "s2_river",
+ "name": "มหานทีสายน้ำ",
+ "start": "2026-12-03T00:00:00+07:00",
+ "startNote": "เจ้าของเกมสั่งเปิดวันอัปเดต 3 ธ.ค. 2569 00:00 (แพ็กเดิม 4 ธ.ค.)",
+ "end": "2027-01-15T23:59:59+07:00",
+ "tiers": 50,
+ "pointsPerTier": 1000,
+ "price": {
+  "premium": 600,
+  "premiumPlus": 1200,
+  "premiumPlusSkip": 10,
+  "buyTier": 100
+ },
+ "totals": {
+  "freeBia": 1500000,
+  "freeGold": 60,
+  "premiumGold": 400
+ },
+ "wings": {
+  "item": "wing_spass_s2",
+  "name": "ปีกสายน้ำ",
+  "colors": [
+   {
+    "key": "sapphire",
+    "name": "ครามน้ำลึก",
+    "c": [
+     "#2a7cff",
+     "#c8f0ff",
+     "#0a2a8a"
+    ]
+   },
+   {
+    "key": "crystal",
+    "name": "ฟ้าใสคริสตัล",
+    "c": [
+     "#a8d8ff",
+     "#ffffff",
+     "#4a7ab8"
+    ]
+   },
+   {
+    "key": "emerald",
+    "name": "มรกตบึงบัว",
+    "c": [
+     "#1ad8a8",
+     "#c8fff0",
+     "#0a6a5a"
+    ]
+   },
+   {
+    "key": "moonriver",
+    "name": "ธารทองแสงจันทร์",
+    "c": [
+     "#ffc84a",
+     "#fff4c0",
+     "#1a2a6a"
+    ]
+   }
+  ],
+  "source": "รางวัลพรีเมียมขั้น 50 ของ Siam Pass ฤดูกาล 2 · ได้ครั้งเดียวสลับได้ทั้ง 4 สี",
+  "stats": [
+   "สวม: HP สูงสุด +6%",
+   "สวม: ATK/MATK +6%",
+   "สวม: ทุกสเตตัส +2",
+   "ฝังสมุดปีกได้ (ทอง): HP +1,000 · สเตตัสหลัก +5%"
+  ],
+  "statsData": {
+   "hpPct": 6,
+   "atkPct": 6,
+   "matkPct": 6,
+   "allStats": 2
+  },
+  "book": {
+   "enabled": true,
+   "tier": "gold",
+   "bonus": "HP +1,000 · สเตตัสหลัก +5%",
+   "note": "ฝังได้ 1 ช่อง (ทั้ง 4 สีนับเป็นปีกเดียว) · ฝังแล้วปีกหายจากกระเป๋าตามกฎสมุดปีกเดิม"
+  }
+ },
+ "rewards": [
+  {
+   "tier": 1,
+   "free": {
+    "item": "pot_red_l",
+    "name": "ยาแดงใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "mount_anon",
+    "name": "สัตว์ขี่ ปลาอานนท์มหานที (ถาวร)",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 2,
+   "free": {
+    "item": "pot_blue_l",
+    "name": "ยาฟ้าใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 3,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 20
+   },
+   "premium": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 4,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 100000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 5,
+   "free": {
+    "item": "card_x2exp_1d",
+    "name": "บัตร x2 EXP 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 6,
+   "free": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 10
+   },
+   "premium": {
+    "item": "yantra_reroll",
+    "name": "ยันต์รีออฟ",
+    "qty": 3
+   }
+  },
+  {
+   "tier": 7,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   },
+   "premium": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 20
+   }
+  },
+  {
+   "tier": 8,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 200000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 9,
+   "free": {
+    "item": "card_x2drop_1d",
+    "name": "บัตร x2 ดรอป 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "potion_hp5000",
+    "name": "โกศยาแดง",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 10,
+   "free": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 10
+   },
+   "premium": {
+    "item": "card_pass_anon",
+    "name": "การ์ดปลาอานนท์มหานที",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 11,
+   "free": {
+    "item": "pot_red_l",
+    "name": "ยาแดงใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "potion_sp5000",
+    "name": "โกศยาฟ้า",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 12,
+   "free": {
+    "item": "pot_blue_l",
+    "name": "ยาฟ้าใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 13,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 20
+   },
+   "premium": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 14,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 100000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 15,
+   "free": {
+    "item": "card_x2exp_1d",
+    "name": "บัตร x2 EXP 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 16,
+   "free": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 10
+   },
+   "premium": {
+    "item": "yantra_reroll",
+    "name": "ยันต์รีออฟ",
+    "qty": 3
+   }
+  },
+  {
+   "tier": 17,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   },
+   "premium": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 20
+   }
+  },
+  {
+   "tier": 18,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 200000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 19,
+   "free": {
+    "item": "card_x2drop_1d",
+    "name": "บัตร x2 ดรอป 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "potion_hp5000",
+    "name": "โกศยาแดง",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 20,
+   "free": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 10
+   },
+   "premium": {
+    "item": "skin_wave_weapon",
+    "name": "สกินอาวุธ คลื่นมหานที",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 21,
+   "free": {
+    "item": "pot_red_l",
+    "name": "ยาแดงใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "potion_sp5000",
+    "name": "โกศยาฟ้า",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 22,
+   "free": {
+    "item": "pot_blue_l",
+    "name": "ยาฟ้าใหญ่",
+    "qty": 100
+   },
+   "premium": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 23,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 20
+   },
+   "premium": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 24,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 100000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 25,
+   "free": {
+    "item": "card_x2exp_1d",
+    "name": "บัตร x2 EXP 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "pet_golden_carp",
+    "name": "สัตว์เลี้ยง ปลาตะเพียนทองน้อย (30 วัน)",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 26,
+   "free": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 10
+   },
+   "premium": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 27,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   },
+   "premium": {
+    "item": "yantra_reroll",
+    "name": "ยันต์รีออฟ",
+    "qty": 3
+   }
+  },
+  {
+   "tier": 28,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 200000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 29,
+   "free": {
+    "item": "card_x2drop_1d",
+    "name": "บัตร x2 ดรอป 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 20
+   }
+  },
+  {
+   "tier": 30,
+   "free": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 10
+   },
+   "premium": {
+    "item": "red_stone",
+    "name": "หินแดง",
+    "qty": 5
+   }
+  },
+  {
+   "tier": 31,
+   "free": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   },
+   "premium": {
+    "item": "potion_hp5000",
+    "name": "โกศยาแดง",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 32,
+   "free": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   },
+   "premium": {
+    "item": "potion_sp5000",
+    "name": "โกศยาฟ้า",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 33,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 20
+   },
+   "premium": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 34,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 100000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 35,
+   "free": {
+    "item": "card_x2exp_1d",
+    "name": "บัตร x2 EXP 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "namebar_river",
+    "name": "กรอบชื่อสายน้ำ",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 36,
+   "free": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 10
+   },
+   "premium": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 37,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   },
+   "premium": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 38,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 200000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 39,
+   "free": {
+    "item": "card_x2drop_1d",
+    "name": "บัตร x2 ดรอป 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "yantra_reroll",
+    "name": "ยันต์รีออฟ",
+    "qty": 3
+   }
+  },
+  {
+   "tier": 40,
+   "free": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 10
+   },
+   "premium": {
+    "item": "yantra_move_purple",
+    "name": "ยันต์ย้ายตีบวกม่วง",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 41,
+   "free": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   },
+   "premium": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 20
+   }
+  },
+  {
+   "tier": 42,
+   "free": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   },
+   "premium": {
+    "item": "potion_hp5000",
+    "name": "โกศยาแดง",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 43,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 20
+   },
+   "premium": {
+    "item": "potion_sp5000",
+    "name": "โกศยาฟ้า",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 44,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 100000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 45,
+   "free": {
+    "item": "card_x2exp_1d",
+    "name": "บัตร x2 EXP 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "title_lord_river",
+    "name": "ฉายา เจ้ามหานที",
+    "qty": 1
+   }
+  },
+  {
+   "tier": 46,
+   "free": {
+    "item": "yan_cloth",
+    "name": "ผ้ายันต์",
+    "qty": 10
+   },
+   "premium": {
+    "item": "potion_hp2000",
+    "name": "ผอบยาแดง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 47,
+   "free": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   },
+   "premium": {
+    "item": "potion_sp2000",
+    "name": "ผอบยาฟ้า",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 48,
+   "free": {
+    "item": "bia",
+    "name": "เบี้ย",
+    "qty": 200000
+   },
+   "premium": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 40
+   }
+  },
+  {
+   "tier": 49,
+   "free": {
+    "item": "card_x2drop_1d",
+    "name": "บัตร x2 ดรอป 1 วัน",
+    "qty": 1
+   },
+   "premium": {
+    "item": "enh_stone",
+    "name": "หินตีบวก",
+    "qty": 30
+   }
+  },
+  {
+   "tier": 50,
+   "free": {
+    "item": "gold",
+    "name": "ทอง",
+    "qty": 20
+   },
+   "premium": {
+    "item": "wing_spass_s2",
+    "name": "ปีกสายน้ำ (4 สี)",
+    "qty": 1
+   }
+  }
+ ],
+ "missions": {
+  "daily": [
+   {
+    "id": "login",
+    "name": "ล็อกอิน",
+    "points": 100
+   },
+   {
+    "id": "kill300",
+    "name": "ตีมอน 300 ตัว",
+    "points": 150
+   },
+   {
+    "id": "dungeon1",
+    "name": "ลงดันเจี้ยน 1 รอบ",
+    "points": 100
+   },
+   {
+    "id": "tower5",
+    "name": "ขึ้นหอคอย 5 ชั้น",
+    "points": 100
+   },
+   {
+    "id": "dailyquest",
+    "name": "ทำเควสรายวันครบ",
+    "points": 100
+   },
+   {
+    "id": "enhance1",
+    "name": "ตีบวก 1 ครั้ง",
+    "points": 50
+   }
+  ],
+  "weekly": [
+   {
+    "id": "heavenboss5",
+    "name": "ล้มบอสแมพสวรรค์ 5 ตัว",
+    "points": 1000
+   },
+   {
+    "id": "worldboss3",
+    "name": "ร่วมล้มบอสโลก 3 ครั้ง",
+    "points": 700
+   },
+   {
+    "id": "enhance10",
+    "name": "ตีบวกสำเร็จ 10 ครั้ง",
+    "points": 600
+   },
+   {
+    "id": "dungeon10",
+    "name": "ลงดันเจี้ยน 10 รอบ",
+    "points": 700
+   }
+  ],
+  "season": [
+   {
+    "id": "nagaking",
+    "name": "ล้มพญานาคราชเจ็ดเศียรธารทอง",
+    "points": 2000
+   },
+   {
+    "id": "hell30",
+    "name": "เคลียร์ดันเจี้ยนระดับนรก 30 รอบ",
+    "points": 2000
+   },
+   {
+    "id": "heavenboss_all",
+    "name": "ล้มบอสสวรรค์ครบ 7 ตัว",
+    "points": 2000
+   },
+   {
+    "id": "newyear",
+    "name": "ล็อกอินช่วง 31 ธ.ค. ถึง 1 ม.ค.",
+    "points": 2000
+   }
+  ]
+ },
+ "card": {
+  "item": "card_pass_anon",
+  "name": "การ์ดปลาอานนท์มหานที",
+  "tier": "d",
+  "stars": 6,
+  "slot": "weapon",
+  "element": "water",
+  "fx": [
+   "MATK +6%",
+   "ดาเมจกับบอส +8%",
+   "ต้านธาตุน้ำ +12%"
+  ],
+  "art": "cards/card_pass_anon.png"
+ }
+}

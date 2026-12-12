@@ -1,0 +1,3079 @@
+{
+ "id": "thung-na",
+ "name": "ทุ่งนาริมคลอง",
+ "width": 64,
+ "height": 43,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGWWWWGGWWWWGGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGWWWWGGWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGW",
+  "WWGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGGGGGGGW",
+  "WWGGGGWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGGGGGGGW",
+  "WWWGGGGGWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGW",
+  "WWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGW",
+  "WWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGW",
+  "WWWGGGGGGGGGGGGGGGGGGWGGGGGGGGGGGGGGGGGGGGGWGGGGGGGGGGGGGGGGGGGW",
+  "WWWGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGWGWWWWWWWWWGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGGWWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGWWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGGGWWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGWW",
+  "WWWWWGGGGGGGGGGGGGGWWWWGWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWWWGGGGGGGGGGGWWWWWWWWWGGWWWWWWWWWWWWWGWWGGGGGGGGGGGGGGGGWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "tn-areca-group",
+   "x": 152,
+   "y": 88
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 296,
+   "y": 88,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 176,
+   "y": 80,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 480,
+   "y": 72,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 448,
+   "y": 88,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 232,
+   "y": 88,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 64,
+   "y": 88,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-areca-group",
+   "x": 592,
+   "y": 96,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": 208,
+   "y": 80,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": 232,
+   "y": 88,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-sugar-palm-trio",
+   "x": 232,
+   "y": 96,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-sugar-palm-trio",
+   "x": 264,
+   "y": 88,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-sugar-palm-trio",
+   "x": 416,
+   "y": 88,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 72,
+   "y": 80,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-mango-tree",
+   "x": 496,
+   "y": 96,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-mango-tree",
+   "x": 272,
+   "y": 80,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 40,
+   "y": 88,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 168,
+   "y": 88,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 104,
+   "y": 96,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 400,
+   "y": 88,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 272,
+   "y": 80,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 552,
+   "y": 88,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 432,
+   "y": 136,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 344,
+   "y": 136,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 256,
+   "y": 136,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 608,
+   "y": 136,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 696,
+   "y": 136,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 352,
+   "y": 472,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 440,
+   "y": 480,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 488,
+   "y": 488,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 568,
+   "y": 472,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 648,
+   "y": 472,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 264,
+   "y": 472,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 488,
+   "y": 152,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 528,
+   "y": 120,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 528,
+   "y": 144,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 552,
+   "y": 144,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 544,
+   "y": 112,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 168,
+   "y": 176,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 40,
+   "y": 224,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 88,
+   "y": 336,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 24,
+   "y": 312,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 72,
+   "y": 288,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 16,
+   "y": 336,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 72,
+   "y": 288,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 24,
+   "y": 264,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 72,
+   "y": 328,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 80,
+   "y": 248,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-sea-stack",
+   "x": 96,
+   "y": 264,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-sea-stack",
+   "x": 0,
+   "y": 312,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 24,
+   "y": 424,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 96,
+   "y": 368,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 64,
+   "y": 456,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 104,
+   "y": 440,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 16,
+   "y": 520,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": -16,
+   "y": 472,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 88,
+   "y": 472,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 32,
+   "y": 248,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 208,
+   "y": 48,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 48,
+   "y": 80,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 64,
+   "y": 728,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 24,
+   "y": 616,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 32,
+   "y": 872,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 32,
+   "y": 736,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 48,
+   "y": 1336,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 120,
+   "y": 1304,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 40,
+   "y": 1024,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": -8,
+   "y": 1104,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 8,
+   "y": 568,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 40,
+   "y": 616,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 24,
+   "y": 744,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 72,
+   "y": 784,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 32,
+   "y": 984,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 32,
+   "y": 1248,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 88,
+   "y": 1280,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 16,
+   "y": 1376,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 8,
+   "y": 1296,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 8,
+   "y": 1360,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 56,
+   "y": 1120,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 56,
+   "y": 1080,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 96,
+   "y": 1368,
+   "scale": 1.95
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": -8,
+   "y": 840,
+   "scale": 1.95
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 24,
+   "y": 744,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -16,
+   "y": 680,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 24,
+   "y": 736,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 80,
+   "y": 872,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 24,
+   "y": 880,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -16,
+   "y": 880,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -24,
+   "y": 1128,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -24,
+   "y": 1128,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 0,
+   "y": 1128,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 24,
+   "y": 1168,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 8,
+   "y": 1336,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 144,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 64,
+   "y": 1376,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -40,
+   "y": 1352,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 40,
+   "y": 1368,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 40,
+   "y": 448,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1216,
+   "y": 296,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 832,
+   "y": 264,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 840,
+   "y": 288,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 640,
+   "y": 96,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 632,
+   "y": 56,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 696,
+   "y": 80,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 936,
+   "y": 88,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 840,
+   "y": 56,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 760,
+   "y": 56,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 752,
+   "y": 88,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 704,
+   "y": 96,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 640,
+   "y": 72,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 752,
+   "y": 96,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 664,
+   "y": 88,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 616,
+   "y": 80,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 768,
+   "y": 80,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 936,
+   "y": 88,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 880,
+   "y": 80,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 864,
+   "y": 48,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 856,
+   "y": 80,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 816,
+   "y": 96,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 880,
+   "y": 88,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 936,
+   "y": 96,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 616,
+   "y": 96,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 320,
+   "y": 56,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 344,
+   "y": 88,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 320,
+   "y": 88,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 376,
+   "y": 96,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 536,
+   "y": 56,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-fruit",
+   "x": 8,
+   "y": 80,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 88,
+   "y": 48,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": -32,
+   "y": 968,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 32,
+   "y": 968,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1552,
+   "y": 152,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1592,
+   "y": 144,
+   "scale": 1.75
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1648,
+   "y": 152,
+   "scale": 1.75
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1360,
+   "y": 480,
+   "scale": 1.75
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1408,
+   "y": 480,
+   "scale": 0.95
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1384,
+   "y": 464,
+   "scale": 0.95
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1728,
+   "y": 144,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1816,
+   "y": 144,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1504,
+   "y": 144,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1424,
+   "y": 144,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1336,
+   "y": 144,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1464,
+   "y": 472,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1552,
+   "y": 472,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1640,
+   "y": 472,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1728,
+   "y": 472,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1816,
+   "y": 472,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 1816,
+   "y": 208,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-crate",
+   "x": 1832,
+   "y": 456,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-crate",
+   "x": 1856,
+   "y": 440,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-crate",
+   "x": 1856,
+   "y": 464,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-farm-house",
+   "x": 1016,
+   "y": 560,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1144,
+   "y": 560,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 936,
+   "y": 520,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1128,
+   "y": 568,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1144,
+   "y": 528,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1184,
+   "y": 560,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 896,
+   "y": 528,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 872,
+   "y": 552,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1136,
+   "y": 488,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 888,
+   "y": 480,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 856,
+   "y": 480,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-barrels-two",
+   "x": 928,
+   "y": 568,
+   "scale": 0.85
+  },
+  {
+   "name": "tn-barrel",
+   "x": 928,
+   "y": 560,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 384,
+   "y": 656,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 344,
+   "y": 656,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 240,
+   "y": 648,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 184,
+   "y": 576,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 296,
+   "y": 640,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 352,
+   "y": 664,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 360,
+   "y": 672,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 296,
+   "y": 656,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 368,
+   "y": 624,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 256,
+   "y": 664,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 296,
+   "y": 680,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 176,
+   "y": 640,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 176,
+   "y": 600,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 184,
+   "y": 664,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-sea-stack",
+   "x": 200,
+   "y": 632,
+   "scale": 1.05
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 264,
+   "y": 624,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 296,
+   "y": 584,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 240,
+   "y": 672,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 560,
+   "y": 520,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 648,
+   "y": 520,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 536,
+   "y": 672,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 624,
+   "y": 672,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 672,
+   "y": 688,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 704,
+   "y": 680,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1128,
+   "y": 56,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 2008,
+   "y": 264,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1976,
+   "y": 432,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 1752,
+   "y": 96,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 1296,
+   "y": 56,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1104,
+   "y": 80,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1200,
+   "y": 96,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1112,
+   "y": 32,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1256,
+   "y": 56,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1248,
+   "y": 88,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1128,
+   "y": 80,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1096,
+   "y": 88,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1392,
+   "y": 80,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1856,
+   "y": 96,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1688,
+   "y": 72,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1528,
+   "y": 72,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1464,
+   "y": 80,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1312,
+   "y": 88,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1272,
+   "y": 80,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1392,
+   "y": 64,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2000,
+   "y": 80,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2040,
+   "y": 304,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 2016,
+   "y": 392,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 1984,
+   "y": 312,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 2056,
+   "y": 192,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 1224,
+   "y": 56,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 1352,
+   "y": 48,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1344,
+   "y": 96,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1136,
+   "y": 88,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 1752,
+   "y": 56,
+   "scale": 2.35
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1488,
+   "y": 88,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1552,
+   "y": 80,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1752,
+   "y": 88,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1976,
+   "y": 104,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1952,
+   "y": 208,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2024,
+   "y": 496,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1968,
+   "y": 448,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2040,
+   "y": 336,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2080,
+   "y": 248,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 2032,
+   "y": 464,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1960,
+   "y": 424,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1960,
+   "y": 368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1960,
+   "y": 304,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1984,
+   "y": 320,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1984,
+   "y": 240,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1968,
+   "y": 256,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2040,
+   "y": 344,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2048,
+   "y": 136,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1984,
+   "y": 128,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1840,
+   "y": 72,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1648,
+   "y": 56,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1616,
+   "y": 88,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-banana",
+   "x": 1520,
+   "y": 96,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-banana",
+   "x": 1664,
+   "y": 72,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-banana",
+   "x": 1696,
+   "y": 96,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 1912,
+   "y": 48,
+   "scale": 2.3
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1960,
+   "y": 272,
+   "scale": 2.3
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 944,
+   "y": 88,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 848,
+   "y": 88,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 880,
+   "y": 96,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": -56,
+   "y": 1248,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": -32,
+   "y": 1184,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 16,
+   "y": 1032,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": -32,
+   "y": 896,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": -48,
+   "y": 1040,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": 2040,
+   "y": 520,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": 1624,
+   "y": 80,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-papaya-pair",
+   "x": 864,
+   "y": 80,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1952,
+   "y": 864,
+   "scale": 2.05
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1944,
+   "y": 672,
+   "scale": 2.05
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1944,
+   "y": 760,
+   "scale": 3.0
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1888,
+   "y": 608,
+   "scale": 3.0
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1976,
+   "y": 792,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1912,
+   "y": 752,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1944,
+   "y": 736,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1984,
+   "y": 688,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1928,
+   "y": 688,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-banana",
+   "x": 1992,
+   "y": 760,
+   "scale": 1.85
+  },
+  {
+   "name": "tn-banana",
+   "x": 1992,
+   "y": 840,
+   "scale": 1.85
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1864,
+   "y": 568,
+   "scale": 1.85
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1768,
+   "y": 536,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1680,
+   "y": 536,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1600,
+   "y": 536,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 1712,
+   "y": 896,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1760,
+   "y": 904,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1808,
+   "y": 896,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1824,
+   "y": 872,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1464,
+   "y": 544,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1400,
+   "y": 664,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1472,
+   "y": 664,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2032,
+   "y": 568,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2032,
+   "y": 608,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2024,
+   "y": 696,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2032,
+   "y": 768,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 2032,
+   "y": 776,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 2032,
+   "y": 544,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2032,
+   "y": 592,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2032,
+   "y": 840,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 2040,
+   "y": 880,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 2032,
+   "y": 832,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-banana",
+   "x": 2016,
+   "y": 680,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-banana",
+   "x": -72,
+   "y": 1368,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 1144,
+   "y": 576,
+   "scale": 2.1
+  },
+  {
+   "name": "tn-ox-cart-empty",
+   "x": 1128,
+   "y": 632,
+   "scale": 1.25
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 256,
+   "y": 152,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 224,
+   "y": 464,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 168,
+   "y": 448,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-haystack-round",
+   "x": 216,
+   "y": 432,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-torch",
+   "x": 392,
+   "y": 680,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-buffalo-shed",
+   "x": 280,
+   "y": 784,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-threshing-canopy",
+   "x": 400,
+   "y": 784,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 512,
+   "y": 736,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 416,
+   "y": 1240,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 328,
+   "y": 1240,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 424,
+   "y": 736,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-bamboo",
+   "x": 336,
+   "y": 736,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 312,
+   "y": 768,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 240,
+   "y": 752,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 200,
+   "y": 744,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 192,
+   "y": 768,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 464,
+   "y": 1256,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 488,
+   "y": 1248,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-torch",
+   "x": 560,
+   "y": 744,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-torch",
+   "x": 160,
+   "y": 840,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-crate",
+   "x": 160,
+   "y": 872,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-crate",
+   "x": 176,
+   "y": 896,
+   "scale": 1.3
+  },
+  {
+   "name": "tn-crate",
+   "x": 144,
+   "y": 904,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-barrel",
+   "x": 216,
+   "y": 792,
+   "scale": 0.7
+  },
+  {
+   "name": "tn-barrel",
+   "x": 448,
+   "y": 792,
+   "scale": 0.8
+  },
+  {
+   "name": "tn-barrels-two",
+   "x": 432,
+   "y": 792,
+   "scale": 0.85
+  },
+  {
+   "name": "tn-crate",
+   "x": 224,
+   "y": 800,
+   "scale": 0.7
+  },
+  {
+   "name": "tn-crate",
+   "x": 232,
+   "y": 792,
+   "scale": 0.9
+  },
+  {
+   "name": "tn-rice-sacks",
+   "x": 136,
+   "y": 1024,
+   "scale": 1.25
+  },
+  {
+   "name": "tn-crate",
+   "x": 144,
+   "y": 1008,
+   "scale": 1.25
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 576,
+   "y": 1352,
+   "scale": 1.75
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 320,
+   "y": 1336,
+   "scale": 1.75
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 696,
+   "y": 1304,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1080,
+   "y": 1336,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 1224,
+   "y": 1336,
+   "scale": 2.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 192,
+   "y": 1352,
+   "scale": 2.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 304,
+   "y": 1384,
+   "scale": 2.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 288,
+   "y": 1328,
+   "scale": 2.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 536,
+   "y": 1376,
+   "scale": 2.4
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 640,
+   "y": 1304,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 672,
+   "y": 1256,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 728,
+   "y": 1328,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 840,
+   "y": 1352,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1176,
+   "y": 1368,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1072,
+   "y": 1344,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1400,
+   "y": 1352,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 616,
+   "y": 1368,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 200,
+   "y": 1368,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 1368,
+   "y": 1352,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 1328,
+   "y": 1360,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sugar-palm",
+   "x": 952,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 376,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 456,
+   "y": 1376,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 432,
+   "y": 1360,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1024,
+   "y": 1360,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 896,
+   "y": 1360,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 776,
+   "y": 1336,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1448,
+   "y": 1360,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1320,
+   "y": 1384,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1208,
+   "y": 1352,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1112,
+   "y": 1344,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1096,
+   "y": 1376,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 848,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 656,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sea-stack",
+   "x": 208,
+   "y": 1368,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-sea-stack",
+   "x": 432,
+   "y": 1320,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 352,
+   "y": 1368,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 576,
+   "y": 1384,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 712,
+   "y": 1360,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 608,
+   "y": 1336,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1008,
+   "y": 1368,
+   "scale": 2.75
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 1080,
+   "y": 1344,
+   "scale": 3.0
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 1160,
+   "y": 1352,
+   "scale": 3.0
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 1344,
+   "y": 1376,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 528,
+   "y": 1392,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 632,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 696,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 808,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 344,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 1088,
+   "y": 1344,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 1056,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 1224,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 1272,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1256,
+   "y": 1384,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1256,
+   "y": 1376,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1264,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 920,
+   "y": 1376,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 944,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 1032,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 760,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 728,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 736,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 696,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 608,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 592,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 496,
+   "y": 1304,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 1392,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 1352,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-banana",
+   "x": 1448,
+   "y": 1360,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1144,
+   "y": 1368,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1488,
+   "y": 1376,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 952,
+   "y": 1352,
+   "scale": 1.9
+  },
+  {
+   "name": "tn-crate",
+   "x": 552,
+   "y": 1224,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-crate",
+   "x": 576,
+   "y": 1184,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 392,
+   "y": 1376,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 456,
+   "y": 1376,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 208,
+   "y": 1368,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 792,
+   "y": 1384,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 848,
+   "y": 1384,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1416,
+   "y": 1384,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1312,
+   "y": 1376,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 248,
+   "y": 1288,
+   "scale": 2.2
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 800,
+   "y": 984,
+   "scale": 1.45
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1248,
+   "y": 992,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1296,
+   "y": 1008,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 1000,
+   "y": 1192,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 936,
+   "y": 1160,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1056,
+   "y": 1176,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1296,
+   "y": 1160,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 1304,
+   "y": 1144,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 920,
+   "y": 784,
+   "scale": 2.05
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1120,
+   "y": 792,
+   "scale": 1.8
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1168,
+   "y": 776,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1352,
+   "y": 728,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1280,
+   "y": 728,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1200,
+   "y": 728,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 816,
+   "y": 736,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1152,
+   "y": 752,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1376,
+   "y": 736
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1408,
+   "y": 744
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 872,
+   "y": 744
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 968,
+   "y": 760,
+   "scale": 1.3
+  },
+  {
+   "name": "tn-boulder-pile",
+   "x": 1352,
+   "y": 1016,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1320,
+   "y": 1048,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1344,
+   "y": 1040,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 1376,
+   "y": 1064,
+   "scale": 1.1
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1536,
+   "y": 1368,
+   "scale": 0.85
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1576,
+   "y": 1352,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1872,
+   "y": 1360,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 1960,
+   "y": 1336,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 2024,
+   "y": 1336,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 2040,
+   "y": 1208,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 2016,
+   "y": 984,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-jungle-tree",
+   "x": 2000,
+   "y": 1096,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2032,
+   "y": 1128,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2008,
+   "y": 1024,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 2000,
+   "y": 1248,
+   "scale": 1.2
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1816,
+   "y": 1352,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1680,
+   "y": 1376,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-banana",
+   "x": 1640,
+   "y": 1376,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-banana",
+   "x": 1784,
+   "y": 1368,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-banana",
+   "x": 1912,
+   "y": 1360,
+   "scale": 1.5
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 1984,
+   "y": 1360,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 1608,
+   "y": 1376,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2008,
+   "y": 1224,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-rock-cluster",
+   "x": 2032,
+   "y": 1264,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1496,
+   "y": 1368,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1552,
+   "y": 1376,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1688,
+   "y": 1384,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1976,
+   "y": 1376,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1904,
+   "y": 1368,
+   "scale": 1.6
+  },
+  {
+   "name": "tn-coconut-palm-leaning",
+   "x": 1872,
+   "y": 1296,
+   "scale": 1.95
+  },
+  {
+   "name": "tn-jungle-tree-tall",
+   "x": 1736,
+   "y": 1376,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-coconut-palm-trio",
+   "x": 1864,
+   "y": 1368,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1840,
+   "y": 1376,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1888,
+   "y": 1368,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 1936,
+   "y": 1384,
+   "scale": 1.7
+  },
+  {
+   "name": "tn-banana",
+   "x": 1840,
+   "y": 1360,
+   "scale": 2.05
+  },
+  {
+   "name": "tn-banana",
+   "x": 1592,
+   "y": 1360,
+   "scale": 2.05
+  },
+  {
+   "name": "tn-sea-stack-cluster",
+   "x": 1744,
+   "y": 1360,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2032,
+   "y": 1136,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-bamboo",
+   "x": 2032,
+   "y": 1248,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-coconut-palm",
+   "x": 1992,
+   "y": 1032,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-boulder-mossy",
+   "x": 2000,
+   "y": 1144,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-berry-bush",
+   "x": 2024,
+   "y": 1368,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1832,
+   "y": 944,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-fence-wood",
+   "x": 1920,
+   "y": 944,
+   "scale": 1.55
+  },
+  {
+   "name": "tn-barrel",
+   "x": 1568,
+   "y": 928,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-barrel",
+   "x": 1592,
+   "y": 936,
+   "scale": 1.4
+  },
+  {
+   "name": "tn-torch",
+   "x": 1096,
+   "y": 760,
+   "scale": 1.35
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1520,
+   "y": 1208,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1560,
+   "y": 1256,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-mangrove-small-clump",
+   "x": 1512,
+   "y": 1144,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1904,
+   "y": 1184,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1888,
+   "y": 992,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1968,
+   "y": 1008,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-mangrove-large-clump",
+   "x": 1960,
+   "y": 1072,
+   "scale": 1.15
+  },
+  {
+   "name": "tn-ox-cart-loaded",
+   "x": 1384,
+   "y": 440,
+   "scale": 1.65
+  },
+  {
+   "name": "tn-rice-shocks",
+   "x": 1320,
+   "y": 448
+  },
+  {
+   "name": "tn-crate",
+   "x": 1840,
+   "y": 416,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-crate",
+   "x": 1800,
+   "y": 448,
+   "scale": 2.15
+  },
+  {
+   "name": "tn-baskets-goods",
+   "x": 360,
+   "y": 800,
+   "scale": 0.65
+  }
+ ],
+ "blocked": [
+  [
+   61,
+   17
+  ],
+  [
+   61,
+   18
+  ]
+ ],
+ "bridge": [],
+ "start": {
+  "x": 176,
+  "y": 144
+ },
+ "entries": [
+  {
+   "name": "west",
+   "x": 176,
+   "y": 144
+  },
+  {
+   "name": "north",
+   "x": 1008,
+   "y": 112
+  },
+  {
+   "name": "east",
+   "x": 1872,
+   "y": 496
+  }
+ ],
+ "exits": [
+  {
+   "to": "nakhon-suwan",
+   "entry": "south",
+   "label": "นครสุวรรณ",
+   "x": 0,
+   "y": 96,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "to": "nakhon-suwan",
+   "entry": "south",
+   "label": "นครสุวรรณ",
+   "x": 992,
+   "y": 0,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "to": "pa-chai-len",
+   "entry": "south",
+   "label": "ป่าชายเลน",
+   "x": 1920,
+   "y": 448,
+   "w": 64,
+   "h": 96
+  }
+ ],
+ "npcs": [
+  {
+   "npc": "npc_farmer",
+   "x": 1040,
+   "y": 592
+  }
+ ],
+ "spawns": [
+  {
+   "monster": "field-rat",
+   "count": 8,
+   "x": 160,
+   "y": 128,
+   "w": 608,
+   "h": 352
+  },
+  {
+   "monster": "haunted-scarecrow",
+   "count": 8,
+   "x": 1280,
+   "y": 128,
+   "w": 608,
+   "h": 352
+  },
+  {
+   "monster": "banded-krait",
+   "count": 6,
+   "x": 1472,
+   "y": 544,
+   "w": 512,
+   "h": 352
+  },
+  {
+   "monster": "water-buffalo",
+   "count": 6,
+   "x": 128,
+   "y": 736,
+   "w": 512,
+   "h": 512
+  },
+  {
+   "monster": "giant-centipede",
+   "count": 6,
+   "x": 1472,
+   "y": 928,
+   "w": 544,
+   "h": 352
+  },
+  {
+   "monster": "river-crocodile",
+   "count": 1,
+   "x": 864,
+   "y": 992,
+   "w": 416,
+   "h": 160
+  }
+ ]
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "tn_q1", "npc": "npc_farmer", "name": "หนูนาทำลายนา", "minLevel": 12, "requires": [],
+    "type": "kill", "target": "field-rat", "count": 10,
+    "text": {
+      "offer": "[ร่าง] หนูนาตัวโตกัดต้นข้าวเสียหายหมด ช่วยกำจัดมัน 10 ตัวที่ทุ่งนาซ้ายบนหน่อยนะ",
+      "progress": "[ร่าง] ยังกำจัดหนูไม่ครบ ลองไปดูโซนทุ่งนาซ้ายบนอีกที",
+      "done": "[ร่าง] เก่งมาก ข้าวในนาปลอดภัยแล้ว รับรางวัลไปเลย"
+    },
+    "reward": { "exp": 7400, "money": 3700, "items": [{ "id": "potion_red", "count": 5 }] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 12 }, "prerequisite": null,
+    "enabled": false, "skippable": false, "draft": true, "hint": "โซน 1 ทุ่งนาซ้ายบน"
+  },
+  {
+    "id": "tn_q2", "npc": "npc_farmer", "name": "หุ่นไล่กาผีสิง", "minLevel": 12, "requires": [],
+    "type": "kill", "target": "haunted-scarecrow", "count": 8,
+    "text": {
+      "offer": "[ร่าง] หุ่นไล่กาในนาข้าวสุกขวาบนมีอะไรเข้าสิง ช่วยจัดการ 8 ตัวที",
+      "progress": "[ร่าง] ยังเหลือหุ่นไล่กาผีสิงอยู่ ไปดูโซนนาข้าวสุกขวาบน",
+      "done": "[ร่าง] ขอบคุณมาก นาข้าวสงบสุขแล้ว"
+    },
+    "reward": { "exp": 7900, "money": 3900, "items": [{ "id": "potion_sky", "count": 5 }] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 12 }, "prerequisite": null,
+    "enabled": false, "skippable": false, "draft": true, "hint": "โซน 2 นาข้าวสุกขวาบน"
+  },
+  {
+    "id": "tn_q3", "npc": "npc_farmer", "name": "งูในกอหญ้า", "minLevel": 14, "requires": ["tn_q1"],
+    "type": "kill", "target": "banded-krait", "count": 8,
+    "text": {
+      "offer": "[ร่าง] ริมน้ำรกมีงูสามเหลี่ยมเยอะมาก ชาวนาไม่กล้าเข้าไป ช่วยกำจัด 8 ตัวหน่อย",
+      "progress": "[ร่าง] ริมน้ำยังมีงูอยู่ ระวังโดนกัดด้วย",
+      "done": "[ร่าง] ชายน้ำปลอดภัยแล้ว ขอบใจมาก"
+    },
+    "reward": { "exp": 8900, "money": 4500, "items": [{ "id": "potion_red", "count": 8 }] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 14 }, "prerequisite": "tn_q1",
+    "enabled": false, "skippable": false, "draft": true, "hint": "โซน 3 ชายน้ำรก"
+  },
+  {
+    "id": "tn_q4", "npc": "npc_farmer", "name": "ควายคลั่งในคอก", "minLevel": 15, "requires": ["tn_q2"],
+    "type": "kill", "target": "water-buffalo", "count": 8,
+    "text": {
+      "offer": "[ร่าง] ควายในคอกซ้ายล่างคลั่งหนักจนไม่มีใครเข้าใกล้ได้ ช่วยปราบ 8 ตัว",
+      "progress": "[ร่าง] ควายคลั่งยังเหลือ ระวังโดนขวิดนะ",
+      "done": "[ร่าง] คอกควายสงบแล้ว ขอบใจมาก"
+    },
+    "reward": { "exp": 11000, "money": 5500, "items": [{ "id": "potion_red", "count": 10 }] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 15 }, "prerequisite": "tn_q2",
+    "enabled": false, "skippable": false, "draft": true, "hint": "โซน 4 คอกควายซ้ายล่าง"
+  },
+  {
+    "id": "tn_q5", "npc": "npc_farmer", "name": "ตะขาบในหนองมืด", "minLevel": 16, "requires": ["tn_q3"],
+    "type": "kill", "target": "giant-centipede", "count": 8,
+    "text": {
+      "offer": "[ร่าง] หนองมืดขวาล่างมีตะขาบยักษ์ออกมาไล่คน ช่วยกำจัด 8 ตัวที",
+      "progress": "[ร่าง] ตะขาบยักษ์ยังเหลืออยู่ ไปดูหนองมืดอีกครั้ง",
+      "done": "[ร่าง] หนองมืดเงียบลงแล้ว ขอบใจมาก"
+    },
+    "reward": { "exp": 12000, "money": 6000, "items": [{ "id": "potion_sky", "count": 10 }] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 16 }, "prerequisite": "tn_q3",
+    "enabled": false, "skippable": false, "draft": true, "hint": "โซน 5 หนองมืดขวาล่าง"
+  },
+  {
+    "id": "tn_q6", "npc": "npc_farmer", "name": "พญาจระเข้ท่าคลอง", "minLevel": 18, "requires": ["tn_q4"],
+    "type": "kill", "target": "river-crocodile", "count": 1,
+    "text": {
+      "offer": "[ร่าง] พญาจระเข้ที่ลานกลางบ่อทำให้ชาวบ้านใช้ท่าคลองไม่ได้ ถ้าไหวช่วยปราบมันที",
+      "progress": "[ร่าง] พญาจระเข้ยังอยู่ ลานกลางบ่ออันตรายมาก เตรียมยาให้พร้อม",
+      "done": "[ร่าง] ท่าคลองกลับมาใช้ได้แล้ว ขอบคุณจากใจจริง"
+    },
+    "reward": { "exp": 44100, "money": 17600, "items": [] },
+    "auto_offer": true, "need_npc": false, "claim_remote": true,
+    "offer_when": { "map": "thung-na", "min_level": 18 }, "prerequisite": "tn_q4",
+    "enabled": false, "skippable": false, "draft": true, "boss": true, "hint": "โซน 6 ลานจระเข้กลางบ่อ"
+  }
+]

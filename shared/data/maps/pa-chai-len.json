@@ -1,0 +1,4391 @@
+{
+ "id": "pa-chai-len",
+ "name": "ป่าชายเลน",
+ "width": 80,
+ "height": 56,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "GGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGGGGGGWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGGGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGG",
+  "WWGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGG",
+  "GGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGWWW",
+  "GGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGWWW",
+  "GGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGWWWWWWWWWGGGGGGGGGGGGGGGGGGGWW",
+  "GGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGW",
+  "GGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGGGGGW",
+  "GGGGGGGGGGGGGGGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGW",
+  "GGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWGGGGGGGGGGGGGGGGGGGGWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWGGGWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WGGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWGGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "mg-stilt-hut",
+   "x": 152,
+   "y": 312,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 152,
+   "y": 240,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 32,
+   "y": 328,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 256,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 72,
+   "y": 312,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 72,
+   "y": 208,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 152,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 40,
+   "y": 96,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 216,
+   "y": 120,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 136,
+   "y": 88,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 104,
+   "y": 96,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 112,
+   "y": 184,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 192,
+   "y": 192,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 256,
+   "y": 176,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 232,
+   "y": 120,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 288,
+   "y": 88,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 368,
+   "y": 152,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 312,
+   "y": 144,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 344,
+   "y": 72,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 408,
+   "y": 128,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 440,
+   "y": 96,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 512,
+   "y": 48,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 480,
+   "y": 40,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 552,
+   "y": 32,
+   "scale": 1.9
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 0,
+   "y": 320,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 8,
+   "y": 288,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 232,
+   "y": 216,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 232,
+   "y": 176,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 304,
+   "y": 168,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 16,
+   "y": 136,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 16,
+   "y": 112,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 72,
+   "y": 88,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 88,
+   "y": 72,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 432,
+   "y": 48,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 400,
+   "y": 40,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 168,
+   "y": 80,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 424,
+   "y": 160,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 336,
+   "y": 176,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 344,
+   "y": 120,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 280,
+   "y": 168,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 328,
+   "y": 200,
+   "scale": 1.3
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 288,
+   "y": 208,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 288,
+   "y": 184,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 376,
+   "y": 184,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 400,
+   "y": 176,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 376,
+   "y": 160,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 128,
+   "y": 296,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 120,
+   "y": 280,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 24,
+   "y": 312,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 72,
+   "y": 280,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 216,
+   "y": 216,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 256,
+   "y": 168,
+   "scale": 1.6
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 256,
+   "y": 192,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 80,
+   "y": 320,
+   "scale": 1.6
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 440,
+   "y": 40,
+   "scale": 1.6
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 40,
+   "y": 576,
+   "scale": 2.65
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 40,
+   "y": 528,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 144,
+   "y": 568,
+   "scale": 2.65
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 224,
+   "y": 600,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 32,
+   "y": 456,
+   "scale": 2.65
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 40,
+   "y": 432,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 176,
+   "y": 464,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 184,
+   "y": 576,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 184,
+   "y": 520,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 16,
+   "y": 392,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 24,
+   "y": 464,
+   "scale": 2.2
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 352,
+   "y": 528,
+   "scale": 3.0
+  },
+  {
+   "name": "mangrove-large-clump",
+   "x": 112,
+   "y": 544,
+   "scale": 2.0
+  },
+  {
+   "name": "mangrove",
+   "x": 288,
+   "y": 544,
+   "scale": 2.4
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 272,
+   "y": 576,
+   "scale": 2.3
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 320,
+   "y": 568,
+   "scale": 2.3
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 152,
+   "y": 384,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 104,
+   "y": 320,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 432,
+   "y": 504,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 376,
+   "y": 544,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 416,
+   "y": 528,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 352,
+   "y": 568,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 272,
+   "y": 568,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 408,
+   "y": 608,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 456,
+   "y": 576,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 712,
+   "y": 576,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 528,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 632,
+   "y": 536,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 672,
+   "y": 512,
+   "scale": 2.15
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 584,
+   "y": 560,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 640,
+   "y": 568,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 488,
+   "y": 592,
+   "scale": 2.15
+  },
+  {
+   "name": "mg-mushroom-stump",
+   "x": 280,
+   "y": 432,
+   "scale": 1.15
+  },
+  {
+   "name": "mg-mushroom-stump",
+   "x": 456,
+   "y": 472,
+   "scale": 1.15
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 208,
+   "y": 432,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 104,
+   "y": 328,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 616,
+   "y": 464,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 176,
+   "y": 328,
+   "scale": 1.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 216,
+   "y": 232,
+   "scale": 1.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 448,
+   "y": 536,
+   "scale": 1.15
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 616,
+   "y": 464,
+   "scale": 2.15
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 680,
+   "y": 512,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 920,
+   "y": 40,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 952,
+   "y": 32,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1000,
+   "y": 40,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1008,
+   "y": 88,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1056,
+   "y": 104,
+   "scale": 1.6
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1096,
+   "y": 80,
+   "scale": 1.6
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1056,
+   "y": 80,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1024,
+   "y": 48,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1120,
+   "y": 56,
+   "scale": 2.4
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1144,
+   "y": 112,
+   "scale": 1.6
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1144,
+   "y": 144,
+   "scale": 1.6
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 896,
+   "y": 24,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 960,
+   "y": 56,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lotus-pads",
+   "x": 1072,
+   "y": 136,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 1104,
+   "y": 104,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-coconut-palm-leaning",
+   "x": 1160,
+   "y": 120,
+   "scale": 2.15
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1096,
+   "y": 112,
+   "scale": 1.4
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1128,
+   "y": 96,
+   "scale": 1.4
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1120,
+   "y": 152,
+   "scale": 1.4
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1184,
+   "y": 160,
+   "scale": 1.4
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 384,
+   "y": 408,
+   "scale": 1.4
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1592,
+   "y": 64,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1656,
+   "y": 152,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1632,
+   "y": 72,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1704,
+   "y": 104,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1720,
+   "y": 72,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1832,
+   "y": 88,
+   "scale": 2.9
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1904,
+   "y": 80,
+   "scale": 2.9
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1544,
+   "y": 40,
+   "scale": 2.9
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1776,
+   "y": 144,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 1600,
+   "y": 184,
+   "scale": 2.2
+  },
+  {
+   "name": "decor-pond-lilypad-pair",
+   "x": 1528,
+   "y": 88,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1512,
+   "y": 56,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1568,
+   "y": 104,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1120,
+   "y": 152,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-white",
+   "x": 1544,
+   "y": 72,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1592,
+   "y": 96,
+   "scale": 1.5
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1632,
+   "y": 96,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 1760,
+   "y": 152,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 1696,
+   "y": 224,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1736,
+   "y": 200,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1792,
+   "y": 192,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1776,
+   "y": 184,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1888,
+   "y": 120,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 1816,
+   "y": 160,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2232,
+   "y": 40,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2152,
+   "y": 96,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 1944,
+   "y": 112,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2040,
+   "y": 96,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1824,
+   "y": 48,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1960,
+   "y": 120,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2072,
+   "y": 120,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 2016,
+   "y": 144,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 2384,
+   "y": 176,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 2528,
+   "y": 304,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1504,
+   "y": 48,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2272,
+   "y": 120,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2320,
+   "y": 64,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2496,
+   "y": 136,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2400,
+   "y": 128,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2328,
+   "y": 128,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2504,
+   "y": 216,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2456,
+   "y": 184,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2544,
+   "y": 248,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2496,
+   "y": 256,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2544,
+   "y": 80,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2472,
+   "y": 120,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2544,
+   "y": 160,
+   "scale": 2.1
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 2400,
+   "y": 320,
+   "scale": 2.1
+  },
+  {
+   "name": "boulder-pile",
+   "x": 2240,
+   "y": 104,
+   "scale": 1.75
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 2360,
+   "y": 192,
+   "scale": 1.75
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 2424,
+   "y": 168,
+   "scale": 1.75
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 2312,
+   "y": 136,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 2352,
+   "y": 144,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 2304,
+   "y": 160,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 2232,
+   "y": 112,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 2456,
+   "y": 216,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2424,
+   "y": 208,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2456,
+   "y": 288,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2304,
+   "y": 192,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2248,
+   "y": 136,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2208,
+   "y": 104,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2104,
+   "y": 112,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2144,
+   "y": 104,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 1936,
+   "y": 136,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1888,
+   "y": 160,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 2416,
+   "y": 248,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 2408,
+   "y": 224,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-dead",
+   "x": 2360,
+   "y": 240,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2392,
+   "y": 472,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2448,
+   "y": 432,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2528,
+   "y": 384,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2528,
+   "y": 512,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2512,
+   "y": 456,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2520,
+   "y": 656,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2424,
+   "y": 664,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2312,
+   "y": 608,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2400,
+   "y": 560,
+   "scale": 2.8
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2480,
+   "y": 624,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-barnacle-rocks",
+   "x": 2336,
+   "y": 632,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-barnacle-rocks",
+   "x": 2376,
+   "y": 536,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 2216,
+   "y": 576,
+   "scale": 3.0
+  },
+  {
+   "name": "decor-forest-pebbles",
+   "x": 2232,
+   "y": 600,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-forest-pebbles",
+   "x": 2296,
+   "y": 528,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-forest-root-stubs",
+   "x": 2320,
+   "y": 440,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 2240,
+   "y": 488,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 2360,
+   "y": 352,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-forest-root-stubs",
+   "x": 1864,
+   "y": 240,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-forest-root-stubs",
+   "x": 1880,
+   "y": 248,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 1864,
+   "y": 232,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1504,
+   "y": 448,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1536,
+   "y": 496,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1592,
+   "y": 472,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1424,
+   "y": 488,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1664,
+   "y": 744,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1552,
+   "y": 752,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 1680,
+   "y": 824,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1616,
+   "y": 760,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1624,
+   "y": 712,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1496,
+   "y": 464,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1768,
+   "y": 528,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1592,
+   "y": 376,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1720,
+   "y": 456,
+   "scale": 3.0
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1616,
+   "y": 512,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1648,
+   "y": 528,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1472,
+   "y": 488,
+   "scale": 1.75
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1808,
+   "y": 520,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1720,
+   "y": 520,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1768,
+   "y": 480,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1856,
+   "y": 528,
+   "scale": 1.25
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1872,
+   "y": 496,
+   "scale": 1.25
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1856,
+   "y": 488,
+   "scale": 2.6
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 1816,
+   "y": 552,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 1440,
+   "y": 568,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1528,
+   "y": 512,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1768,
+   "y": 528,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1080,
+   "y": 144,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 928,
+   "y": 48,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 536,
+   "y": 56,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 520,
+   "y": 48,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1440,
+   "y": 576,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1824,
+   "y": 560,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1552,
+   "y": 80,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1976,
+   "y": 680,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2016,
+   "y": 664,
+   "scale": 2.55
+  },
+  {
+   "name": "decal-meadow-pebbles",
+   "x": 2008,
+   "y": 672,
+   "scale": 2.55,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 2024,
+   "y": 680,
+   "scale": 1.8
+  },
+  {
+   "name": "rock-cluster",
+   "x": 2072,
+   "y": 656,
+   "scale": 1.8
+  },
+  {
+   "name": "decor-mg-cattails",
+   "x": 1880,
+   "y": 536,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 1936,
+   "y": 560,
+   "scale": 1.8
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1528,
+   "y": 688,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1496,
+   "y": 640,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1520,
+   "y": 656,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1584,
+   "y": 704,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1600,
+   "y": 736,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1960,
+   "y": 640,
+   "scale": 1.8,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-cattails",
+   "x": 1672,
+   "y": 856,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lotus-pads",
+   "x": 1720,
+   "y": 872,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1720,
+   "y": 880,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 1848,
+   "y": 184,
+   "scale": 1.3
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1944,
+   "y": 168,
+   "scale": 2.05
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1760,
+   "y": 232,
+   "scale": 2.05
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1712,
+   "y": 1104,
+   "scale": 2.3
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1800,
+   "y": 1024,
+   "scale": 2.3
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1864,
+   "y": 1088,
+   "scale": 2.3
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1816,
+   "y": 1032,
+   "scale": 2.3
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1856,
+   "y": 1000,
+   "scale": 2.3
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1616,
+   "y": 1120,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1664,
+   "y": 1080,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 1816,
+   "y": 1112,
+   "scale": 2.05
+  },
+  {
+   "name": "mg-barnacle-rocks",
+   "x": 2136,
+   "y": 1072,
+   "scale": 1.75
+  },
+  {
+   "name": "decor-forest-pebbles",
+   "x": 1840,
+   "y": 1064,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-beach-grass",
+   "x": 2104,
+   "y": 1072,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 2120,
+   "y": 1032,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 1928,
+   "y": 1064,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 2080,
+   "y": 1104,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1456,
+   "y": 624,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1400,
+   "y": 512,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1608,
+   "y": 1080,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "mg-roots-tangle",
+   "x": 1840,
+   "y": 1064,
+   "scale": 1.6
+  },
+  {
+   "name": "mangrove",
+   "x": 1904,
+   "y": 1064,
+   "scale": 2.05
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1920,
+   "y": 840,
+   "scale": 2.5,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1968,
+   "y": 824,
+   "scale": 3.0,
+   "solid": false
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 992,
+   "y": 736,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 920,
+   "y": 704,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 864,
+   "y": 688,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-pile-posts",
+   "x": 1080,
+   "y": 704,
+   "scale": 2.55
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 1024,
+   "y": 760,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-pair",
+   "x": 984,
+   "y": 784,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 984,
+   "y": 824,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-white",
+   "x": 960,
+   "y": 840,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1080,
+   "y": 736,
+   "scale": 1.7
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1112,
+   "y": 728,
+   "scale": 1.7
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 768,
+   "y": 1128,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 856,
+   "y": 1144,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 864,
+   "y": 1120,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 880,
+   "y": 1168,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 928,
+   "y": 1152,
+   "scale": 2.25
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 736,
+   "y": 1080,
+   "scale": 2.25,
+   "solid": false
+  },
+  {
+   "name": "mg-leaning-post",
+   "x": 816,
+   "y": 1176,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 352,
+   "y": 832,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 424,
+   "y": 800,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 400,
+   "y": 816,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 512,
+   "y": 824,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 488,
+   "y": 848,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 472,
+   "y": 832,
+   "scale": 1.75
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 416,
+   "y": 840,
+   "scale": 2.0
+  },
+  {
+   "name": "rock-cluster",
+   "x": 536,
+   "y": 864,
+   "scale": 1.5
+  },
+  {
+   "name": "mangrove",
+   "x": 544,
+   "y": 840,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 888,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 80,
+   "y": 912,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 144,
+   "y": 872,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 168,
+   "y": 936,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 200,
+   "y": 984,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 32,
+   "y": 912,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 64,
+   "y": 872,
+   "scale": 2.35
+  },
+  {
+   "name": "rock-cluster",
+   "x": 328,
+   "y": 1000,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 64,
+   "y": 1120,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 24,
+   "y": 1048,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 16,
+   "y": 1096,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 16,
+   "y": 992,
+   "scale": 2.7
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": -16,
+   "y": 928,
+   "scale": 1.85
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 32,
+   "y": 1160,
+   "scale": 2.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 24,
+   "y": 1136,
+   "scale": 2.6,
+   "solid": false
+  },
+  {
+   "name": "mg-palm-leaning",
+   "x": 56,
+   "y": 1264,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 1288,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 72,
+   "y": 1344,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 8,
+   "y": 1360,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 1456,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 96,
+   "y": 1448,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 24,
+   "y": 1360,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 112,
+   "y": 1512,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 168,
+   "y": 1448,
+   "scale": 2.1
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 96,
+   "y": 1008,
+   "scale": 2.1
+  },
+  {
+   "name": "boulder-pile",
+   "x": 120,
+   "y": 1408,
+   "scale": 2.1
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 360,
+   "y": 1544,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 432,
+   "y": 1568,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 408,
+   "y": 1512,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 520,
+   "y": 1568,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 560,
+   "y": 1520,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 320,
+   "y": 1480,
+   "scale": 2.0
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 216,
+   "y": 1488,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 360,
+   "y": 1456,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 208,
+   "y": 1424,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 72,
+   "y": 1144,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1712,
+   "y": 528,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1584,
+   "y": 768,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1944,
+   "y": 672,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1704,
+   "y": 1112,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 864,
+   "y": 696,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 296,
+   "y": 1520,
+   "scale": 1.7
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 272,
+   "y": 1488,
+   "scale": 1.7
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 296,
+   "y": 1504,
+   "scale": 1.7
+  },
+  {
+   "name": "mg-mushroom-stump",
+   "x": 488,
+   "y": 1368,
+   "scale": 1.4
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 672,
+   "y": 1352,
+   "scale": 1.8
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 632,
+   "y": 1376,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 632,
+   "y": 1312,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 728,
+   "y": 1352,
+   "scale": 1.3
+  },
+  {
+   "name": "mg-stump-root",
+   "x": 656,
+   "y": 1400,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-flower-bush",
+   "x": 640,
+   "y": 1432,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 696,
+   "y": 1400,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 696,
+   "y": 1392,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 456,
+   "y": 1120,
+   "scale": 2.05
+  },
+  {
+   "name": "mg-mossy-log",
+   "x": 264,
+   "y": 1296,
+   "scale": 2.05
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1032,
+   "y": 1232,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1088,
+   "y": 1200,
+   "scale": 2.5
+  },
+  {
+   "name": "rock-cluster",
+   "x": 984,
+   "y": 1224,
+   "scale": 2.5
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1152,
+   "y": 1168,
+   "scale": 2.5,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1104,
+   "y": 1160,
+   "scale": 2.5,
+   "solid": false
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 64,
+   "y": 1792,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 1720,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 128,
+   "y": 1736,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 24,
+   "y": 1656,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 88,
+   "y": 1632,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-coconut-palm",
+   "x": 104,
+   "y": 1624,
+   "scale": 2.5
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 240,
+   "y": 1520,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 200,
+   "y": 1496,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 184,
+   "y": 1736,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 200,
+   "y": 1720,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 200,
+   "y": 1544,
+   "scale": 2.25
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 272,
+   "y": 1688,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 480,
+   "y": 1584,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 136,
+   "y": 1792,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 160,
+   "y": 1680,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 296,
+   "y": 1672,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 704,
+   "y": 1776,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 744,
+   "y": 1728,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 776,
+   "y": 1664,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 816,
+   "y": 1808,
+   "scale": 2.6
+  },
+  {
+   "name": "mg-bamboo",
+   "x": 840,
+   "y": 1744,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 920,
+   "y": 1768,
+   "scale": 1.8
+  },
+  {
+   "name": "rock-cluster",
+   "x": 984,
+   "y": 1760,
+   "scale": 1.8
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 608,
+   "y": 1544,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 912,
+   "y": 1192,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 952,
+   "y": 1728,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 896,
+   "y": 1728,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 880,
+   "y": 1768,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 920,
+   "y": 1776,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 880,
+   "y": 1776,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 760,
+   "y": 1744,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 872,
+   "y": 1688,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 984,
+   "y": 1744,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 704,
+   "y": 1776,
+   "scale": 2.0,
+   "solid": false
+  },
+  {
+   "name": "mg-rowboat",
+   "x": 1016,
+   "y": 1536,
+   "scale": 2.35
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1000,
+   "y": 1472,
+   "scale": 2.05
+  },
+  {
+   "name": "rock-cluster",
+   "x": 920,
+   "y": 1480,
+   "scale": 2.05
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 952,
+   "y": 1456,
+   "scale": 2.4,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 896,
+   "y": 1512,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-white",
+   "x": 944,
+   "y": 1552,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-white",
+   "x": 1008,
+   "y": 1576,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-s",
+   "x": 960,
+   "y": 1576,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1048,
+   "y": 1568,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 984,
+   "y": 1560,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-cattails",
+   "x": 1080,
+   "y": 1536,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 944,
+   "y": 1568,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1048,
+   "y": 1576,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 896,
+   "y": 1480,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 208,
+   "y": 1552,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 280,
+   "y": 1696,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 496,
+   "y": 1584,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 152,
+   "y": 1784,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 696,
+   "y": 1784,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 776,
+   "y": 1136,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 984,
+   "y": 832,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1024,
+   "y": 768,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 344,
+   "y": 832,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 472,
+   "y": 848,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 488,
+   "y": 856,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 736,
+   "y": 1376,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 768,
+   "y": 1368,
+   "scale": 2.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 728,
+   "y": 1344,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 672,
+   "y": 1720,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 400,
+   "y": 1720,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 528,
+   "y": 1656,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 560,
+   "y": 1672,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 640,
+   "y": 1568,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lotus-pads",
+   "x": 688,
+   "y": 1480,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 704,
+   "y": 1448,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 568,
+   "y": 1648,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 712,
+   "y": 1472,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 568,
+   "y": 1680,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 400,
+   "y": 1728,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 696,
+   "y": 1488,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-s",
+   "x": 512,
+   "y": 1776,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-pair",
+   "x": 544,
+   "y": 1776,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 528,
+   "y": 1784,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 664,
+   "y": 1792,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 176,
+   "y": 1784,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 232,
+   "y": 1552,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 152,
+   "y": 1528,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1264,
+   "y": 1352,
+   "scale": 2.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1392,
+   "y": 1400,
+   "scale": 2.6,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1256,
+   "y": 1384,
+   "scale": 2.6,
+   "solid": false
+  },
+  {
+   "name": "mg-mossy-rocks",
+   "x": 1320,
+   "y": 1368,
+   "scale": 2.25
+  },
+  {
+   "name": "decor-mg-shell-pile",
+   "x": 1336,
+   "y": 1472,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decal-meadow-pebbles",
+   "x": 1064,
+   "y": 1448,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decal-meadow-pebbles",
+   "x": 1120,
+   "y": 1392,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "decal-meadow-pebbles",
+   "x": 1336,
+   "y": 1424,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1120,
+   "y": 1344,
+   "scale": 1.3
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1520,
+   "y": 1624,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1600,
+   "y": 1600,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1568,
+   "y": 1568,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1616,
+   "y": 1776,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1696,
+   "y": 1544,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1664,
+   "y": 1664,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 1456,
+   "y": 1728,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1576,
+   "y": 1688,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-dead",
+   "x": 1736,
+   "y": 1704,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1584,
+   "y": 1736,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1688,
+   "y": 1816,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1672,
+   "y": 1760,
+   "scale": 2.45
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1752,
+   "y": 1776,
+   "scale": 2.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1448,
+   "y": 1760,
+   "scale": 2.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1568,
+   "y": 1744,
+   "scale": 2.15
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1632,
+   "y": 1792,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-root-spikes",
+   "x": 1776,
+   "y": 1552,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1560,
+   "y": 1776,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1480,
+   "y": 1760,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1784,
+   "y": 1552,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1784,
+   "y": 1784,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1536,
+   "y": 1736,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 600,
+   "y": 848,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 608,
+   "y": 944,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 528,
+   "y": 904,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 640,
+   "y": 872,
+   "scale": 2.55
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 688,
+   "y": 952,
+   "scale": 2.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 696,
+   "y": 896,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 256,
+   "y": 752,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 40,
+   "y": 680,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-s",
+   "x": 64,
+   "y": 696,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 336,
+   "y": 600,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 40,
+   "y": 688,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 264,
+   "y": 760,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 2000,
+   "y": 1360,
+   "scale": 2.4
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 1912,
+   "y": 1336,
+   "scale": 2.4
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2096,
+   "y": 1328,
+   "scale": 2.4
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1872,
+   "y": 1336,
+   "scale": 2.4
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 2160,
+   "y": 1328,
+   "scale": 1.7
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1896,
+   "y": 1360,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 2120,
+   "y": 1368,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 2128,
+   "y": 1264,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2392,
+   "y": 1256,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2464,
+   "y": 1168,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2312,
+   "y": 1232,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2488,
+   "y": 1272,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2456,
+   "y": 1240,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2536,
+   "y": 1104,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2520,
+   "y": 1160,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2544,
+   "y": 1216,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 2552,
+   "y": 1248,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2552,
+   "y": 1360,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2544,
+   "y": 1240,
+   "scale": 1.85
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 2464,
+   "y": 1208,
+   "scale": 1.85
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 2528,
+   "y": 1288,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-wide",
+   "x": 2560,
+   "y": 1576,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-tree-dead",
+   "x": 2432,
+   "y": 1304,
+   "scale": 2.15
+  },
+  {
+   "name": "mg-tree-dead",
+   "x": 2400,
+   "y": 1272,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2552,
+   "y": 1472,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2408,
+   "y": 1872,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 2504,
+   "y": 1864,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 2576,
+   "y": 1776,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-root-arch",
+   "x": 2600,
+   "y": 1656,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 2560,
+   "y": 1648,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2200,
+   "y": 1856,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2064,
+   "y": 1864,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2128,
+   "y": 1888,
+   "scale": 1.9
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 2312,
+   "y": 1888,
+   "scale": 2.85
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 2280,
+   "y": 1776,
+   "scale": 2.85
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 2048,
+   "y": 1368,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 2344,
+   "y": 1256,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 2448,
+   "y": 1296,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 2504,
+   "y": 1576,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 2528,
+   "y": 1600,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1744,
+   "y": 1784,
+   "scale": 1.95,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 2408,
+   "y": 1328,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lotus-pads",
+   "x": 1824,
+   "y": 1744,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2112,
+   "y": 1712,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2032,
+   "y": 1744,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2112,
+   "y": 1792,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 2184,
+   "y": 1736,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1496,
+   "y": 1392,
+   "scale": 2.55
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1568,
+   "y": 1304,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1440,
+   "y": 1352,
+   "scale": 1.8
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1488,
+   "y": 1320,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1616,
+   "y": 1344,
+   "scale": 2.25
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1664,
+   "y": 1336,
+   "scale": 2.25
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 1560,
+   "y": 1312,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1608,
+   "y": 1344,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1632,
+   "y": 1352,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1960,
+   "y": 1360,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2344,
+   "y": 1264,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2416,
+   "y": 1336,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1656,
+   "y": 1360,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1552,
+   "y": 1320,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1568,
+   "y": 1328,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1992,
+   "y": 1376,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2472,
+   "y": 1312,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2496,
+   "y": 1296,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2504,
+   "y": 1312,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1784,
+   "y": 1736,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1512,
+   "y": 1752,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1720,
+   "y": 1328,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-pair",
+   "x": 1856,
+   "y": 1376,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 1960,
+   "y": 1416,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 2064,
+   "y": 1472,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 2104,
+   "y": 1472,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-pink",
+   "x": 2032,
+   "y": 1392,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lotus-white",
+   "x": 2224,
+   "y": 1336,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 2248,
+   "y": 1320,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2168,
+   "y": 1272,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2184,
+   "y": 1288,
+   "scale": 1.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 2264,
+   "y": 1592,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lotus-pads",
+   "x": 2448,
+   "y": 1696,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-lilypads",
+   "x": 2296,
+   "y": 1600,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 2416,
+   "y": 1576,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2296,
+   "y": 1608,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2424,
+   "y": 1584,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2080,
+   "y": 1480,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 2248,
+   "y": 1328,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1848,
+   "y": 1384,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1960,
+   "y": 1424,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1832,
+   "y": 1752,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2288,
+   "y": 776,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 2336,
+   "y": 736,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 2360,
+   "y": 784,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 2408,
+   "y": 728,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2456,
+   "y": 744,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 2496,
+   "y": 712,
+   "scale": 2.5
+  },
+  {
+   "name": "rock-cluster",
+   "x": 2104,
+   "y": 1032,
+   "scale": 1.15
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 560,
+   "y": 224,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 488,
+   "y": 168,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 616,
+   "y": 224,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 528,
+   "y": 176,
+   "scale": 2.1
+  },
+  {
+   "name": "mg-grove-large",
+   "x": 848,
+   "y": 392,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 776,
+   "y": 360,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 728,
+   "y": 328,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 648,
+   "y": 280,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 696,
+   "y": 248,
+   "scale": 2.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 704,
+   "y": 272,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 680,
+   "y": 240,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 840,
+   "y": 304,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 752,
+   "y": 272,
+   "scale": 1.85
+  },
+  {
+   "name": "mg-tree-small",
+   "x": 952,
+   "y": 432,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1016,
+   "y": 416,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1040,
+   "y": 488,
+   "scale": 2.35
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1000,
+   "y": 448,
+   "scale": 1.55
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 880,
+   "y": 416,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 968,
+   "y": 472,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 944,
+   "y": 472,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-cattails",
+   "x": 928,
+   "y": 408,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 832,
+   "y": 408,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 888,
+   "y": 424,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 960,
+   "y": 480,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1080,
+   "y": 480,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 888,
+   "y": 384,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 832,
+   "y": 384,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1160,
+   "y": 376,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-reeds",
+   "x": 1184,
+   "y": 392,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-l",
+   "x": 1144,
+   "y": 400,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 928,
+   "y": 440,
+   "scale": 1.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 904,
+   "y": 392,
+   "scale": 1.35
+  },
+  {
+   "name": "rock-cluster",
+   "x": 968,
+   "y": 432,
+   "scale": 1.35
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1224,
+   "y": 248,
+   "scale": 1.35
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1256,
+   "y": 240,
+   "scale": 1.95
+  },
+  {
+   "name": "mg-nipa-palm",
+   "x": 1184,
+   "y": 248,
+   "scale": 1.95
+  },
+  {
+   "name": "mg-tree-tall",
+   "x": 1216,
+   "y": 224,
+   "scale": 1.95
+  },
+  {
+   "name": "decor-mg-duckweed",
+   "x": 1208,
+   "y": 264,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1160,
+   "y": 256,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-ripple-s",
+   "x": 1248,
+   "y": 248,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-pond-lilypad-m",
+   "x": 1224,
+   "y": 280,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "mg-leaning-post",
+   "x": 1384,
+   "y": 784,
+   "scale": 2.2
+  },
+  {
+   "name": "mg-pile-posts",
+   "x": 1144,
+   "y": 872,
+   "scale": 2.2
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1408,
+   "y": 800,
+   "scale": 1.9
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1176,
+   "y": 888,
+   "scale": 1.9
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1360,
+   "y": 768,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1344,
+   "y": 776,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1200,
+   "y": 864,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1128,
+   "y": 856,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "mg-mooring-post",
+   "x": 1264,
+   "y": 984,
+   "scale": 1.7
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1416,
+   "y": 816,
+   "scale": 1.25
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1112,
+   "y": 896,
+   "scale": 1.25
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1152,
+   "y": 912,
+   "scale": 1.5
+  },
+  {
+   "name": "decor-mg-seedlings",
+   "x": 1216,
+   "y": 800,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1312,
+   "y": 1000,
+   "scale": 1.5
+  },
+  {
+   "name": "mg-fern-bush",
+   "x": 1344,
+   "y": 1000,
+   "scale": 0.9
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1384,
+   "y": 936,
+   "scale": 0.9
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1456,
+   "y": 920,
+   "scale": 1.4
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1416,
+   "y": 904,
+   "scale": 2.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1480,
+   "y": 912,
+   "scale": 2.05,
+   "solid": false
+  },
+  {
+   "name": "decor-mg-reed-grass",
+   "x": 1224,
+   "y": 984,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mg-wrecked-boat",
+   "x": 1208,
+   "y": 656,
+   "scale": 1.75
+  },
+  {
+   "name": "mg-rock-fishbone",
+   "x": 2384,
+   "y": 976,
+   "scale": 1.75
+  },
+  {
+   "name": "decal-beach-beach-grass",
+   "x": 1360,
+   "y": 824,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-beach-grass",
+   "x": 1232,
+   "y": 912,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-coconut-half",
+   "x": 232,
+   "y": 288,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "mg-torch",
+   "x": 2160,
+   "y": 480,
+   "scale": 1.55
+  },
+  {
+   "name": "mg-signpost",
+   "x": 1368,
+   "y": 872,
+   "scale": 1.3
+  },
+  {
+   "name": "decor-forest-pebbles",
+   "x": 1992,
+   "y": 832,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 1952,
+   "y": 848,
+   "solid": false
+  },
+  {
+   "name": "decal-beach-pebbles-pair",
+   "x": 2424,
+   "y": 976,
+   "solid": false
+  },
+  {
+   "name": "mg-net-frame",
+   "x": 424,
+   "y": 1096,
+   "scale": 2.0
+  },
+  {
+   "name": "mg-fish-rack",
+   "x": 248,
+   "y": 264,
+   "scale": 1.2
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 1296,
+  "y": 1712
+ },
+ "entries": [
+  {
+   "name": "south",
+   "x": 1296,
+   "y": 1712
+  },
+  {
+   "name": "north",
+   "x": 1296,
+   "y": 80
+  }
+ ],
+ "exits": [
+  {
+   "to": "thung-na",
+   "entry": "east",
+   "label": "ทุ่งนาริมคลอง",
+   "x": 1088,
+   "y": 1760,
+   "w": 384,
+   "h": 32
+  },
+  {
+   "to": "peat",
+   "entry": "south",
+   "label": "ป่าพรุสวนยาง",
+   "x": 1120,
+   "y": 0,
+   "w": 224,
+   "h": 32
+  }
+ ],
+ "npcs": [
+  {
+   "npc": "npc_shaman",
+   "x": 272,
+   "y": 304
+  },
+  {
+   "npc": "npc_mangrove_fisher",
+   "x": 1200,
+   "y": 1616
+  }
+ ],
+ "spawns": [
+  {
+   "monster": "macaque",
+   "count": 6,
+   "x": 1056,
+   "y": 1280,
+   "w": 480,
+   "h": 256
+  },
+  {
+   "monster": "mangrove-crab",
+   "count": 6,
+   "x": 32,
+   "y": 928,
+   "w": 768,
+   "h": 576
+  },
+  {
+   "monster": "horseshoe-crab",
+   "count": 6,
+   "x": 1792,
+   "y": 768,
+   "w": 736,
+   "h": 384
+  },
+  {
+   "monster": "fishing-tiger",
+   "count": 6,
+   "x": 1024,
+   "y": 768,
+   "w": 576,
+   "h": 288
+  },
+  {
+   "monster": "mangrove-python",
+   "count": 6,
+   "x": 1600,
+   "y": 128,
+   "w": 416,
+   "h": 416
+  },
+  {
+   "monster": "water-spirit",
+   "count": 1,
+   "x": 2016,
+   "y": 128,
+   "w": 448,
+   "h": 416
+  }
+ ]
+}

@@ -1,0 +1,1042 @@
+[
+ {
+  "id": "shaman_v1_a1",
+  "slot": "a1",
+  "tier": 1,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "เรียกกุมารทอง",
+  "iconId": "icon_shaman_a1",
+  "short": "เรียกกุมารทอง 1 ตน ตีเป้าเดียวกับเรา มอนหันไปตีกุมารก่อน",
+  "desc": "เรียกกุมารทอง 1 ตน ตีเป้าเดียวกับเรา มอนหันไปตีกุมารก่อน",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "sp": 40,
+  "cooldownSec": 20,
+  "target": "self",
+  "summon": "kumarn",
+  "basis": "matk",
+  "notes": [
+   "เรียกผี (shared/summonConfig.ts) · ผุดตามจังหวะวงอาคมของเอฟเฟกต์",
+   "ผู้ใช้สั่ง 2026-10-30 (หมอผีดาเมจต่ำ): แรงกุมาร 60–100 → 90–150% MATK"
+  ],
+  "effects": [
+   {
+    "stat": "summonAtkPct",
+    "label": "แรงกุมาร (% MATK ต่อครั้ง)",
+    "base": 90,
+    "perLevel": 15.0,
+    "values": [
+     90,
+     105,
+     120,
+     135,
+     150
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "summonHpPct",
+    "label": "เลือดกุมาร (% เลือดเรา)",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "อยู่นาน",
+    "base": 30,
+    "perLevel": 0.0,
+    "values": [
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_a2",
+  "slot": "a2",
+  "tier": 1,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ลูกไฟผีโพง",
+  "iconId": "icon_shaman_a2",
+  "short": "ยิงลูกไฟผีโพงใส่เป้าเดียว ระยะไกล",
+  "desc": "ยิงลูกไฟผีโพงใส่เป้าเดียว ระยะไกล",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "sp": 28,
+  "cooldownSec": 4,
+  "target": "mob",
+  "range": 5,
+  "basis": "matk",
+  "notes": [
+   "ดาเมจเวท (MATK) · ลงตรงเฟรมลูกไฟระเบิด",
+   "ผู้ใช้สั่ง 2026-10-30 (หมอผีดาเมจต่ำ): คูลดาวน์ 7 → 4 วิ · ดาเมจ 200–280 → 286–400%"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 286,
+    "perLevel": 28.5,
+    "values": [
+     286,
+     314,
+     343,
+     371,
+     400
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_a3",
+  "slot": "a3",
+  "tier": 1,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "วิญญาณหิวกระหาย",
+  "iconId": "icon_shaman_v3_spirit",
+  "short": "วิญญาณไล่กัดเป้าและมอนรอบ ๆ ดูดเลือดคืนผู้ร่าย",
+  "desc": "วิญญาณไล่กัดเป้าและมอนรอบ ๆ ดูดเลือดคืนผู้ร่าย",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "sp": 48,
+  "cooldownSec": 14,
+  "target": "mob",
+  "range": 5,
+  "radius": 2,
+  "maxTargets": 5,
+  "basis": "matk",
+  "notes": [
+   "แทนฝูงผีพราย (ผู้ใช้สั่ง 2026-10-29) · กลไก/เอฟเฟกต์แบบสายมนตร์ดำ mage_dark_a3 · วิญญาณ 9 ตัววนกัดเป้า ทุกเป้าโดนครบดาเมจรวม · ดูดเลือดทุกครั้งที่กัด"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวม",
+    "base": 270,
+    "perLevel": 30.0,
+    "values": [
+     270,
+     300,
+     330,
+     360,
+     390
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 8,
+    "perLevel": 1.75,
+    "values": [
+     8,
+     10,
+     11,
+     13,
+     15
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_p1",
+  "slot": "p1",
+  "tier": 1,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ญาณผี",
+  "iconId": "icon_shaman_p1",
+  "short": "SP สูงสุดเพิ่มถาวร",
+  "desc": "SP สูงสุดเพิ่มถาวร",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 3,
+    "perLevel": 3.0,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_p2",
+  "slot": "p2",
+  "tier": 1,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "มนตร์คุมผี",
+  "iconId": "icon_shaman_p2",
+  "short": "ผีที่เรียกตีแรงขึ้นถาวร",
+  "desc": "ผีที่เรียกตีแรงขึ้นถาวร",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "summonDmgPct",
+    "label": "ผีตีแรง",
+    "base": 4,
+    "perLevel": 4.0,
+    "values": [
+     4,
+     8,
+     12,
+     16,
+     20
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_p3",
+  "slot": "p3",
+  "tier": 1,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "สัญญาผี",
+  "iconId": "icon_shaman_p3",
+  "short": "ผีอยู่นานและเลือดมากขึ้น · เลเวล 5 เรียกกุมารได้ 2 ตน",
+  "desc": "ผีอยู่นานและเลือดมากขึ้น · เลเวล 5 เรียกกุมารได้ 2 ตน",
+  "maxLevel": 5,
+  "reqLevel": 10,
+  "costPerLevel": 1,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "summonDurSec",
+    "label": "ผีอยู่นาน",
+    "base": 3,
+    "perLevel": 3.0,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": " วิ",
+    "prefix": "+"
+   },
+   {
+    "stat": "summonHpUpPct",
+    "label": "เลือดผี",
+    "base": 5,
+    "perLevel": 5.0,
+    "values": [
+     5,
+     10,
+     15,
+     20,
+     25
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "summonMaxAdd",
+    "label": "เรียกเพิ่ม (ตน)",
+    "base": 0,
+    "perLevel": 0.25,
+    "values": [
+     0,
+     0,
+     0,
+     0,
+     1
+    ],
+    "unit": "",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v1_b1",
+  "slot": "b1",
+  "tier": 1,
+  "kind": "buff",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ผีเฝ้ากาย",
+  "iconId": "icon_shaman_buff",
+  "short": "วิญญาณคุ้มตัว ลดดาเมจที่เราโดน",
+  "desc": "วิญญาณคุ้มตัว ลดดาเมจที่เราโดน",
+  "maxLevel": 5,
+  "reqLevel": 15,
+  "costPerLevel": 1,
+  "sp": 48,
+  "cooldownSec": 45,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "defPct",
+    "label": "ป้องกัน",
+    "base": 8,
+    "perLevel": 3.0,
+    "values": [
+     8,
+     11,
+     14,
+     17,
+     20
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 4.0,
+    "values": [
+     20,
+     24,
+     28,
+     32,
+     36
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v2_a1",
+  "slot": "a4",
+  "tier": 2,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ปลุกผีพรายฝูง",
+  "iconId": "icon_shaman_v2_a1",
+  "short": "ปลุกผีพราย 3 ตนขึ้นจากพื้นมาช่วยตี",
+  "desc": "ปลุกผีพราย 3 ตนขึ้นจากพื้นมาช่วยตี",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 180,
+  "cooldownSec": 30,
+  "target": "self",
+  "summon": "phrai",
+  "basis": "matk",
+  "notes": [
+   "ผีผุดทีละตนตามจังหวะเอฟเฟกต์"
+  ],
+  "effects": [
+   {
+    "stat": "summonCount",
+    "label": "จำนวน",
+    "base": 3,
+    "perLevel": 0.0,
+    "values": [
+     3,
+     3,
+     3,
+     3,
+     3
+    ],
+    "unit": " ตน"
+   },
+   {
+    "stat": "summonAtkPct",
+    "label": "แรงผี (% MATK ต่อครั้ง)",
+    "base": 40,
+    "perLevel": 5.0,
+    "values": [
+     40,
+     45,
+     50,
+     55,
+     60
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "อยู่นาน",
+    "base": 20,
+    "perLevel": 0.0,
+    "values": [
+     20,
+     20,
+     20,
+     20,
+     20
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v2_a2",
+  "slot": "a5",
+  "tier": 2,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "วิญญาณอาฆาต",
+  "iconId": "icon_shaman_v2_a2",
+  "short": "หัวผี 6 ตัวพุ่งไล่ล่าเป้าและมอนรอบ ๆ",
+  "desc": "หัวผี 6 ตัวพุ่งไล่ล่าเป้าและมอนรอบ ๆ",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 256,
+  "cooldownSec": 11,
+  "target": "mob",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "matk",
+  "notes": [
+   "หัวผี i ไล่เป้าที่ i % จำนวน · ดาเมจลงตอนหัวผีถึงเป้า (จำลองการบินตามระยะ)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวม",
+    "base": 600,
+    "perLevel": 65.0,
+    "values": [
+     600,
+     665,
+     730,
+     795,
+     860
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v2_a3",
+  "slot": "a6",
+  "tier": 2,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "คำสาปทุกข์ทรมาน",
+  "iconId": "icon_shaman_v3_curse",
+  "short": "สาปมอนทุกตัวในวง ดวงตาต้องสาปค้างผ่าลงต่อเนื่อง และติดพิษ",
+  "desc": "สาปมอนทุกตัวในวง ดวงตาต้องสาปค้างผ่าลงต่อเนื่อง และติดพิษ",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 3,
+  "sp": 432,
+  "cooldownSec": 15,
+  "target": "mob",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 6,
+  "basis": "matk",
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1000,
+    "perLevel": 112.5,
+    "values": [
+     1000,
+     1110,
+     1225,
+     1340,
+     1450
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 18,
+    "perLevel": 4.5,
+    "values": [
+     18,
+     22,
+     26,
+     30,
+     36
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 12,
+    "perLevel": 2,
+    "values": [
+     12,
+     14,
+     16,
+     18,
+     20
+    ],
+    "unit": " วิ"
+   }
+  ],
+  "notes": [
+   "แทนพิธีเรียกปอบ (ผู้ใช้สั่ง 2026-10-29) · เอฟเฟกต์ curse2 (shaman_dark_v2_pack) · ดวงตาค้าง ~6 วิ ผ่าลง 11 จังหวะ รวมเท่าดาเมจในตาราง · ติดพิษ",
+   "ผู้ใช้สั่ง 2026-10-29: คูลดาวน์ 60 → 15 วิ ลดดาเมจตาม (3,600–5,200 → 1,000–1,450%) · พิษนาน 8–12 → 12–20 วิ"
+  ]
+ },
+ {
+  "id": "shaman_v2_b1",
+  "slot": "b2",
+  "tier": 2,
+  "kind": "buff",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ยันต์สะกดผี",
+  "iconId": "icon_shaman_v2_buff",
+  "short": "ผีที่เรียกตีเร็วขึ้นและดูดเลือดให้เรา",
+  "desc": "ผีที่เรียกตีเร็วขึ้นและดูดเลือดให้เรา",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 45,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "summonAspdPct",
+    "label": "ผีตีเร็ว",
+    "base": 15,
+    "perLevel": 5.0,
+    "values": [
+     15,
+     20,
+     25,
+     30,
+     35
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "summonLeechPct",
+    "label": "ดูดเลือด (% ดาเมจผี)",
+    "base": 1,
+    "perLevel": 0.5,
+    "values": [
+     1,
+     1.5,
+     2,
+     2.5,
+     3
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v2_p1",
+  "slot": "p4",
+  "tier": 2,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "กายอาคม",
+  "iconId": "icon_shaman_v2_p1",
+  "short": "ร่างกายลงอาคม HP สูงสุดเพิ่มขึ้น",
+  "desc": "ร่างกายลงอาคม HP สูงสุดเพิ่มขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3.0,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_a1",
+  "slot": "a7",
+  "tier": 3,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "เวทกลืนกิน",
+  "iconId": "icon_shaman_v3_a1",
+  "short": "ปากผีกลืนเป้าเดียว กัด 4 ครั้ง ดูดชีวิตคืนผู้ร่าย",
+  "desc": "ปากผีกลืนเป้าเดียว กัด 4 ครั้ง ดูดชีวิตคืนผู้ร่าย",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 90,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 7,
+  "basis": "matk",
+  "notes": [
+   "ขั้น 3 หมอผี (ผู้ใช้อนุมัติ 2026-10-29 · เอฟเฟกต์ shaman_v3_pack · ไอคอน Eight Mythic Spirit Ability Icons)",
+   "ตัวเลขจากเวทกลืนกินสายมนตร์ดำ (mage_dark_t1) · SP ×2",
+   "ผู้ใช้สั่ง 2026-10-30 (หมอผีดาเมจต่ำ): ดาเมจ ×2.5 (510–816 → 1275–2040%)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวม (4 ครั้ง)",
+    "base": 1275,
+    "perLevel": 191.25,
+    "values": [
+     1275,
+     1468,
+     1658,
+     1850,
+     2040
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 25,
+    "perLevel": 3.75,
+    "values": [
+     25,
+     29,
+     33,
+     36,
+     40
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_a2",
+  "slot": "a8",
+  "tier": 3,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "พิธีสังเวยวิญญาณ",
+  "iconId": "icon_shaman_v3_a2",
+  "short": "พิธีกวาดทุกตัวรอบตัวผู้ร่าย ดูดเลือดคืน",
+  "desc": "พิธีกวาดทุกตัวรอบตัวผู้ร่าย เสาวิญญาณผ่าลง ดูดเลือดคืน",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 520,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 5,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "matk",
+  "notes": [
+   "ขั้น 3 หมอผี (ผู้ใช้อนุมัติ 2026-10-29 · เอฟเฟกต์ shaman_v3_pack · ไอคอน Eight Mythic Spirit Ability Icons)",
+   "ตัวเลขจากพิธีสังเวยวิญญาณสายมนตร์ดำ (mage_dark_u1) · SP ×2 · ดูดเลือด 10% ผมตั้งเอง (แพ็กให้ 0.15 ชั่วคราว)",
+   "ผู้ใช้สั่ง 2026-10-30 (หมอผีดาเมจต่ำ): ดาเมจ ×2.5 (1950–2700 → 4875–6750%)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวม",
+    "base": 4875,
+    "perLevel": 468.75,
+    "values": [
+     4875,
+     5345,
+     5812,
+     6282,
+     6750
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 10,
+    "perLevel": 0.0,
+    "values": [
+     10,
+     10,
+     10,
+     10,
+     10
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_a3",
+  "slot": "a9",
+  "tier": 3,
+  "kind": "active",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ขบวนผีร้อยตน",
+  "iconId": "icon_shaman_v3_a3",
+  "short": "ขบวนผีพราย ผีโพง กระสือ ปอบ พุ่งถล่มเป้าและรอบ ๆ (ท่าไม้ตาย)",
+  "desc": "ขบวนผีพราย ผีโพง กระสือ ปอบ และวิญญาณอาฆาต พุ่งถล่มเป้าและมอนรอบ ๆ ดูดเลือดคืนเล็กน้อย",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 480,
+  "cooldownSec": 30,
+  "target": "mob",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "matk",
+  "notes": [
+   "ขั้น 3 หมอผี (ผู้ใช้อนุมัติ 2026-10-29 · เอฟเฟกต์ shaman_v3_pack · ไอคอน Eight Mythic Spirit Ability Icons)",
+   "ผู้ใช้เลือก: ไม้ตายตีหมู่ 2,500→3,500% · SP 480 · CD 30 วิ · ดูดเลือด 5%",
+   "ผู้ใช้สั่ง 2026-10-30 (หมอผีดาเมจต่ำ): ดาเมจ ×2.5 (2500–3500 → 6250–8750%)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวม",
+    "base": 6250,
+    "perLevel": 625.0,
+    "values": [
+     6250,
+     6875,
+     7500,
+     8125,
+     8750
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 5,
+    "perLevel": 0.0,
+    "values": [
+     5,
+     5,
+     5,
+     5,
+     5
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_b1",
+  "slot": "b3",
+  "tier": 3,
+  "kind": "buff",
+  "class": "shaman",
+  "implemented": true,
+  "name": "พลังกุมารทอง",
+  "iconId": "icon_shaman_v3_buff",
+  "short": "ผีที่เรียกตีแรงขึ้น และ MATK เพิ่ม",
+  "desc": "เสาแสงทองลงกุมารทอง ผีที่เรียกตีแรงขึ้น และ MATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 120,
+  "cooldownSec": 45,
+  "target": "self",
+  "basis": "matk",
+  "notes": [
+   "ขั้น 3 หมอผี (ผู้ใช้อนุมัติ 2026-10-29 · เอฟเฟกต์ shaman_v3_pack · ไอคอน Eight Mythic Spirit Ability Icons)"
+  ],
+  "effects": [
+   {
+    "stat": "summonDmgPct",
+    "label": "ผีตีแรง",
+    "base": 20,
+    "perLevel": 3.75,
+    "values": [
+     20,
+     24,
+     28,
+     31,
+     35
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 10,
+    "perLevel": 2.0,
+    "values": [
+     10,
+     12,
+     14,
+     16,
+     18
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2.0,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_s1",
+  "slot": "s1",
+  "tier": 3,
+  "kind": "buff",
+  "class": "shaman",
+  "implemented": true,
+  "name": "เรียกผียักษ์ดูดเลือด",
+  "iconId": "icon_shaman_v3_s1",
+  "short": "ผียักษ์ลอยติดตัว กัดเป้าอัตโนมัติ ทุกครั้งที่กัดดูดเลือดให้เรา 50%",
+  "desc": "ผียักษ์ดูดเลือดลอยติดตัวหมอผี กัดเป้าหรือมอนใกล้สุดอัตโนมัติทุก 2.6 วิ ทุกครั้งที่กัดดูดเลือดให้เรา 50% ของดาเมจ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 300,
+  "cooldownSec": 60,
+  "target": "self",
+  "basis": "matk",
+  "notes": [
+   "ขั้น 3 หมอผี (ผู้ใช้อนุมัติ 2026-10-29 · เอฟเฟกต์ shaman_v3_pack · ไอคอน Eight Mythic Spirit Ability Icons)",
+   "ผู้ใช้สั่ง 2026-10-29: ทำงานแบบหมัดวิญญาณของมวย (บัฟ ลอยติดตัว ตีอัตโนมัติ) ไม่ใช่ผีที่เดินเอง · กัดทุก 2.6 วิ ตามจังหวะเอฟเฟกต์ blood_yaksha · ดูดเลือด 50% · อยู่ 30 วิ · แรง 80→120% MATK ต่อครั้ง"
+  ],
+  "effects": [
+   {
+    "stat": "spiritPct",
+    "label": "ผียักษ์กัด (% MATK ต่อครั้ง)",
+    "base": 80,
+    "perLevel": 10,
+    "values": [
+     80,
+     90,
+     100,
+     110,
+     120
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 50,
+    "perLevel": 0,
+    "values": [
+     50,
+     50,
+     50,
+     50,
+     50
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 0,
+    "values": [
+     30,
+     30,
+     30,
+     30,
+     30
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_p1",
+  "slot": "p5",
+  "tier": 3,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "อาคมมืดแก่กล้า",
+  "iconId": "icon_shaman_v3_drain",
+  "short": "MATK เพิ่มถาวร",
+  "desc": "MATK เพิ่มถาวร",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "ผู้ใช้สั่ง 2026-10-30 \"เพิ่มสกิลติดตัวให้หมอผีอีก ต้องมีเท่าสายของอาชีพอื่น\" · ขั้น 3 พาสซีฟ 3 ท่า Lv100 แต้มละ 2 (เท่าพาสซีฟประจำสายอาชีพอื่น) · ตัวเลข/ชื่อผมตั้ง · ไอคอนชั่วคราว (ใช้ภาพที่มีอยู่)"
+  ],
+  "effects": [
+   {
+    "stat": "matkPct",
+    "label": "MATK",
+    "base": 2,
+    "perLevel": 2.0,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_p2",
+  "slot": "p6",
+  "tier": 3,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "จ้าวแห่งผี",
+  "iconId": "icon_shaman_p2",
+  "short": "ผีที่เรียก (กุมาร/พราย) ตีแรงและเร็วขึ้นถาวร",
+  "desc": "ผีที่เรียก (กุมาร/พราย) ตีแรงและเร็วขึ้นถาวร",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "ผู้ใช้สั่ง 2026-10-30 \"เพิ่มสกิลติดตัวให้หมอผีอีก ต้องมีเท่าสายของอาชีพอื่น\" · ขั้น 3 พาสซีฟ 3 ท่า Lv100 แต้มละ 2 (เท่าพาสซีฟประจำสายอาชีพอื่น) · ตัวเลข/ชื่อผมตั้ง · ไอคอนชั่วคราว (ใช้ภาพที่มีอยู่)"
+  ],
+  "effects": [
+   {
+    "stat": "summonDmgPct",
+    "label": "ผีตีแรง",
+    "base": 3,
+    "perLevel": 3.0,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "summonAspdPct",
+    "label": "ผีตีเร็ว",
+    "base": 2,
+    "perLevel": 2.0,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "shaman_v3_p3",
+  "slot": "p7",
+  "tier": 3,
+  "kind": "passive",
+  "class": "shaman",
+  "implemented": true,
+  "name": "ตาทิพย์หมอผี",
+  "iconId": "icon_shaman_p1",
+  "short": "โอกาสคริติคอลเพิ่มถาวร (เวทหมอผีติดคริ)",
+  "desc": "โอกาสคริติคอลเพิ่มถาวร (เวทหมอผีติดคริ)",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "ผู้ใช้สั่ง 2026-10-30 \"เพิ่มสกิลติดตัวให้หมอผีอีก ต้องมีเท่าสายของอาชีพอื่น\" · ขั้น 3 พาสซีฟ 3 ท่า Lv100 แต้มละ 2 (เท่าพาสซีฟประจำสายอาชีพอื่น) · ตัวเลข/ชื่อผมตั้ง · ไอคอนชั่วคราว (ใช้ภาพที่มีอยู่)"
+  ],
+  "effects": [
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 2,
+    "perLevel": 2.0,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

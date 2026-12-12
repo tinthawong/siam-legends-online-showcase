@@ -1,0 +1,22 @@
+{
+  "_note": "ร้านค้าต่อ NPC (ใช้เมื่อ ITEM_SOURCES_ENABLED เปิด · shared/itemSources.ts สร้างรายการจากกฎด้านล่าง อ่านเลเวลที่ใส่ได้/tier/สาย/ช่องจาก equipment_stats.json เดิม ไม่ลิสต์ id ซ้ำมือ) · กฎชนิด {tier, slots} = ทุกชิ้นของ tier นั้นในช่องเหล่านั้น (ข้ามไอเทม legacy) · ownClass:true = อาวุธเฉพาะสายอาชีพของผู้ซื้อ (ไม่มีอาชีพ = ไม่เห็น/ซื้อไม่ได้ ตรวจที่ server) · minLevel 'wear' = ต้องถึงเลเวลที่ใส่ได้ · maxLevel = ขายเฉพาะเลเวลไม่เกินนี้ · fixed = ราคาคงที่ต่อช่อง (T1 ราคาเดิมจาก classes.json) · ไม่มี fixed = ราคาจากสูตร: ราคา = นาทีฟาร์มของช่อง × เบี้ยต่อนาทีที่เลเวลที่ใส่ได้ (เบี้ยต่อตัวของมอนปกติเลเวลใกล้ที่สุดใน monsters.json × ตัวต่อนาที = 60 ÷ secPerKill) ปัด roundSig หลักสำคัญ · หมวก T1/T2 เป็น id เดิมที่ตั้ง legacy จึงไม่ขาย",
+  "params": {
+    "secPerKill": 8.7,
+    "minutes": { "weapon": 30, "armor": 30, "head_top": 25, "garment": 20, "shoes": 20 },
+    "roundSig": 2
+  },
+  "npcs": {
+    "npc_weapon": {
+      "title": "ร้านพ่อค้าอาวุธ",
+      "sell": [
+        { "set": 1, "slots": ["armor", "garment", "shoes"], "maxLevel": 9, "fixed": { "armor": 40, "garment": 30, "shoes": 30 } },
+        { "set": 2, "slots": ["armor", "garment", "shoes", "head_top"], "minLevel": "wear" },
+        { "set": 2, "slots": ["weapon"], "minLevel": "wear", "ownClass": true }
+      ]
+    },
+    "npc_potion": {
+      "title": "แม่ค้ายา",
+      "sell": [{ "item": "potion_red" }, { "item": "potion_sky" }, { "item": "potion_red_mid" }, { "item": "potion_sky_mid" }, { "item": "potion_red_big" }, { "item": "potion_sky_big" }, { "item": "potion_red_xl" }, { "item": "potion_sky_xl" }, { "item": "potion_red_jar" }, { "item": "potion_sky_jar" }, { "item": "potion_purple" }, { "item": "potion_hp2000" }, { "item": "potion_hp5000" }, { "item": "potion_sp2000" }, { "item": "potion_sp5000" }]
+    }
+  }
+}

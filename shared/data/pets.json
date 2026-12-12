@@ -1,0 +1,57 @@
+[
+  {
+    "id": "pet_01",
+    "name": "ช้างน้อย",
+    "sprite": "elephant",
+    "pickRadius": 8
+  },
+  {
+    "id": "pet_monkey",
+    "name": "ลิงกัง",
+    "sprite": "monkey",
+    "frame": 48,
+    "pickRadius": 8,
+    "product": "pet_monkey"
+  },
+  {
+    "id": "pet_dog",
+    "name": "ลูกหมาไทยหลังอาน",
+    "sprite": "dog",
+    "pickRadius": 8,
+    "product": "pet_dog"
+  },
+  {
+    "id": "pet_chick",
+    "name": "ลูกไก่ไทย",
+    "sprite": "chick",
+    "pickRadius": 8,
+    "product": "pet_chick"
+  },
+  {
+    "id": "pet_golden_carp",
+    "name": "ปลาตะเพียนทองน้อย",
+    "sprite": "golden_carp",
+    "frame": 88,
+    "pickRadius": 8,
+    "cols": 9,
+    "rows": 11,
+    "frames": 9,
+    "idleRows": {
+      "S": 1,
+      "SE": 2,
+      "E": 3,
+      "NE": 4,
+      "N": 5
+    },
+    "walkRows": {
+      "S": 6,
+      "SE": 7,
+      "E": 8,
+      "NE": 9,
+      "N": 10
+    },
+    "scale": 0.45,
+    "floatPx": 12,
+    "cardDays": 30
+  }
+]

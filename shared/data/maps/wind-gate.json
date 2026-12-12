@@ -1,0 +1,709 @@
+{
+ "id": "wind-gate",
+ "name": "ซากประตูลม",
+ "width": 96,
+ "height": 64,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGWWGGWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWGGWWGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWGGGGWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWGGGGWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWGGGGWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWGGGWWWGGGGGGGGWWWGGGWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGWGGGGGGGGGGGGWGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWGGGGGWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWWGGWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWWWWGGWWWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWWWWWWGGWWWWWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWGGGGGGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "h9a-02",
+   "x": 1392,
+   "y": 760,
+   "solid": false
+  },
+  {
+   "name": "h9a-02",
+   "x": 1688,
+   "y": 768,
+   "flipX": true,
+   "solid": false
+  },
+  {
+   "name": "h9a-11",
+   "x": 2184,
+   "y": 768,
+   "solid": false
+  },
+  {
+   "name": "h9a-11",
+   "x": 1176,
+   "y": 504,
+   "flipX": true,
+   "solid": false
+  },
+  {
+   "name": "h9a-12",
+   "x": 1200,
+   "y": 280,
+   "solid": false
+  },
+  {
+   "name": "h9a-12",
+   "x": 1880,
+   "y": 1736,
+   "solid": false
+  },
+  {
+   "name": "h9a-22",
+   "x": 1296,
+   "y": 1576,
+   "solid": false
+  },
+  {
+   "name": "h9a-22",
+   "x": 2120,
+   "y": 1176,
+   "flipX": true,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 1184,
+   "y": 1456,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 1080,
+   "y": 1816,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 2416,
+   "y": 592,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 2672,
+   "y": 776,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 2240,
+   "y": 1176,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 768,
+   "y": 704,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 1200,
+   "y": 424,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "h9b-00",
+   "x": 344,
+   "y": 400,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 376,
+   "y": 424,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 800,
+   "y": 720,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 1232,
+   "y": 432,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 1080,
+   "y": 440,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 2280,
+   "y": 1184,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 2456,
+   "y": 592,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 2320,
+   "y": 584,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 2704,
+   "y": 760,
+   "solid": false
+  },
+  {
+   "name": "h9b-01",
+   "x": 2648,
+   "y": 808,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 2016,
+   "y": 1568,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 1824,
+   "y": 1464,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 2384,
+   "y": 1408,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 2528,
+   "y": 1224,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 2136,
+   "y": 672,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 912,
+   "y": 880,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 776,
+   "y": 888,
+   "scale": 1.35,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 392,
+   "y": 728,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 592,
+   "y": 656,
+   "scale": 1.65,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 464,
+   "y": 664,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 616,
+   "y": 1368,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 736,
+   "y": 1104,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 1000,
+   "y": 1536,
+   "scale": 1.55,
+   "solid": false
+  },
+  {
+   "name": "h9b-02",
+   "x": 1112,
+   "y": 1544,
+   "solid": false
+  },
+  {
+   "name": "h9b-22",
+   "x": 1688,
+   "y": 1040,
+   "solid": false
+  },
+  {
+   "name": "h9b-12",
+   "x": 2560,
+   "y": 1440,
+   "solid": false
+  },
+  {
+   "name": "h9b-12",
+   "x": 2088,
+   "y": 1744,
+   "solid": false
+  },
+  {
+   "name": "h9b-11",
+   "x": 2008,
+   "y": 1744,
+   "solid": false
+  },
+  {
+   "name": "h9b-11",
+   "x": 2488,
+   "y": 1448,
+   "solid": false
+  },
+  {
+   "name": "h9b-11",
+   "x": 2816,
+   "y": 1120,
+   "solid": false
+  },
+  {
+   "name": "h9b-11",
+   "x": 2736,
+   "y": 1160,
+   "solid": false
+  },
+  {
+   "name": "h9b-11",
+   "x": 2560,
+   "y": 392,
+   "solid": false
+  },
+  {
+   "name": "h9b-10",
+   "x": 456,
+   "y": 560,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 720,
+   "y": 528,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 928,
+   "y": 1128,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 952,
+   "y": 1768,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 1792,
+   "y": 1808,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 2520,
+   "y": 1352,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 2072,
+   "y": 1120,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 2240,
+   "y": 848,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 2568,
+   "y": 640,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 2424,
+   "y": 440,
+   "solid": false
+  },
+  {
+   "name": "h9b-21",
+   "x": 1992,
+   "y": 368,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2328,
+   "y": 1456,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2216,
+   "y": 1472,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2528,
+   "y": 896,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2408,
+   "y": 904,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2248,
+   "y": 368,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 2344,
+   "y": 392,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 1488,
+   "y": 304,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 1584,
+   "y": 312,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 712,
+   "y": 376,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 816,
+   "y": 360,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 664,
+   "y": 896,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 528,
+   "y": 888,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 752,
+   "y": 1440,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 864,
+   "y": 1472,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 1488,
+   "y": 1552,
+   "solid": false
+  },
+  {
+   "name": "h9a-10",
+   "x": 1592,
+   "y": 1552,
+   "solid": false
+  },
+  {
+   "name": "h9a-20",
+   "x": 2008,
+   "y": 1720,
+   "solid": false
+  },
+  {
+   "name": "h9a-20",
+   "x": 2584,
+   "y": 1200,
+   "solid": false
+  },
+  {
+   "name": "h9a-20",
+   "x": 2656,
+   "y": 656,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "h9a-20",
+   "x": 1992,
+   "y": 296,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "h9a-20",
+   "x": 1104,
+   "y": 128,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "h9a-00",
+   "x": 1272,
+   "y": 744,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "h9a-00",
+   "x": 1832,
+   "y": 752,
+   "flipX": true,
+   "scale": 0.9,
+   "solid": false
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 208,
+  "y": 944
+ },
+ "entries": [
+  {
+   "name": "west",
+   "x": 272,
+   "y": 944
+  },
+  {
+   "name": "east",
+   "x": 2800,
+   "y": 944
+  }
+ ],
+ "exits": [
+  {
+   "to": "violet-storm",
+   "entry": "east",
+   "label": "กลับพายุฟ้าม่วง",
+   "x": 128,
+   "y": 896,
+   "w": 96,
+   "h": 96
+  },
+  {
+   "to": "frost-isle",
+   "entry": "west",
+   "label": "ไปเกาะถัดไป",
+   "x": 2880,
+   "y": 896,
+   "w": 96,
+   "h": 96
+  }
+ ],
+ "dummies": [],
+ "npcs": [],
+ "spawns": [
+  {
+   "monster": "wind-garuda",
+   "count": 8,
+   "x": 608,
+   "y": 128,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "wind-garuda",
+   "count": 8,
+   "x": 608,
+   "y": 1472,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "conch-giant",
+   "count": 8,
+   "x": 1408,
+   "y": 64,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "wind-flag-spirit",
+   "count": 8,
+   "x": 2208,
+   "y": 128,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "golden-wheel-asura",
+   "count": 8,
+   "x": 2336,
+   "y": 704,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "golden-wheel-asura",
+   "count": 8,
+   "x": 480,
+   "y": 704,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "wind-gate-golem",
+   "count": 8,
+   "x": 2208,
+   "y": 1472,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "conch-giant",
+   "count": 8,
+   "x": 1408,
+   "y": 1536,
+   "w": 288,
+   "h": 224
+  },
+  {
+   "monster": "phraphai-wind-god",
+   "count": 1,
+   "x": 1376,
+   "y": 832,
+   "w": 352,
+   "h": 256
+  }
+ ]
+}

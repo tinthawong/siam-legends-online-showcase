@@ -1,0 +1,267 @@
+[
+ {
+  "id": "dual_v2_a1",
+  "slot": "a4",
+  "tier": 2,
+  "kind": "active",
+  "class": "twinblade",
+  "implemented": true,
+  "name": "ฟันฟ้าแยกเมฆ",
+  "iconId": "icon_dual_v2_1",
+  "short": "ฟันกากบาทเหนือเป้าหมายไกล 7 ช่อง ท้องฟ้าแตกเป็นรอย ลำแสงพุ่งลงกลางเป้า ศัตรูรอบข้างโดนคลื่นปะทุ",
+  "desc": "ฟันกากบาทเหนือเป้าหมายไกล 7 ช่อง ท้องฟ้าแตกเป็นรอย ลำแสงพุ่งลงกลางเป้า ศัตรูรอบข้างโดนคลื่นปะทุ",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 28,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 7,
+  "radius": 4,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "ดาเมจแบ่งตามเฟรม: ฟัน 15% + 15% แล้วลำแสง 70% (ตัวอื่นรอบเป้าโดนลำแสง 70% ของดาเมจ)"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1000,
+    "perLevel": 100.0,
+    "values": [
+     1000,
+     1100,
+     1200,
+     1300,
+     1400
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "dual_v2_a2",
+  "slot": "a5",
+  "tier": 2,
+  "kind": "active",
+  "class": "twinblade",
+  "implemented": true,
+  "name": "พายุเพลิงน้ำแข็ง",
+  "iconId": "icon_dual_v2_2",
+  "short": "พุ่งฟันรัว 8 ครั้งด้วยดาบเพลิงและน้ำแข็ง ศัตรูในวงติดไฟและช้าลง ปิดท้ายด้วยฟันไขว้ใหญ่",
+  "desc": "พุ่งฟันรัว 8 ครั้งด้วยดาบเพลิงและน้ำแข็ง ศัตรูในวงติดไฟและช้าลง ปิดท้ายด้วยฟันไขว้ใหญ่",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 34,
+  "cooldownSec": 14,
+  "target": "mob",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "atk",
+  "notes": [
+   "ตัวอื่นรอบเป้าได้ดาเมจ 60%",
+   "ฟัน 8 ครั้ง + ฟันไขว้ใหญ่ปิดท้าย"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 1400,
+    "perLevel": 150.0,
+    "values": [
+     1400,
+     1550,
+     1700,
+     1850,
+     2000
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ช้าลง",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "burnPct",
+    "label": "ไฟลวก/วินาที (เท่าของ ATK)",
+    "base": 20,
+    "perLevel": 5.0,
+    "values": [
+     20,
+     25,
+     30,
+     35,
+     40
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "statusSec",
+    "label": "ติดไฟ+ช้า",
+    "base": 4,
+    "perLevel": 1.0,
+    "values": [
+     4,
+     5,
+     6,
+     7,
+     8
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "dual_v2_a3",
+  "slot": "a6",
+  "tier": 2,
+  "kind": "active",
+  "class": "twinblade",
+  "implemented": true,
+  "name": "อสุรานฤมิต",
+  "iconId": "icon_dual_v2_3",
+  "short": "หยุดเวลา 0.3 วิ ร่างอสุราแปดร่างพุ่งฟัน แล้วร่างจริงฟันไขว้ปิดท้าย (บอสไม่โดนมึน)",
+  "desc": "หยุดเวลา 0.3 วิ ร่างอสุราแปดร่างพุ่งฟัน แล้วร่างจริงฟันไขว้ปิดท้าย (บอสไม่โดนมึน)",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 5,
+  "radius": 4,
+  "maxTargets": 8,
+  "basis": "atk",
+  "notes": [
+   "ตัวอื่นรอบเป้าได้ดาเมจ 60% (ระเบิด+ฟันไขว้)",
+   "บอสไม่โดนมึน"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจรวมทั้งท่า",
+    "base": 3600,
+    "perLevel": 400.0,
+    "values": [
+     3600,
+     4000,
+     4400,
+     4800,
+     5200
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "หยุดเวลา (มึน)",
+    "base": 0.9,
+    "perLevel": 0.1,
+    "values": [
+     0.9,
+     1.0,
+     1.1,
+     1.2,
+     1.3
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "dual_v2_b1",
+  "slot": "b2",
+  "tier": 2,
+  "kind": "buff",
+  "class": "twinblade",
+  "implemented": true,
+  "name": "ดาบวิญญาณคู่",
+  "iconId": "icon_dual_v2_4",
+  "short": "เรียกดาบวิญญาณคู่ลอยตาม ฟันซ้ำเป้าหมายทุกจังหวะฟัน",
+  "desc": "เรียกดาบวิญญาณคู่ลอยตามตัว ฟันซ้ำใส่ศัตรูทุกจังหวะ (ทุก 1.1 วิ)",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 45,
+  "target": "self",
+  "effects": [
+   {
+    "stat": "spiritPct",
+    "label": "ดาบวิญญาณฟันซ้ำ (เท่าของ ATK)",
+    "base": 70,
+    "perLevel": 10.0,
+    "values": [
+     70,
+     80,
+     90,
+     100,
+     110
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 30,
+    "perLevel": 5.0,
+    "values": [
+     30,
+     35,
+     40,
+     45,
+     50
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "dual_v2_p1",
+  "slot": "p4",
+  "tier": 2,
+  "kind": "passive",
+  "class": "twinblade",
+  "implemented": true,
+  "name": "ขวัญเหล็กนักดาบ",
+  "iconId": "icon_dual_v2_5",
+  "short": "ใจนิ่งไม่หวั่นแม้ต้องสู้ท่ามกลางศัตรู HP สูงสุดเพิ่มขึ้น",
+  "desc": "ใจนิ่งไม่หวั่นแม้ต้องสู้ท่ามกลางศัตรู HP สูงสุดเพิ่มขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 60,
+  "costPerLevel": 2,
+  "target": "self",
+  "notes": [
+   "พาสซีฟขั้น 2 · ค่าสูงสุด +15% (ต่ำกว่าพาสซีฟขั้น 1)"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

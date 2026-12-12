@@ -1,0 +1,231 @@
+{
+ "id": "dungeon-lobby",
+ "name": "ล็อบบี้ดันเจี้ยน",
+ "width": 48,
+ "height": 32,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWGGGGGGGGGGGGGGGGWWWGGGGGGWWWWGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGWWWGGGGGGWWWWGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGWWWGGGGGGWWWWGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGWWWGGGGGGGWWWGGGGGGGGGGGGGGGWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWGGGGGGGWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "lb-potion-stall",
+   "x": 136,
+   "y": 376,
+   "scale": 0.95
+  },
+  {
+   "name": "lb-workshop",
+   "x": 296,
+   "y": 368,
+   "scale": 0.9
+  },
+  {
+   "name": "lb-noticeboard",
+   "x": 1120,
+   "y": 384,
+   "scale": 1.2
+  },
+  {
+   "name": "lb-chest",
+   "x": 1408,
+   "y": 464,
+   "scale": 1.15
+  },
+  {
+   "name": "lb-weaponrack",
+   "x": 120,
+   "y": 640
+  },
+  {
+   "name": "lb-urn",
+   "x": 1160,
+   "y": 240,
+   "scale": 0.9
+  },
+  {
+   "name": "lb-plant-l",
+   "x": 1080,
+   "y": 232,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-plant-l",
+   "x": 1224,
+   "y": 232,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-plant-s",
+   "x": 1312,
+   "y": 464,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-plant-s",
+   "x": 1496,
+   "y": 464,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-barrels",
+   "x": 1288,
+   "y": 232,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-barrels",
+   "x": 360,
+   "y": 216,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-barrels",
+   "x": 96,
+   "y": 216,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-banner",
+   "x": 536,
+   "y": 208,
+   "scale": 1.6,
+   "solid": false
+  },
+  {
+   "name": "lb-banner",
+   "x": 1000,
+   "y": 208,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "lb-banner",
+   "x": 432,
+   "y": 848,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "lb-banner",
+   "x": 1104,
+   "y": 840,
+   "scale": 1.45,
+   "solid": false
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 784,
+  "y": 912
+ },
+ "entries": [
+  {
+   "name": "south",
+   "x": 784,
+   "y": 912
+  },
+  {
+   "name": "dungeon",
+   "x": 784,
+   "y": 912
+  }
+ ],
+ "exits": [
+  {
+   "to": "nakhon-suwan",
+   "entry": "dungeon",
+   "label": "กลับนครสุวรรณ",
+   "x": 672,
+   "y": 960,
+   "w": 224,
+   "h": 64
+  },
+  {
+   "to": "dungeon-1",
+   "entry": "lobby",
+   "label": "ประตูดันเจี้ยน",
+   "x": 704,
+   "y": 192,
+   "w": 160,
+   "h": 32
+  }
+ ],
+ "dummies": [
+  {
+   "x": 336,
+   "y": 592
+  },
+  {
+   "x": 240,
+   "y": 624
+  },
+  {
+   "x": 400,
+   "y": 656
+  }
+ ],
+ "npcs": [
+  {
+   "npc": "npc_dungeon_keeper",
+   "x": 656,
+   "y": 336
+  },
+  {
+   "npc": "npc_lobby_potion",
+   "x": 144,
+   "y": 400
+  },
+  {
+   "npc": "npc_lobby_smith",
+   "x": 304,
+   "y": 400
+  },
+  {
+   "npc": "npc_scale_hunter",
+   "x": 1136,
+   "y": 432
+  }
+ ],
+ "spawns": []
+}

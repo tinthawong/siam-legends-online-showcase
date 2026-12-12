@@ -1,0 +1,333 @@
+{
+ "id": "nakhon-suwan",
+ "name": "นครสุวรรณ",
+ "width": 48,
+ "height": 32,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "ns-ns-palace",
+   "x": 768,
+   "y": 288,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-sala",
+   "x": 200,
+   "y": 256,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-pavilion",
+   "x": 1336,
+   "y": 224,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-palace-main",
+   "x": 752,
+   "y": 224,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-gatehouse",
+   "x": 760,
+   "y": 1016,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-stage-main",
+   "x": 1344,
+   "y": 416,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-chedi",
+   "x": 432,
+   "y": 192,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "ns-ns-chedi",
+   "x": 1080,
+   "y": 208,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-hall_hermit",
+   "x": 1360,
+   "y": 760,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-hall_muay",
+   "x": 352,
+   "y": 256,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-hall_gun",
+   "x": 168,
+   "y": 744,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-hall_dual",
+   "x": 176,
+   "y": 448,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-pharmacy_px",
+   "x": 1136,
+   "y": 760,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-smithy_px",
+   "x": 360,
+   "y": 768,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "ns-ns7-hall_monk",
+   "x": 1232,
+   "y": 216,
+   "scale": 0.45,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-pond",
+   "x": 568,
+   "y": 904,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-pond",
+   "x": 912,
+   "y": 896,
+   "scale": 0.6,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-tree-planter",
+   "x": 544,
+   "y": 280,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-tree-planter",
+   "x": 952,
+   "y": 288,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-pot-flower",
+   "x": 512,
+   "y": 248,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-pot-flower",
+   "x": 984,
+   "y": 264,
+   "scale": 0.7,
+   "solid": false
+  },
+  {
+   "name": "ns-lb-signpost",
+   "x": 480,
+   "y": 752,
+   "scale": 0.7,
+   "solid": false
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 752,
+  "y": 496
+ },
+ "entries": [
+  {
+   "name": "west",
+   "x": 80,
+   "y": 528
+  },
+  {
+   "name": "east",
+   "x": 1456,
+   "y": 528
+  },
+  {
+   "name": "south",
+   "x": 752,
+   "y": 912
+  },
+  {
+   "name": "pakao",
+   "x": 80,
+   "y": 528
+  },
+  {
+   "name": "newchar",
+   "x": 752,
+   "y": 496
+  },
+  {
+   "name": "dungeon",
+   "x": 912,
+   "y": 720
+  }
+ ],
+ "exits": [
+  {
+   "to": "thung-na",
+   "entry": "north",
+   "label": "ทุ่งนาริมคลอง",
+   "x": 704,
+   "y": 992,
+   "w": 128,
+   "h": 32
+  },
+  {
+   "to": "ban-pak-ao",
+   "entry": "north",
+   "label": "บ้านปากอ่าว",
+   "x": 0,
+   "y": 480,
+   "w": 32,
+   "h": 64
+  },
+  {
+   "to": "east-map",
+   "entry": "west",
+   "label": "สะพานตะวันออก",
+   "x": 1504,
+   "y": 480,
+   "w": 32,
+   "h": 64
+  }
+ ],
+ "npcs": [
+  {
+   "npc": "npc_muay",
+   "x": 272,
+   "y": 272
+  },
+  {
+   "npc": "npc_dual_sword",
+   "x": 272,
+   "y": 432
+  },
+  {
+   "npc": "npc_gunner",
+   "x": 272,
+   "y": 784
+  },
+  {
+   "npc": "npc_hermit",
+   "x": 1264,
+   "y": 240
+  },
+  {
+   "npc": "npc_monk_ns",
+   "x": 1328,
+   "y": 432
+  },
+  {
+   "npc": "npc_smith",
+   "x": 528,
+   "y": 752
+  },
+  {
+   "npc": "npc_newbie",
+   "x": 752,
+   "y": 368
+  },
+  {
+   "npc": "npc_yak_kind",
+   "x": 528,
+   "y": 368
+  },
+  {
+   "npc": "npc_potion",
+   "x": 1040,
+   "y": 752
+  },
+  {
+   "npc": "npc_storage",
+   "x": 1040,
+   "y": 240
+  },
+  {
+   "npc": "npc_deva",
+   "x": 1168,
+   "y": 240
+  },
+  {
+   "npc": "npc_shaman",
+   "x": 1360,
+   "y": 784
+  }
+ ],
+ "spawns": [],
+ "dummies": []
+}

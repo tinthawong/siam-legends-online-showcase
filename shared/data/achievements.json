@@ -1,0 +1,1018 @@
+{
+ "categories": [
+  {
+   "key": "sp",
+   "name": "พิเศษ",
+   "icon": "cat_crown.png"
+  },
+  {
+   "key": "lv",
+   "name": "เลเวล",
+   "icon": "cat_login.png"
+  },
+  {
+   "key": "hunt",
+   "name": "ล่ามอน",
+   "icon": "cat_hunt.png"
+  },
+  {
+   "key": "boss",
+   "name": "บอส",
+   "icon": "cat_boss.png"
+  },
+  {
+   "key": "enh",
+   "name": "ตีบวก",
+   "icon": "cat_enh.png"
+  },
+  {
+   "key": "gat",
+   "name": "Gathering",
+   "icon": "cat_fish.png"
+  },
+  {
+   "key": "card",
+   "name": "การ์ด",
+   "icon": "cat_card.png"
+  },
+  {
+   "key": "job",
+   "name": "อาชีพ",
+   "icon": "cat_skill.png"
+  },
+  {
+   "key": "bounty",
+   "name": "ค่าหัว",
+   "icon": "cat_tower.png"
+  },
+  {
+   "key": "pvp",
+   "name": "PvP",
+   "icon": "cat_party.png"
+  },
+  {
+   "key": "soc",
+   "name": "สังคม",
+   "icon": "cat_heart.png"
+  },
+  {
+   "key": "rich",
+   "name": "ความมั่งคั่ง",
+   "icon": "cat_bia.png"
+  }
+ ],
+ "rarity": [
+  {
+   "id": 0,
+   "name": "ทั่วไป"
+  },
+  {
+   "id": 1,
+   "name": "หายาก"
+  },
+  {
+   "id": 2,
+   "name": "มหากาพย์"
+  },
+  {
+   "id": 3,
+   "name": "ตำนาน"
+  },
+  {
+   "id": 4,
+   "name": "จำกัด"
+  }
+ ],
+ "achievements": [
+  {
+   "id": 0,
+   "category": "sp",
+   "name": "ร่วมทดสอบ Close Beta",
+   "condition": "เข้าเล่นในช่วง Close Beta",
+   "title": "ผู้บุกเบิกแห่งสยาม",
+   "rarity": 4,
+   "goal": 1,
+   "icon": "cat_crown.png"
+  },
+  {
+   "id": 1,
+   "category": "lv",
+   "name": "ก้าวแรกของการผจญภัย",
+   "condition": "ถึง Lv 10",
+   "title": "นักเดินทางหน้าใหม่",
+   "rarity": 0,
+   "goal": 10,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 2,
+   "category": "lv",
+   "name": "เริ่มคุ้นมือ",
+   "condition": "ถึง Lv 20",
+   "title": "นักผจญภัย",
+   "rarity": 0,
+   "goal": 20,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 3,
+   "category": "lv",
+   "name": "ผู้ไม่ยอมแพ้",
+   "condition": "ถึง Lv 30",
+   "title": "ผู้ไม่ยอมแพ้",
+   "rarity": 0,
+   "goal": 30,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 4,
+   "category": "lv",
+   "name": "กล้าแกร่ง",
+   "condition": "ถึง Lv 50",
+   "title": "ผู้กล้าแห่งสยาม",
+   "rarity": 1,
+   "goal": 50,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 5,
+   "category": "lv",
+   "name": "ขุนศึก",
+   "condition": "ถึง Lv 70",
+   "title": "ขุนศึก",
+   "rarity": 1,
+   "goal": 70,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 6,
+   "category": "lv",
+   "name": "แม่ทัพ",
+   "condition": "ถึง Lv 90",
+   "title": "แม่ทัพ",
+   "rarity": 2,
+   "goal": 90,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 7,
+   "category": "lv",
+   "name": "จอมทัพ",
+   "condition": "ถึง Lv 100",
+   "title": "จอมทัพสยาม",
+   "rarity": 2,
+   "goal": 100,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 8,
+   "category": "lv",
+   "name": "ตำนานมีชีวิต",
+   "condition": "ถึง Lv 120",
+   "title": "ตำนานมีชีวิต",
+   "rarity": 3,
+   "goal": 120,
+   "icon": "cat_login.png"
+  },
+  {
+   "id": 9,
+   "category": "hunt",
+   "name": "มือใหม่หัดล่า",
+   "condition": "ล้มมอน 100 ตัว",
+   "title": "มือใหม่หัดล่า",
+   "rarity": 0,
+   "goal": 100,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 10,
+   "category": "hunt",
+   "name": "นักล่าฝึกหัด",
+   "condition": "ล้มมอน 500 ตัว",
+   "title": "นักล่าฝึกหัด",
+   "rarity": 0,
+   "goal": 500,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 11,
+   "category": "hunt",
+   "name": "นักล่าตัวจริง",
+   "condition": "ล้มมอน 1,000 ตัว",
+   "title": "นักล่า",
+   "rarity": 0,
+   "goal": 1000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 12,
+   "category": "hunt",
+   "name": "พรานไพร",
+   "condition": "ล้มมอน 5,000 ตัว",
+   "title": "พรานไพร",
+   "rarity": 1,
+   "goal": 5000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 13,
+   "category": "hunt",
+   "name": "พรานใหญ่",
+   "condition": "ล้มมอน 10,000 ตัว",
+   "title": "พรานใหญ่แห่งสุวรรณ",
+   "rarity": 1,
+   "goal": 10000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 14,
+   "category": "hunt",
+   "name": "ล่าไม่หยุด",
+   "condition": "ล้มมอน 30,000 ตัว",
+   "title": "เพชฌฆาตพันศพ",
+   "rarity": 2,
+   "goal": 30000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 15,
+   "category": "hunt",
+   "name": "คมดาบไม่เคยเหงา",
+   "condition": "ล้มมอน 50,000 ตัว",
+   "title": "คมดาบพันศพ",
+   "rarity": 2,
+   "goal": 50000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 16,
+   "category": "hunt",
+   "name": "ยมทูตแห่งป่า",
+   "condition": "ล้มมอน 100,000 ตัว",
+   "title": "ยมทูตป่าหิมพานต์",
+   "rarity": 3,
+   "goal": 100000,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 17,
+   "category": "hunt",
+   "name": "ผู้ปราบพยัคฆ์",
+   "condition": "ล้มเสือสมิง 100 ตัว",
+   "title": "ผู้ปราบพยัคฆ์",
+   "rarity": 1,
+   "goal": 100,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 18,
+   "category": "hunt",
+   "name": "ผู้ปราบนาค",
+   "condition": "ล้มนาคน้ำ 100 ตัว",
+   "title": "ผู้ปราบนาค",
+   "rarity": 1,
+   "goal": 100,
+   "icon": "cat_hunt.png"
+  },
+  {
+   "id": 19,
+   "category": "boss",
+   "name": "เสือยันต์สิ้นฤทธิ์",
+   "condition": "ชนะเจ้าพยัคฆ์ยันต์ทอง",
+   "title": "ผู้พิชิตพยัคฆ์ยันต์ทอง",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 20,
+   "category": "boss",
+   "name": "ทะลุกระจก",
+   "condition": "ผ่านถ้ำกระจกมายา ระดับปกติ",
+   "title": "ผู้ทะลุกระจก",
+   "rarity": 0,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 21,
+   "category": "boss",
+   "name": "ราชันย์ใต้พิภพ",
+   "condition": "ผ่านถ้ำกระจกมายา ระดับนรก",
+   "title": "ราชันย์แห่งถ้ำมายา",
+   "rarity": 3,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 22,
+   "category": "boss",
+   "name": "ร่วมรบบอสโลก",
+   "condition": "ชนะบอสโลก 1 ครั้ง",
+   "title": "ผู้ร่วมรบบอสโลก",
+   "rarity": 0,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 23,
+   "category": "boss",
+   "name": "ศึกใหญ่",
+   "condition": "ชนะบอสโลก 10 ครั้ง",
+   "title": "ผู้ยืนหยัดในศึกใหญ่",
+   "rarity": 1,
+   "goal": 10,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 24,
+   "category": "boss",
+   "name": "ไม่เคยถอย",
+   "condition": "ชนะบอสโลก 50 ครั้ง",
+   "title": "ปราการเหล็กแห่งสยาม",
+   "rarity": 2,
+   "goal": 50,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 25,
+   "category": "boss",
+   "name": "ดาเมจอันดับหนึ่ง",
+   "condition": "ทำดาเมจสูงสุดในบอสโลก",
+   "title": "ผู้ทำลายล้าง",
+   "rarity": 3,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 26,
+   "category": "boss",
+   "name": "หอคอยสยาม",
+   "condition": "ผ่านหอคอยสยามชั้น 50",
+   "title": "ผู้พิชิตหอคอยสยาม",
+   "rarity": 2,
+   "goal": 50,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 27,
+   "category": "boss",
+   "name": "หอคอยทะลุฟ้า",
+   "condition": "ผ่านหอคอยสยามชั้น 100",
+   "title": "ผู้ยืนบนยอดหอคอย",
+   "rarity": 3,
+   "goal": 100,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 28,
+   "category": "boss",
+   "name": "ล่าบอสเดี่ยว",
+   "condition": "ชนะเจ้าพยัคฆ์ยันต์ทองแบบเดี่ยว",
+   "title": "หมาป่าเดียวดาย",
+   "rarity": 2,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 29,
+   "category": "boss",
+   "name": "สปีดรัน",
+   "condition": "ผ่านถ้ำกระจกมายาภายใน 5 นาที",
+   "title": "สายฟ้าแห่งดันเจี้ยน",
+   "rarity": 2,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 30,
+   "category": "boss",
+   "name": "ไม่ตายสักครั้ง",
+   "condition": "ผ่านดันเจี้ยนระดับยากโดยไม่ตาย",
+   "title": "ผู้ไร้รอยแผล",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_boss.png"
+  },
+  {
+   "id": 31,
+   "category": "enh",
+   "name": "ตีบวกครั้งแรก",
+   "condition": "ตีบวกอาวุธถึง +7",
+   "title": "ศิษย์ช่างตีเหล็ก",
+   "rarity": 0,
+   "goal": 7,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 32,
+   "category": "enh",
+   "name": "มือทอง",
+   "condition": "ตีบวกอาวุธถึง +10",
+   "title": "หัตถ์ทองแห่งเตาหลอม",
+   "rarity": 1,
+   "goal": 10,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 33,
+   "category": "enh",
+   "name": "ช่างใหญ่",
+   "condition": "ตีบวกอาวุธถึง +12",
+   "title": "นายช่างใหญ่",
+   "rarity": 1,
+   "goal": 12,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 34,
+   "category": "enh",
+   "name": "ไฟเตาไม่มอด",
+   "condition": "ตีบวกอาวุธถึง +15",
+   "title": "เทพช่างตีบวก",
+   "rarity": 2,
+   "goal": 15,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 35,
+   "category": "enh",
+   "name": "ค้อนสะท้านฟ้า",
+   "condition": "ตีบวกอาวุธถึง +18",
+   "title": "ค้อนสะท้านฟ้า",
+   "rarity": 2,
+   "goal": 18,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 36,
+   "category": "enh",
+   "name": "เหล็กกล้าเหนือมนุษย์",
+   "condition": "ตีบวกอาวุธถึง +20",
+   "title": "ปรมาจารย์แห่งเตาหลอม",
+   "rarity": 3,
+   "goal": 20,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 37,
+   "category": "enh",
+   "name": "ฝืนลิขิตสวรรค์",
+   "condition": "ตีบวกอาวุธถึง +22",
+   "title": "ผู้ฝืนลิขิตสวรรค์",
+   "rarity": 3,
+   "goal": 22,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 38,
+   "category": "enh",
+   "name": "ขีดสุดของโลหะ",
+   "condition": "ตีบวกอาวุธถึง +25",
+   "title": "เทพเจ้าแห่งการตีบวก",
+   "rarity": 3,
+   "goal": 25,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 39,
+   "category": "enh",
+   "name": "เกราะเหล็ก",
+   "condition": "ตีบวกชุดเกราะครบชุดถึง +10",
+   "title": "กำแพงเหล็กเดินได้",
+   "rarity": 1,
+   "goal": 10,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 40,
+   "category": "enh",
+   "name": "เกราะเทพ",
+   "condition": "ตีบวกชุดเกราะครบชุดถึง +15",
+   "title": "เกราะเทพแห่งสยาม",
+   "rarity": 2,
+   "goal": 15,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 41,
+   "category": "enh",
+   "name": "ใจไม่สลาย",
+   "condition": "ตีบวกแตก 10 ครั้ง",
+   "title": "ผู้ไม่ยอมแพ้ต่อโชคชะตา",
+   "rarity": 1,
+   "goal": 10,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 42,
+   "category": "enh",
+   "name": "ดวงกุด",
+   "condition": "ตีบวกแตก 100 ครั้ง",
+   "title": "ผู้ถูกเตาหลอมสาป",
+   "rarity": 2,
+   "goal": 100,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 43,
+   "category": "enh",
+   "name": "โชคฟ้าประทาน",
+   "condition": "ตีบวกสำเร็จติดกัน 10 ครั้งโดยไม่ใช้ยันต์",
+   "title": "ผู้เป็นที่รักของเทพเตาหลอม",
+   "rarity": 3,
+   "goal": 10,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 44,
+   "category": "enh",
+   "name": "เลื่อนคุณภาพ",
+   "condition": "เลื่อนคุณภาพอุปกรณ์เป็นสีแดง",
+   "title": "ผู้หลอมหินแดง",
+   "rarity": 2,
+   "goal": 1,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 45,
+   "category": "enh",
+   "name": "ใส่ธาตุ",
+   "condition": "ใส่ธาตุให้อาวุธครบ 6 ธาตุ",
+   "title": "ผู้กุมหกธาตุ",
+   "rarity": 2,
+   "goal": 6,
+   "icon": "cat_enh.png"
+  },
+  {
+   "id": 46,
+   "category": "gat",
+   "name": "ตกปลาริมน้ำ",
+   "condition": "ตกปลา 100 ตัว",
+   "title": "นักตกปลาริมเจ้าพระยา",
+   "rarity": 0,
+   "goal": 100,
+   "icon": "cat_fish.png"
+  },
+  {
+   "id": 47,
+   "category": "gat",
+   "name": "นักตกปลามือฉมัง",
+   "condition": "ตกปลา 5,000 ตัว",
+   "title": "เจ้าแห่งสายน้ำ",
+   "rarity": 2,
+   "goal": 5000,
+   "icon": "cat_fish.png"
+  },
+  {
+   "id": 48,
+   "category": "gat",
+   "name": "ปลาทองนำโชค",
+   "condition": "ตกปลาทองหายาก 10 ตัว",
+   "title": "ราชาปลาทอง",
+   "rarity": 2,
+   "goal": 10,
+   "icon": "cat_fish.png"
+  },
+  {
+   "id": 49,
+   "category": "gat",
+   "name": "ขุดแร่",
+   "condition": "ขุดแร่ 1,000 ครั้ง",
+   "title": "ขุนเหมือง",
+   "rarity": 1,
+   "goal": 1000,
+   "icon": "cat_mine.png"
+  },
+  {
+   "id": 50,
+   "category": "gat",
+   "name": "เก็บสมุนไพร",
+   "condition": "เก็บสมุนไพร 1,000 ครั้ง",
+   "title": "หมอยาแห่งป่า",
+   "rarity": 1,
+   "goal": 1000,
+   "icon": "cat_craft.png"
+  },
+  {
+   "id": 51,
+   "category": "gat",
+   "name": "ยาวิเศษ",
+   "condition": "ปรุงยาระดับสูง 100 ขวด",
+   "title": "หมอหลวง",
+   "rarity": 2,
+   "goal": 100,
+   "icon": "cat_craft.png"
+  },
+  {
+   "id": 52,
+   "category": "gat",
+   "name": "ตกปลาเป็นพันธุ์",
+   "condition": "ตกปลาครบทุกสายพันธุ์",
+   "title": "นักมีนวิทยา",
+   "rarity": 3,
+   "goal": 40,
+   "icon": "cat_fish.png"
+  },
+  {
+   "id": 53,
+   "category": "gat",
+   "name": "เพชรในหิน",
+   "condition": "ขุดได้เพชรหายาก 10 เม็ด",
+   "title": "ผู้พบเพชรในตม",
+   "rarity": 2,
+   "goal": 10,
+   "icon": "cat_mine.png"
+  },
+  {
+   "id": 54,
+   "category": "gat",
+   "name": "ขุนเหมืองใหญ่",
+   "condition": "ขุดแร่ 10,000 ครั้ง",
+   "title": "เจ้าพ่อเหมืองแร่",
+   "rarity": 2,
+   "goal": 10000,
+   "icon": "cat_mine.png"
+  },
+  {
+   "id": 55,
+   "category": "card",
+   "name": "นักสะสม",
+   "condition": "สะสมการ์ด 10 ใบ",
+   "title": "นักสะสมการ์ด",
+   "rarity": 0,
+   "goal": 10,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 56,
+   "category": "card",
+   "name": "สมุดการ์ด",
+   "condition": "สะสมการ์ด 50 ใบ",
+   "title": "ผู้รอบรู้แห่งสมุดภาพ",
+   "rarity": 1,
+   "goal": 50,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 57,
+   "category": "card",
+   "name": "ห้องสมุดมีชีวิต",
+   "condition": "สะสมการ์ด 100 ใบ",
+   "title": "บรรณารักษ์แห่งตำนาน",
+   "rarity": 2,
+   "goal": 100,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 58,
+   "category": "card",
+   "name": "การ์ดทอง",
+   "condition": "ได้รับการ์ดทอง 1 ใบ",
+   "title": "ผู้ถือการ์ดทอง",
+   "rarity": 2,
+   "goal": 1,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 59,
+   "category": "card",
+   "name": "ใส่การ์ดครบ",
+   "condition": "ใส่การ์ดครบทุกช่องอุปกรณ์",
+   "title": "ผู้ครบเครื่อง",
+   "rarity": 1,
+   "goal": 5,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 60,
+   "category": "card",
+   "name": "การ์ดบอสครบชุด",
+   "condition": "สะสมการ์ดบอสครบทุกใบ",
+   "title": "ผู้สะกดวิญญาณบอส",
+   "rarity": 3,
+   "goal": 12,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 61,
+   "category": "card",
+   "name": "การ์ดทองครบ",
+   "condition": "ได้รับการ์ดทอง 10 ใบ",
+   "title": "ราชันย์การ์ดทอง",
+   "rarity": 3,
+   "goal": 10,
+   "icon": "cat_card.png"
+  },
+  {
+   "id": 62,
+   "category": "job",
+   "name": "เลือกเส้นทาง",
+   "condition": "เลือกอาชีพแรก",
+   "title": "ผู้เลือกเส้นทาง",
+   "rarity": 0,
+   "goal": 1,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 63,
+   "category": "job",
+   "name": "ชำนาญอาชีพ",
+   "condition": "Job Lv 30 อาชีพใดก็ได้",
+   "title": "ผู้ชำนาญอาชีพ",
+   "rarity": 1,
+   "goal": 30,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 64,
+   "category": "job",
+   "name": "ปรมาจารย์",
+   "condition": "Job Lv 50 อาชีพใดก็ได้",
+   "title": "ปรมาจารย์",
+   "rarity": 2,
+   "goal": 50,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 65,
+   "category": "job",
+   "name": "เปลี่ยนอาชีพ",
+   "condition": "เปลี่ยนอาชีพขั้นที่ 2",
+   "title": "ผู้ก้าวข้ามขีดจำกัด",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 66,
+   "category": "job",
+   "name": "หลากวิชา",
+   "condition": "ฝึกครบทั้ง 6 อาชีพ",
+   "title": "ยอดคนหลากวิชา",
+   "rarity": 3,
+   "goal": 6,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 67,
+   "category": "job",
+   "name": "อาชีพขั้นสาม",
+   "condition": "เปลี่ยนอาชีพขั้นที่ 3",
+   "title": "ผู้บรรลุวิชา",
+   "rarity": 2,
+   "goal": 1,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 68,
+   "category": "job",
+   "name": "สกิลสูงสุด",
+   "condition": "อัปสกิลสูงสุด 1 สกิล",
+   "title": "ผู้เชี่ยวชาญเคล็ดวิชา",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_skill.png"
+  },
+  {
+   "id": 69,
+   "category": "bounty",
+   "name": "ใบประกาศแรก",
+   "condition": "ทำภารกิจค่าหัว 10 ครั้ง",
+   "title": "นักล่าค่าหัว",
+   "rarity": 0,
+   "goal": 10,
+   "icon": "cat_tower.png"
+  },
+  {
+   "id": 70,
+   "category": "bounty",
+   "name": "มือปราบ",
+   "condition": "ทำภารกิจค่าหัว 50 ครั้ง",
+   "title": "มือปราบแห่งนคร",
+   "rarity": 1,
+   "goal": 50,
+   "icon": "cat_tower.png"
+  },
+  {
+   "id": 71,
+   "category": "bounty",
+   "name": "ยมบาลค่าหัว",
+   "condition": "ทำภารกิจค่าหัว 200 ครั้ง",
+   "title": "ยมบาลแห่งใบประกาศ",
+   "rarity": 2,
+   "goal": 200,
+   "icon": "cat_tower.png"
+  },
+  {
+   "id": 72,
+   "category": "bounty",
+   "name": "ค่าหัวทอง",
+   "condition": "ทำภารกิจค่าหัวระดับทอง 20 ครั้ง",
+   "title": "นักล่าค่าหัวทองคำ",
+   "rarity": 2,
+   "goal": 20,
+   "icon": "cat_tower.png"
+  },
+  {
+   "id": 73,
+   "category": "bounty",
+   "name": "ค่าหัวพันครั้ง",
+   "condition": "ทำภารกิจค่าหัว 1,000 ครั้ง",
+   "title": "ตำนานแห่งกระดานค่าหัว",
+   "rarity": 3,
+   "goal": 1000,
+   "icon": "cat_tower.png"
+  },
+  {
+   "id": 74,
+   "category": "pvp",
+   "name": "ลงสนาม",
+   "condition": "ชนะ PvP 1 ครั้ง",
+   "title": "นักสู้หน้าใหม่",
+   "rarity": 0,
+   "goal": 1,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 75,
+   "category": "pvp",
+   "name": "นักประลอง",
+   "condition": "ชนะ PvP 10 ครั้ง",
+   "title": "นักประลอง",
+   "rarity": 0,
+   "goal": 10,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 76,
+   "category": "pvp",
+   "name": "ยอดนักสู้",
+   "condition": "ชนะ PvP 100 ครั้ง",
+   "title": "ยอดนักสู้แห่งสนามประลอง",
+   "rarity": 1,
+   "goal": 100,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 77,
+   "category": "pvp",
+   "name": "ไร้พ่าย",
+   "condition": "ชนะ PvP 500 ครั้ง",
+   "title": "ผู้ไร้พ่าย",
+   "rarity": 2,
+   "goal": 500,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 78,
+   "category": "pvp",
+   "name": "ล่าต่อเนื่อง",
+   "condition": "ชนะ PvP ติดกัน 10 ครั้ง",
+   "title": "พายุแห่งสนามรบ",
+   "rarity": 2,
+   "goal": 10,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 79,
+   "category": "pvp",
+   "name": "หนึ่งเดียว",
+   "condition": "ขึ้นอันดับ 1 สนามประลอง",
+   "title": "จ้าวสนามประลอง",
+   "rarity": 3,
+   "goal": 1,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 80,
+   "category": "pvp",
+   "name": "ศึกกิลด์",
+   "condition": "ชนะศึกกิลด์ 10 ครั้ง",
+   "title": "ทัพหน้าแห่งกิลด์",
+   "rarity": 1,
+   "goal": 10,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 81,
+   "category": "pvp",
+   "name": "ยึดเมือง",
+   "condition": "ยึดครองนครสุวรรณในศึกชิงเมือง",
+   "title": "เจ้าผู้ครองนคร",
+   "rarity": 3,
+   "goal": 1,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 82,
+   "category": "soc",
+   "name": "มีเพื่อน",
+   "condition": "มีเพื่อน 10 คน",
+   "title": "มิตรแท้",
+   "rarity": 0,
+   "goal": 10,
+   "icon": "cat_heart.png"
+  },
+  {
+   "id": 83,
+   "category": "soc",
+   "name": "ขวัญใจ",
+   "condition": "ได้รับถูกใจ 1,000 ครั้ง",
+   "title": "ขวัญใจชาวสยาม",
+   "rarity": 1,
+   "goal": 1000,
+   "icon": "cat_heart.png"
+  },
+  {
+   "id": 84,
+   "category": "soc",
+   "name": "สหาย",
+   "condition": "เข้าปาร์ตี้ 50 ครั้ง",
+   "title": "สหายร่วมรบ",
+   "rarity": 0,
+   "goal": 50,
+   "icon": "cat_party.png"
+  },
+  {
+   "id": 85,
+   "category": "soc",
+   "name": "ผู้คนรักใคร่",
+   "condition": "ได้รับถูกใจ 10,000 ครั้ง",
+   "title": "ดาวค้างฟ้าแห่งสยาม",
+   "rarity": 3,
+   "goal": 10000,
+   "icon": "cat_heart.png"
+  },
+  {
+   "id": 86,
+   "category": "soc",
+   "name": "หัวหน้ากิลด์",
+   "condition": "ก่อตั้งกิลด์",
+   "title": "ผู้นำกิลด์",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_heart.png"
+  },
+  {
+   "id": 87,
+   "category": "soc",
+   "name": "คู่หู",
+   "condition": "ผูกมิตรระดับสูงสุดกับเพื่อน 1 คน",
+   "title": "สหายตายแทนกัน",
+   "rarity": 1,
+   "goal": 1,
+   "icon": "cat_heart.png"
+  },
+  {
+   "id": 88,
+   "category": "rich",
+   "name": "เศรษฐีน้อย",
+   "condition": "มีเบี้ย 1,000,000",
+   "title": "เศรษฐีน้อย",
+   "rarity": 1,
+   "goal": 1000000,
+   "icon": "cat_bia.png"
+  },
+  {
+   "id": 89,
+   "category": "rich",
+   "name": "มหาเศรษฐี",
+   "condition": "มีเบี้ย 100,000,000",
+   "title": "มหาเศรษฐีแห่งสยาม",
+   "rarity": 3,
+   "goal": 100000000,
+   "icon": "cat_bia.png"
+  },
+  {
+   "id": 90,
+   "category": "rich",
+   "name": "เศรษฐีกลาง",
+   "condition": "มีเบี้ย 10,000,000",
+   "title": "คหบดี",
+   "rarity": 2,
+   "goal": 10000000,
+   "icon": "cat_bia.png"
+  },
+  {
+   "id": 91,
+   "category": "rich",
+   "name": "พ่อค้าใหญ่",
+   "condition": "ขายของในตลาด 1,000 ครั้ง",
+   "title": "พ่อค้าใหญ่แห่งสุวรรณ",
+   "rarity": 1,
+   "goal": 1000,
+   "icon": "cat_bia.png"
+  },
+  {
+   "id": 92,
+   "category": "rich",
+   "name": "เติมทอง",
+   "condition": "ใช้ทองรวม 10,000",
+   "title": "ผู้อุปถัมภ์ราชสำนัก",
+   "rarity": 2,
+   "goal": 10000,
+   "icon": "cat_bia.png"
+  }
+ ]
+}

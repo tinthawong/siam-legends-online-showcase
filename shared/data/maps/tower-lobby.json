@@ -1,0 +1,294 @@
+{
+ "id": "tower-lobby",
+ "name": "ล็อบบี้หอคอย",
+ "width": 48,
+ "height": 32,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWGGGGGGGGWWWWWWWWWWGGGGWWWWWWWWWGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGWWWWWWWWWWGGGGWWWWWWWWWGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGWWWWWWWWWWGGGGWWWWWWWWWGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGWWWWWWWWWWGGGGWWWWWWWWWGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGWWWWWGGGGWWWWWWGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGWWWWWGGGGWWWWWWGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGWWWWGGGGGWWWGGGGGGGGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "lb-pond",
+   "x": 168,
+   "y": 288
+  },
+  {
+   "name": "lb-pavilion",
+   "x": 208,
+   "y": 536,
+   "scale": 1.05
+  },
+  {
+   "name": "tw-banner",
+   "x": 512,
+   "y": 944,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-banner",
+   "x": 248,
+   "y": 944,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-banner",
+   "x": 1032,
+   "y": 944,
+   "flipX": true,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-banner",
+   "x": 1280,
+   "y": 944,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "lb-notice",
+   "x": 1320,
+   "y": 456,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 1176,
+   "y": 456,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 1216,
+   "y": 176,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 280,
+   "y": 200,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 576,
+   "y": 280,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 960,
+   "y": 280,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 344,
+   "y": 464,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 288,
+   "y": 784,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 904,
+   "y": 816,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 640,
+   "y": 816,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "tw-brazier",
+   "x": 1200,
+   "y": 784,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "lb-pond",
+   "x": 160,
+   "y": 816,
+   "scale": 1.05
+  },
+  {
+   "name": "lb-bench",
+   "x": 136,
+   "y": 584,
+   "scale": 0.65
+  },
+  {
+   "name": "lb-bench",
+   "x": 288,
+   "y": 592,
+   "scale": 0.75
+  },
+  {
+   "name": "lb-pot-flower",
+   "x": 280,
+   "y": 280,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-pot-flower",
+   "x": 304,
+   "y": 528,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-pot-flower",
+   "x": 1224,
+   "y": 480,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-pot-flower",
+   "x": 1408,
+   "y": 480,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-tree-planter",
+   "x": 1216,
+   "y": 248,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-tree-planter",
+   "x": 1424,
+   "y": 240,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-tree-planter",
+   "x": 280,
+   "y": 704,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-stall-small",
+   "x": 1384,
+   "y": 664,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-stall-big",
+   "x": 1256,
+   "y": 664,
+   "scale": 0.85
+  },
+  {
+   "name": "lb-tea-table",
+   "x": 1368,
+   "y": 720,
+   "scale": 0.85
+  },
+  {
+   "name": "tw-lotus-planter",
+   "x": 624,
+   "y": 880,
+   "scale": 0.85
+  },
+  {
+   "name": "tw-lotus-planter",
+   "x": 920,
+   "y": 880,
+   "scale": 0.85
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 784,
+  "y": 720
+ },
+ "entries": [
+  {
+   "name": "south",
+   "x": 784,
+   "y": 912
+  }
+ ],
+ "exits": [
+  {
+   "to": "tower",
+   "entry": "south",
+   "label": "ขึ้นหอคอย",
+   "x": 736,
+   "y": 96,
+   "w": 64,
+   "h": 64
+  },
+  {
+   "to": "nakhon-suwan",
+   "entry": "newchar",
+   "label": "กลับนครสุวรรณ",
+   "x": 704,
+   "y": 992,
+   "w": 160,
+   "h": 32
+  }
+ ],
+ "dummies": [],
+ "npcs": [],
+ "spawns": []
+}

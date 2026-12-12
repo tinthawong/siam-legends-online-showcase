@@ -1,0 +1,2316 @@
+{
+ "_note": "ค่าทั้งหมดเป็นข้อเสนอ ปรับได้ | tier: n=มอน b=บอสแมพ w=บอสโลก",
+ "dropRate": {
+  "n": 0.0001,
+  "b": 0.0005,
+  "w": 0.001
+ },
+ "sockets": {
+  "ปกติ": [
+   0,
+   1
+  ],
+  "เขียว": [
+   0,
+   1
+  ],
+  "ฟ้า": [
+   1,
+   1
+  ],
+  "ม่วง": [
+   1,
+   1
+  ],
+  "ส้ม": [
+   2,
+   2
+  ],
+  "แดง": [
+   2,
+   2
+  ]
+ },
+ "cards": [
+  {
+   "id": "card_m0_0",
+   "name": "การ์ดปูนา",
+   "monster": "ปูนา",
+   "map": "บ้านปากอ่าว",
+   "lv": 1,
+   "tier": "n",
+   "element": "ดิน",
+   "slot": "acc",
+   "fx": [
+    "LUK +1",
+    "ต้านธาตุดิน +4%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m0_1",
+   "name": "การ์ดกบบัว",
+   "monster": "กบบัว",
+   "map": "บ้านปากอ่าว",
+   "lv": 3,
+   "tier": "n",
+   "element": "น้ำ",
+   "slot": "armor",
+   "fx": [
+    "VIT +1",
+    "ต้านธาตุน้ำ +4%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m0_2",
+   "name": "การ์ดตั๊กแตนเดียว",
+   "monster": "ตั๊กแตนเดียว",
+   "map": "บ้านปากอ่าว",
+   "lv": 5,
+   "tier": "n",
+   "element": "ลม",
+   "slot": "shoes",
+   "fx": [
+    "AGI +1",
+    "ต้านธาตุลม +4%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m0_3",
+   "name": "การ์ดปลาตีน",
+   "monster": "ปลาตีน",
+   "map": "บ้านปากอ่าว",
+   "lv": 8,
+   "tier": "n",
+   "element": "น้ำ",
+   "slot": "helm",
+   "fx": [
+    "INT +1",
+    "ต้านธาตุน้ำ +4%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m0_4",
+   "name": "การ์ดปูก้ามดาบ",
+   "monster": "ปูก้ามดาบ",
+   "map": "บ้านปากอ่าว",
+   "lv": 10,
+   "tier": "n",
+   "element": "ดิน",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +2%",
+    "ต้านธาตุดิน +4%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m0_5",
+   "name": "การ์ดตะกวดเฒ่า",
+   "monster": "ตะกวดเฒ่า",
+   "map": "บ้านปากอ่าว",
+   "lv": 12,
+   "tier": "b",
+   "element": "มืด",
+   "slot": "weapon",
+   "fx": [
+    "ATK +3%",
+    "ดาเมจกับบอส +4%",
+    "ต้านธาตุมืด +6%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_0",
+   "name": "การ์ดหนูนาตัวโต",
+   "monster": "หนูนาตัวโต",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 12,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +1",
+    "ลดดาเมจกายภาพ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_1",
+   "name": "การ์ดหุ่นไล่กาผีสิง",
+   "monster": "หุ่นไล่กาผีสิง",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 14,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +1",
+    "ความเร็วเดิน +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_2",
+   "name": "การ์ดงูสามเหลี่ยม",
+   "monster": "งูสามเหลี่ยม",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 15,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +1",
+    "ต้านสถานะผิดปกติ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_3",
+   "name": "การ์ดควายคลั่ง",
+   "monster": "ควายคลั่ง",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 17,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +2%",
+    "หลบหลีก +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_4",
+   "name": "การ์ดตะขาบยักษ์",
+   "monster": "ตะขาบยักษ์",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 18,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +1",
+    "คริติคอล +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m1_5",
+   "name": "การ์ดพญาจระเข้ท่าคลอง",
+   "monster": "พญาจระเข้ท่าคลอง",
+   "map": "ทุ่งนาริมคลอง",
+   "lv": 20,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK +3%",
+    "ดาเมจกับบอส +4%",
+    "ต้านธาตุน้ำ +6%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_0",
+   "name": "การ์ดลิงแสม",
+   "monster": "ลิงแสม",
+   "map": "ป่าชายเลน",
+   "lv": 20,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +1",
+    "ความเร็วเดิน +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_1",
+   "name": "การ์ดปูแสมเกราะเหล็ก",
+   "monster": "ปูแสมเกราะเหล็ก",
+   "map": "ป่าชายเลน",
+   "lv": 22,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +1",
+    "ต้านสถานะผิดปกติ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_2",
+   "name": "การ์ดแมงดาทะเลยักษ์",
+   "monster": "แมงดาทะเลยักษ์",
+   "map": "ป่าชายเลน",
+   "lv": 24,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +2%",
+    "หลบหลีก +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_3",
+   "name": "การ์ดเสือปลา",
+   "monster": "เสือปลา",
+   "map": "ป่าชายเลน",
+   "lv": 26,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +1",
+    "คริติคอล +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_4",
+   "name": "การ์ดงูเหลือมโกงกาง",
+   "monster": "งูเหลือมโกงกาง",
+   "map": "ป่าชายเลน",
+   "lv": 28,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +1",
+    "ลดดาเมจกายภาพ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m2_5",
+   "name": "การ์ดพรายน้ำ",
+   "monster": "พรายน้ำ",
+   "map": "ป่าชายเลน",
+   "lv": 30,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK +3%",
+    "ดาเมจกับบอส +4%",
+    "ต้านธาตุน้ำ +6%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_0",
+   "name": "การ์ดยุงยักษ์",
+   "monster": "ยุงยักษ์",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 30,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +1",
+    "ต้านสถานะผิดปกติ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_1",
+   "name": "การ์ดค้างคาวกินผล",
+   "monster": "ค้างคาวกินผล",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 33,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +2%",
+    "หลบหลีก +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_2",
+   "name": "การ์ดหมูป่าพรุ",
+   "monster": "หมูป่าพรุ",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 36,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +1",
+    "คริติคอล +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_3",
+   "name": "การ์ดงูจงอาง",
+   "monster": "งูจงอาง",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 39,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +1",
+    "ลดดาเมจกายภาพ +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_4",
+   "name": "การ์ดกระสือ",
+   "monster": "กระสือ",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 42,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +1",
+    "ความเร็วเดิน +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m3_5",
+   "name": "การ์ดเสือสมิง",
+   "monster": "เสือสมิง",
+   "map": "ป่าพรุสวนยาง",
+   "lv": 45,
+   "tier": "b",
+   "element": "มืด",
+   "slot": "weapon",
+   "fx": [
+    "ATK +3%",
+    "ดาเมจกับบอส +4%",
+    "ต้านธาตุมืด +6%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m4_0",
+   "name": "การ์ดค้างคาวถ้ำ",
+   "monster": "ค้างคาวถ้ำ",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 45,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +2%",
+    "หลบหลีก +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m4_1",
+   "name": "การ์ดแมงมุมหินปูน",
+   "monster": "แมงมุมหินปูน",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 48,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +1",
+    "คริติคอล +2%"
+   ],
+   "art": null,
+   "stars": 1
+  },
+  {
+   "id": "card_m4_2",
+   "name": "การ์ดค่างถ้ำ",
+   "monster": "ค่างถ้ำ",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 51,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +1",
+    "ลดดาเมจกายภาพ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m4_3",
+   "name": "การ์ดหินงอกอสูร",
+   "monster": "หินงอกอสูร",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 54,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +1",
+    "ความเร็วเดิน +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m4_4",
+   "name": "การ์ดเปรตถ้ำ",
+   "monster": "เปรตถ้ำ",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 57,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +1",
+    "ต้านสถานะผิดปกติ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m4_5",
+   "name": "การ์ดพญาแมงป่องมรกต",
+   "monster": "พญาแมงป่องมรกต",
+   "map": "เขาหินปูนถ้ำมรกต",
+   "lv": 60,
+   "tier": "b",
+   "element": "ดิน",
+   "slot": "weapon",
+   "fx": [
+    "ATK +4%",
+    "ดาเมจกับบอส +5%",
+    "ต้านธาตุดิน +9%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_0",
+   "name": "การ์ดปลิงป่ายักษ์",
+   "monster": "ปลิงป่ายักษ์",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 60,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +2",
+    "คริติคอล +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_1",
+   "name": "การ์ดผีเสื้อพิษ",
+   "monster": "ผีเสื้อพิษ",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 64,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +2",
+    "ลดดาเมจกายภาพ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_2",
+   "name": "การ์ดลิงกังป่า",
+   "monster": "ลิงกังป่า",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 68,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +2",
+    "ความเร็วเดิน +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_3",
+   "name": "การ์ดเสือดาว",
+   "monster": "เสือดาว",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 72,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +2",
+    "ต้านสถานะผิดปกติ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_4",
+   "name": "การ์ดกระทิงดุ",
+   "monster": "กระทิงดุ",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 76,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +3%",
+    "หลบหลีก +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m5_5",
+   "name": "การ์ดพลายคลั่ง",
+   "monster": "พลายคลั่ง",
+   "map": "ป่าดิบชื้นน้ำตก",
+   "lv": 80,
+   "tier": "b",
+   "element": "ดิน",
+   "slot": "weapon",
+   "fx": [
+    "ATK +4%",
+    "ดาเมจกับบอส +5%",
+    "ต้านธาตุดิน +9%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_0",
+   "name": "การ์ดปลวกยักษ์",
+   "monster": "ปลวกยักษ์",
+   "map": "ทุ่งดินแดง",
+   "lv": 80,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +2",
+    "ลดดาเมจกายภาพ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_1",
+   "name": "การ์ดหมาไนดุ",
+   "monster": "หมาไนดุ",
+   "map": "ทุ่งดินแดง",
+   "lv": 84,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +2",
+    "ความเร็วเดิน +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_2",
+   "name": "การ์ดตะกวดเกราะแดง",
+   "monster": "ตะกวดเกราะแดง",
+   "map": "ทุ่งดินแดง",
+   "lv": 88,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +2",
+    "ต้านสถานะผิดปกติ +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_3",
+   "name": "การ์ดแร้งทุ่ง",
+   "monster": "แร้งทุ่ง",
+   "map": "ทุ่งดินแดง",
+   "lv": 92,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +3%",
+    "หลบหลีก +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_4",
+   "name": "การ์ดโกเลมดินลูกรัง",
+   "monster": "โกเลมดินลูกรัง",
+   "map": "ทุ่งดินแดง",
+   "lv": 96,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +2",
+    "คริติคอล +3%"
+   ],
+   "art": null,
+   "stars": 2
+  },
+  {
+   "id": "card_m6_5",
+   "name": "การ์ดยักษ์นักมวย",
+   "monster": "ยักษ์นักมวย",
+   "map": "ทุ่งดินแดง",
+   "lv": 100,
+   "tier": "b",
+   "element": "ไฟ",
+   "slot": "weapon",
+   "fx": [
+    "ATK +5%",
+    "ดาเมจกับบอส +6%",
+    "ต้านธาตุไฟ +12%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_0",
+   "name": "การ์ดโครงกระดูกทหาร",
+   "monster": "โครงกระดูกทหาร",
+   "map": "เมืองโบราณร้าง",
+   "lv": 100,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +2",
+    "ความเร็วเดิน +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_1",
+   "name": "การ์ดค้างคาวผี",
+   "monster": "ค้างคาวผี",
+   "map": "เมืองโบราณร้าง",
+   "lv": 104,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +2",
+    "ต้านสถานะผิดปกติ +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_2",
+   "name": "การ์ดนางรำผี",
+   "monster": "นางรำผี",
+   "map": "เมืองโบราณร้าง",
+   "lv": 108,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +4%",
+    "หลบหลีก +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_3",
+   "name": "การ์ดสิงห์หินเฝ้าเมือง",
+   "monster": "สิงห์หินเฝ้าเมือง",
+   "map": "เมืองโบราณร้าง",
+   "lv": 112,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +2",
+    "คริติคอล +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_4",
+   "name": "การ์ดยักษ์เฝ้าประตู",
+   "monster": "ยักษ์เฝ้าประตู",
+   "map": "เมืองโบราณร้าง",
+   "lv": 116,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +2",
+    "ลดดาเมจกายภาพ +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m7_5",
+   "name": "การ์ดขุนพลพันปี",
+   "monster": "ขุนพลพันปี",
+   "map": "เมืองโบราณร้าง",
+   "lv": 120,
+   "tier": "b",
+   "element": "มืด",
+   "slot": "weapon",
+   "fx": [
+    "ATK +5%",
+    "ดาเมจกับบอส +6%",
+    "ต้านธาตุมืด +12%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_0",
+   "name": "การ์ดหมาป่าภูเขา",
+   "monster": "หมาป่าภูเขา",
+   "map": "ดอยหมอก",
+   "lv": 120,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +3",
+    "ต้านสถานะผิดปกติ +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_1",
+   "name": "การ์ดหมีควาย",
+   "monster": "หมีควาย",
+   "map": "ดอยหมอก",
+   "lv": 124,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +4%",
+    "หลบหลีก +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_2",
+   "name": "การ์ดนกฮูกพราย",
+   "monster": "นกฮูกพราย",
+   "map": "ดอยหมอก",
+   "lv": 128,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +3",
+    "คริติคอล +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_3",
+   "name": "การ์ดผีหมอก",
+   "monster": "ผีหมอก",
+   "map": "ดอยหมอก",
+   "lv": 132,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +3",
+    "ลดดาเมจกายภาพ +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_4",
+   "name": "การ์ดเสือโคร่งหิมะ",
+   "monster": "เสือโคร่งหิมะ",
+   "map": "ดอยหมอก",
+   "lv": 136,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +3",
+    "ความเร็วเดิน +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m8_5",
+   "name": "การ์ดพญาเสือขาว",
+   "monster": "พญาเสือขาว",
+   "map": "ดอยหมอก",
+   "lv": 140,
+   "tier": "b",
+   "element": "แสง",
+   "slot": "weapon",
+   "fx": [
+    "ATK +5%",
+    "ดาเมจกับบอส +6%",
+    "ต้านธาตุแสง +12%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m9_0",
+   "name": "การ์ดปลาบึกยักษ์",
+   "monster": "ปลาบึกยักษ์",
+   "map": "แม่น้ำนาคา",
+   "lv": 140,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +4%",
+    "หลบหลีก +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m9_1",
+   "name": "การ์ดปูยักษ์น้ำจืด",
+   "monster": "ปูยักษ์น้ำจืด",
+   "map": "แม่น้ำนาคา",
+   "lv": 144,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +3",
+    "คริติคอล +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m9_2",
+   "name": "การ์ดปลาไหลสายฟ้า",
+   "monster": "ปลาไหลสายฟ้า",
+   "map": "แม่น้ำนาคา",
+   "lv": 148,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +3",
+    "ลดดาเมจกายภาพ +4%"
+   ],
+   "art": null,
+   "stars": 3
+  },
+  {
+   "id": "card_m9_3",
+   "name": "การ์ดตะโขงเกล็ดทอง",
+   "monster": "ตะโขงเกล็ดทอง",
+   "map": "แม่น้ำนาคา",
+   "lv": 152,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +3",
+    "ความเร็วเดิน +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m9_4",
+   "name": "การ์ดพรายน้ำเงิน",
+   "monster": "พรายน้ำเงิน",
+   "map": "แม่น้ำนาคา",
+   "lv": 156,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +3",
+    "ต้านสถานะผิดปกติ +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m9_5",
+   "name": "การ์ดผู้พิทักษ์สายน้ำ",
+   "monster": "ผู้พิทักษ์สายน้ำ",
+   "map": "แม่น้ำนาคา",
+   "lv": 160,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK +6%",
+    "ดาเมจกับบอส +7%",
+    "ต้านธาตุน้ำ +15%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_0",
+   "name": "การ์ดกิเลน",
+   "monster": "กิเลน",
+   "map": "ป่าหิมพานต์",
+   "lv": 160,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +3",
+    "คริติคอล +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_1",
+   "name": "การ์ดมกร",
+   "monster": "มกร",
+   "map": "ป่าหิมพานต์",
+   "lv": 164,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +3",
+    "ลดดาเมจกายภาพ +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_2",
+   "name": "การ์ดคชสีห์",
+   "monster": "คชสีห์",
+   "map": "ป่าหิมพานต์",
+   "lv": 168,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +3",
+    "ความเร็วเดิน +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_3",
+   "name": "การ์ดราชสีห์หิมพานต์",
+   "monster": "ราชสีห์หิมพานต์",
+   "map": "ป่าหิมพานต์",
+   "lv": 172,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +3",
+    "ต้านสถานะผิดปกติ +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_4",
+   "name": "การ์ดเหมราช",
+   "monster": "เหมราช",
+   "map": "ป่าหิมพานต์",
+   "lv": 176,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +5%",
+    "หลบหลีก +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m10_5",
+   "name": "การ์ดโคอุสุภราช",
+   "monster": "โคอุสุภราช",
+   "map": "ป่าหิมพานต์",
+   "lv": 180,
+   "tier": "b",
+   "element": "แสง",
+   "slot": "weapon",
+   "fx": [
+    "ATK +6%",
+    "ดาเมจกับบอส +7%",
+    "ต้านธาตุแสง +15%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_0",
+   "name": "การ์ดอสุรหินผา",
+   "monster": "อสุรหินผา",
+   "map": "ภูผายักษ์",
+   "lv": 180,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +4",
+    "ลดดาเมจกายภาพ +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_1",
+   "name": "การ์ดอสูรกระบองเหล็ก",
+   "monster": "อสูรกระบองเหล็ก",
+   "map": "ภูผายักษ์",
+   "lv": 184,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +4",
+    "ความเร็วเดิน +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_2",
+   "name": "การ์ดนกอสุรผา",
+   "monster": "นกอสุรผา",
+   "map": "ภูผายักษ์",
+   "lv": 188,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +4",
+    "ต้านสถานะผิดปกติ +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_3",
+   "name": "การ์ดอสูรหิมะ",
+   "monster": "อสูรหิมะ",
+   "map": "ภูผายักษ์",
+   "lv": 192,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +5%",
+    "หลบหลีก +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_4",
+   "name": "การ์ดอสูรขุนผา",
+   "monster": "อสูรขุนผา",
+   "map": "ภูผายักษ์",
+   "lv": 196,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +4",
+    "คริติคอล +5%"
+   ],
+   "art": null,
+   "stars": 4
+  },
+  {
+   "id": "card_m11_5",
+   "name": "การ์ดท้าวอสุรภูผา",
+   "monster": "ท้าวอสุรภูผา",
+   "map": "ภูผายักษ์",
+   "lv": 200,
+   "tier": "b",
+   "element": "ดิน",
+   "slot": "weapon",
+   "fx": [
+    "ATK +7%",
+    "ดาเมจกับบอส +8%",
+    "ต้านธาตุดิน +18%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_0",
+   "name": "การ์ดเงามืด",
+   "monster": "เงามืด",
+   "map": "เขาราหู",
+   "lv": 200,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +4",
+    "ความเร็วเดิน +6%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_1",
+   "name": "การ์ดผีสุริยคราส",
+   "monster": "ผีสุริยคราส",
+   "map": "เขาราหู",
+   "lv": 205,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +4",
+    "ต้านสถานะผิดปกติ +6%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_2",
+   "name": "การ์ดลาวาโกเลม",
+   "monster": "ลาวาโกเลม",
+   "map": "เขาราหู",
+   "lv": 210,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +6%",
+    "หลบหลีก +6%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_3",
+   "name": "การ์ดอสูรเงา",
+   "monster": "อสูรเงา",
+   "map": "เขาราหู",
+   "lv": 215,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +4",
+    "คริติคอล +6%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_4",
+   "name": "การ์ดปีศาจเขาไฟ",
+   "monster": "ปีศาจเขาไฟ",
+   "map": "เขาราหู",
+   "lv": 220,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +4",
+    "ลดดาเมจกายภาพ +6%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m12_5",
+   "name": "การ์ดอสูรราหูอมจันทร์",
+   "monster": "อสูรราหูอมจันทร์",
+   "map": "เขาราหู",
+   "lv": 225,
+   "tier": "b",
+   "element": "มืด",
+   "slot": "weapon",
+   "fx": [
+    "ATK +7%",
+    "ดาเมจกับบอส +8%",
+    "ต้านธาตุมืด +18%"
+   ],
+   "art": null,
+   "stars": 5
+  },
+  {
+   "id": "card_m13_0",
+   "name": "การ์ดผีเสื้อกลีบทิพย์",
+   "monster": "ผีเสื้อกลีบทิพย์",
+   "map": "สวนซากุระทิพย์",
+   "lv": 230,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +4",
+    "ต้านสถานะผิดปกติ +6%"
+   ],
+   "art": "card_art/butterfly.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m13_1",
+   "name": "การ์ดเต่าศิลาลอย",
+   "monster": "เต่าศิลาลอย",
+   "map": "สวนซากุระทิพย์",
+   "lv": 233,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +6%",
+    "หลบหลีก +6%"
+   ],
+   "art": "card_art/turtle.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m13_2",
+   "name": "การ์ดนกกระสาแก้ว",
+   "monster": "นกกระสาแก้ว",
+   "map": "สวนซากุระทิพย์",
+   "lv": 236,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +4",
+    "คริติคอล +6%"
+   ],
+   "art": "card_art/crane.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m13_3",
+   "name": "การ์ดกระต่ายหยกจันทรา",
+   "monster": "กระต่ายหยกจันทรา",
+   "map": "สวนซากุระทิพย์",
+   "lv": 239,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +4",
+    "ลดดาเมจกายภาพ +6%"
+   ],
+   "art": "card_art/rabbit_jade.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m13_4",
+   "name": "การ์ดกวางเขาซากุระ",
+   "monster": "กวางเขาซากุระ",
+   "map": "สวนซากุระทิพย์",
+   "lv": 242,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +5",
+    "ความเร็วเดิน +6%"
+   ],
+   "art": "card_art/deer_sakura.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m13_5",
+   "name": "การ์ดโกเลมศิลาซากุระ",
+   "monster": "โกเลมศิลาซากุระ",
+   "map": "สวนซากุระทิพย์",
+   "lv": 245,
+   "tier": "b",
+   "element": "ดิน",
+   "slot": "weapon",
+   "fx": [
+    "ATK +7%",
+    "ดาเมจกับบอส +8%",
+    "ต้านธาตุดิน +18%"
+   ],
+   "art": "card_art/golem_boss.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_0",
+   "name": "การ์ดเสือดาวไผ่ใบ",
+   "monster": "เสือดาวไผ่ใบ",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 250,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +5",
+    "คริติคอล +3%"
+   ],
+   "art": "card_art/hv3_bamboo_leopard.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_1",
+   "name": "การ์ดลิงศิลาไผ่",
+   "monster": "ลิงศิลาไผ่",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 253,
+   "tier": "n",
+   "element": "",
+   "slot": "weapon",
+   "fx": [
+    "ATK +4%",
+    "ดาเมจธาตุดิน +6%"
+   ],
+   "art": "card_art/hv3_stone_ape.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_2",
+   "name": "การ์ดงูเขียวไผ่หยก",
+   "monster": "งูเขียวไผ่หยก",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 256,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +5",
+    "ต้านสถานะผิดปกติ +10%"
+   ],
+   "art": "card_art/hv3_jade_viper.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_3",
+   "name": "การ์ดเต่าไผ่หินทิพย์",
+   "monster": "เต่าไผ่หินทิพย์",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 259,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +5",
+    "ลดดาเมจกายภาพ +4%"
+   ],
+   "art": "card_art/hv3_stone_tortoise.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_4",
+   "name": "การ์ดกวางมรกตไผ่",
+   "monster": "กวางมรกตไผ่",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 262,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +5",
+    "HP สูงสุด +3%"
+   ],
+   "art": "card_art/hv3_emerald_stag.png",
+   "stars": 5
+  },
+  {
+   "id": "card_m14_5",
+   "name": "การ์ดสิงห์หินจักรพรรดิ",
+   "monster": "สิงห์หินจักรพรรดิ",
+   "map": "ป่าไผ่สิงห์หิน",
+   "lv": 265,
+   "tier": "b",
+   "element": "ดิน",
+   "slot": "weapon",
+   "fx": [
+    "ATK +4%",
+    "ดาเมจกับบอส +6%",
+    "ต้านธาตุดิน +8%"
+   ],
+   "art": "card_art/hv3_boss_stone_lion.png",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_crab",
+   "name": "การ์ดปูทองก้ามบัว",
+   "monster": "ปูทองก้ามบัว",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 270,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +6",
+    "MATK +6%"
+   ],
+   "art": "baked/card_hv4_crab.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_egret",
+   "name": "การ์ดนกกระยางหยก",
+   "monster": "นกกระยางหยก",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 272,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +6",
+    "ลดดาเมจกายภาพ +6%"
+   ],
+   "art": "baked/card_hv4_egret.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_dragonfly",
+   "name": "การ์ดแมงปอทองปีกแก้ว",
+   "monster": "แมงปอทองปีกแก้ว",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 275,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +6%",
+    "หลบหลีก +6%"
+   ],
+   "art": "baked/card_hv4_dragonfly.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_buffalo",
+   "name": "การ์ดควายน้ำแบกบัว",
+   "monster": "ควายน้ำแบกบัว",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 278,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +6",
+    "ความเร็วโจมตี +6%"
+   ],
+   "art": "baked/card_hv4_buffalo.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_waterspirit",
+   "name": "การ์ดภูตน้ำมังกรหยก",
+   "monster": "ภูตน้ำมังกรหยก",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 281,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +6",
+    "คริติคอล +6%"
+   ],
+   "art": "baked/card_hv4_waterspirit.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv4_dragonguard",
+   "name": "การ์ดทหารเกล็ดมังกร",
+   "monster": "ทหารเกล็ดมังกร",
+   "map": "บึงบัวมังกรทอง",
+   "lv": 285,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +7%",
+    "ดาเมจกับบอส +8%",
+    "ต้านธาตุน้ำ +15%"
+   ],
+   "art": "baked/card_hv4_dragonguard.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_squirrel",
+   "name": "การ์ดกระรอกทองคาบผล",
+   "monster": "กระรอกทองคาบผล",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 290,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +6",
+    "MATK +6%"
+   ],
+   "art": "baked/card_hv5_squirrel.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_bee",
+   "name": "การ์ดภมรทองน้ำผึ้ง",
+   "monster": "ภมรทองน้ำผึ้ง",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 292,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +6",
+    "ลดดาเมจกายภาพ +6%"
+   ],
+   "art": "baked/card_hv5_bee.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_peacock",
+   "name": "การ์ดนกยูงทอง",
+   "monster": "นกยูงทอง",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 295,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +6%",
+    "หลบหลีก +6%"
+   ],
+   "art": "baked/card_hv5_peacock.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_rootgolem",
+   "name": "การ์ดพฤกษ์รากทอง",
+   "monster": "พฤกษ์รากทอง",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 298,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +6",
+    "ความเร็วโจมตี +6%"
+   ],
+   "art": "baked/card_hv5_rootgolem.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_mushroom",
+   "name": "การ์ดภูตเห็ดทอง",
+   "monster": "ภูตเห็ดทอง",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 301,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +6",
+    "คริติคอล +6%"
+   ],
+   "art": "baked/card_hv5_mushroom.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv5_goldgiant",
+   "name": "การ์ดท้าวยักษ์ทองพิทักษ์พฤกษ์",
+   "monster": "ท้าวยักษ์ทองพิทักษ์พฤกษ์",
+   "map": "ต้นไม้ทองคำ",
+   "lv": 305,
+   "tier": "b",
+   "element": "แสง",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +7%",
+    "ดาเมจกับบอส +8%",
+    "ต้านธาตุดิน +16%"
+   ],
+   "art": "baked/card_hv5_goldgiant.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_soldier",
+   "name": "การ์ดยักษ์พลทหารเพลิง",
+   "monster": "ยักษ์พลทหารเพลิง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 310,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +7",
+    "MATK +7%"
+   ],
+   "art": "baked/card_hv6_soldier.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_oarsman",
+   "name": "การ์ดยักษ์ฝีพายเรือทอง",
+   "monster": "ยักษ์ฝีพายเรือทอง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 312,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +7",
+    "ลดดาเมจกายภาพ +7%"
+   ],
+   "art": "baked/card_hv6_oarsman.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_archer",
+   "name": "การ์ดยักษ์นักธนูเพลิง",
+   "monster": "ยักษ์นักธนูเพลิง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 315,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +7%",
+    "หลบหลีก +7%"
+   ],
+   "art": "baked/card_hv6_archer.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_sorceress",
+   "name": "การ์ดนางยักษ์ร่ายเพลิง",
+   "monster": "นางยักษ์ร่ายเพลิง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 318,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +7",
+    "ความเร็วโจมตี +7%"
+   ],
+   "art": "baked/card_hv6_sorceress.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_brute",
+   "name": "การ์ดยักษ์กุมภัณฑ์ทุบเพลิง",
+   "monster": "ยักษ์กุมภัณฑ์ทุบเพลิง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 321,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +7",
+    "คริติคอล +7%"
+   ],
+   "art": "baked/card_hv6_brute.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv6_thotsakan",
+   "name": "การ์ดทศกัณฐ์ราชันเพลิง",
+   "monster": "ทศกัณฐ์ราชันเพลิง",
+   "map": "ลานเพลิงเรือทอง",
+   "lv": 325,
+   "tier": "b",
+   "element": "ไฟ",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +8%",
+    "ดาเมจกับบอส +9%",
+    "ต้านธาตุไฟ +17%"
+   ],
+   "art": "baked/card_hv6_thotsakan.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_spider",
+   "name": "การ์ดปีศาจคลานหกแขน",
+   "monster": "ปีศาจคลานหกแขน",
+   "map": "ผลึกอสุรา",
+   "lv": 330,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +7",
+    "MATK +7%"
+   ],
+   "art": "baked/card_hv7_spider.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_centipede",
+   "name": "การ์ดปีศาจตะขาบร้อยมือ",
+   "monster": "ปีศาจตะขาบร้อยมือ",
+   "map": "ผลึกอสุรา",
+   "lv": 332,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +7",
+    "ลดดาเมจกายภาพ +7%"
+   ],
+   "art": "baked/card_hv7_centipede.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_spirit",
+   "name": "การ์ดภูตผลึกลอย",
+   "monster": "ภูตผลึกลอย",
+   "map": "ผลึกอสุรา",
+   "lv": 335,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +7%",
+    "หลบหลีก +7%"
+   ],
+   "art": "baked/card_hv7_spirit.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_bridge",
+   "name": "การ์ดปีศาจคลานหงายหลัง",
+   "monster": "ปีศาจคลานหงายหลัง",
+   "map": "ผลึกอสุรา",
+   "lv": 338,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +7",
+    "ความเร็วโจมตี +7%"
+   ],
+   "art": "baked/card_hv7_bridge.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_golem",
+   "name": "การ์ดยักษ์หินผลึกมหึมา",
+   "monster": "ยักษ์หินผลึกมหึมา",
+   "map": "ผลึกอสุรา",
+   "lv": 341,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +7",
+    "คริติคอล +7%"
+   ],
+   "art": "baked/card_hv7_golem.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv7_rahu",
+   "name": "การ์ดพระราหูอสุราผลึก",
+   "monster": "พระราหูอสุราผลึก",
+   "map": "ผลึกอสุรา",
+   "lv": 345,
+   "tier": "b",
+   "element": "มืด",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +8%",
+    "ดาเมจกับบอส +9%",
+    "ต้านธาตุมืด +18%"
+   ],
+   "art": "baked/card_hv7_rahu.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_kinnari",
+   "name": "การ์ดกินรีพายุ",
+   "monster": "กินรีพายุ",
+   "map": "พายุฟ้าม่วง",
+   "lv": 350,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +8",
+    "MATK +8%"
+   ],
+   "art": "baked/card_hv8_kinnari.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_elephant",
+   "name": "การ์ดคชสารอัสนี",
+   "monster": "คชสารอัสนี",
+   "map": "พายุฟ้าม่วง",
+   "lv": 352,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +8",
+    "ลดดาเมจกายภาพ +8%"
+   ],
+   "art": "baked/card_hv8_elephant.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_drummer",
+   "name": "การ์ดยักษ์ตีกลองฟ้า",
+   "monster": "ยักษ์ตีกลองฟ้า",
+   "map": "พายุฟ้าม่วง",
+   "lv": 355,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +8%",
+    "หลบหลีก +8%"
+   ],
+   "art": "baked/card_hv8_drummer.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_cloud",
+   "name": "การ์ดภูตเมฆฝน",
+   "monster": "ภูตเมฆฝน",
+   "map": "พายุฟ้าม่วง",
+   "lv": 358,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +8",
+    "ความเร็วโจมตี +8%"
+   ],
+   "art": "baked/card_hv8_cloud.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_serpent",
+   "name": "การ์ดอสรพิษสามเศียรอัสนี",
+   "monster": "อสรพิษสามเศียรอัสนี",
+   "map": "พายุฟ้าม่วง",
+   "lv": 361,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +8",
+    "คริติคอล +8%"
+   ],
+   "art": "baked/card_hv8_serpent.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv8_ramasun",
+   "name": "การ์ดรามสูรเทพอสูรอัสนี",
+   "monster": "รามสูรเทพอสูรอัสนี",
+   "map": "พายุฟ้าม่วง",
+   "lv": 365,
+   "tier": "b",
+   "element": "ลม",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +9%",
+    "ดาเมจกับบอส +10%",
+    "ต้านธาตุลม +19%"
+   ],
+   "art": "baked/card_hv8_ramasun.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_garuda",
+   "name": "การ์ดครุฑวายุ",
+   "monster": "ครุฑวายุ",
+   "map": "ซากประตูลม",
+   "lv": 370,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +8",
+    "MATK +8%"
+   ],
+   "art": "baked/card_hv9_garuda.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_conch",
+   "name": "การ์ดยักษ์สังข์ลม",
+   "monster": "ยักษ์สังข์ลม",
+   "map": "ซากประตูลม",
+   "lv": 372,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +8",
+    "ลดดาเมจกายภาพ +8%"
+   ],
+   "art": "baked/card_hv9_conch.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_flag",
+   "name": "การ์ดภูตธงลม",
+   "monster": "ภูตธงลม",
+   "map": "ซากประตูลม",
+   "lv": 375,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +8%",
+    "หลบหลีก +8%"
+   ],
+   "art": "baked/card_hv9_flag.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_wheel",
+   "name": "การ์ดกังหันอสูรทอง",
+   "monster": "กังหันอสูรทอง",
+   "map": "ซากประตูลม",
+   "lv": 378,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +8",
+    "ความเร็วโจมตี +8%"
+   ],
+   "art": "baked/card_hv9_wheel.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_gategolem",
+   "name": "การ์ดยักษ์หินประตูลม",
+   "monster": "ยักษ์หินประตูลม",
+   "map": "ซากประตูลม",
+   "lv": 381,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +8",
+    "คริติคอล +8%"
+   ],
+   "art": "baked/card_hv9_gategolem.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv9_phraphai",
+   "name": "การ์ดพระพายเทพวายุ",
+   "monster": "พระพายเทพวายุ",
+   "map": "ซากประตูลม",
+   "lv": 385,
+   "tier": "b",
+   "element": "ลม",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +9%",
+    "ดาเมจกับบอส +10%",
+    "ต้านธาตุลม +20%"
+   ],
+   "art": "baked/card_hv9_phraphai.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_kilen",
+   "name": "การ์ดกิเลนน้ำแข็ง",
+   "monster": "กิเลนน้ำแข็ง",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 390,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +9",
+    "MATK +9%"
+   ],
+   "art": "baked/card_hv10_kilen.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_swan",
+   "name": "การ์ดหงส์หิมะ",
+   "monster": "หงส์หิมะ",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 392,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +9",
+    "ลดดาเมจกายภาพ +9%"
+   ],
+   "art": "baked/card_hv10_swan.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_snowyaksha",
+   "name": "การ์ดยักษ์หิมะถือตะบอง",
+   "monster": "ยักษ์หิมะถือตะบอง",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 395,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +9%",
+    "หลบหลีก +9%"
+   ],
+   "art": "baked/card_hv10_snowyaksha.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_candle",
+   "name": "การ์ดภูตเทียนน้ำแข็ง",
+   "monster": "ภูตเทียนน้ำแข็ง",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 398,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +9",
+    "ความเร็วโจมตี +9%"
+   ],
+   "art": "baked/card_hv10_candle.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_icebear",
+   "name": "การ์ดหมีขาวหิมพานต์",
+   "monster": "หมีขาวหิมพานต์",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 401,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +9",
+    "คริติคอล +9%"
+   ],
+   "art": "baked/card_hv10_icebear.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv10_frostqueen",
+   "name": "การ์ดนางพญาหิมวันต์",
+   "monster": "นางพญาหิมวันต์",
+   "map": "เกาะน้ำแข็งทิพย์",
+   "lv": 405,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +10%",
+    "ดาเมจกับบอส +11%",
+    "ต้านธาตุน้ำ +21%"
+   ],
+   "art": "baked/card_hv10_frostqueen.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_makara",
+   "name": "การ์ดมกรทองกลืนธาร",
+   "monster": "มกรทองกลืนธาร",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 410,
+   "tier": "n",
+   "element": "",
+   "slot": "helm",
+   "fx": [
+    "INT +9",
+    "MATK +9%"
+   ],
+   "art": "baked/card_hv11_makara.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_goldyaksha",
+   "name": "การ์ดยักษ์ทวารบาลทองคลั่ง",
+   "monster": "ยักษ์ทวารบาลทองคลั่ง",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 412,
+   "tier": "n",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "VIT +9",
+    "ลดดาเมจกายภาพ +9%"
+   ],
+   "art": "baked/card_hv11_goldyaksha.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_blacknaga",
+   "name": "การ์ดนาคบริวารทองดำ",
+   "monster": "นาคบริวารทองดำ",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 415,
+   "tier": "n",
+   "element": "",
+   "slot": "cloak",
+   "fx": [
+    "HP สูงสุด +9%",
+    "หลบหลีก +9%"
+   ],
+   "art": "baked/card_hv11_blacknaga.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_demonlion",
+   "name": "การ์ดสิงห์ทองอสูร",
+   "monster": "สิงห์ทองอสูร",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 418,
+   "tier": "n",
+   "element": "",
+   "slot": "shoes",
+   "fx": [
+    "AGI +9",
+    "ความเร็วโจมตี +9%"
+   ],
+   "art": "baked/card_hv11_demonlion.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_ambertitan",
+   "name": "การ์ดอสูรหินอำพันธาร",
+   "monster": "อสูรหินอำพันธาร",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 421,
+   "tier": "n",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "LUK +9",
+    "คริติคอล +9%"
+   ],
+   "art": "baked/card_hv11_ambertitan.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_hv11_nagaking",
+   "name": "การ์ดพญานาคราชเจ็ดเศียรธารทอง",
+   "monster": "พญานาคราชเจ็ดเศียรธารทอง",
+   "map": "ภูผาน้ำตกทอง",
+   "lv": 425,
+   "tier": "b",
+   "element": "น้ำ",
+   "slot": "weapon",
+   "fx": [
+    "ATK/MATK +10%",
+    "ดาเมจกับบอส +11%",
+    "ต้านธาตุน้ำ +22%"
+   ],
+   "art": "baked/card_hv11_nagaking.webp",
+   "stars": 5
+  },
+  {
+   "id": "card_wb_0",
+   "name": "การ์ดคชาสามเศียรสายฟ้า",
+   "monster": "คชาสามเศียรสายฟ้า",
+   "map": "บอสโลก",
+   "lv": null,
+   "tier": "w",
+   "element": "",
+   "slot": "weapon",
+   "fx": [
+    "ดาเมจธาตุลม +10%",
+    "ATK +4%"
+   ],
+   "art": null,
+   "stars": 6
+  },
+  {
+   "id": "card_wb_1",
+   "name": "การ์ดพญานาคเจ็ดเศียร",
+   "monster": "พญานาคเจ็ดเศียร",
+   "map": "บอสโลก",
+   "lv": null,
+   "tier": "w",
+   "element": "",
+   "slot": "armor",
+   "fx": [
+    "ต้านธาตุน้ำ 15%",
+    "HP สูงสุด +6%"
+   ],
+   "art": null,
+   "stars": 6
+  },
+  {
+   "id": "card_wb_2",
+   "name": "การ์ดราชาอสูรสิบกร",
+   "monster": "ราชาอสูรสิบกร",
+   "map": "บอสโลก",
+   "lv": null,
+   "tier": "w",
+   "element": "",
+   "slot": "acc",
+   "fx": [
+    "ทุกสเตตัส +2",
+    "ดาเมจสกิล +5%"
+   ],
+   "art": null,
+   "stars": 6
+  }
+ ],
+ "starRule": "ดาวตามเลเวลมอน: Lv.1–49 = 1, 50–99 = 2, 100–149 = 3, 150–199 = 4, 200+ = 5, บอสโลก = 6 (แดง)"
+}

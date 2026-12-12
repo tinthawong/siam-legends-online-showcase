@@ -1,0 +1,1715 @@
+[
+ {
+  "id": "gun_hawk_a1",
+  "slot": "s_gun_hawk_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "นัดเดียวทะลุหัวใจ",
+  "iconId": "icon_path_gun_hawk_a1",
+  "short": "ยิงนัดเดียวแม่นหนักใส่เป้าหมายเดียว",
+  "desc": "ยิงนัดเดียวแม่นหนักใส่เป้าหมายเดียว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 650,
+    "perLevel": 50,
+    "values": [
+     650,
+     700,
+     750,
+     800,
+     850,
+     900,
+     950,
+     1000,
+     1050,
+     1100
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_a2",
+  "slot": "s_gun_hawk_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "กระสุนเจาะเกราะ",
+  "iconId": "icon_path_gun_hawk_a2",
+  "short": "กระสุนเจาะเกราะเป้าหมายเดียว ลด DEF ชั่วคราว",
+  "desc": "กระสุนเจาะเกราะเป้าหมายเดียว ลด DEF ชั่วคราว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 70,
+  "cooldownSec": 12,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_hawk_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1000,
+    "perLevel": 77.78,
+    "values": [
+     1000,
+     1078,
+     1156,
+     1233,
+     1311,
+     1389,
+     1467,
+     1544,
+     1622,
+     1700
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 1.33,
+    "values": [
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 0.44,
+    "values": [
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_a3",
+  "slot": "s_gun_hawk_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "ล่าหัวเป้านิ่ง",
+  "iconId": "icon_path_gun_hawk_a3",
+  "short": "เล็งล่าหัวเป้าหมายเดียว ดาเมจเดี่ยวสูง",
+  "desc": "เล็งล่าหัวเป้าหมายเดียว ดาเมจเดี่ยวสูง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 18,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_hawk_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 2000,
+    "perLevel": 144.44,
+    "values": [
+     2000,
+     2144,
+     2289,
+     2433,
+     2578,
+     2722,
+     2867,
+     3011,
+     3156,
+     3300
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_u1",
+  "slot": "s_gun_hawk_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "นัดสุดท้ายของพราน",
+  "iconId": "icon_path_gun_hawk_u1",
+  "short": "ไม้ตาย: นัดสุดท้ายทะลุเป้าหมายเดียวหนักมาก",
+  "desc": "ไม้ตาย: นัดสุดท้ายทะลุเป้าหมายเดียวหนักมาก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 220,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_hawk_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 6500,
+    "perLevel": 625,
+    "values": [
+     6500,
+     7125,
+     7750,
+     8375,
+     9000
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_t1",
+  "slot": "s_gun_hawk_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "ยิงเร็วเหยี่ยว",
+  "iconId": "icon_path_gun_hawk_t1",
+  "short": "ยิงรวดเร็วเป้าหมายเดียว",
+  "desc": "ยิงรวดเร็วเป้าหมายเดียว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_hawk_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 340,
+    "perLevel": 55,
+    "values": [
+     340,
+     395,
+     450,
+     505,
+     560
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_t2",
+  "slot": "s_gun_hawk_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "กระสุนแฉกทะลวง",
+  "iconId": "icon_path_gun_hawk_t2",
+  "short": "กระสุนแฉกทะลุแถวศัตรูเป็นเส้น",
+  "desc": "กระสุนแฉกทะลุแถวศัตรูเป็นเส้น",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 15,
+  "target": "line",
+  "range": 7,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "line",
+  "requires": [
+   {
+    "skill": "gun_hawk_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 380,
+    "perLevel": 80,
+    "values": [
+     380,
+     460,
+     540,
+     620,
+     700
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_b1",
+  "slot": "s_gun_hawk_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "สมาธินักล่า",
+  "iconId": "icon_path_gun_hawk_b1",
+  "short": "บัฟตัวเอง: คริและความแม่นสูงขึ้นมาก",
+  "desc": "บัฟตัวเอง: คริและความแม่นสูงขึ้นมาก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 45,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_hawk_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 10,
+    "perLevel": 3,
+    "values": [
+     10,
+     13,
+     16,
+     19,
+     22
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "hit",
+    "label": "HIT",
+    "base": 20,
+    "perLevel": 7.5,
+    "values": [
+     20,
+     28,
+     35,
+     43,
+     50
+    ],
+    "unit": "",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_p1",
+  "slot": "s_gun_hawk_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "สายตาพราน",
+  "iconId": "icon_path_gun_hawk_p1",
+  "short": "พาสซีฟประจำสาย: HIT เพิ่ม และแปลง LUK เป็นโอกาสคริ",
+  "desc": "พาสซีฟประจำสาย: HIT เพิ่ม และแปลง LUK เป็นโอกาสคริ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "hit",
+    "label": "HIT",
+    "base": 4,
+    "perLevel": 4,
+    "values": [
+     4,
+     8,
+     12,
+     16,
+     20
+    ],
+    "unit": "",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_p2",
+  "slot": "s_gun_hawk_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "มือนิ่งพราน",
+  "iconId": "icon_path_gun_hawk_p2",
+  "short": "พาสซีฟ: ATK เพิ่ม",
+  "desc": "พาสซีฟ: ATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_hawk_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_hawk_p3",
+  "slot": "s_gun_hawk_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_hawk",
+  "implemented": true,
+  "name": "ปลายกระสุนคม",
+  "iconId": "icon_path_gun_hawk_p3",
+  "short": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "desc": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_hawk_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายเหยี่ยวฟ้า · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_a1",
+  "slot": "s_gun_bull_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ระเบิดห่ากระสุน",
+  "iconId": "icon_path_gun_bull_a1",
+  "short": "ห่ากระสุนระเบิดวงรอบเป้าหมาย",
+  "desc": "ห่ากระสุนระเบิดวงรอบเป้าหมาย",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 55,
+  "cooldownSec": 10,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 312,
+    "perLevel": 34.67,
+    "values": [
+     312,
+     347,
+     382,
+     416,
+     451,
+     485,
+     520,
+     554,
+     589,
+     624
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_a2",
+  "slot": "s_gun_bull_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ปืนกลสาดหนัก",
+  "iconId": "icon_path_gun_bull_a2",
+  "short": "ยิงต่อเนื่องสาดทะลุแถวศัตรูเป็นเส้น",
+  "desc": "ยิงต่อเนื่องสาดทะลุแถวศัตรูเป็นเส้น",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 13,
+  "target": "line",
+  "range": 7,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "line",
+  "requires": [
+   {
+    "skill": "gun_bull_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 504,
+    "perLevel": 50.67,
+    "values": [
+     504,
+     554,
+     605,
+     656,
+     707,
+     757,
+     808,
+     859,
+     910,
+     960
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_a3",
+  "slot": "s_gun_bull_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "กระสุนเพลิงลูกใหญ่",
+  "iconId": "icon_path_gun_bull_a3",
+  "short": "วงไฟค้างบนพื้น ศัตรูในวงโดนต่อเนื่อง",
+  "desc": "วงไฟค้างบนพื้น ศัตรูในวงโดนต่อเนื่อง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 120,
+  "cooldownSec": 18,
+  "durationSec": 6,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "hits": 6,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "zone",
+  "requires": [
+   {
+    "skill": "gun_bull_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ/ครั้ง",
+    "base": 114,
+    "perLevel": 10.67,
+    "values": [
+     114,
+     125,
+     136,
+     146,
+     157,
+     167,
+     178,
+     188,
+     199,
+     210
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_u1",
+  "slot": "s_gun_bull_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ถล่มฟ้าดินแตก",
+  "iconId": "icon_path_gun_bull_u1",
+  "short": "ไม้ตาย: ถล่มกระสุนวงกว้างศัตรูทั้งวง",
+  "desc": "ไม้ตาย: ถล่มกระสุนวงกว้างศัตรูทั้งวง",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 260,
+  "cooldownSec": 60,
+  "target": "area",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "gun_bull_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 3120,
+    "perLevel": 300,
+    "values": [
+     3120,
+     3420,
+     3720,
+     4020,
+     4320
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_t1",
+  "slot": "s_gun_bull_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ยิงกระทิง",
+  "iconId": "icon_path_gun_bull_t1",
+  "short": "ยิงหนักเป้าหมายเดียว",
+  "desc": "ยิงหนักเป้าหมายเดียว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_bull_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 408,
+    "perLevel": 66,
+    "values": [
+     408,
+     474,
+     540,
+     606,
+     672
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_t2",
+  "slot": "s_gun_bull_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "แรงระเบิดสะเทือน",
+  "iconId": "icon_path_gun_bull_t2",
+  "short": "ระเบิดสะเทือนรอบเป้าหมาย ศัตรูมึนชะงัก",
+  "desc": "ระเบิดสะเทือนรอบเป้าหมาย ศัตรูมึนชะงัก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "gun_bull_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 240,
+    "perLevel": 48,
+    "values": [
+     240,
+     288,
+     336,
+     384,
+     432
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_b1",
+  "slot": "s_gun_bull_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ตั้งแท่นปืนใหญ่",
+  "iconId": "icon_path_gun_bull_b1",
+  "short": "บัฟตัวเอง: ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "บัฟตัวเอง: ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_bull_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 18,
+    "perLevel": 2.5,
+    "values": [
+     18,
+     21,
+     23,
+     26,
+     28
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -8,
+    "perLevel": 0,
+    "values": [
+     -8,
+     -8,
+     -8,
+     -8,
+     -8
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_p1",
+  "slot": "s_gun_bull_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ฐานปืนใหญ่",
+  "iconId": "icon_path_gun_bull_p1",
+  "short": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง STR เป็น ATK",
+  "desc": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง STR เป็น ATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_p2",
+  "slot": "s_gun_bull_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "กระสุนหนักกระทิง",
+  "iconId": "icon_path_gun_bull_p2",
+  "short": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_bull_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_bull_p3",
+  "slot": "s_gun_bull_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_bull",
+  "implemented": true,
+  "name": "ลำกล้องหนา",
+  "iconId": "icon_path_gun_bull_p3",
+  "short": "พาสซีฟ: ATK เพิ่ม",
+  "desc": "พาสซีฟ: ATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_bull_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายกระทิงคลั่ง · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_a1",
+  "slot": "s_gun_cobra_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "กับดักระเบิดหน่วง",
+  "iconId": "icon_path_gun_cobra_a1",
+  "short": "ระเบิดกับดักรอบเป้าหมาย ศัตรูโดนชะลอ",
+  "desc": "ระเบิดกับดักรอบเป้าหมาย ศัตรูโดนชะลอ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 50,
+  "cooldownSec": 9,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 255,
+    "perLevel": 24.56,
+    "values": [
+     255,
+     280,
+     304,
+     329,
+     354,
+     377,
+     402,
+     427,
+     451,
+     476
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 15,
+    "perLevel": 1.11,
+    "values": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 3,
+    "perLevel": 0.22,
+    "values": [
+     3,
+     3,
+     3,
+     4,
+     4,
+     4,
+     4,
+     5,
+     5,
+     5
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_a2",
+  "slot": "s_gun_cobra_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "ลูกระเบิดควัน",
+  "iconId": "icon_path_gun_cobra_a2",
+  "short": "ระเบิดควันรอบเป้าหมาย ลดเกราะศัตรู",
+  "desc": "ระเบิดควันรอบเป้าหมาย ลดเกราะศัตรู",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 13,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "gun_cobra_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 255,
+    "perLevel": 24.56,
+    "values": [
+     255,
+     280,
+     304,
+     329,
+     354,
+     377,
+     402,
+     427,
+     451,
+     476
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 8,
+    "perLevel": 0.89,
+    "values": [
+     8,
+     9,
+     10,
+     11,
+     12,
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 6,
+    "perLevel": 0.44,
+    "values": [
+     6,
+     6,
+     7,
+     7,
+     8,
+     8,
+     9,
+     9,
+     10,
+     10
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_a3",
+  "slot": "s_gun_cobra_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "กับดักตรึงเท้า",
+  "iconId": "icon_path_gun_cobra_a3",
+  "short": "กับดักตรึงเท้าศัตรูในวง ติดมึน",
+  "desc": "กับดักตรึงเท้าศัตรูในวง ติดมึน",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 16,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "gun_cobra_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 340,
+    "perLevel": 33.11,
+    "values": [
+     340,
+     373,
+     406,
+     439,
+     473,
+     505,
+     538,
+     571,
+     604,
+     638
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_u1",
+  "slot": "s_gun_cobra_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "ระเบิดลูกโซ่",
+  "iconId": "icon_path_gun_cobra_u1",
+  "short": "ไม้ตาย: ระเบิดลูกโซ่ทุกกับดักศัตรูทั้งวง ติดมึน",
+  "desc": "ไม้ตาย: ระเบิดลูกโซ่ทุกกับดักศัตรูทั้งวง ติดมึน",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 250,
+  "cooldownSec": 60,
+  "target": "area",
+  "range": 7,
+  "radius": 5,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "gun_cobra_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1700,
+    "perLevel": 191.25,
+    "values": [
+     1700,
+     1891,
+     2083,
+     2274,
+     2465
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_t1",
+  "slot": "s_gun_cobra_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "กระสุนพิษงู",
+  "iconId": "icon_path_gun_cobra_t1",
+  "short": "ยิงเป้าหมายเดียว ติดพิษ",
+  "desc": "ยิงเป้าหมายเดียว ติดพิษ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 45,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 7,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "gun_cobra_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 255,
+    "perLevel": 38.25,
+    "values": [
+     255,
+     293,
+     332,
+     370,
+     408
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonPct",
+    "label": "พิษ (ของพลังโจมตี/วิ)",
+    "base": 16,
+    "perLevel": 3.5,
+    "values": [
+     16,
+     20,
+     23,
+     27,
+     30
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "poisonSec",
+    "label": "พิษนาน",
+    "base": 6,
+    "perLevel": 0.75,
+    "values": [
+     6,
+     7,
+     8,
+     8,
+     9
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_t2",
+  "slot": "s_gun_cobra_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "หมอกควันพิษ",
+  "iconId": "icon_path_gun_cobra_t2",
+  "short": "วงควันพิษที่พื้น ศัตรูในวงโดนต่อเนื่อง",
+  "desc": "วงควันพิษที่พื้น ศัตรูในวงโดนต่อเนื่อง",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 90,
+  "cooldownSec": 18,
+  "durationSec": 6,
+  "target": "area",
+  "range": 7,
+  "radius": 3,
+  "hits": 6,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "zone",
+  "requires": [
+   {
+    "skill": "gun_cobra_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ/ครั้ง",
+    "base": 51,
+    "perLevel": 10.75,
+    "values": [
+     51,
+     62,
+     72,
+     83,
+     94
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_b1",
+  "slot": "s_gun_cobra_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "หน่วยสนับสนุนดินปืน",
+  "iconId": "icon_path_gun_cobra_b1",
+  "short": "บัฟปาร์ตี้: ATK และคริสูงขึ้น",
+  "desc": "บัฟปาร์ตี้: ATK และคริสูงขึ้น",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 25,
+  "target": "party",
+  "radius": 6,
+  "requires": [
+   {
+    "skill": "gun_cobra_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 25,
+    "perLevel": 2.5,
+    "values": [
+     25,
+     28,
+     30,
+     33,
+     35
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 8,
+    "perLevel": 2,
+    "values": [
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 4,
+    "perLevel": 1.5,
+    "values": [
+     4,
+     6,
+     7,
+     9,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_p1",
+  "slot": "s_gun_cobra_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "ช่างดินปืน",
+  "iconId": "icon_path_gun_cobra_p1",
+  "short": "พาสซีฟประจำสาย: ดาเมจต่อเนื่องแรงขึ้น และแปลง INT เป็นพลังกับดัก",
+  "desc": "พาสซีฟประจำสาย: ดาเมจต่อเนื่องแรงขึ้น และแปลง INT เป็นพลังกับดัก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "dotPct",
+    "label": "พิษ/ดาเมจต่อเนื่อง",
+    "base": 4,
+    "perLevel": 4,
+    "values": [
+     4,
+     8,
+     12,
+     16,
+     20
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_p2",
+  "slot": "s_gun_cobra_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "คลังดินปืน",
+  "iconId": "icon_path_gun_cobra_p2",
+  "short": "พาสซีฟ: SP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: SP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_cobra_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "gun_cobra_p3",
+  "slot": "s_gun_cobra_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "gun",
+  "path": "gun_cobra",
+  "implemented": true,
+  "name": "ชำนาญกับดัก",
+  "iconId": "icon_path_gun_cobra_p3",
+  "short": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "desc": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "gun_cobra_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักปืน",
+   "สายจงอางซ่อน · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "cdrPct",
+    "label": "ลดคูลดาวน์",
+    "base": 1,
+    "perLevel": 1,
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

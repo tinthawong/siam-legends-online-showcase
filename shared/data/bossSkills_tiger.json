@@ -1,0 +1,180 @@
+{
+ "_note": "สกิลบอสเจ้าพยัคฆ์ยันต์ทอง (ดันเจี้ยนหินสี) · ใช้ระบบเดียวกับบอสมายา (shared/bossSkills.ts) · วงเตือนทุกท่า · dmgPct = % เลือดสูงสุดผู้เล่น × dmgMul ของระดับ · ภาพ/เอฟเฟกต์ client/src/bossFx/tigerSkills.ts · ค่าชั่วคราว ปรับได้ที่ไฟล์นี้",
+ "key": "tiger",
+ "mob": "tiger_boss",
+ "planeY": 0.62,
+ "firstCastMs": 2500,
+ "gapMs": 1300,
+ "transformMs": 3000,
+ "aggroTiles": 16,
+ "elementOrder": [
+  "light"
+ ],
+ "arena": {
+  "x0": 192,
+  "y0": 160,
+  "x1": 1344,
+  "y1": 832
+ },
+ "bossOffsetY": 10,
+ "tiers": {
+  "easy": {
+   "level": 50,
+   "hp": 540000,
+   "dmgMul": 0.55
+  },
+  "normal": {
+   "level": 100,
+   "hp": 2990000,
+   "dmgMul": 0.75
+  },
+  "hard": {
+   "level": 150,
+   "hp": 8040000,
+   "dmgMul": 0.95
+  },
+  "hell": {
+   "level": 200,
+   "hp": 12180000,
+   "dmgMul": 1.15
+  }
+ },
+ "forms": [
+  {
+   "hp": 0,
+   "skills": [
+    "tg_claw",
+    "tg_slam",
+    "tg_charge",
+    "tg_tail",
+    "tg_roar",
+    "tg_ult"
+   ]
+  }
+ ],
+ "skills": [
+  {
+   "id": "tg_claw",
+   "form": 0,
+   "th": "กรงเล็บพยัคฆ์",
+   "en": "Tiger Claw",
+   "el": "light",
+   "cd": 6,
+   "dmgPct": 22,
+   "hits": 1,
+   "dur": 1.6,
+   "desc": "ตะปบสองครั้งเป็นแถบยาวไปทางเป้า",
+   "srv": "",
+   "spec": {
+    "kind": "spike",
+    "windupMs": 900,
+    "len": 300,
+    "width": 170
+   }
+  },
+  {
+   "id": "tg_slam",
+   "form": 0,
+   "th": "ทุบพสุธา",
+   "en": "Earth Slam",
+   "el": "light",
+   "cd": 9,
+   "dmgPct": 30,
+   "hits": 1,
+   "dur": 2.0,
+   "desc": "ทุบพื้นเป็นวงรอบตัวบอส ต้องถอยออกนอกวง",
+   "srv": "",
+   "spec": {
+    "kind": "whirl",
+    "windupMs": 1100,
+    "radius": 230,
+    "hitsAt": [
+     1100
+    ]
+   }
+  },
+  {
+   "id": "tg_charge",
+   "form": 0,
+   "th": "พยัคฆ์พุ่งชน",
+   "en": "Tiger Charge",
+   "el": "light",
+   "cd": 11,
+   "dmgPct": 32,
+   "hits": 1,
+   "dur": 2.4,
+   "desc": "พุ่งชนเป็นแถบยาวไปทางเป้า",
+   "srv": "",
+   "spec": {
+    "kind": "spike",
+    "windupMs": 1300,
+    "len": 620,
+    "width": 130
+   }
+  },
+  {
+   "id": "tg_tail",
+   "form": 0,
+   "th": "ฟาดหาง",
+   "en": "Tail Whip",
+   "el": "light",
+   "cd": 7,
+   "dmgPct": 18,
+   "hits": 1,
+   "dur": 1.5,
+   "desc": "ฟาดหางกวาดรอบตัวในระยะใกล้",
+   "srv": "",
+   "spec": {
+    "kind": "whirl",
+    "windupMs": 800,
+    "radius": 170,
+    "hitsAt": [
+     800
+    ]
+   }
+  },
+  {
+   "id": "tg_roar",
+   "form": 0,
+   "th": "คำรามยันต์ทอง",
+   "en": "Golden Roar",
+   "el": "light",
+   "cd": 14,
+   "dmgPct": 20,
+   "hits": 1,
+   "dur": 2.4,
+   "desc": "คำรามเป็นวงกว้างรอบตัว ต้องวิ่งออกไกล",
+   "srv": "",
+   "spec": {
+    "kind": "whirl",
+    "windupMs": 1600,
+    "radius": 400,
+    "hitsAt": [
+     1600
+    ]
+   }
+  },
+  {
+   "id": "tg_ult",
+   "form": 0,
+   "th": "สังหารสิบพยัคฆ์",
+   "en": "Ten Tigers",
+   "el": "light",
+   "cd": 25,
+   "dmgPct": 16,
+   "hits": 1,
+   "dur": 5.3,
+   "desc": "ร่างเสือ 10 ตัวพุ่งลงทีละจุด จุดแรกอยู่ใต้ผู้เล่น",
+   "srv": "",
+   "spec": {
+    "kind": "rock",
+    "windupMs": 1300,
+    "count": 10,
+    "staggerMs": 260,
+    "radius": 85,
+    "spreadX": 340,
+    "spreadY": 170
+   }
+  }
+ ]
+}

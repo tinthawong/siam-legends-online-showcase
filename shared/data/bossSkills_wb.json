@@ -1,0 +1,65 @@
+{
+ "_note": "สกิลบอสโลก 3 ตัว ตามสเปก art/worldboss/skills_pack (boss_skills_full_pack ของผู้ใช้ 2026-10-23) · ตัวเลขค่าตั้งต้นจากสเปก ปรับได้ที่ไฟล์นี้ · dmgPct = % เลือดสูงสุดผู้เล่น · หน่วยระยะ px ของลาน 1536×1024 · spec.anim = แถวท่าในสไปรต์ (r1..r6) · ลอจิก shared/bossSkills.ts (kind wb*) · ภาพ client/src/bossFx/wbSkills.ts",
+ "dmgMul": 0.25,
+ "_dmgMul": "ตัวคูณดาเมจสกิลทุกท่า (ผู้ใช้สั่ง 2026-10-23 \"สกิลไม่ต้องแรงมาก ให้คนพอยืนตีได้ เอาแค่เสียเวลา\") · ท่าไม้ตาย 90% → ~23% ของเลือดสูงสุด",
+ "planeY": 0.82,
+ "firstCastMs": 2500,
+ "gapMs": 5800,
+ "_gap": "ช่วงห่างระหว่างสกิล (ms) · ผู้ใช้แจ้ง 2026-10-25 \"ร่ายสกิลถี่ไป\" = เพิ่ม 2 เท่า (เดิม 2,400–3,400 · คลั่ง 1,600–2,600)",
+ "gapRange": [4800, 6800],
+ "enrageGapRange": [3200, 5200],
+ "enrageMul": 0.72,
+ "phasePct": [70, 40, 10],
+ "transformMs": 0,
+ "aggroTiles": 18,
+ "arena": { "x0": 96, "y0": 96, "x1": 1440, "y1": 928 },
+ "bossOffsetY": 10,
+ "bosses": {
+  "erw": {
+   "mob": "wb_elephant",
+   "element": "wind",
+   "skills": [
+    { "id": "erw1", "form": 0, "th": "สามงวงฟาดพายุ", "en": "Triple Trunk Gale", "el": "ลม", "cd": 8, "dmgPct": 40, "hits": 1, "dur": 2.8, "desc": "วิ่งตามหลังปลายพัด หรือผ่านช่องว่างที่ยังไม่ถูกกวาด", "srv": "",
+      "spec": { "kind": "wbSweep", "windupMs": 1300, "phaseMin": 1, "anim": "r2", "radius": 420, "widthDeg": 70, "spanDeg": 200, "sweepMs": 1400, "ticks": 14 } },
+    { "id": "erw2", "form": 0, "th": "ย่ำฟ้าสะท้านดิน", "en": "Sky-Shaking Stomp", "el": "ลม", "cd": 11, "dmgPct": 50, "hits": 1, "dur": 3.0, "desc": "ออกจากวงใหญ่ แล้วดูวงสายฟ้าที่โผล่ตามมา", "srv": "",
+      "spec": { "kind": "wbStomp", "windupMs": 1500, "phaseMin": 1, "anim": "r4", "radius": 200, "bolts": 5, "boltRadius": 70, "boltDelayMs": 800, "boltPct": 30, "boltMinDist": 120 } },
+    { "id": "erw3", "form": 0, "th": "พุ่งชนสามงา", "en": "Tri-Tusk Charge", "el": "ลม", "cd": 13, "dmgPct": 70, "hits": 1, "dur": 2.6, "desc": "ออกข้างเส้น (ห้ามถอยหลังตรงเส้น)", "srv": "",
+      "spec": { "kind": "wbCharge", "windupMs": 1600, "phaseMin": 2, "anim": "r3", "anim2": "r5", "len": 620, "width": 130, "hitDelayMs": 300 } },
+    { "id": "erw4", "form": 0, "th": "คชสารก้องฟ้า", "en": "Heavenly Trumpet · ULT", "el": "ลม", "cd": 30, "dmgPct": 90, "hits": 1, "dur": 3.7, "desc": "ทุกคนเข้าวงเขียวก่อนหมดเวลา", "srv": "",
+      "spec": { "kind": "wbUlt", "windupMs": 2800, "phaseMin": 3, "ult": 1, "anim": "r1", "safes": 3, "safeRadius": 75 } }
+   ]
+  },
+  "nag": {
+   "mob": "wb_naga",
+   "element": "water",
+   "skills": [
+    { "id": "nag1", "form": 0, "th": "หางนาคกวาดบึง", "en": "Tail Sweep", "el": "น้ำ", "cd": 8, "dmgPct": 45, "hits": 1, "dur": 2.2, "desc": "ยืนชิดตัวบอส หรือถอยสุดขอบลาน", "srv": "",
+      "spec": { "kind": "wbDonut", "windupMs": 1300, "phaseMin": 1, "anim": "r2", "r0": 150, "r1": 440 } },
+    { "id": "nag2", "form": 0, "th": "เขี้ยวนาคพุ่งแทง", "en": "Fang Lunge", "el": "น้ำ", "cd": 7, "dmgPct": 55, "hits": 1, "dur": 1.9, "desc": "คนอื่นอยู่ข้างเส้น", "srv": "",
+      "spec": { "kind": "wbLunge", "windupMs": 1000, "phaseMin": 1, "anim": "r4", "len": 560, "width": 90 } },
+    { "id": "nag3", "form": 0, "th": "น้ำพุ่งเจ็ดสาย", "en": "Seven Jets", "el": "น้ำ", "cd": 12, "dmgPct": 35, "hits": 1, "dur": 2.7, "desc": "ยืนช่องว่างระหว่างเส้น และขยับตามการกวาด", "srv": "",
+      "spec": { "kind": "wbJets", "windupMs": 1500, "phaseMin": 2, "anim": "r6", "count": 7, "fanDeg": 100, "len": 520, "width": 50, "swayDeg": 20, "jetMs": 1100, "ticks": 6, "originY": -40 } },
+    { "id": "nag4", "form": 0, "th": "ม่านน้ำเจ็ดเศียร", "en": "Seven-Hood Veil", "el": "น้ำ", "cd": 20, "dmgPct": 0, "hits": 0, "dur": 2.7, "desc": "ทุกคนรุมทำลายโล่ใน 8 วิ ไม่งั้นบอสฟื้น 3% HP", "srv": "",
+      "spec": { "kind": "wbShield", "windupMs": 1800, "phaseMin": 2, "anim": "r3", "shieldPct": 5, "shieldMs": 8000, "healPct": 3 } },
+    { "id": "nag5", "form": 0, "th": "คลื่นนาคาคำราม", "en": "Naga Roar Tide · ULT", "el": "น้ำ", "cd": 30, "dmgPct": 90, "hits": 1, "dur": 3.9, "desc": "ยืนบนบัวทิพย์ตอนคลื่นผ่าน", "srv": "",
+      "spec": { "kind": "wbUlt", "windupMs": 2800, "phaseMin": 3, "ult": 1, "anim": "r1", "safes": 4, "safeRadius": 70 } }
+   ]
+  },
+  "tsk": {
+   "mob": "wb_demon",
+   "element": "fire",
+   "skills": [
+    { "id": "tsk1", "form": 0, "th": "สิบกรฟาดลงกา", "en": "Ten-Arm Cleave", "el": "ไฟ", "cd": 7, "dmgPct": 45, "hits": 1, "dur": 2.1, "desc": "ออกนอกพัด / อ้อมหลังบอส", "srv": "",
+      "spec": { "kind": "wbCone", "windupMs": 1200, "phaseMin": 1, "anim": "r1", "radius": 380, "widthDeg": 110 } },
+    { "id": "tsk4", "form": 0, "th": "ศรสิบทิศ", "en": "Ten-Direction Arrows", "el": "ไฟ", "cd": 10, "dmgPct": 35, "hits": 1, "dur": 2.2, "desc": "ยืนช่องว่างระหว่างเส้น", "srv": "",
+      "spec": { "kind": "wbArrows", "windupMs": 1300, "phaseMin": 1, "anim": "r4", "count": 12, "len": 540, "width": 40, "originY": -20 } },
+    { "id": "tsk3", "form": 0, "th": "คทาทลายพสุธา", "en": "Earthshatter Mace", "el": "ไฟ", "cd": 12, "dmgPct": 60, "hits": 1, "dur": 3.1, "desc": "ออกจากวงใน แล้วหลบวงแหวนที่สอง (ถอยไกล/ชิดตัว)", "srv": "",
+      "spec": { "kind": "wbSlam", "windupMs": 1500, "phaseMin": 2, "anim": "r3", "radius": 240, "ringR1": 430, "ringDelayMs": 650, "ringPct": 30 } },
+    { "id": "tsk2", "form": 0, "th": "ศาสตราลอยฟ้า", "en": "Rain of Ten Weapons", "el": "ไฟ", "cd": 14, "dmgPct": 40, "hits": 1, "dur": 3.0, "desc": "ขยับออกจากวงใต้ตัว", "srv": "",
+      "spec": { "kind": "wbRain", "windupMs": 1800, "phaseMin": 2, "anim": "r2", "count": 10, "onPlayers": 3, "radius": 70, "staggerMs": 90, "fallMs": 250 } },
+    { "id": "tsk5", "form": 0, "th": "สิบหน้าคำราม", "en": "Ten-Face Roar · ULT", "el": "ไฟ", "cd": 30, "dmgPct": 95, "hits": 1, "dur": 3.7, "desc": "เข้าวงเขียวก่อนหมดเวลา", "srv": "",
+      "spec": { "kind": "wbUlt", "windupMs": 2800, "phaseMin": 3, "ult": 1, "anim": "r5", "safes": 4, "safeRadius": 70 } }
+   ]
+  }
+ }
+}

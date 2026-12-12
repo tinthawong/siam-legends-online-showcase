@@ -1,0 +1,1106 @@
+[
+ {
+  "mob": "mob001",
+  "monster": "ปูนา",
+  "item": "crab_claw",
+  "name": "ก้ามปูนา",
+  "icon": "crab-claw",
+  "tier": 0
+ },
+ {
+  "mob": "mob002",
+  "monster": "กบบัว",
+  "item": "lotus",
+  "name": "ใบบัวพับ",
+  "icon": "lotus",
+  "tier": 0
+ },
+ {
+  "mob": "mob003",
+  "monster": "ตั๊กแตนเดียว",
+  "item": "grasshopper_blade",
+  "name": "ใบมีดตั๊กแตน",
+  "icon": "grasshopper-blade",
+  "tier": 0
+ },
+ {
+  "mob": "mob004",
+  "monster": "ปลาตีน",
+  "item": "mudskipper_fin",
+  "name": "ครีบปลาตีน",
+  "icon": "mudskipper-fin",
+  "tier": 0
+ },
+ {
+  "mob": "mob005",
+  "monster": "ปูก้ามดาบ",
+  "item": "cutlass_claw",
+  "name": "ก้ามดาบปู",
+  "icon": "cutlass-claw",
+  "tier": 0
+ },
+ {
+  "mob": "mob006",
+  "monster": "ตะกวดเฒ่า",
+  "item": "monitor_hide",
+  "name": "หนังตะกวดเฒ่า",
+  "icon": "monitor-hide",
+  "tier": 1
+ },
+ {
+  "mob": "mob007",
+  "monster": "หนูนาตัวโต",
+  "item": "rat_tooth",
+  "name": "ฟันหนู",
+  "icon": "rat-tooth",
+  "tier": 0
+ },
+ {
+  "mob": "mob008",
+  "monster": "หุ่นไล่กาผีสิง",
+  "item": "haunted_straw",
+  "name": "ฟางผีสิง",
+  "icon": "haunted-straw",
+  "tier": 0
+ },
+ {
+  "mob": "mob009",
+  "monster": "งูสามเหลี่ยม",
+  "item": "krait_hide",
+  "name": "หนังงูสามเหลี่ยม",
+  "icon": "krait-hide",
+  "tier": 0
+ },
+ {
+  "mob": "mob010",
+  "monster": "ควายคลั่ง",
+  "item": "buffalo_horn",
+  "name": "เขาควาย",
+  "icon": "buffalo-horn",
+  "tier": 0
+ },
+ {
+  "mob": "mob011",
+  "monster": "ตะขาบยักษ์",
+  "item": "centipede_segment",
+  "name": "ปล้องตะขาบ",
+  "icon": "centipede-segment",
+  "tier": 0
+ },
+ {
+  "mob": "mob012",
+  "monster": "พญาจระเข้ท่าคลอง",
+  "item": "croc_scale",
+  "name": "เกล็ดจระเข้",
+  "icon": "croc-scale",
+  "tier": 1
+ },
+ {
+  "mob": "mob013",
+  "monster": "ลิงแสม",
+  "item": "mangrove_pod",
+  "name": "เมล็ดโกงกาง",
+  "icon": "mangrove-pod",
+  "tier": 0
+ },
+ {
+  "mob": "mob014",
+  "monster": "ปูแสมเกราะเหล็ก",
+  "item": "purple_crab_shell",
+  "name": "กระดองปูม่วง",
+  "icon": "purple-crab-shell",
+  "tier": 0
+ },
+ {
+  "mob": "mob015",
+  "monster": "แมงดาทะเลยักษ์",
+  "item": "horseshoe_tail",
+  "name": "หางแมงดา",
+  "icon": "horseshoe-tail",
+  "tier": 0
+ },
+ {
+  "mob": "mob016",
+  "monster": "เสือปลา",
+  "item": "fishcat_fang",
+  "name": "เขี้ยวเสือปลา",
+  "icon": "fishcat-fang",
+  "tier": 0
+ },
+ {
+  "mob": "mob017",
+  "monster": "งูเหลือมโกงกาง",
+  "item": "python_hide",
+  "name": "หนังงูเหลือม",
+  "icon": "python-hide",
+  "tier": 0
+ },
+ {
+  "mob": "mob018",
+  "monster": "พรายน้ำ",
+  "item": "water_droplet",
+  "name": "หยดน้ำพราย",
+  "icon": "water-droplet",
+  "tier": 1
+ },
+ {
+  "mob": "mob019",
+  "monster": "ยุงยักษ์",
+  "item": "mosquito_proboscis",
+  "name": "ปากเข็มยุง",
+  "icon": "mosquito-proboscis",
+  "tier": 0
+ },
+ {
+  "mob": "mob020",
+  "monster": "ค้างคาวกินผล",
+  "item": "bat_wing",
+  "name": "ปีกค้างคาว",
+  "icon": "bat-wing",
+  "tier": 0
+ },
+ {
+  "mob": "mob021",
+  "monster": "หมูป่าพรุ",
+  "item": "boar_tusk",
+  "name": "เขี้ยวหมูป่า",
+  "icon": "boar-tusk",
+  "tier": 0
+ },
+ {
+  "mob": "mob022",
+  "monster": "งูจงอาง",
+  "item": "cobra_fang",
+  "name": "เขี้ยวจงอาง",
+  "icon": "cobra-fang",
+  "tier": 0
+ },
+ {
+  "mob": "mob023",
+  "monster": "กระสือ",
+  "item": "krasue_orb",
+  "name": "แสงกระสือ",
+  "icon": "krasue-orb",
+  "tier": 0
+ },
+ {
+  "mob": "mob024",
+  "monster": "เสือสมิง",
+  "item": "tiger_cloth",
+  "name": "ผ้าขาวม้าเสือสมิง",
+  "icon": "tiger-cloth",
+  "tier": 1
+ },
+ {
+  "mob": "mob025",
+  "monster": "ค้างคาวถ้ำ",
+  "item": "emerald_shard",
+  "name": "เศษมรกต",
+  "icon": "emerald-shard",
+  "tier": 0
+ },
+ {
+  "mob": "mob026",
+  "monster": "แมงมุมหินปูน",
+  "item": "crystal_silk",
+  "name": "ใยผลึก",
+  "icon": "crystal-silk",
+  "tier": 0
+ },
+ {
+  "mob": "mob027",
+  "monster": "ค่างถ้ำ",
+  "item": "langur_torch",
+  "name": "คบไฟค่าง",
+  "icon": "langur-torch",
+  "tier": 0
+ },
+ {
+  "mob": "mob028",
+  "monster": "หินงอกอสูร",
+  "item": "stalagmite",
+  "name": "หินงอก",
+  "icon": "stalagmite",
+  "tier": 0
+ },
+ {
+  "mob": "mob029",
+  "monster": "เปรตถ้ำ",
+  "item": "cracked_pot",
+  "name": "หม้อดินแตก",
+  "icon": "cracked-pot",
+  "tier": 0
+ },
+ {
+  "mob": "mob030",
+  "monster": "พญาแมงป่องมรกต",
+  "item": "emerald_stinger",
+  "name": "เหล็กในมรกต",
+  "icon": "emerald-stinger",
+  "tier": 1
+ },
+ {
+  "mob": "mob031",
+  "monster": "ปลิงป่ายักษ์",
+  "item": "leech_vial",
+  "name": "ขวดปลิง",
+  "icon": "leech-vial",
+  "tier": 0
+ },
+ {
+  "mob": "mob032",
+  "monster": "ผีเสื้อพิษ",
+  "item": "poison_dust",
+  "name": "ผงปีกพิษ",
+  "icon": "poison-dust",
+  "tier": 0
+ },
+ {
+  "mob": "mob033",
+  "monster": "ลิงกังป่า",
+  "item": "monkey_club",
+  "name": "กระบองลิง",
+  "icon": "monkey-club",
+  "tier": 0
+ },
+ {
+  "mob": "mob034",
+  "monster": "เสือดาว",
+  "item": "leopard_pelt",
+  "name": "หนังเสือดาว",
+  "icon": "leopard-pelt",
+  "tier": 0
+ },
+ {
+  "mob": "mob035",
+  "monster": "กระทิงดุ",
+  "item": "gaur_horn",
+  "name": "เขากระทิง",
+  "icon": "gaur-horn",
+  "tier": 0
+ },
+ {
+  "mob": "mob036",
+  "monster": "พลายคลั่ง",
+  "item": "elephant_tusk",
+  "name": "งาช้างพลาย",
+  "icon": "elephant-tusk",
+  "tier": 1
+ },
+ {
+  "mob": "mob037",
+  "monster": "ปลวกยักษ์",
+  "item": "termite_mandible",
+  "name": "กรามปลวก",
+  "icon": "termite-mandible",
+  "tier": 0
+ },
+ {
+  "mob": "mob038",
+  "monster": "หมาไนดุ",
+  "item": "dhole_bone",
+  "name": "กระดูกหมาไน",
+  "icon": "dhole-bone",
+  "tier": 0
+ },
+ {
+  "mob": "mob039",
+  "monster": "ตะกวดเกราะแดง",
+  "item": "laterite_plate",
+  "name": "เกราะดินแดง",
+  "icon": "laterite-plate",
+  "tier": 0
+ },
+ {
+  "mob": "mob040",
+  "monster": "แร้งทุ่ง",
+  "item": "vulture_feather",
+  "name": "ขนแร้ง",
+  "icon": "vulture-feather",
+  "tier": 0
+ },
+ {
+  "mob": "mob041",
+  "monster": "โกเลมดินลูกรัง",
+  "item": "laterite_core",
+  "name": "แกนดินลูกรัง",
+  "icon": "laterite-core",
+  "tier": 0
+ },
+ {
+  "mob": "mob042",
+  "monster": "ยักษ์นักมวย",
+  "item": "champion_belt",
+  "name": "เข็มขัดแชมป์ยักษ์",
+  "icon": "champion-belt",
+  "tier": 2
+ },
+ {
+  "mob": "mob043",
+  "monster": "โครงกระดูกทหาร",
+  "item": "bronze_shield",
+  "name": "โล่สัมฤทธิ์",
+  "icon": "bronze-shield",
+  "tier": 0
+ },
+ {
+  "mob": "mob044",
+  "monster": "ค้างคาวผี",
+  "item": "blue_lantern",
+  "name": "โคมไฟน้ำเงิน",
+  "icon": "blue-lantern",
+  "tier": 0
+ },
+ {
+  "mob": "mob045",
+  "monster": "นางรำผี",
+  "item": "gold_finger_picks",
+  "name": "เล็บทองรำ",
+  "icon": "gold-finger-picks",
+  "tier": 0
+ },
+ {
+  "mob": "mob046",
+  "monster": "สิงห์หินเฝ้าเมือง",
+  "item": "stone_lion",
+  "name": "ชิ้นสิงห์หิน",
+  "icon": "stone-lion",
+  "tier": 0
+ },
+ {
+  "mob": "mob047",
+  "monster": "ยักษ์เฝ้าประตู",
+  "item": "stone_crown",
+  "name": "มงกุฎหินแตก",
+  "icon": "stone-crown",
+  "tier": 0
+ },
+ {
+  "mob": "mob048",
+  "monster": "ขุนพลพันปี",
+  "item": "war_banner",
+  "name": "ธงศึกพันปี",
+  "icon": "war-banner",
+  "tier": 1
+ },
+ {
+  "mob": "mob049",
+  "monster": "หมาป่าภูเขา",
+  "item": "wolf_fur",
+  "name": "ขนหมาป่า",
+  "icon": "wolf-fur",
+  "tier": 0
+ },
+ {
+  "mob": "mob050",
+  "monster": "หมีควาย",
+  "item": "honey_tube",
+  "name": "กระบอกน้ำผึ้ง",
+  "icon": "honey-tube",
+  "tier": 0
+ },
+ {
+  "mob": "mob051",
+  "monster": "นกฮูกพราย",
+  "item": "owl_feather",
+  "name": "ขนนกฮูกพราย",
+  "icon": "owl-feather",
+  "tier": 0
+ },
+ {
+  "mob": "mob052",
+  "monster": "ผีหมอก",
+  "item": "mist_bundle",
+  "name": "ห่อหมอก",
+  "icon": "mist-bundle",
+  "tier": 0
+ },
+ {
+  "mob": "mob053",
+  "monster": "เสือโคร่งหิมะ",
+  "item": "snow_pelt",
+  "name": "หนังเสือหิมะ",
+  "icon": "snow-pelt",
+  "tier": 0
+ },
+ {
+  "mob": "mob054",
+  "monster": "พญาเสือขาว",
+  "item": "white_tiger_fang",
+  "name": "เขี้ยวเสือขาว",
+  "icon": "white-tiger-fang",
+  "tier": 1
+ },
+ {
+  "mob": "mob055",
+  "monster": "ปลาบึกยักษ์",
+  "item": "catfish_whisker",
+  "name": "หนวดปลาบึก",
+  "icon": "catfish-whisker",
+  "tier": 0
+ },
+ {
+  "mob": "mob056",
+  "monster": "ปูยักษ์น้ำจืด",
+  "item": "blue_crab_claw",
+  "name": "ก้ามปูฟ้า",
+  "icon": "blue-crab-claw",
+  "tier": 0
+ },
+ {
+  "mob": "mob057",
+  "monster": "ปลาไหลสายฟ้า",
+  "item": "lightning_crystal",
+  "name": "ผลึกสายฟ้า",
+  "icon": "lightning-crystal",
+  "tier": 0
+ },
+ {
+  "mob": "mob058",
+  "monster": "ตะโขงเกล็ดทอง",
+  "item": "gold_scale",
+  "name": "เกล็ดทอง",
+  "icon": "gold-scale",
+  "tier": 0
+ },
+ {
+  "mob": "mob059",
+  "monster": "พรายน้ำเงิน",
+  "item": "leaf_krathong",
+  "name": "กระทงพราย",
+  "icon": "leaf-krathong",
+  "tier": 0
+ },
+ {
+  "mob": "mob060",
+  "monster": "ผู้พิทักษ์สายน้ำ",
+  "item": "jade_orb",
+  "name": "แก้วหยกสายน้ำ",
+  "icon": "jade-orb",
+  "tier": 1
+ },
+ {
+  "mob": "mob061",
+  "monster": "กิเลน",
+  "item": "kilen_mane",
+  "name": "แผงคอกิเลน",
+  "icon": "kilen-mane",
+  "tier": 0
+ },
+ {
+  "mob": "mob062",
+  "monster": "มกร",
+  "item": "makara_tusk",
+  "name": "งามกร",
+  "icon": "makara-tusk",
+  "tier": 0
+ },
+ {
+  "mob": "mob063",
+  "monster": "คชสีห์",
+  "item": "khotchasi_mane",
+  "name": "ขนแผงคอทอง",
+  "icon": "khotchasi-mane",
+  "tier": 0
+ },
+ {
+  "mob": "mob064",
+  "monster": "ราชสีห์หิมพานต์",
+  "item": "lion_claw",
+  "name": "กรงเล็บราชสีห์",
+  "icon": "lion-claw",
+  "tier": 0
+ },
+ {
+  "mob": "mob065",
+  "monster": "เหมราช",
+  "item": "hamsa_feather",
+  "name": "ขนหงส์ทอง",
+  "icon": "hamsa-feather",
+  "tier": 0
+ },
+ {
+  "mob": "mob066",
+  "monster": "โคอุสุภราช",
+  "item": "gold_bull_horn",
+  "name": "เขาทองอัญมณี",
+  "icon": "gold-bull-horn",
+  "tier": 1
+ },
+ {
+  "mob": "mob067",
+  "monster": "อสูรหินผา",
+  "item": "boulder_fragment",
+  "name": "ก้อนหินผา",
+  "icon": "boulder-fragment",
+  "tier": 0
+ },
+ {
+  "mob": "mob068",
+  "monster": "อสูรกระบองเหล็ก",
+  "item": "spiked_club_head",
+  "name": "ปลายกระบองหนาม",
+  "icon": "spiked-club-head",
+  "tier": 0
+ },
+ {
+  "mob": "mob069",
+  "monster": "นกอสูรผา",
+  "item": "iron_beak",
+  "name": "จะงอยปากเหล็ก",
+  "icon": "iron-beak",
+  "tier": 0
+ },
+ {
+  "mob": "mob070",
+  "monster": "อสูรหิมะ",
+  "item": "ice_crystal",
+  "name": "ผลึกน้ำแข็งอสูร",
+  "icon": "ice-crystal",
+  "tier": 0
+ },
+ {
+  "mob": "mob071",
+  "monster": "อสูรขุนผา",
+  "item": "torn_banner",
+  "name": "ธงอสูรขาด",
+  "icon": "torn-banner",
+  "tier": 0
+ },
+ {
+  "mob": "mob072",
+  "monster": "ท้าวอสูรภูผา",
+  "item": "asura_crown",
+  "name": "มงกุฎท้าวอสูร",
+  "icon": "asura-crown",
+  "tier": 2
+ },
+ {
+  "mob": "mob073",
+  "monster": "เงามืด",
+  "item": "shadow_shard",
+  "name": "เศษเงา",
+  "icon": "shadow-shard",
+  "tier": 0
+ },
+ {
+  "mob": "mob074",
+  "monster": "ผีสุริยคราส",
+  "item": "eclipse_ring",
+  "name": "วงแหวนสุริยคราส",
+  "icon": "eclipse-ring",
+  "tier": 0
+ },
+ {
+  "mob": "mob075",
+  "monster": "ลาวาโกเลม",
+  "item": "lava_core",
+  "name": "แกนลาวา",
+  "icon": "lava-core",
+  "tier": 0
+ },
+ {
+  "mob": "mob076",
+  "monster": "อสูรเงา",
+  "item": "shadow_horn",
+  "name": "เขาเงา",
+  "icon": "shadow-horn",
+  "tier": 0
+ },
+ {
+  "mob": "mob077",
+  "monster": "ปีศาจเขาไฟ",
+  "item": "flame_wing",
+  "name": "ปีกเปลวไฟ",
+  "icon": "flame-wing",
+  "tier": 0
+ },
+ {
+  "mob": "mob078",
+  "monster": "อสูรราหูอมจันทร์",
+  "item": "moon_shard",
+  "name": "ชิ้นจันทร์เสี้ยว",
+  "icon": "moon-shard",
+  "tier": 2
+ },
+ {
+  "mob": "mob079",
+  "monster": "ผีเสื้อกลีบทิพย์",
+  "item": "divine_pollen",
+  "name": "ถุงเกสรทิพย์",
+  "icon": "divine-pollen",
+  "tier": 0
+ },
+ {
+  "mob": "mob080",
+  "monster": "เต่าศิลาลอย",
+  "item": "heaven_stone",
+  "name": "ก้อนศิลาทิพย์",
+  "icon": "heaven-stone",
+  "tier": 0
+ },
+ {
+  "mob": "mob081",
+  "monster": "นกกระสาแก้ว",
+  "item": "petal_wing",
+  "name": "ปีกกลีบทิพย์",
+  "icon": "petal-wing",
+  "tier": 0
+ },
+ {
+  "mob": "mob082",
+  "monster": "กระต่ายหยกจันทรา",
+  "item": "jade_rabbit_tail",
+  "name": "ขนหางกระต่ายหยก",
+  "icon": "jade-rabbit-tail",
+  "tier": 0
+ },
+ {
+  "mob": "mob083",
+  "monster": "กวางเขาซากุระ",
+  "item": "sakura_antler",
+  "name": "เขากวางซากุระ",
+  "icon": "sakura-antler",
+  "tier": 0
+ },
+ {
+  "mob": "mob084",
+  "monster": "โกเลมศิลาซากุระ",
+  "item": "sakura_crystal",
+  "name": "ผลึกซากุระ",
+  "icon": "sakura-crystal",
+  "tier": 2
+ },
+ {
+  "mob": "mob085",
+  "monster": "เสือดาวไผ่ใบ",
+  "item": "amber_leopard_fang",
+  "name": "เขี้ยวเสือดาวอำพัน",
+  "icon": "amber-leopard-fang",
+  "tier": 0
+ },
+ {
+  "mob": "mob086",
+  "monster": "ลิงศิลาไผ่",
+  "item": "ape_stone_shard",
+  "name": "เศษศิลาลิงร้าว",
+  "icon": "ape-stone-shard",
+  "tier": 0
+ },
+ {
+  "mob": "mob087",
+  "monster": "งูเขียวไผ่หยก",
+  "item": "jade_bamboo_scale",
+  "name": "เกล็ดไผ่หยก",
+  "icon": "jade-bamboo-scale",
+  "tier": 0
+ },
+ {
+  "mob": "mob088",
+  "monster": "เต่าไผ่หินทิพย์",
+  "item": "moss_shell_shard",
+  "name": "เศษกระดองหินมอส",
+  "icon": "moss-shell-shard",
+  "tier": 0
+ },
+ {
+  "mob": "mob089",
+  "monster": "กวางมรกตไผ่",
+  "item": "thorn_bamboo_antler",
+  "name": "กิ่งเขาไผ่หนาม",
+  "icon": "thorn-bamboo-antler",
+  "tier": 0
+ },
+ {
+  "mob": "mob090",
+  "monster": "สิงห์หินจักรพรรดิ",
+  "item": "crown_jade",
+  "name": "อัญมณีหยกมงกุฎ",
+  "icon": "crown-jade",
+  "tier": 2
+ },
+ {
+  "mob": "mob091",
+  "monster": "ปูทองก้ามบัว",
+  "item": "mat_lotusclaw",
+  "name": "ก้ามบัวทอง",
+  "icon": "mat-lotusclaw",
+  "tier": 0
+ },
+ {
+  "mob": "mob092",
+  "monster": "นกกระยางหยก",
+  "item": "mat_egretplume",
+  "name": "ขนกระยางหยก",
+  "icon": "mat-egretplume",
+  "tier": 0
+ },
+ {
+  "mob": "mob093",
+  "monster": "แมงปอทองปีกแก้ว",
+  "item": "mat_glasswing",
+  "name": "ปีกแก้วรุ้ง",
+  "icon": "mat-glasswing",
+  "tier": 0
+ },
+ {
+  "mob": "mob094",
+  "monster": "ควายน้ำแบกบัว",
+  "item": "mat_buffalohorn",
+  "name": "เขาควายรัดทอง",
+  "icon": "mat-buffalohorn",
+  "tier": 0
+ },
+ {
+  "mob": "mob095",
+  "monster": "ภูตน้ำมังกรหยก",
+  "item": "mat_wateressence",
+  "name": "แก่นน้ำมังกรหยก",
+  "icon": "mat-wateressence",
+  "tier": 0
+ },
+ {
+  "mob": "mob096",
+  "monster": "ทหารเกล็ดมังกร",
+  "item": "mat_dragonscale",
+  "name": "เกล็ดมังกรทอง",
+  "icon": "mat-dragonscale",
+  "tier": 2
+ },
+ {
+  "mob": "mob097",
+  "monster": "กระรอกทองคาบผล",
+  "item": "mat_goldfruit",
+  "name": "ผลทองคำ",
+  "icon": "mat-goldfruit",
+  "tier": 0
+ },
+ {
+  "mob": "mob098",
+  "monster": "ภมรทองน้ำผึ้ง",
+  "item": "mat_goldhoney",
+  "name": "น้ำผึ้งทองทิพย์",
+  "icon": "mat-goldhoney",
+  "tier": 0
+ },
+ {
+  "mob": "mob099",
+  "monster": "นกยูงทอง",
+  "item": "mat_peacockplume",
+  "name": "ขนหางนกยูงทอง",
+  "icon": "mat-peacockplume",
+  "tier": 0
+ },
+ {
+  "mob": "mob100",
+  "monster": "พฤกษ์รากทอง",
+  "item": "mat_goldroot",
+  "name": "รากพฤกษ์ทอง",
+  "icon": "mat-goldroot",
+  "tier": 0
+ },
+ {
+  "mob": "mob101",
+  "monster": "ภูตเห็ดทอง",
+  "item": "mat_goldspore",
+  "name": "สปอร์เห็ดทอง",
+  "icon": "mat-goldspore",
+  "tier": 0
+ },
+ {
+  "mob": "mob102",
+  "monster": "ท้าวยักษ์ทองพิทักษ์พฤกษ์",
+  "item": "mat_giantfang",
+  "name": "เขี้ยวยักษ์ทอง",
+  "icon": "mat-giantfang",
+  "tier": 2
+ },
+ {
+  "mob": "mob103",
+  "monster": "ยักษ์พลทหารเพลิง",
+  "item": "mat_flamespear",
+  "name": "หัวหอกเพลิงยักษ์",
+  "icon": "mat-flamespear",
+  "tier": 0
+ },
+ {
+  "mob": "mob104",
+  "monster": "ยักษ์ฝีพายเรือทอง",
+  "item": "mat_goldoar",
+  "name": "เศษพายเรือทอง",
+  "icon": "mat-goldoar",
+  "tier": 0
+ },
+ {
+  "mob": "mob105",
+  "monster": "ยักษ์นักธนูเพลิง",
+  "item": "mat_flamearrow",
+  "name": "ขนหางศรเพลิง",
+  "icon": "mat-flamearrow",
+  "tier": 0
+ },
+ {
+  "mob": "mob106",
+  "monster": "นางยักษ์ร่ายเพลิง",
+  "item": "mat_skulllantern",
+  "name": "ตะเกียงกะโหลกเพลิง",
+  "icon": "mat-skulllantern",
+  "tier": 0
+ },
+ {
+  "mob": "mob107",
+  "monster": "ยักษ์กุมภัณฑ์ทุบเพลิง",
+  "item": "mat_lavatusk",
+  "name": "งาลาวายักษ์",
+  "icon": "mat-lavatusk",
+  "tier": 0
+ },
+ {
+  "mob": "mob108",
+  "monster": "ทศกัณฐ์ราชันเพลิง",
+  "item": "mat_tenfacecrown",
+  "name": "ชิ้นมงกุฎทศพักตร์",
+  "icon": "mat-tenfacecrown",
+  "tier": 2
+ },
+ {
+  "mob": "mob115",
+  "monster": "กินรีพายุ",
+  "item": "mat_stormfeather",
+  "name": "ขนปีกกินรีพายุ",
+  "icon": "mat-stormfeather",
+  "tier": 0
+ },
+ {
+  "mob": "mob116",
+  "monster": "คชสารอัสนี",
+  "item": "mat_thundertusk",
+  "name": "งาช้างอัสนี",
+  "icon": "mat-thundertusk",
+  "tier": 0
+ },
+ {
+  "mob": "mob117",
+  "monster": "ยักษ์ตีกลองฟ้า",
+  "item": "mat_drumskin",
+  "name": "หนังกลองฟ้าร้อง",
+  "icon": "mat-drumskin",
+  "tier": 0
+ },
+ {
+  "mob": "mob118",
+  "monster": "ภูตเมฆฝน",
+  "item": "mat_raincloud",
+  "name": "หยดเมฆฝนฟ้าผ่า",
+  "icon": "mat-raincloud",
+  "tier": 0
+ },
+ {
+  "mob": "mob119",
+  "monster": "อสรพิษสามเศียรอัสนี",
+  "item": "mat_serpentscale",
+  "name": "เกล็ดอสรพิษสามเศียร",
+  "icon": "mat-serpentscale",
+  "tier": 0
+ },
+ {
+  "mob": "mob120",
+  "monster": "รามสูรเทพอสูรอัสนี",
+  "item": "mat_axeshard",
+  "name": "เศษใบขวานรามสูร",
+  "icon": "mat-axeshard",
+  "tier": 2
+ },
+ {
+  "mob": "mob109",
+  "monster": "ปีศาจคลานหกแขน",
+  "item": "mat_demonclaw",
+  "name": "กรงเล็บปีศาจหกแขน",
+  "icon": "mat-demonclaw",
+  "tier": 0
+ },
+ {
+  "mob": "mob110",
+  "monster": "ปีศาจตะขาบร้อยมือ",
+  "item": "mat_centipedeplate",
+  "name": "ปล้องเกราะตะขาบผลึก",
+  "icon": "mat-centipedeplate",
+  "tier": 0
+ },
+ {
+  "mob": "mob111",
+  "monster": "ภูตผลึกลอย",
+  "item": "mat_spiritcrystal",
+  "name": "ผลึกวิญญาณอสุรา",
+  "icon": "mat-spiritcrystal",
+  "tier": 0
+ },
+ {
+  "mob": "mob112",
+  "monster": "ปีศาจคลานหงายหลัง",
+  "item": "mat_asuramask",
+  "name": "หน้ากากอสุราร้าว",
+  "icon": "mat-asuramask",
+  "tier": 0
+ },
+ {
+  "mob": "mob113",
+  "monster": "ยักษ์หินผลึกมหึมา",
+  "item": "mat_golemcore",
+  "name": "แกนผลึกยักษ์หิน",
+  "icon": "mat-golemcore",
+  "tier": 0
+ },
+ {
+  "mob": "mob114",
+  "monster": "พระราหูอสุราผลึก",
+  "item": "mat_eclipseshard",
+  "name": "เศษจันทร์คราส",
+  "icon": "mat-eclipseshard",
+  "tier": 2
+ },
+ {
+  "mob": "mob121",
+  "monster": "ครุฑวายุ",
+  "item": "mat_garudafeather",
+  "name": "ขนปีกครุฑวายุ",
+  "icon": "mat-garudafeather",
+  "tier": 0
+ },
+ {
+  "mob": "mob122",
+  "monster": "ยักษ์สังข์ลม",
+  "item": "mat_windconch",
+  "name": "สังข์ลมทอง",
+  "icon": "mat-windconch",
+  "tier": 0
+ },
+ {
+  "mob": "mob123",
+  "monster": "ภูตธงลม",
+  "item": "mat_prayerflag",
+  "name": "ธงมนตร์ขาดลม",
+  "icon": "mat-prayerflag",
+  "tier": 0
+ },
+ {
+  "mob": "mob124",
+  "monster": "กังหันอสูรทอง",
+  "item": "mat_wheelblade",
+  "name": "ใบกังหันทองอสูร",
+  "icon": "mat-wheelblade",
+  "tier": 0
+ },
+ {
+  "mob": "mob125",
+  "monster": "ยักษ์หินประตูลม",
+  "item": "mat_gatestone",
+  "name": "ศิลาแกนประตูลม",
+  "icon": "mat-gatestone",
+  "tier": 0
+ },
+ {
+  "mob": "mob126",
+  "monster": "พระพายเทพวายุ",
+  "item": "mat_divinefan",
+  "name": "พัดทิพย์พระพาย",
+  "icon": "mat-divinefan",
+  "tier": 2
+ },
+ {
+  "mob": "mob127",
+  "monster": "กิเลนน้ำแข็ง",
+  "item": "mat_kilenhorn",
+  "name": "เขาทองกิเลนน้ำแข็ง",
+  "icon": "mat-kilenhorn",
+  "tier": 0
+ },
+ {
+  "mob": "mob128",
+  "monster": "หงส์หิมะ",
+  "item": "mat_swancrest",
+  "name": "หงอนหงส์หิมะ",
+  "icon": "mat-swancrest",
+  "tier": 0
+ },
+ {
+  "mob": "mob129",
+  "monster": "ยักษ์หิมะถือตะบอง",
+  "item": "mat_iceclub",
+  "name": "เศษตะบองน้ำแข็งยักษ์",
+  "icon": "mat-iceclub",
+  "tier": 0
+ },
+ {
+  "mob": "mob130",
+  "monster": "ภูตเทียนน้ำแข็ง",
+  "item": "mat_icecandle",
+  "name": "เทียนน้ำแข็งเปลวฟ้า",
+  "icon": "mat-icecandle",
+  "tier": 0
+ },
+ {
+  "mob": "mob131",
+  "monster": "หมีขาวหิมพานต์",
+  "item": "mat_bearclaw",
+  "name": "กรงเล็บหมีหิมพานต์",
+  "icon": "mat-bearclaw",
+  "tier": 0
+ },
+ {
+  "mob": "mob132",
+  "monster": "นางพญาหิมวันต์",
+  "item": "mat_frostheart",
+  "name": "ผลึกหัวใจหิมวันต์",
+  "icon": "mat-frostheart",
+  "tier": 2
+ },
+ {
+  "mob": "mob133",
+  "monster": "มกรทองกลืนธาร",
+  "item": "mat_makarafang",
+  "name": "เขี้ยวมกรทอง",
+  "icon": "mat-makarafang",
+  "tier": 0
+ },
+ {
+  "mob": "mob134",
+  "monster": "ยักษ์ทวารบาลทองคลั่ง",
+  "item": "mat_guardianblade",
+  "name": "เศษดาบทวารบาลคลั่ง",
+  "icon": "mat-guardianblade",
+  "tier": 0
+ },
+ {
+  "mob": "mob135",
+  "monster": "นาคบริวารทองดำ",
+  "item": "mat_venomgland",
+  "name": "ต่อมพิษนาคทองดำ",
+  "icon": "mat-venomgland",
+  "tier": 0
+ },
+ {
+  "mob": "mob136",
+  "monster": "สิงห์ทองอสูร",
+  "item": "mat_lionmane",
+  "name": "แผงคอเพลิงทองสิงห์อสูร",
+  "icon": "mat-lionmane",
+  "tier": 0
+ },
+ {
+  "mob": "mob137",
+  "monster": "อสูรหินอำพันธาร",
+  "item": "mat_ambercore",
+  "name": "แกนอำพันธารทอง",
+  "icon": "mat-ambercore",
+  "tier": 0
+ },
+ {
+  "mob": "mob138",
+  "monster": "พญานาคราชเจ็ดเศียรธารทอง",
+  "item": "mat_bloodorb",
+  "name": "มณีโลหิตนาคราช",
+  "icon": "mat-bloodorb",
+  "tier": 2
+ }
+]

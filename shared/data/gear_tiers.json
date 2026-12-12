@@ -1,0 +1,19 @@
+{
+  "_note": "เทียร์อุปกรณ์ใหม่ (สเปกผู้ใช้ 2026-10-18 · เตรียมเปิด CBT บน VPS): รวมเทียร์เดิม T1–T26 เป็น T1–T10 · แก้ไฟล์นี้ด้วยมือได้ (ไม่ได้สร้างจากสคริปต์) · ตรรกะอยู่ shared/gearTiers.ts",
+  "groups": { "1": [1, 2, 3], "2": [4, 5, 6], "3": [7, 8, 9], "4": [10, 11, 12], "5": [13, 14, 15], "6": [16, 17, 18], "7": [19, 20, 21], "8": [22, 23, 24], "9": [25], "10": [26] },
+  "_groups": "เทียร์ใหม่ → เทียร์เดิมที่รวมเข้ามา (ชุดเดิมแต่ละชุดยังเป็นเซ็ตของตัวเอง ค่าพลังเท่ากันในเทียร์ใหม่เดียวกัน)",
+  "wearLevel": {
+    "gear": { "1": 10, "2": 25, "3": 45, "4": 70, "5": 100, "6": 125, "7": 150, "8": 175, "9": 200, "10": 200 },
+    "acc": { "1": 15, "2": 30, "3": 50, "4": 75, "5": 105, "6": 130, "7": 155, "8": 180, "9": 200, "10": 200 }
+  },
+  "maps": {"ban-pak-ao": [1, 2, 3], "thung-na": [1, 2, 3], "pa-chai-len": [1, 2, 3], "peat": [1, 2, 3, 4, 5, 6], "emerald-cave": [1, 2, 3, 4, 5, 6], "rainforest-waterfall": [4, 5, 6], "red-field": [4, 5, 6], "lost-jungle-city": [4, 5, 6], "mist-mountain": [7, 8, 9], "naga-river": [7, 8, 9], "himmapan-forest": [7, 8, 9], "phu-pha-yak": [7, 8, 9], "khao-rahu": [10], "sakura-garden": [10], "bamboo-lion": [10], "golden-lotus-marsh": [10], "golden-tree": [10], "flame-barge": [10], "asura-crystal": [10], "violet-storm": [10], "wind-gate": [10], "frost-isle": [10], "golden-falls": [10]},
+  "_maps": "แมพเลข 1–13 → เทียร์ที่ดรอป (ผู้ใช้สั่ง 2026-10-19 รอบ 2): T1–T3 แมพ 1–5 · T4–T6 แมพ 4–8 · T7–T9 แมพ 9–12 · T10 แมพ 13 (+ ดันเจี้ยนอุปกรณ์ในอนาคต) · ชุด อาวุธ และเครื่องประดับใช้ตารางเดียวกัน",
+  "drop": {
+    "total": { "ban-pak-ao": 5.8, "thung-na": 5, "pa-chai-len": 4.2, "peat": 3.7, "emerald-cave": 3.1, "rainforest-waterfall": 2.5, "red-field": 2, "lost-jungle-city": 1.5, "mist-mountain": 1.1, "naga-river": 0.7, "himmapan-forest": 0.45, "phu-pha-yak": 0.31, "khao-rahu": 0.22, "sakura-garden": 0.22, "bamboo-lion": 0.22, "golden-lotus-marsh": 0.22, "golden-tree": 0.22, "flame-barge": 0.22, "asura-crystal": 0.22, "violet-storm": 0.22, "wind-gate": 0.22, "frost-isle": 0.22, "golden-falls": 0.22 },
+    "bossTotal": { "ban-pak-ao": 49, "thung-na": 42, "pa-chai-len": 34, "peat": 26, "emerald-cave": 18, "rainforest-waterfall": 13.5, "red-field": 11.5, "lost-jungle-city": 9.5, "mist-mountain": 7.5, "naga-river": 5.5, "himmapan-forest": 4.4, "phu-pha-yak": 3.6, "khao-rahu": 2.8, "sakura-garden": 2.8, "bamboo-lion": 2.8, "golden-lotus-marsh": 2.8, "golden-tree": 2.8, "flame-barge": 2.8, "asura-crystal": 2.8, "violet-storm": 2.8, "wind-gate": 2.8, "frost-isle": 2.8, "golden-falls": 2.8 },
+    "_total": "โอกาสรวมต่อกลุ่ม (ชุด / อาวุธ) ต่อมอน 1 ตัว (%) = ผลรวมโอกาสของ 2 เทียร์เดิมที่แมพนั้นเคยดรอป (ปริมาณของต่อแมพเท่าเดิม) · มอนปกติคูณ (fMin + fSpan × f) ตามเลเวลมอนในแมพเหมือนเดิม",
+    "stepRatio": 0.7,
+    "_stepRatio": "แบ่งโอกาสรวมให้แต่ละเทียร์ในแมพ: เทียร์สูงขึ้น 1 ขั้น = น้ำหนัก × 0.7 (ผู้ใช้สั่ง: เทียร์สูงดรอปยาก ไล่กันเฉลี่ย ๆ)",
+    "acc": { "ratio": 0.17, "_note": "ประดับมีเทียร์: โอกาสรวมต่อมอน = โอกาสรวมของแมพ (total/bossTotal) × ratio แล้วแบ่งตามน้ำหนักเดียวกัน เฉพาะเทียร์ที่มีประดับ · 0.17 = แมพ 1 ได้ราว 1% (ปกติ) / 8.3% (บอส) เท่าค่าเดิม · แมพสูงลดลงตามชุด/อาวุธ" }
+  }
+}

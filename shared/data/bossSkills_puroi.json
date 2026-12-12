@@ -1,0 +1,51 @@
+{
+ "_note": "สกิลบอสปู่ร้อยพระ (ตำหนักปู่ร้อยพระ 4 ระดับ · แพ็ก art/dungeon/puroi/pack/puroi_boss.json) · ระบบเดียวกับบอสเสือ (shared/bossSkills.ts kind pr*) · dmgPct = % เลือดสูงสุดผู้เล่น × dmgMul ของระดับ (ผู้ใช้เลือก 2026-11-13 แทน % ATK/MATK ในแพ็ก) · ระยะเป็น px ระนาบพื้น (บอสวาดสเกล 2) · เฟส 1 >60% · เฟส 2 60-30% · เฟส 3 <30% (ระดับง่ายตายที่ 30%)",
+ "key": "puroi",
+ "mob": "puroi_boss",
+ "mode": "puroi",
+ "planeY": 0.62,
+ "firstCastMs": 2500,
+ "gapMs": 1100,
+ "transformMs": 0,
+ "aggroTiles": 16,
+ "elementOrder": ["dark"],
+ "arena": { "x0": 176, "y0": 208, "x1": 1360, "y1": 816 },
+ "bossOffsetY": 10,
+ "phaseAt": [60, 30],
+ "rageSpeed": 0.77,
+ "tiers": {
+  "easy": { "level": 90, "hp": 2500000, "dmgMul": 0.55, "deathPct": 30, "cdMul": 1, "teleCutMs": 0, "ghosts": 3, "throwWaves": 1 },
+  "normal": { "level": 140, "hp": 7000000, "dmgMul": 0.75, "cdMul": 1, "teleCutMs": 0, "ghosts": 3, "throwWaves": 1 },
+  "hard": { "level": 190, "hp": 11400000, "dmgMul": 0.95, "cdMul": 0.85, "teleCutMs": 100, "ghosts": 5, "throwWaves": 1 },
+  "hell": { "level": 240, "hp": 15500000, "dmgMul": 1.15, "cdMul": 0.7, "teleCutMs": 200, "ghosts": 3, "throwWaves": 2 }
+ },
+ "forms": [
+  { "hp": 0, "skills": ["pr_strike", "pr_takrut", "pr_throw", "pr_water", "pr_plant", "pr_jump", "pr_blow", "pr_shield", "pr_summon", "pr_heal", "pr_rage"] }
+ ],
+ "skills": [
+  { "id": "pr_strike", "form": 0, "th": "ฟาดไม้เท้า", "en": "Staff Strike", "el": "dark", "cd": 3, "dmgPct": 18, "hits": 1, "dur": 1.2, "desc": "ฟาดกรวยหน้า 90 องศา ใส่คนที่ทำดาเมจสูงสุด", "srv": "",
+   "spec": { "kind": "prCone", "anim": "strike", "windupMs": 700, "target": "aggro", "weight": 4, "phaseFrom": 1, "radius": 150, "widthDeg": 90 } },
+  { "id": "pr_takrut", "form": 0, "th": "ตะกรุดพุ่ง", "en": "Takrut Shot", "el": "dark", "cd": 6, "dmgPct": 22, "hits": 1, "dur": 1.4, "desc": "ตะกรุดพุ่งเป็นเส้นตรงทะลุใส่คนที่อยู่ไกลสุด ติดเลือดไหล", "srv": "",
+   "spec": { "kind": "prLine", "anim": "takrut", "windupMs": 800, "target": "far", "weight": 1, "phaseFrom": 1, "len": 1000, "width": 56, "fx": "bleed" } },
+  { "id": "pr_throw", "form": 0, "th": "ปาพระเครื่อง", "en": "Amulet Barrage", "el": "dark", "cd": 9, "dmgPct": 12, "hits": 1, "dur": 1.8, "desc": "ปาพระ 8 องค์เป็นพัด 8 ทิศ แดงเผา ฟ้าช้า ม่วงเงียบ ยืนในช่องว่างระหว่างแนว", "srv": "",
+   "spec": { "kind": "prFan", "anim": "throw", "windupMs": 900, "target": "rand", "weight": 1, "phaseFrom": 1, "count": 8, "len": 560, "width": 52, "waveGapMs": 700 } },
+  { "id": "pr_water", "form": 0, "th": "สาดน้ำมนต์", "en": "Holy Water", "el": "dark", "cd": 11, "dmgPct": 12, "hits": 1, "dur": 1.3, "desc": "สาดกรวยหน้า 120 องศา ช้าลง 40% 3 วิ", "srv": "",
+   "spec": { "kind": "prCone", "anim": "water", "windupMs": 700, "target": "aggro", "weight": 1, "phaseFrom": 1, "radius": 240, "widthDeg": 120, "fx": "slow40" } },
+  { "id": "pr_plant", "form": 0, "th": "ปักไม้เท้าวงยันต์", "en": "Yantra Circle", "el": "dark", "cd": 15, "dmgPct": 5, "hits": 6, "dur": 1.3, "desc": "วงยันต์รอบตัว 6 วิ ดาเมจทุกวิ ฮีลที่ได้รับลดครึ่งขณะยืนในวง", "srv": "",
+   "spec": { "kind": "prZone", "anim": "plant", "windupMs": 800, "target": "self", "weight": 1, "phaseFrom": 1, "radius": 200, "zoneMs": 6000, "tickMs": 1000, "fx": "healcut" } },
+  { "id": "pr_jump", "form": 0, "th": "กระโดดทุบ", "en": "Leap Slam", "el": "dark", "cd": 16, "dmgPct": 30, "hits": 1, "dur": 1.7, "desc": "กระโดดใส่คนที่อยู่ไกลสุด วงแดง 1 วิ มึน 1 วิ", "srv": "",
+   "spec": { "kind": "prJump", "anim": "jump", "windupMs": 1100, "target": "far", "weight": 1, "phaseFrom": 1, "radius": 150, "fx": "stun1" } },
+  { "id": "pr_blow", "form": 0, "th": "เป่ามนต์", "en": "Mantra Gust", "el": "dark", "cd": 14, "dmgPct": 10, "hits": 1, "dur": 1.3, "desc": "เป่ากรวยแคบ 60 องศา ผลักกระเด็น 3 ช่อง ชนกำแพงดาเมจ +50%", "srv": "",
+   "spec": { "kind": "prCone", "anim": "blow", "windupMs": 700, "target": "aggro", "weight": 1, "phaseFrom": 2, "radius": 300, "widthDeg": 60, "fx": "knock", "knockTiles": 3, "wallMul": 1.5 } },
+  { "id": "pr_shield", "form": 0, "th": "พระคุ้มกาย", "en": "Guardian Amulets", "el": "dark", "cd": 30, "dmgPct": 0, "hits": 0, "dur": 1.2, "desc": "พระ 6 องค์ลอยรอบตัว บอสรับดาเมจ -70% จนกว่าพระแตกหมด", "srv": "",
+   "spec": { "kind": "prShield", "anim": "shield", "windupMs": 600, "target": "self", "weight": 1, "phaseFrom": 2, "phaseTo": 2, "count": 6, "ringR": 3, "hpPct": 3, "reducePct": 70 } },
+  { "id": "pr_summon", "form": 0, "th": "เรียกผีพราย", "en": "Summon Phrai", "el": "dark", "cd": 25, "dmgPct": 0, "hits": 0, "dur": 1.6, "desc": "ควันเทาที่พื้น 0.9 วิ แล้วผีเปรตห้อยพระโผล่ อยู่ 9 วิ แต่ละตัวไล่ผู้เล่นคนละคน", "srv": "",
+   "spec": { "kind": "prSummon", "anim": "summon", "windupMs": 900, "target": "self", "weight": 1, "phaseFrom": 2, "ringR": 4, "lifeMs": 9000, "smokeR": 50 } },
+  { "id": "pr_heal", "form": 0, "th": "ร่ายคาถาฮีล", "en": "Healing Chant", "el": "dark", "cd": 40, "dmgPct": 0, "hits": 0, "dur": 3.4, "desc": "ร่าย 3 วิ ฮีล 8% ขัดได้ด้วยสกิลมึน หรือทำดาเมจ 5% ของเลือดบอสระหว่างร่าย", "srv": "",
+   "spec": { "kind": "prHeal", "anim": "heal", "windupMs": 3000, "target": "self", "weight": 1, "phaseFrom": 2, "phaseTo": 2, "healPct": 8, "cutPct": 5, "stunMs": 1500 } },
+  { "id": "pr_laugh", "form": 0, "th": "หัวเราะเย้ยหยัน", "en": "Mocking Laugh", "el": "dark", "cd": 999, "dmgPct": 0, "hits": 0, "dur": 2.0, "desc": "เลือด 30% อมตะ 2 วิ แล้วเข้าเฟสคลั่ง ATK SPD +30%", "srv": "",
+   "spec": { "kind": "prLaugh", "anim": "laugh", "windupMs": 900, "target": "self", "weight": 0, "phaseFrom": 3, "invulnMs": 2000 } },
+  { "id": "pr_rage", "form": 0, "th": "สร้อยพระคลั่ง", "en": "Amulet Frenzy", "el": "dark", "cd": 20, "dmgPct": 26, "hits": 3, "dur": 2.6, "desc": "คลื่นวงแหวน 3 ชั้นขยายออก แต่ละวงมีช่องว่างให้ลอด", "srv": "",
+   "spec": { "kind": "prRage", "anim": "rage", "windupMs": 1000, "target": "self", "weight": 1, "phaseFrom": 3, "rings": [[0, 150], [150, 300], [300, 450]], "ringGapMs": 450, "gapPx": 70 } }
+ ]
+}

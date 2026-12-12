@@ -1,0 +1,1763 @@
+[
+ {
+  "id": "muay_kacha_a1",
+  "slot": "s_muay_kacha_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "คชสารรัวหมัด",
+  "iconId": "icon_path_muay_kacha_a1",
+  "short": "พุ่งเข้าประชิด รัวหมัด 8 ฮิต ปิดท้ายช้างวิญญาณพุ่งทะลวง",
+  "desc": "พุ่งเข้าประชิดเป้าหมาย รัวหมัด 8 ฮิต แล้วหมัดปิดท้ายช้างวิญญาณพุ่งทะลวงเป็นลำแสง",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 650,
+    "perLevel": 50,
+    "values": [
+     650,
+     700,
+     750,
+     800,
+     850,
+     900,
+     950,
+     1000,
+     1050,
+     1100
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_a2",
+  "slot": "s_muay_kacha_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "เตะงาคู่ผ่าฟ้า",
+  "iconId": "icon_path_muay_kacha_a2",
+  "short": "เตะข้าง → เตะหวด → เตะบินผ่ากากบาท ลด DEF ชั่วคราว",
+  "desc": "พุ่งเข้าประชิด เตะข้าง เตะหวด แล้วเตะบินหมุนผ่ากากบาทเป็นเสี้ยวงาคู่ ลด DEF ชั่วคราว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 70,
+  "cooldownSec": 12,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_kacha_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1000,
+    "perLevel": 77.78,
+    "values": [
+     1000,
+     1078,
+     1156,
+     1233,
+     1311,
+     1389,
+     1467,
+     1544,
+     1622,
+     1700
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 1.33,
+    "values": [
+     12,
+     13,
+     15,
+     16,
+     17,
+     19,
+     20,
+     21,
+     23,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 0.44,
+    "values": [
+     8,
+     8,
+     9,
+     9,
+     10,
+     10,
+     11,
+     11,
+     12,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_a3",
+  "slot": "s_muay_kacha_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "ช้างเหยียบพื้นสะเทือน",
+  "iconId": "icon_path_muay_kacha_a3",
+  "short": "เข่า → เข่าบิน ช้างวิญญาณกระทืบพื้นสะเทือน ติดมึน",
+  "desc": "พุ่งเข้าเข่า แล้วเข่าบินกระโดด ช้างวิญญาณกระทืบพื้นสะเทือน ติดมึน",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 18,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_kacha_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 2000,
+    "perLevel": 144.44,
+    "values": [
+     2000,
+     2144,
+     2289,
+     2433,
+     2578,
+     2722,
+     2867,
+     3011,
+     3156,
+     3300
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0.11,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     2,
+     2
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_u1",
+  "slot": "s_muay_kacha_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "พญาคชสารบดขยี้",
+  "iconId": "icon_path_muay_kacha_u1",
+  "short": "ไม้ตาย: รัว 16 ฮิต หมัด/เตะ/เข่า แล้วเข่าบินช้างศึกยักษ์ระเบิด",
+  "desc": "ไม้ตาย: พุ่งเข้ารัว 16 ฮิตผสมหมัด/เตะ/เข่า หยุดรวมพลัง แล้วเข่าบินช้างศึกยักษ์ระเบิดทั้งแผ่นดิน",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 220,
+  "cooldownSec": 60,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_kacha_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 6500,
+    "perLevel": 625,
+    "values": [
+     6500,
+     7125,
+     7750,
+     8375,
+     9000
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_t1",
+  "slot": "s_muay_kacha_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "เหวี่ยงงวงกวาด",
+  "iconId": "icon_path_muay_kacha_t1",
+  "short": "เตะกวาดกว้าง 2 ครั้ง ปิดท้ายช้างวิญญาณกวาดผลักทั้งแผ่น",
+  "desc": "เตะหวดกวาดกว้าง 2 ครั้ง แล้วเตะกวาดช้างวิญญาณ โดนศัตรูรอบตัวทุกตัว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 50,
+  "cooldownSec": 12,
+  "target": "area",
+  "radius": 2,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "muay_kacha_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 300,
+    "perLevel": 55,
+    "values": [
+     300,
+     355,
+     410,
+     465,
+     520
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_t2",
+  "slot": "s_muay_kacha_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "ศิลาถล่มคชสาร",
+  "iconId": "icon_path_muay_kacha_t2",
+  "short": "เข่ายก → ศิลาถล่มทับศัตรูรอบเป้าหมาย 2 ระลอก → ช้างวิญญาณทุบศิลายักษ์",
+  "desc": "เข่ายก → ศิลาถล่มทับศัตรูรอบเป้าหมาย 2 ระลอก → ช้างวิญญาณทุบศิลายักษ์",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 90,
+  "cooldownSec": 15,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "muay_kacha_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 380,
+    "perLevel": 80,
+    "values": [
+     380,
+     460,
+     540,
+     620,
+     700
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_b1",
+  "slot": "s_muay_kacha_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "เกราะคชาธาร",
+  "iconId": "icon_path_muay_kacha_b1",
+  "short": "บัฟตัวเอง: ช้างวิญญาณทองห่อหุ้มร่าง ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "ช้างวิญญาณทองห่อหุ้มร่างเป็นเกราะ แผ่นเกราะโคจรรอบตัว · ATK สูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 45,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_kacha_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 18,
+    "perLevel": 2.5,
+    "values": [
+     18,
+     21,
+     23,
+     26,
+     28
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -6,
+    "perLevel": 0,
+    "values": [
+     -6,
+     -6,
+     -6,
+     -6,
+     -6
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_p1",
+  "slot": "s_muay_kacha_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "กำลังคชสาร",
+  "iconId": "icon_path_muay_kacha_p1",
+  "short": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง VIT เป็น ATK",
+  "desc": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง VIT เป็น ATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_p2",
+  "slot": "s_muay_kacha_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "หนังช้างสาร",
+  "iconId": "icon_path_muay_kacha_p2",
+  "short": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_kacha_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_kacha_p3",
+  "slot": "s_muay_kacha_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_kacha",
+  "implemented": true,
+  "name": "หมัดหนักแน่น",
+  "iconId": "icon_path_muay_kacha_p3",
+  "short": "พาสซีฟ: ATK เพิ่ม",
+  "desc": "พาสซีฟ: ATK เพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_kacha_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายคชสาร · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_a1",
+  "slot": "s_muay_tiger_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "กรงเล็บพยัคฆ์",
+  "iconId": "icon_path_muay_tiger_a1",
+  "short": "ชุดฟันสั้นรัวศัตรูรอบตัว",
+  "desc": "ชุดฟันสั้นรัวศัตรูรอบตัว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 55,
+  "cooldownSec": 10,
+  "target": "area",
+  "radius": 2,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 455,
+    "perLevel": 50.56,
+    "values": [
+     455,
+     506,
+     557,
+     607,
+     658,
+     707,
+     758,
+     809,
+     859,
+     910
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_a2",
+  "slot": "s_muay_tiger_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "กระโจนข้ามฟ้า",
+  "iconId": "icon_path_muay_tiger_a2",
+  "short": "พุ่งทะลุแถวศัตรูเป็นเส้น",
+  "desc": "พุ่งทะลุแถวศัตรูเป็นเส้น",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 80,
+  "cooldownSec": 13,
+  "target": "line",
+  "range": 5,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "line",
+  "requires": [
+   {
+    "skill": "muay_tiger_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 735,
+    "perLevel": 73.89,
+    "values": [
+     735,
+     809,
+     882,
+     957,
+     1031,
+     1104,
+     1178,
+     1253,
+     1327,
+     1400
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_a3",
+  "slot": "s_muay_tiger_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "พายุเข่าพยัคฆ์",
+  "iconId": "icon_path_muay_tiger_a3",
+  "short": "วนกวาดเข่ารอบตัวทุกทิศ",
+  "desc": "วนกวาดเข่ารอบตัวทุกทิศ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 120,
+  "cooldownSec": 16,
+  "target": "area",
+  "radius": 3,
+  "maxTargets": 6,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "muay_tiger_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 840,
+    "perLevel": 81.67,
+    "values": [
+     840,
+     922,
+     1003,
+     1085,
+     1167,
+     1248,
+     1330,
+     1412,
+     1493,
+     1575
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_u1",
+  "slot": "s_muay_tiger_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "พยัคฆ์หมื่นกรงเล็บ",
+  "iconId": "icon_path_muay_tiger_u1",
+  "short": "ไม้ตาย: ฉีกทุกตัวรอบตัวด้วยกรงเล็บนับไม่ถ้วน",
+  "desc": "ไม้ตาย: ฉีกทุกตัวรอบตัวด้วยกรงเล็บนับไม่ถ้วน",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 260,
+  "cooldownSec": 60,
+  "target": "area",
+  "radius": 4,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "muay_tiger_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 3640,
+    "perLevel": 350,
+    "values": [
+     3640,
+     3990,
+     4340,
+     4690,
+     5040
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_t1",
+  "slot": "s_muay_tiger_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "ตะปบฉีกเดี่ยว",
+  "iconId": "icon_path_muay_tiger_t1",
+  "short": "ตะปบเป้าหมายเดียวรวดเร็ว",
+  "desc": "ตะปบเป้าหมายเดียวรวดเร็ว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 40,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_tiger_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 595,
+    "perLevel": 96.25,
+    "values": [
+     595,
+     691,
+     788,
+     884,
+     980
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_t2",
+  "slot": "s_muay_tiger_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "คำรามพยัคฆ์",
+  "iconId": "icon_path_muay_tiger_t2",
+  "short": "คำรามสะเทือนรอบตัว ศัตรูมึนชะงัก",
+  "desc": "คำรามสะเทือนรอบตัว ศัตรูมึนชะงัก",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "muay_tiger_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 350,
+    "perLevel": 70,
+    "values": [
+     350,
+     420,
+     490,
+     560,
+     630
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0,
+    "values": [
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_b1",
+  "slot": "s_muay_tiger_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "ร่างพยัคฆ์คลั่ง",
+  "iconId": "icon_path_muay_tiger_b1",
+  "short": "บัฟตัวเอง: ความเร็วโจมตีสูงขึ้นมาก แลกกับป้องกันลด",
+  "desc": "บัฟตัวเอง: ความเร็วโจมตีสูงขึ้นมาก แลกกับป้องกันลด",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 70,
+  "cooldownSec": 50,
+  "durationSec": 20,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_tiger_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 20,
+    "perLevel": 2,
+    "values": [
+     20,
+     22,
+     24,
+     26,
+     28
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "aspdPct",
+    "label": "ความเร็วโจมตี",
+    "base": 14,
+    "perLevel": 2.5,
+    "values": [
+     14,
+     17,
+     19,
+     22,
+     24
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": -8,
+    "perLevel": 0,
+    "values": [
+     -8,
+     -8,
+     -8,
+     -8,
+     -8
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_p1",
+  "slot": "s_muay_tiger_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "สายตาพยัคฆ์",
+  "iconId": "icon_path_muay_tiger_p1",
+  "short": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง AGI เป็น ATK",
+  "desc": "พาสซีฟประจำสาย: ATK เพิ่ม และแปลง AGI เป็น ATK",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "atkPct",
+    "label": "ATK",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_p2",
+  "slot": "s_muay_tiger_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "เล็บคม",
+  "iconId": "icon_path_muay_tiger_p2",
+  "short": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "desc": "พาสซีฟ: โอกาสคริเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_tiger_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "critPct",
+    "label": "คริ",
+    "base": 2,
+    "perLevel": 2,
+    "values": [
+     2,
+     4,
+     6,
+     8,
+     10
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_tiger_p3",
+  "slot": "s_muay_tiger_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_tiger",
+  "implemented": true,
+  "name": "ฝีเท้าพยัคฆ์",
+  "iconId": "icon_path_muay_tiger_p3",
+  "short": "พาสซีฟ: ความเร็วโจมตีเพิ่ม",
+  "desc": "พาสซีฟ: ความเร็วโจมตีเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_tiger_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายพยัคฆ์ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "aspdPct",
+    "label": "ความเร็วโจมตี",
+    "base": 2,
+    "perLevel": 1.5,
+    "values": [
+     2,
+     4,
+     5,
+     7,
+     8
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_a1",
+  "slot": "s_muay_chi_a1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "ฝ่ามือสะท้านปราณ",
+  "iconId": "icon_path_muay_chi_a1",
+  "short": "ฝ่ามือปราณใส่เป้าหมาย ชะลอการเคลื่อนไหว",
+  "desc": "ฝ่ามือปราณใส่เป้าหมาย ชะลอการเคลื่อนไหว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 45,
+  "cooldownSec": 8,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 425,
+    "perLevel": 33.11,
+    "values": [
+     425,
+     458,
+     491,
+     524,
+     558,
+     590,
+     623,
+     656,
+     689,
+     723
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 15,
+    "perLevel": 1.11,
+    "values": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     21,
+     22,
+     23,
+     24,
+     25
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 4,
+    "perLevel": 0.22,
+    "values": [
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     6,
+     6,
+     6
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_a2",
+  "slot": "s_muay_chi_a2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "คลื่นปราณกระแทกกลับ",
+  "iconId": "icon_path_muay_chi_a2",
+  "short": "คลื่นปราณรอบตัว ศัตรูโดนชะลอ",
+  "desc": "คลื่นปราณรอบตัว ศัตรูโดนชะลอ",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 85,
+  "cooldownSec": 13,
+  "target": "area",
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_self",
+  "requires": [
+   {
+    "skill": "muay_chi_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 323,
+    "perLevel": 30.22,
+    "values": [
+     323,
+     354,
+     383,
+     414,
+     444,
+     474,
+     504,
+     535,
+     564,
+     595
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 15,
+    "perLevel": 1.67,
+    "values": [
+     15,
+     17,
+     18,
+     20,
+     22,
+     23,
+     25,
+     27,
+     28,
+     30
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 4,
+    "perLevel": 0.22,
+    "values": [
+     4,
+     4,
+     4,
+     5,
+     5,
+     5,
+     5,
+     6,
+     6,
+     6
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_a3",
+  "slot": "s_muay_chi_a3",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "ตรึงปราณชีพจร",
+  "iconId": "icon_path_muay_chi_a3",
+  "short": "กดจุดตรึงเป้าหมายเดียว ติดมึนยาว",
+  "desc": "กดจุดตรึงเป้าหมายเดียว ติดมึนยาว",
+  "maxLevel": 10,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "sp": 110,
+  "cooldownSec": 16,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_chi_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 510,
+    "perLevel": 37.78,
+    "values": [
+     510,
+     547,
+     586,
+     623,
+     661,
+     699,
+     737,
+     774,
+     813,
+     850
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0.11,
+    "values": [
+     1,
+     1,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_u1",
+  "slot": "s_muay_chi_u1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "ฝ่ามือมหาปราณ",
+  "iconId": "icon_path_muay_chi_u1",
+  "short": "ไม้ตาย: ปราณระเบิดวงกว้าง ศัตรูมึนและชะลอ",
+  "desc": "ไม้ตาย: ปราณระเบิดวงกว้าง ศัตรูมึนและชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 4,
+  "sp": 250,
+  "cooldownSec": 60,
+  "target": "area",
+  "range": 5,
+  "radius": 4,
+  "maxTargets": 8,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "muay_chi_a3",
+    "level": 5
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 1870,
+    "perLevel": 191.25,
+    "values": [
+     1870,
+     2061,
+     2253,
+     2444,
+     2635
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "stunSec",
+    "label": "มึน",
+    "base": 1,
+    "perLevel": 0.25,
+    "values": [
+     1,
+     1,
+     1,
+     2,
+     2
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_t1",
+  "slot": "s_muay_chi_t1",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "ปราณฟื้นกาย",
+  "iconId": "icon_path_muay_chi_t1",
+  "short": "ฝ่ามือดูดปราณเป้าหมายเดียว ฟื้นเลือดตัวเอง",
+  "desc": "ฝ่ามือดูดปราณเป้าหมายเดียว ฟื้นเลือดตัวเอง",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 45,
+  "cooldownSec": 10,
+  "target": "mob",
+  "range": 5,
+  "basis": "atk",
+  "shape": "single",
+  "requires": [
+   {
+    "skill": "muay_chi_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 255,
+    "perLevel": 38.25,
+    "values": [
+     255,
+     293,
+     332,
+     370,
+     408
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด (ของดาเมจ)",
+    "base": 6,
+    "perLevel": 1.5,
+    "values": [
+     6,
+     8,
+     9,
+     11,
+     12
+    ],
+    "unit": "%"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_t2",
+  "slot": "s_muay_chi_t2",
+  "tier": 4,
+  "kind": "active",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "สะกดปราณศัตรู",
+  "iconId": "icon_path_muay_chi_t2",
+  "short": "กดปราณศัตรูในวง ลดเกราะและชะลอ",
+  "desc": "กดปราณศัตรูในวง ลดเกราะและชะลอ",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 85,
+  "cooldownSec": 18,
+  "target": "area",
+  "range": 5,
+  "radius": 3,
+  "maxTargets": 5,
+  "basis": "atk",
+  "shape": "aoe_target",
+  "requires": [
+   {
+    "skill": "muay_chi_a2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "damagePct",
+    "label": "ดาเมจ",
+    "base": 170,
+    "perLevel": 34,
+    "values": [
+     170,
+     204,
+     238,
+     272,
+     306
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowPct",
+    "label": "ชะลอ",
+    "base": 20,
+    "perLevel": 3.75,
+    "values": [
+     20,
+     24,
+     28,
+     31,
+     35
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "slowSec",
+    "label": "ชะลอนาน",
+    "base": 6,
+    "perLevel": 0,
+    "values": [
+     6,
+     6,
+     6,
+     6,
+     6
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "breakPct",
+    "label": "ลดเกราะ",
+    "base": 12,
+    "perLevel": 3,
+    "values": [
+     12,
+     15,
+     18,
+     21,
+     24
+    ],
+    "unit": "%"
+   },
+   {
+    "stat": "breakSec",
+    "label": "ลดเกราะนาน",
+    "base": 8,
+    "perLevel": 1,
+    "values": [
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "unit": " วิ"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_b1",
+  "slot": "s_muay_chi_b1",
+  "tier": 4,
+  "kind": "buff",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "สมาธิปราณสมบูรณ์",
+  "iconId": "icon_path_muay_chi_b1",
+  "short": "บัฟตัวเอง: ป้องกันสูงขึ้น SP สูงสุดเพิ่ม",
+  "desc": "บัฟตัวเอง: ป้องกันสูงขึ้น SP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 3,
+  "sp": 60,
+  "cooldownSec": 50,
+  "durationSec": 25,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_chi_a1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "durationSec",
+    "label": "ระยะเวลา",
+    "base": 25,
+    "perLevel": 2.5,
+    "values": [
+     25,
+     28,
+     30,
+     33,
+     35
+    ],
+    "unit": " วิ"
+   },
+   {
+    "stat": "defPct",
+    "label": "DEF",
+    "base": 8,
+    "perLevel": 1.5,
+    "values": [
+     8,
+     10,
+     11,
+     13,
+     14
+    ],
+    "unit": "%",
+    "prefix": "+"
+   },
+   {
+    "stat": "maxSpPct",
+    "label": "SP สูงสุด",
+    "base": 8,
+    "perLevel": 2,
+    "values": [
+     8,
+     10,
+     12,
+     14,
+     16
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_p1",
+  "slot": "s_muay_chi_p1",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "ลมปราณหมุนเวียน",
+  "iconId": "icon_path_muay_chi_p1",
+  "short": "พาสซีฟประจำสาย: ดูดเลือดจากดาเมจสกิล และแปลง INT เป็นการฟื้นตัว",
+  "desc": "พาสซีฟประจำสาย: ดูดเลือดจากดาเมจสกิล และแปลง INT เป็นการฟื้นตัว",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "keystone": true,
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "lifestealPct",
+    "label": "ดูดเลือด",
+    "base": 1,
+    "perLevel": 0.5,
+    "values": [
+     1,
+     2,
+     2,
+     3,
+     3
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_p2",
+  "slot": "s_muay_chi_p2",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "กายาปราณ",
+  "iconId": "icon_path_muay_chi_p2",
+  "short": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "desc": "พาสซีฟ: HP สูงสุดเพิ่ม",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_chi_p1",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "maxHpPct",
+    "label": "HP สูงสุด",
+    "base": 3,
+    "perLevel": 3,
+    "values": [
+     3,
+     6,
+     9,
+     12,
+     15
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ },
+ {
+  "id": "muay_chi_p3",
+  "slot": "s_muay_chi_p3",
+  "tier": 4,
+  "kind": "passive",
+  "class": "muay",
+  "path": "muay_chi",
+  "implemented": true,
+  "name": "จิตนิ่งปราณแน่น",
+  "iconId": "icon_path_muay_chi_p3",
+  "short": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "desc": "พาสซีฟ: ลดคูลดาวน์สกิลทุกท่า",
+  "maxLevel": 5,
+  "reqLevel": 100,
+  "costPerLevel": 2,
+  "target": "self",
+  "requires": [
+   {
+    "skill": "muay_chi_p2",
+    "level": 3
+   }
+  ],
+  "notes": [
+   "DRAFT รอผู้ใช้รีวิว (ตัวเลข/ชื่อ/ไอคอนชั่วคราว) · สายนักมวย",
+   "สายลมปราณ · ท่าอื่นของสาย (เลเวล 150–210) ทยอยเพิ่มทีหลัง"
+  ],
+  "effects": [
+   {
+    "stat": "cdrPct",
+    "label": "ลดคูลดาวน์",
+    "base": 1,
+    "perLevel": 1,
+    "values": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "unit": "%",
+    "prefix": "+"
+   }
+  ]
+ }
+]

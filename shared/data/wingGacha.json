@@ -1,0 +1,187 @@
+{
+ "_note": "กาชาปีก (ต้นแบบ art/gacha/wing · ค่าจากแพ็กผู้ใช้ 2026-10-21) · server สุ่ม/หักทองเท่านั้น (server/src/MapRoom.ts wgPull) · แก้ราคา/อัตรา/การันตีที่ไฟล์นี้ที่เดียว",
+ "_v2Wings": "ผู้ใช้สั่ง 2026-11-01 (แพ็ก wing_ui13 \"เอามาแทนอันเก่า อันเก่าเป็นของลิมิเต็ดไป\"): ปีกชุดใหม่ 8 แบบ (kind v2_*) อยู่ในกาชา · ปีกชุดแรก 8 แบบ limited: true = สุ่มไม่ได้แล้ว แต่ของที่มีอยู่ใส่ได้/เข้าสมุดได้ และชิ้นส่วนที่เหลือยังประกอบได้ · ตัวเลขราคา/เรท/การันตีคงเดิม (ไม่ใช้ค่าตัวอย่างในแพ็ก)",
+ "pricePerPull": 50,
+ "pullTen": 500,
+ "pityPulls": 90,
+ "refundWhenTierComplete": 25,
+ "tiers": {
+  "5": {
+   "name": "ตำนาน",
+   "color": "#ffcf3a",
+   "ratePercent": 0.3,
+   "fragmentsPerDrop": [
+    8,
+    12
+   ],
+   "fragmentsToAssemble": 30,
+   "luckyFullWingChance": 0.06
+  },
+  "4": {
+   "name": "มหากาพย์",
+   "color": "#b45aff",
+   "ratePercent": 3,
+   "fragmentsPerDrop": [
+    3,
+    5
+   ],
+   "fragmentsToAssemble": 15,
+   "luckyFullWingChance": 0.05
+  },
+  "3": {
+   "name": "หายาก",
+   "color": "#5ab0ff",
+   "ratePercent": 96.7,
+   "fragmentsPerDrop": [
+    1,
+    3
+   ],
+   "fragmentsToAssemble": 7,
+   "luckyFullWingChance": 0.04
+  }
+ },
+ "wings": [
+  {
+   "kind": "v2_thunder",
+   "th": "ปีกอัสนีสายฟ้า",
+   "en": "Thunder Wings",
+   "tier": 5,
+   "color": "#6ad8ff"
+  },
+  {
+   "kind": "v2_golden",
+   "th": "ปีกสุวรรณมณี",
+   "en": "Golden Jewel Wings",
+   "tier": 5,
+   "color": "#ffd24a"
+  },
+  {
+   "kind": "v2_phoenix",
+   "th": "ปีกหงส์อัคคีทมิฬ",
+   "en": "Dark Phoenix Wings",
+   "tier": 5,
+   "color": "#ff6a1a"
+  },
+  {
+   "kind": "v2_crystal",
+   "th": "ปีกผลึกเหมันต์",
+   "en": "Frost Crystal Wings",
+   "tier": 4,
+   "color": "#bfe6ff"
+  },
+  {
+   "kind": "v2_peacock",
+   "th": "ปีกผีเสื้อมรกตนกยูง",
+   "en": "Emerald Peacock Wings",
+   "tier": 4,
+   "color": "#3ad87a"
+  },
+  {
+   "kind": "v2_wave",
+   "th": "ปีกคลื่นนาคา",
+   "en": "Naga Wave Wings",
+   "tier": 4,
+   "color": "#4aa8ff"
+  },
+  {
+   "kind": "v2_jade",
+   "th": "ปีกผีเสื้อหยกลายทอง",
+   "en": "Jade Butterfly Wings",
+   "tier": 3,
+   "color": "#3fd0a0"
+  },
+  {
+   "kind": "v2_leaf",
+   "th": "ปีกใบโพธิ์ทอง",
+   "en": "Golden Bodhi Wings",
+   "tier": 3,
+   "color": "#7ad04a"
+  },
+  {
+   "kind": "garuda",
+   "th": "ปีกครุฑ",
+   "en": "Garuda Wings",
+   "tier": 5,
+   "color": "#ffb938",
+   "limited": true
+  },
+  {
+   "kind": "kranok",
+   "th": "ปีกลายกนก",
+   "en": "Kranok Wings",
+   "tier": 5,
+   "color": "#ffcf5a",
+   "limited": true
+  },
+  {
+   "kind": "naga",
+   "th": "ปีกนาคา",
+   "en": "Naga Wings",
+   "tier": 4,
+   "color": "#2fe0b0",
+   "limited": true
+  },
+  {
+   "kind": "kinnari",
+   "th": "ปีกกินรี",
+   "en": "Kinnari Wings",
+   "tier": 4,
+   "color": "#46d6ff",
+   "limited": true
+  },
+  {
+   "kind": "flame",
+   "th": "ปีกเปลวไฟ",
+   "en": "Flame Wings",
+   "tier": 4,
+   "color": "#ff7a2a",
+   "limited": true
+  },
+  {
+   "kind": "hamsa",
+   "th": "ปีกหงส์",
+   "en": "Hamsa Wings",
+   "tier": 3,
+   "color": "#fff3c8",
+   "limited": true
+  },
+  {
+   "kind": "lotus",
+   "th": "ปีกกลีบบัว",
+   "en": "Lotus Wings",
+   "tier": 3,
+   "color": "#ff9ccc",
+   "limited": true
+  },
+  {
+   "kind": "night",
+   "th": "ปีกราตรี",
+   "en": "Night Wings",
+   "tier": 3,
+   "color": "#8f7bff",
+   "limited": true
+  }
+ ],
+ "statPct": 0,
+ "hpPct": 5,
+ "_v2Note": "ผู้ใช้สั่ง 2026-11-01: ปีกกาชาให้ HP +5% อย่างเดียว (ตัดสเตตัส +3% และดรอป/EXP) · เรท ส้ม 0.3% ม่วง 3% ฟ้า 96.7% · ได้ซ้ำไม่คืนทอง",
+ "dropExpPct": {
+  "3": 0,
+  "4": 0,
+  "5": 0
+ },
+ "_dropExpNote": "สวมปีกกาชา: ดรอป +% และ EXP +% ตามระดับ (ฟ้า 3 = 1% · ม่วง 4 = 3% · ส้ม 5 = 5%) ผู้ใช้สั่ง 2026-10-22",
+ "bia": {
+  "price": 1000000,
+  "pity": 60,
+  "rates": {
+   "4": 3,
+   "3": 97
+  },
+  "lucky": {
+   "4": 0.02,
+   "3": 0.02
+  }
+ },
+ "_biaNote": "สุ่มด้วยเบี้ย (ผู้ใช้สั่ง 2026-10-22 · ตัวเลขตามต้นแบบ wing_ui18.html): ได้แค่หายาก/มหากาพย์ · การันตีมหากาพย์ครบ pity ครั้ง (นับแยก pityB) · ไม่มีการันตี 10 ครั้ง · ไม่คืนเบี้ย · ครบทุกใบแล้วสุ่มไม่ได้"
+}

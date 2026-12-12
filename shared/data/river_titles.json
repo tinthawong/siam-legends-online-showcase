@@ -1,0 +1,38 @@
+{
+ "season": "s2_river",
+ "items": [
+  {
+   "id": "title_lord_river",
+   "type": "title",
+   "name": "เจ้ามหานที",
+   "source": "Siam Pass ฤดูกาล 2 รางวัลพรีเมียม",
+   "plate": "plates/title_lord_river.png",
+   "plateSmall": "plates/title_lord_river-300.png",
+   "textColor": "#ffffff",
+   "stroke": "#06204a",
+   "glow": "#4ad8ff",
+   "shine": "fast",
+   "textCenter": [
+    0.5,
+    0.598
+   ]
+  },
+  {
+   "id": "namebar_river",
+   "type": "namebar",
+   "name": "กรอบชื่อสายน้ำ",
+   "source": "Siam Pass ฤดูกาล 2",
+   "plate": "plates/namebar_river.png",
+   "plateSmall": "plates/namebar_river-300.png",
+   "textColor": "#ffffff",
+   "stroke": "#06204a",
+   "glow": "#4ad8ff",
+   "shine": "none",
+   "textCenter": [
+    0.5,
+    0.544
+   ]
+  }
+ ],
+ "_textCenter": "ตำแหน่งกึ่งกลางช่องข้อความ เป็นสัดส่วนของความกว้างและความสูงภาพ [x, y] ให้วางจุดกึ่งกลางข้อความตรงนี้ ไม่ใช่กลางภาพ"
+}

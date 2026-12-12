@@ -1,0 +1,10 @@
+{
+  "note": "ค่าโทนสีของภาพฉากหลัง (พื้น ของตั้ง ของโปรย) ใช้กับ grade_map_assets.py / grade_batch.py แก้ตัวเลขที่ไฟล์นี้ที่เดียว แล้วสร้างภาพใหม่จากต้นฉบับเสมอ ห้ามปรับซ้ำจากภาพที่ปรับแล้ว",
+  "default": "comfort",
+  "tones": {
+    "vivid":   { "label": "สดใส",   "sat": 1.00, "con": 1.00, "bri": 1.00, "hue": 0, "warm": 0.00, "source": "original" },
+    "comfort": { "label": "สบายตา", "sat": 0.75, "con": 0.94, "bri": 0.97, "hue": 0, "warm": 0.20 },
+    "soft":    { "label": "นุ่ม",   "sat": 0.62, "con": 0.92, "bri": 0.95, "hue": -4, "warm": 0.26 }
+  },
+  "vignette": { "default": true, "strength": 0.10 }
+}

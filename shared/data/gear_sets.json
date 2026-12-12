@@ -1,0 +1,630 @@
+{
+  "_note": "สร้างด้วย python tools/gen_gear_sets.py จาก balance/gear-sets.src.json ห้ามแก้ด้วยมือ",
+  "wearLevel": {
+    "1": 5,
+    "2": 10,
+    "3": 15,
+    "4": 20,
+    "5": 25,
+    "6": 30,
+    "7": 40,
+    "8": 45,
+    "9": 55,
+    "10": 60
+  },
+  "maps": [
+    {
+      "id": "ban-pak-ao",
+      "name": "บ้านปากอ่าว",
+      "minLv": 1,
+      "maxLv": 12,
+      "tiers": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "thung-na",
+      "name": "ทุ่งนาริมคลอง",
+      "minLv": 12,
+      "maxLv": 20,
+      "tiers": [
+        3,
+        4
+      ]
+    },
+    {
+      "id": "pa-chai-len",
+      "name": "ป่าชายเลน",
+      "minLv": 20,
+      "maxLv": 30,
+      "tiers": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": "peat",
+      "name": "ป่าพรุสวนยาง",
+      "minLv": 30,
+      "maxLv": 45,
+      "tiers": [
+        7,
+        8
+      ]
+    },
+    {
+      "id": "emerald-cave",
+      "name": "เขาหินปูนถ้ำมรกต",
+      "minLv": 45,
+      "maxLv": 60,
+      "tiers": [
+        9,
+        10
+      ]
+    },
+    {
+      "id": "rainforest-waterfall",
+      "name": "ป่าดิบชื้นน้ำตก",
+      "minLv": 60,
+      "maxLv": 80,
+      "tiers": [
+        11,
+        12
+      ]
+    },
+    {
+      "id": "red-field",
+      "name": "ทุ่งดินแดง",
+      "minLv": 80,
+      "maxLv": 100,
+      "tiers": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "lost-jungle-city",
+      "name": "เมืองโบราณร้าง",
+      "minLv": 100,
+      "maxLv": 120,
+      "tiers": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "mist-mountain",
+      "name": "ดอยหมอก",
+      "minLv": 120,
+      "maxLv": 140,
+      "tiers": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "naga-river",
+      "name": "แม่น้ำนาคา",
+      "minLv": 140,
+      "maxLv": 160,
+      "tiers": [
+        19,
+        20
+      ]
+    },
+    {
+      "id": "himmapan-forest",
+      "name": "ป่าหิมพานต์",
+      "minLv": 160,
+      "maxLv": 180,
+      "tiers": [
+        21,
+        22
+      ]
+    },
+    {
+      "id": "phu-pha-yak",
+      "name": "ภูผายักษ์",
+      "minLv": 180,
+      "maxLv": 200,
+      "tiers": [
+        23,
+        24
+      ]
+    },
+    {
+      "id": "khao-rahu",
+      "name": "เขาราหู",
+      "minLv": 200,
+      "maxLv": 225,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "sakura-garden",
+      "name": "สวนซากุระทิพย์",
+      "minLv": 230,
+      "maxLv": 245,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "bamboo-lion",
+      "name": "ป่าไผ่สิงห์หิน",
+      "minLv": 250,
+      "maxLv": 265,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "golden-lotus-marsh",
+      "name": "บึงบัวมังกรทอง",
+      "minLv": 270,
+      "maxLv": 285,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "golden-tree",
+      "name": "ต้นไม้ทองคำ",
+      "minLv": 290,
+      "maxLv": 305,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "flame-barge",
+      "name": "ลานเพลิงเรือทอง",
+      "minLv": 310,
+      "maxLv": 325,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "asura-crystal",
+      "name": "ผลึกอสุรา",
+      "minLv": 330,
+      "maxLv": 345,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "violet-storm",
+      "name": "พายุฟ้าม่วง",
+      "minLv": 350,
+      "maxLv": 365,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "wind-gate",
+      "name": "ซากประตูลม",
+      "minLv": 370,
+      "maxLv": 385,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "frost-isle",
+      "name": "เกาะน้ำแข็งทิพย์",
+      "minLv": 390,
+      "maxLv": 405,
+      "tiers": [
+        25,
+        26
+      ]
+    },
+    {
+      "id": "golden-falls",
+      "name": "ภูผาน้ำตกทอง",
+      "minLv": 410,
+      "maxLv": 425,
+      "tiers": [
+        25,
+        26
+      ]
+    }
+  ],
+  "tiers": {
+    "1": {
+      "name": "ชุดชาวบ้านปากอ่าว",
+      "b2": {
+        "hpPct": 2
+      },
+      "b4": {
+        "def": 3
+      },
+      "score": 3.2
+    },
+    "2": {
+      "name": "ชุดชาวเรือ",
+      "b2": {
+        "flee": 4
+      },
+      "b4": {
+        "hpPct": 4
+      },
+      "score": 5.2
+    },
+    "3": {
+      "name": "ชุดพรานป่า",
+      "b2": {
+        "hit": 6
+      },
+      "b4": {
+        "atkPct": 3
+      },
+      "score": 6.3
+    },
+    "4": {
+      "name": "ชุดนักรบทุ่งนา",
+      "b2": {
+        "spPct": 5
+      },
+      "b4": {
+        "matkPct": 4
+      },
+      "score": 10.0
+    },
+    "5": {
+      "name": "ชุดผู้พิทักษ์ป่าพรุ",
+      "b2": {
+        "def": 14
+      },
+      "b4": {
+        "crit": 6
+      },
+      "score": 11.6
+    },
+    "6": {
+      "name": "ชุดนักรบถ้ำมรกต",
+      "b2": {
+        "hpPct": 6
+      },
+      "b4": {
+        "atkPct": 6
+      },
+      "score": 15.0
+    },
+    "7": {
+      "name": "ชุดเจ้าป่าดิบ",
+      "b2": {
+        "flee": 14
+      },
+      "b4": {
+        "hit": 16,
+        "atkPct": 5
+      },
+      "score": 16.5
+    },
+    "8": {
+      "name": "ชุดผู้พิชิตเมืองร้าง",
+      "b2": {
+        "mdef": 16
+      },
+      "b4": {
+        "matkPct": 8,
+        "spPct": 6
+      },
+      "score": 23.2
+    },
+    "9": {
+      "name": "ชุดผู้ท่องหมอก",
+      "b2": {
+        "hpPct": 8
+      },
+      "b4": {
+        "atkPct": 9,
+        "crit": 5
+      },
+      "score": 26.5
+    },
+    "10": {
+      "name": "ชุดผู้พิทักษ์นาคา",
+      "b2": {
+        "hpPct": 9,
+        "def": 16
+      },
+      "b4": {
+        "atkPct": 11,
+        "matkPct": 11,
+        "flee": 14
+      },
+      "score": 36.1
+    }
+  },
+  "stats": [
+    "hpPct",
+    "spPct",
+    "atkPct",
+    "matkPct",
+    "hit",
+    "flee",
+    "crit",
+    "def",
+    "mdef"
+  ],
+  "drop": {
+    "_note": "โอกาสฐานต่อการสุ่ม (%) ของแต่ละขั้น · ของจริง = ฐาน × (0.4 + 1.2 × f) โดย f = ตำแหน่งเลเวลมอนในแมพ (0 = ต่ำสุด 1 = สูงสุด) · บอสใช้ตารางบอส × f = 1",
+    "base": [
+      3,
+      2.8,
+      2.6,
+      2.4,
+      2.2,
+      2.0,
+      1.9,
+      1.8,
+      1.6,
+      1.5,
+      1.3,
+      1.2,
+      1.05,
+      0.95,
+      0.8,
+      0.7,
+      0.6,
+      0.5,
+      0.4,
+      0.3,
+      0.25,
+      0.2,
+      0.17,
+      0.14,
+      0.12,
+      0.1
+    ],
+    "boss": [
+      25,
+      24,
+      22,
+      20,
+      18,
+      16,
+      14,
+      12,
+      10,
+      8,
+      7,
+      6.5,
+      6,
+      5.5,
+      5,
+      4.5,
+      4,
+      3.5,
+      3,
+      2.5,
+      2.3,
+      2.1,
+      1.9,
+      1.7,
+      1.5,
+      1.3
+    ],
+    "fMin": 0.4,
+    "fSpan": 1.2,
+    "bossScale": 1,
+    "groups": {
+      "armor": {
+        "slots": [
+          "armor",
+          "head_top",
+          "garment",
+          "shoes"
+        ],
+        "chanceScale": 1
+      },
+      "weapon": {
+        "slots": [
+          "weapon"
+        ],
+        "chanceScale": 1
+      }
+    },
+    "_note2": "ผู้ใช้สั่ง: แยกสุ่ม 'ชุด' กับ 'อาวุธ' เป็นสองกลุ่มต่อขั้น (สุ่มอิสระ กลุ่มละ 1 ครั้ง ใช้โอกาสของขั้นเต็มคูณ chanceScale ของกลุ่ม) · bossScale = ตัวคูณตารางบอสในระบบนี้ (ผู้ใช้สั่งปรับ: ใช้ตารางตรง ๆ ไม่ใช้ BOSS_DROP_SCALE 0.01 ของระบบเดิม) · หมวกฟาง/หมวกเหล็ก (T1/T2) เปิดให้ดรอปในกลุ่มชุด",
+    "accHi": {
+      "base": 0.5,
+      "boss": 8,
+      "_note": "เครื่องประดับเกรดสูงของแมพ: โอกาสต่อการสุ่ม (%) ปกติ = base × (0.4+1.2f) · บอส = boss × bossScale (คุณภาพที่ f=1) · สุ่ม 1 ครั้งต่อแมพ เลือก 1 ใน 2 ชิ้นของแมพ"
+    }
+  },
+  "quality": {
+    "names": [
+      "ธรรมดา",
+      "ดี",
+      "ดีเยี่ยม",
+      "ยอด",
+      "เขียว",
+      "แดง"
+    ],
+    "weightAtF0": [
+      75,
+      12,
+      2.5,
+      0.5,
+      10,
+      0
+    ],
+    "weightAtF1": [
+      43,
+      30,
+      12,
+      3,
+      12,
+      0
+    ],
+    "mult": [
+      [
+        0.9,
+        1.0
+      ],
+      [
+        1.0,
+        1.1
+      ],
+      [
+        1.1,
+        1.2
+      ],
+      [
+        1.2,
+        1.35
+      ],
+      [
+        0.95,
+        1.05
+      ],
+      [
+        1.35,
+        1.45
+      ]
+    ],
+    "extraLines": [[1, 1], [3, 3], [3, 3], [4, 4], [2, 2], [5, 5]],
+    "plainExtraChance": 15,
+    "glow": [
+      null,
+      "#4aa8ff",
+      "#b46cff",
+      "#ffb347",
+      "#4cc46a",
+      "#ff4a4a"
+    ],
+    "lineScale": [
+      1,
+      1,
+      1.15,
+      1.3,
+      1,
+      1.3
+    ],
+    "extraKinds": [
+      {
+        "k": "str",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "agi",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "vit",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "int",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "dex",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "luk",
+        "base": 1,
+        "perTier": 0.4,
+        "weight": 10
+      },
+      {
+        "k": "hit",
+        "base": 2,
+        "perTier": 1.5,
+        "weight": 12
+      },
+      {
+        "k": "flee",
+        "base": 2,
+        "perTier": 1.5,
+        "weight": 12
+      },
+      {
+        "k": "crit",
+        "base": 1,
+        "perTier": 0.3,
+        "weight": 6
+      },
+      {
+        "k": "hpPct",
+        "base": 1,
+        "perTier": 0.3,
+        "weight": 6
+      },
+      {
+        "k": "spPct",
+        "base": 1,
+        "perTier": 0.3,
+        "weight": 6
+      }
+    ]
+  },
+  "accessories": {
+    "hi": [
+      {
+        "id": "amulet_hi",
+        "map": "ban-pak-ao",
+        "tier": 2,
+        "level": 10,
+        "maxHp": 18,
+        "def": 1
+      },
+      {
+        "id": "beads_hi",
+        "map": "ban-pak-ao",
+        "tier": 2,
+        "level": 10,
+        "mdef": 2,
+        "bonus": {
+          "int": 2
+        }
+      },
+      {
+        "id": "bracelet_hi",
+        "map": "thung-na",
+        "tier": 4,
+        "level": 20,
+        "atk": 4,
+        "bonus": {
+          "dex": 2
+        }
+      },
+      {
+        "id": "naga_ring_hi",
+        "map": "thung-na",
+        "tier": 4,
+        "level": 20,
+        "bonus": {
+          "luk": 6
+        }
+      }
+    ]
+  }
+}

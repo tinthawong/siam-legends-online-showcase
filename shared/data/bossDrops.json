@@ -1,0 +1,100 @@
+{
+  "dungeon": "mirror",
+  "rarity": "red",
+  "reqLevel": 200,
+  "tierLabel": "SPECIAL",
+  "dropRate": 0.005,
+  "off": { "lines": [2, 3], "tier": 10, "quality": 3, "_note": "ออฟสุ่มตอนดรอป: จำนวนบรรทัดสุ่มในช่วง lines · ค่าบรรทัด = lineValue(ชนิด, tier, quality) (สูตรเดียวกับบรรทัดพิเศษของอุปกรณ์ทั่วไป) · ชนิดสุ่มจากกองเดียวกัน ไม่ซ้ำในชิ้นเดียว" },
+  "_note": "ค่า ATK/MATK ตั้งเอง · dropRate 0.005 = 0.5% ต่อชิ้นต่อคน · topDropRate 0.01 = 1.0% สำหรับคนที่ทำดาเมจบอสสูงสุดในห้อง",
+  "items": [
+    {
+      "icon": "cylinder",
+      "name": "ปลอกมวยมณีมายา",
+      "short": "ปลอกมวย",
+      "cls": "นักมวย",
+      "item": "boss_cylinder",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "muay",
+      "atk": 2450
+    },
+    {
+      "icon": "knuckles",
+      "name": "นวมเหล็กมณีมายา",
+      "short": "นวมเหล็ก",
+      "cls": "นักมวย",
+      "item": "boss_knuckles",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "muay",
+      "atk": 2450
+    },
+    {
+      "icon": "pistol",
+      "name": "ปืนพกมณีมายา",
+      "short": "ปืนพก",
+      "cls": "ปืน",
+      "item": "boss_pistol",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "gun",
+      "atk": 2450
+    },
+    {
+      "icon": "rifle",
+      "name": "ปืนยาวมณีมายา",
+      "short": "ปืนยาว",
+      "cls": "ปืน",
+      "item": "boss_rifle",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "gun",
+      "atk": 2450
+    },
+    {
+      "icon": "swords",
+      "name": "ดาบโค้งมณีมายา",
+      "short": "ดาบโค้งคู่",
+      "cls": "ดาบคู่",
+      "item": "boss_swords",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "twinblade",
+      "atk": 2450
+    },
+    {
+      "icon": "keris",
+      "name": "กริชมณีมายา",
+      "short": "กริชคู่",
+      "cls": "ดาบคู่",
+      "item": "boss_keris",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "twinblade",
+      "atk": 2450
+    },
+    {
+      "icon": "staff",
+      "name": "คฑามณีมายา",
+      "short": "คฑา",
+      "cls": "นักบุญ",
+      "item": "boss_staff",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "mage",
+      "matk": 2450
+    },
+    {
+      "icon": "scroll",
+      "name": "คัมภีร์มณีมายา",
+      "short": "คัมภีร์ม้วน",
+      "cls": "นักบุญ",
+      "item": "boss_scroll",
+      "slot": "weapon",
+      "level": 200,
+      "weaponCls": "mage",
+      "matk": 2450
+    }
+  ],
+  "topDropRate": 0.01
+}

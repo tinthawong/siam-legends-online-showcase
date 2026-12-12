@@ -1,0 +1,80 @@
+{
+ "gate_hit": {
+  "anchor": [
+   218,
+   190
+  ],
+  "scale": 0.5,
+  "fps": 16,
+  "frames": 6,
+  "frame_w": 437,
+  "frame_h": 380
+ },
+ "gate_collapse": {
+  "anchor": [
+   211,
+   360
+  ],
+  "scale": 0.75,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 422,
+  "frame_h": 398
+ },
+ "cannon_blast": {
+  "anchor": [
+   210,
+   280
+  ],
+  "scale": 0.9,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 418,
+  "frame_h": 336
+ },
+ "shield_up": {
+  "anchor": [
+   205,
+   278
+  ],
+  "scale": 0.86,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 407,
+  "frame_h": 386,
+  "loop_frame": 7
+ },
+ "shield_break": {
+  "anchor": [
+   213,
+   268
+  ],
+  "scale": 0.86,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 433,
+  "frame_h": 362
+ },
+ "capture_red": {
+  "anchor": [
+   224,
+   313
+  ],
+  "scale": 1.1,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 444,
+  "frame_h": 419
+ },
+ "capture_blue": {
+  "anchor": [
+   219,
+   305
+  ],
+  "scale": 1.1,
+  "fps": 12,
+  "frames": 8,
+  "frame_w": 440,
+  "frame_h": 434
+ }
+}

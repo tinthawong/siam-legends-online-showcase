@@ -1,0 +1,1378 @@
+{
+ "id": "bamboo-lion",
+ "name": "ป่าไผ่สิงห์หิน",
+ "width": 96,
+ "height": 64,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGGWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWGGWWWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGGWWWWWWWWWWW",
+  "WWWWWWWWWGGGGWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGGWWWWWWWWWW",
+  "WWWWWWWWWGGGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWGGGWWWWWWWWWW",
+  "WWWWWWWWWGGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWGGGGWWWWWWWWW",
+  "WWWWWWWWWGGGGWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGGGGWWWWWWWWW",
+  "WWWWWWWWWWGGGGGWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGGGGWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWW",
+  "WWWWGWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGWWWW",
+  "WWWGGGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "WWGGGGWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGWW",
+  "WWGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWGGGWW",
+  "WWGGWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWGGGWW",
+  "WWGGWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGWW",
+  "WWGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGWW",
+  "WWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWW",
+  "WWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWGGGGGGGWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWGGGGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWGGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWGGWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGGWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGGWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWGGWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWGWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWGGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWGGWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWGGGGWGGGGGGGWGGGGGGWWWGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWGGWWWWGGGGWWWWGGGWWWWWWGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "hv3-s-13",
+   "x": 488,
+   "y": 848
+  },
+  {
+   "name": "hv3-s-13",
+   "x": 1408,
+   "y": 656,
+   "flipX": true
+  },
+  {
+   "name": "hv3-s-13",
+   "x": 1272,
+   "y": 1504
+  },
+  {
+   "name": "hv3-s-14",
+   "x": 376,
+   "y": 1344
+  },
+  {
+   "name": "hv3-s-14",
+   "x": 2144,
+   "y": 304,
+   "flipX": true
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1032,
+   "y": 832,
+   "scale": 1.75
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 928,
+   "y": 816,
+   "scale": 1.55
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 872,
+   "y": 776
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1136,
+   "y": 832,
+   "scale": 1.75
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1160,
+   "y": 864
+  },
+  {
+   "name": "hv3-s-15",
+   "x": 1120,
+   "y": 896,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1024,
+   "y": 896,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 856,
+   "y": 1224,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 632,
+   "y": 1416,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1016,
+   "y": 296,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1968,
+   "y": 328,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1984,
+   "y": 840,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 2640,
+   "y": 1224,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1720,
+   "y": 1344,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1072,
+   "y": 1128,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1320,
+   "y": 1320,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 2040,
+   "y": 816,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1264,
+   "y": 536,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1072,
+   "y": 272,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 528,
+   "y": 576,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 544,
+   "y": 616,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 624,
+   "y": 576
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 472,
+   "y": 504
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2432,
+   "y": 512
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2160,
+   "y": 224
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2136,
+   "y": 1712
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2208,
+   "y": 1768
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 920,
+   "y": 1704
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 688,
+   "y": 1816
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 616,
+   "y": 1792,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 856,
+   "y": 1736,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 776,
+   "y": 1784,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2296,
+   "y": 1808,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2480,
+   "y": 1440,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2528,
+   "y": 512,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 960,
+   "y": 272,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 664,
+   "y": 760
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 640,
+   "y": 1184
+  },
+  {
+   "name": "hv3-s-23",
+   "x": 800,
+   "y": 224,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-23",
+   "x": 2392,
+   "y": 184,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-32",
+   "x": 464,
+   "y": 320
+  },
+  {
+   "name": "hv3-s-32",
+   "x": 2608,
+   "y": 280,
+   "flipX": true
+  },
+  {
+   "name": "hv3-s-32",
+   "x": 520,
+   "y": 1504
+  },
+  {
+   "name": "hv3-s-32",
+   "x": 2592,
+   "y": 1504,
+   "flipX": true
+  },
+  {
+   "name": "hv3-s-31",
+   "x": 2424,
+   "y": 1792
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1912,
+   "y": 1096
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 976,
+   "y": 1168,
+   "scale": 1.4
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1008,
+   "y": 1080
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1096,
+   "y": 1080,
+   "scale": 1.1
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1168,
+   "y": 1096,
+   "scale": 0.95
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 1144,
+   "y": 1144,
+   "scale": 0.75
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1072,
+   "y": 1200,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1008,
+   "y": 1224,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-35",
+   "x": 2056,
+   "y": 1704,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-35",
+   "x": 1128,
+   "y": 320,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-31",
+   "x": 672,
+   "y": 176,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-14",
+   "x": 536,
+   "y": 216,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 1792,
+   "y": 1512,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 2232,
+   "y": 1208,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 2248,
+   "y": 768,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 1616,
+   "y": 640,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 1152,
+   "y": 1600,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1344,
+   "y": 536,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1312,
+   "y": 480,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1232,
+   "y": 512,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1192,
+   "y": 600,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-03",
+   "x": 1256,
+   "y": 600,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1392,
+   "y": 568,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1184,
+   "y": 648,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-15",
+   "x": 1264,
+   "y": 664,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-21",
+   "x": 1344,
+   "y": 632,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1760,
+   "y": 624,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1704,
+   "y": 536,
+   "scale": 1.35
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1832,
+   "y": 624,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1800,
+   "y": 528,
+   "scale": 1.55
+  },
+  {
+   "name": "hv3-s-11",
+   "x": 1720,
+   "y": 592,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1648,
+   "y": 544,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1872,
+   "y": 648,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1776,
+   "y": 672,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1688,
+   "y": 664,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-33",
+   "x": 2392,
+   "y": 552,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 912,
+   "y": 240,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-05",
+   "x": 792,
+   "y": 152,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-05",
+   "x": 864,
+   "y": 184,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1232,
+   "y": 1352,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1360,
+   "y": 1344,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-15",
+   "x": 1288,
+   "y": 1368,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1328,
+   "y": 1256,
+   "scale": 1.4
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1176,
+   "y": 1336,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1384,
+   "y": 1392,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1432,
+   "y": 1320,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 1864,
+   "y": 336,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-12",
+   "x": 1248,
+   "y": 304,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1344,
+   "y": 96,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1768,
+   "y": 112,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1200,
+   "y": 168,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1960,
+   "y": 224,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1168,
+   "y": 112,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1280,
+   "y": 96,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1680,
+   "y": 88,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1840,
+   "y": 160,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1952,
+   "y": 96,
+   "flipX": true,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1584,
+   "y": 64,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1392,
+   "y": 64,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1680,
+   "y": 136,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1888,
+   "y": 80,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1064,
+   "y": 96,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1128,
+   "y": 184,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1096,
+   "y": 128,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1464,
+   "y": 64,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1776,
+   "y": 64,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1928,
+   "y": 128,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-04",
+   "x": 1992,
+   "y": 168,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1008,
+   "y": 72,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 928,
+   "y": 56,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1120,
+   "y": 48,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1240,
+   "y": 48,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1712,
+   "y": 32,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1904,
+   "y": 64,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 2056,
+   "y": 120,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 2024,
+   "y": 56,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-11",
+   "x": 2136,
+   "y": 104,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-15",
+   "x": 2272,
+   "y": 160,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 2200,
+   "y": 152,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 2128,
+   "y": 152,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1008,
+   "y": 104,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 896,
+   "y": 88,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 944,
+   "y": 144,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1072,
+   "y": 144,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1424,
+   "y": 112,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1280,
+   "y": 152,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1632,
+   "y": 120,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1752,
+   "y": 136,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 1888,
+   "y": 216,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2080,
+   "y": 200,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2080,
+   "y": 272,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1984,
+   "y": 1152,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 2056,
+   "y": 1048,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 2128,
+   "y": 840,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 2040,
+   "y": 736,
+   "scale": 1.3
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1904,
+   "y": 864,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1216,
+   "y": 1448,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1344,
+   "y": 1424,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1288,
+   "y": 1392,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1392,
+   "y": 1232,
+   "scale": 1.05
+  },
+  {
+   "name": "hv3-s-03",
+   "x": 1616,
+   "y": 1808
+  },
+  {
+   "name": "hv3-s-03",
+   "x": 1416,
+   "y": 1808,
+   "flipX": true
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1696,
+   "y": 1800
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1320,
+   "y": 1752
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1424,
+   "y": 1872
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1624,
+   "y": 1872
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1304,
+   "y": 1784
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1240,
+   "y": 1704
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1792,
+   "y": 1784
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1600,
+   "y": 1384
+  },
+  {
+   "name": "hv3-s-01",
+   "x": 1616,
+   "y": 1272
+  },
+  {
+   "name": "hv3-s-00",
+   "x": 1640,
+   "y": 1304
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1696,
+   "y": 1248
+  },
+  {
+   "name": "hv3-s-02",
+   "x": 1808,
+   "y": 1352
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1672,
+   "y": 1392
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 1800,
+   "y": 1296
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 2048,
+   "y": 1096
+  },
+  {
+   "name": "hv3-s-10",
+   "x": 2040,
+   "y": 1160
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2088,
+   "y": 1128
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 1912,
+   "y": 1136
+  },
+  {
+   "name": "hv3-s-20",
+   "x": 1960,
+   "y": 1048,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-15",
+   "x": 1976,
+   "y": 784,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-24",
+   "x": 2568,
+   "y": 1232,
+   "solid": false
+  },
+  {
+   "name": "hv3-s-22",
+   "x": 2608,
+   "y": 1176
+  },
+  {
+   "name": "hv3-s-35",
+   "x": 2592,
+   "y": 1280
+  },
+  {
+   "name": "hv3-chedi",
+   "x": 1864,
+   "y": 1864,
+   "scale": 1.9
+  },
+  {
+   "name": "hv3-chedi",
+   "x": 944,
+   "y": 1840,
+   "scale": 1.85
+  },
+  {
+   "name": "hv3-chedi",
+   "x": 2584,
+   "y": 688,
+   "scale": 2.15
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1992,
+   "y": 872
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 2048,
+   "y": 1176
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1784,
+   "y": 1312
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 616,
+   "y": 1288
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 504,
+   "y": 1216
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 520,
+   "y": 712
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1016,
+   "y": 216
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 2680,
+   "y": 528
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 2648,
+   "y": 768
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 2504,
+   "y": 768
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1840,
+   "y": 272
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1760,
+   "y": 184
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1112,
+   "y": 1832
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1192,
+   "y": 1736
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1344,
+   "y": 1840
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 2072,
+   "y": 1848
+  },
+  {
+   "name": "hv3-grove-tall",
+   "x": 1976,
+   "y": 1648
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1208,
+   "y": 1832
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1904,
+   "y": 1688
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1816,
+   "y": 1776
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1776,
+   "y": 1424
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1200,
+   "y": 240
+  },
+  {
+   "name": "hv3-grove-wide",
+   "x": 1552,
+   "y": 128
+  },
+  {
+   "name": "hv3-tower",
+   "x": 360,
+   "y": 352
+  },
+  {
+   "name": "hv3-bamboo-giant",
+   "x": 2464,
+   "y": 1208
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 208,
+  "y": 912
+ },
+ "entries": [
+  {
+   "name": "west",
+   "x": 208,
+   "y": 912
+  },
+  {
+   "name": "east",
+   "x": 2864,
+   "y": 912
+  }
+ ],
+ "exits": [
+  {
+   "to": "sakura-garden",
+   "entry": "east",
+   "label": "กลับเกาะสวรรค์ 2",
+   "x": 96,
+   "y": 832,
+   "w": 96,
+   "h": 96
+  },
+  {
+   "to": "golden-lotus-marsh",
+   "entry": "west",
+   "label": "ไปเกาะถัดไป",
+   "x": 2912,
+   "y": 832,
+   "w": 96,
+   "h": 96
+  }
+ ],
+ "dummies": [],
+ "npcs": [],
+ "spawns": [
+  {
+   "monster": "bamboo-leopard",
+   "count": 8,
+   "x": 704,
+   "y": 384,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "bamboo-stone-ape",
+   "count": 8,
+   "x": 1312,
+   "y": 160,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "jade-bamboo-viper",
+   "count": 8,
+   "x": 1920,
+   "y": 384,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "bamboo-stone-tortoise",
+   "count": 8,
+   "x": 512,
+   "y": 800,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "bamboo-stone-tortoise",
+   "count": 8,
+   "x": 2112,
+   "y": 800,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "bamboo-leopard",
+   "count": 8,
+   "x": 704,
+   "y": 1248,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "emerald-bamboo-stag",
+   "count": 8,
+   "x": 1312,
+   "y": 1344,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "jade-bamboo-viper",
+   "count": 8,
+   "x": 1920,
+   "y": 1248,
+   "w": 480,
+   "h": 288
+  },
+  {
+   "monster": "emperor-stone-lion",
+   "count": 1,
+   "x": 1280,
+   "y": 736,
+   "w": 544,
+   "h": 352
+  }
+ ]
+}

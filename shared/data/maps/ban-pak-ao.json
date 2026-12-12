@@ -1,0 +1,2919 @@
+{
+ "id": "ban-pak-ao",
+ "name": "บ้านปากอ่าว",
+ "width": 60,
+ "height": 40,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWGGGGGGGGGGGWWWWWWWWWWWWWWWWWWWGWWWWGWWWWWWWWW",
+  "WWWWWWWWWWWWWWGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGGGWGGGGWWWWWWWW",
+  "WWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWW",
+  "WWWWWGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWW",
+  "WWWWGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGGGGWWWWGGGGGGGGGGGWWWW",
+  "WWWGGGGGGGGGGGGGGGWWGGWWWGGWWWWGGGGGGGGWWGGGGGGGGGGGGGGGGWWW",
+  "WWGGGGGGGGGGGGGGGGWWWGWWWWGWWWWGGGGGGGGWWGGGGGWGGGGGGGGGGGWW",
+  "WWGGGGGGGGGGGGGGGGWWWGGWWGGGWWWWWGGGGGWWWWWWWGGGGGGGGGGGGGWW",
+  "WWWWGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGWWWWWWWGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGWWGGGGGGGGGGGGWWWWWGGWWWGGGGGGGGGGGGGGGGWW",
+  "WWWWWGGGGGGGGGGGWWWGGGGGGGGGGGGGGWWWWGGGGGGGGGGWWWGGGWWWWWWW",
+  "WWWWWGGGGWWWWWWWWWWGGGGGGGGGGGGGGGWGGGGGGGGWWWWWWWWWGWWWWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWGGGGGGGGGGGGGGGGGGGGGWWGGGWWGGGGGGGGGGGGGGWWWWWWWWWWWWWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGWWWWWW",
+  "WWWGWWWGGGWWGGGGGGGGGGGGGGGGGGWWWGGGWWWWGGWWWWWWGGGGGGGGGWWW",
+  "WWWWWWWGGGWWGGGGGGGGGGGGGGGGGWWWWWGGWWWWWGWWWWWWGGGGGGGGGWWW",
+  "WWWWWWWGGGWWGGGGGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWGGWWWWGGGWGGGGGGGGGGGWWW",
+  "WWWWWWGGGGGGGGGGGGGGGWWGGGGGGGGGGGGGWGWWWWWWGWGGGGGGGGGGWWWW",
+  "WWWWWWWWWGGGGGGGGGGGWWWGGGGGGGGGGGGGGGGWWWWWGWGGGWGGGGGGWWWW",
+  "WWWWWWWWWGWWWWGWWWWGWWWWGGGGGGGGGGGGGGWWWWWWGGGGGGWGGGGGWWWW",
+  "WWWWWWWWGGGWWWWWWWWGGWWGGGGGGGGGGGGGGGWWWWWWWGGGGGWWGGGGWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGWWWWWWWWGGWWWGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGWWWWWWWWGGGWWWWGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGWWWWWWWWGGWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWWWGGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGWWWWWWWWGGGGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "house-small",
+   "x": 472,
+   "y": 560,
+   "scale": 1.5
+  },
+  {
+   "name": "barrels-two",
+   "x": 416,
+   "y": 520
+  },
+  {
+   "name": "crates-stack",
+   "x": 408,
+   "y": 560,
+   "scale": 1.1
+  },
+  {
+   "name": "hut-round",
+   "x": 608,
+   "y": 576,
+   "scale": 1.4
+  },
+  {
+   "name": "baskets-goods",
+   "x": 1120,
+   "y": 520,
+   "scale": 0.9
+  },
+  {
+   "name": "rice-sacks",
+   "x": 608,
+   "y": 520,
+   "scale": 1.15
+  },
+  {
+   "name": "rice-sacks",
+   "x": 592,
+   "y": 520,
+   "scale": 1.15
+  },
+  {
+   "name": "house-large",
+   "x": 760,
+   "y": 504,
+   "scale": 1.05
+  },
+  {
+   "name": "crate",
+   "x": 704,
+   "y": 512,
+   "scale": 1.1
+  },
+  {
+   "name": "crate",
+   "x": 696,
+   "y": 488
+  },
+  {
+   "name": "crate",
+   "x": 688,
+   "y": 504,
+   "scale": 0.95
+  },
+  {
+   "name": "rice-sacks",
+   "x": 728,
+   "y": 512,
+   "scale": 0.75
+  },
+  {
+   "name": "baskets-goods",
+   "x": 792,
+   "y": 512,
+   "scale": 0.55
+  },
+  {
+   "name": "coconut-palm",
+   "x": 512,
+   "y": 544,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 592,
+   "y": 528,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 616,
+   "y": 552,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 712,
+   "y": 472,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 760,
+   "y": 408,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 752,
+   "y": 384,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 848,
+   "y": 240,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 768,
+   "y": 408,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "hut-round",
+   "x": 896,
+   "y": 504,
+   "scale": 1.1
+  },
+  {
+   "name": "house-large",
+   "x": 984,
+   "y": 504,
+   "scale": 1.1
+  },
+  {
+   "name": "barrels-two",
+   "x": 1024,
+   "y": 512,
+   "scale": 1.1
+  },
+  {
+   "name": "barrel",
+   "x": 872,
+   "y": 512,
+   "scale": 0.85
+  },
+  {
+   "name": "crate",
+   "x": 968,
+   "y": 512,
+   "scale": 0.95
+  },
+  {
+   "name": "crate",
+   "x": 944,
+   "y": 512,
+   "scale": 0.75
+  },
+  {
+   "name": "baskets-goods",
+   "x": 920,
+   "y": 512,
+   "scale": 0.65
+  },
+  {
+   "name": "berry-bush",
+   "x": 976,
+   "y": 544,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 800,
+   "y": 384,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 904,
+   "y": 408,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 928,
+   "y": 416,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 880,
+   "y": 416,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 960,
+   "y": 400,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 632,
+   "y": 280,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 512,
+   "y": 32,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 552,
+   "y": 40,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 848,
+   "y": 152,
+   "scale": 1.4
+  },
+  {
+   "name": "berry-bush",
+   "x": 912,
+   "y": 176,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 944,
+   "y": 176,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 984,
+   "y": 176,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 1008,
+   "y": 168,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "stall-blue",
+   "x": 912,
+   "y": 544,
+   "scale": 0.85
+  },
+  {
+   "name": "stall-teal",
+   "x": 760,
+   "y": 544,
+   "scale": 0.85
+  },
+  {
+   "name": "rice-sacks",
+   "x": 792,
+   "y": 536,
+   "scale": 0.8
+  },
+  {
+   "name": "berry-bush",
+   "x": 696,
+   "y": 696,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 752,
+   "y": 696,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 720,
+   "y": 696,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 696,
+   "y": 680,
+   "solid": false
+  },
+  {
+   "name": "granary",
+   "x": 720,
+   "y": 688
+  },
+  {
+   "name": "coconut-palm",
+   "x": 784,
+   "y": 728,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 912,
+   "y": 960,
+   "scale": 0.6
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 832,
+   "y": 920,
+   "scale": 0.75
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 792,
+   "y": 928,
+   "scale": 0.9
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 792,
+   "y": 920,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 880,
+   "y": 944,
+   "scale": 0.55
+  },
+  {
+   "name": "rock-cluster",
+   "x": 848,
+   "y": 896,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 928,
+   "y": 936,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 784,
+   "y": 936,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1008,
+   "y": 992,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 848,
+   "y": 960,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 872,
+   "y": 904,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 936,
+   "y": 944,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 920,
+   "y": 960,
+   "scale": 0.8
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 104,
+   "y": 544,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 48,
+   "y": 512,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 48,
+   "y": 760,
+   "scale": 0.5
+  },
+  {
+   "name": "hut-round",
+   "x": 1016,
+   "y": 696,
+   "scale": 1.85
+  },
+  {
+   "name": "banana",
+   "x": 1016,
+   "y": 648,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1064,
+   "y": 688,
+   "scale": 1.85,
+   "solid": false
+  },
+  {
+   "name": "rock-cluster",
+   "x": 968,
+   "y": 768,
+   "scale": 0.3
+  },
+  {
+   "name": "rock-cluster",
+   "x": 1136,
+   "y": 784,
+   "scale": 0.4
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 888,
+   "y": 728,
+   "scale": 0.5
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1120,
+   "y": 784,
+   "scale": 0.6
+  },
+  {
+   "name": "shed-fishing",
+   "x": 616,
+   "y": 720,
+   "scale": 1.4
+  },
+  {
+   "name": "rope-buoys",
+   "x": 752,
+   "y": 800,
+   "scale": 0.75
+  },
+  {
+   "name": "fish-rack",
+   "x": 352,
+   "y": 784,
+   "scale": 0.9
+  },
+  {
+   "name": "fish-rack",
+   "x": 400,
+   "y": 784,
+   "scale": 0.9
+  },
+  {
+   "name": "fish-traps",
+   "x": 256,
+   "y": 768,
+   "scale": 0.9
+  },
+  {
+   "name": "fish-traps",
+   "x": 600,
+   "y": 792,
+   "scale": 0.85
+  },
+  {
+   "name": "clay-jars",
+   "x": 560,
+   "y": 792,
+   "scale": 0.85
+  },
+  {
+   "name": "clay-jars",
+   "x": 576,
+   "y": 784,
+   "scale": 0.85
+  },
+  {
+   "name": "stall-red",
+   "x": 456,
+   "y": 720,
+   "scale": 1.7
+  },
+  {
+   "name": "clay-jars",
+   "x": 392,
+   "y": 712,
+   "scale": 0.9
+  },
+  {
+   "name": "net-heap",
+   "x": 392,
+   "y": 728,
+   "scale": 0.9
+  },
+  {
+   "name": "coconut-palm",
+   "x": 568,
+   "y": 664,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 608,
+   "y": 680,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 432,
+   "y": 664,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 488,
+   "y": 672,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "fence-bamboo",
+   "x": 1256,
+   "y": 152,
+   "scale": 0.9
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1304,
+   "y": 152,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1344,
+   "y": 152,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1072,
+   "y": 192,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1520,
+   "y": 168,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1496,
+   "y": 184,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1528,
+   "y": 184,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1256,
+   "y": 360,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1288,
+   "y": 336,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1296,
+   "y": 368,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1352,
+   "y": 336,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1272,
+   "y": 296,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1488,
+   "y": 288,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1488,
+   "y": 312,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1256,
+   "y": 400,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1328,
+   "y": 392,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1328,
+   "y": 288,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 1400,
+   "y": 280
+  },
+  {
+   "name": "banana",
+   "x": 1384,
+   "y": 304,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1440,
+   "y": 288,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1424,
+   "y": 312,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1448,
+   "y": 248,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1328,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1464,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1360,
+   "y": 360,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1432,
+   "y": 360,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1408,
+   "y": 376,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1392,
+   "y": 336,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1232,
+   "y": 368,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1360,
+   "y": 392,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1352,
+   "y": 264,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1256,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1248,
+   "y": 336,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1216,
+   "y": 352,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1624,
+   "y": 320,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1736,
+   "y": 176,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1848,
+   "y": 224,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1896,
+   "y": 344,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1912,
+   "y": 368,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1760,
+   "y": 184,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1728,
+   "y": 184,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1896,
+   "y": 384,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1864,
+   "y": 232,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1832,
+   "y": 224,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1704,
+   "y": 216,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1624,
+   "y": 312,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1576,
+   "y": 112,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1272,
+   "y": 424,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1304,
+   "y": 424,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1328,
+   "y": 424,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1296,
+   "y": 408,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1304,
+   "y": 400,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1384,
+   "y": 392,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1424,
+   "y": 392,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1240,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1256,
+   "y": 312,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1288,
+   "y": 288,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1320,
+   "y": 288,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1448,
+   "y": 336,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1480,
+   "y": 256,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 872,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 904,
+   "y": 304,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 888,
+   "y": 312,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 928,
+   "y": 320,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 952,
+   "y": 304,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 976,
+   "y": 352,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 992,
+   "y": 336,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1016,
+   "y": 360,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1008,
+   "y": 360,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1040,
+   "y": 352,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1616,
+   "y": 584,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1648,
+   "y": 552,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1680,
+   "y": 592,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1720,
+   "y": 632,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1776,
+   "y": 648,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1768,
+   "y": 592,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1728,
+   "y": 544,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1728,
+   "y": 512,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1824,
+   "y": 664,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1824,
+   "y": 688,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1800,
+   "y": 736,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1800,
+   "y": 792,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1872,
+   "y": 792,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1904,
+   "y": 808,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1888,
+   "y": 752,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1880,
+   "y": 728,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1920,
+   "y": 720,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1888,
+   "y": 680,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1880,
+   "y": 624,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1840,
+   "y": 592,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-small-clump",
+   "x": 1864,
+   "y": 568,
+   "scale": 1.75,
+   "solid": false
+  },
+  {
+   "name": "mangrove-large-clump",
+   "x": 1792,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove-large-clump",
+   "x": 1776,
+   "y": 504,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove-large-clump",
+   "x": 1696,
+   "y": 608,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1544,
+   "y": 568,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1512,
+   "y": 536,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1552,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1504,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1456,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 1536,
+   "y": 536,
+   "scale": 1.75
+  },
+  {
+   "name": "boulder-pile",
+   "x": 1600,
+   "y": 504,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1424,
+   "y": 552,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1384,
+   "y": 560,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove-large-clump",
+   "x": 1464,
+   "y": 560,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1616,
+   "y": 856,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1712,
+   "y": 912,
+   "scale": 1.75
+  },
+  {
+   "name": "mangrove",
+   "x": 1648,
+   "y": 904,
+   "scale": 1.75
+  },
+  {
+   "name": "berry-bush",
+   "x": 1152,
+   "y": 144,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1192,
+   "y": 160,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1184,
+   "y": 152,
+   "scale": 1.3,
+   "solid": false
+  },
+  {
+   "name": "boat-canoe",
+   "x": 1544,
+   "y": 744,
+   "scale": 0.6
+  },
+  {
+   "name": "boat-canoe",
+   "x": 1696,
+   "y": 752,
+   "scale": 0.6
+  },
+  {
+   "name": "coconut-palm",
+   "x": 1104,
+   "y": 752,
+   "scale": 1.4,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 1136,
+   "y": 760,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "boulder-pile",
+   "x": 1288,
+   "y": 864,
+   "scale": 1.1
+  },
+  {
+   "name": "boat-canoe",
+   "x": 1168,
+   "y": 952,
+   "scale": 1.1
+  },
+  {
+   "name": "boat-canoe",
+   "x": 1152,
+   "y": 872,
+   "scale": 0.8
+  },
+  {
+   "name": "boat-canoe",
+   "x": 968,
+   "y": 864,
+   "scale": 0.8
+  },
+  {
+   "name": "boat-sail",
+   "x": 144,
+   "y": 944,
+   "scale": 1.15
+  },
+  {
+   "name": "rice-sacks",
+   "x": 216,
+   "y": 752,
+   "scale": 0.8
+  },
+  {
+   "name": "barrels-two",
+   "x": 224,
+   "y": 760,
+   "scale": 0.9
+  },
+  {
+   "name": "berry-bush",
+   "x": 688,
+   "y": 656,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 688,
+   "y": 656,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 656,
+   "y": 648,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "stall-white",
+   "x": 1112,
+   "y": 488,
+   "scale": 1.5
+  },
+  {
+   "name": "berry-bush",
+   "x": 1064,
+   "y": 448,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1168,
+   "y": 480,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1176,
+   "y": 448,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1040,
+   "y": 416,
+   "scale": 1.5,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1088,
+   "y": 424,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1112,
+   "y": 424,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1056,
+   "y": 408,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-leaning",
+   "x": 1120,
+   "y": 416,
+   "scale": 1.45
+  },
+  {
+   "name": "berry-bush",
+   "x": 1160,
+   "y": 416,
+   "scale": 1.45,
+   "solid": false
+  },
+  {
+   "name": "torch",
+   "x": 1608,
+   "y": 1136,
+   "scale": 1.45
+  },
+  {
+   "name": "torch",
+   "x": 1456,
+   "y": 1056,
+   "scale": 1.45
+  },
+  {
+   "name": "torch",
+   "x": 1848,
+   "y": 1080,
+   "scale": 1.85
+  },
+  {
+   "name": "sala-hex",
+   "x": 256,
+   "y": 240,
+   "scale": 0.5
+  },
+  {
+   "name": "jungle-tree",
+   "x": 264,
+   "y": 128,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 312,
+   "y": 88,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 456,
+   "y": 104,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 424,
+   "y": 96,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 368,
+   "y": 72,
+   "scale": 0.75
+  },
+  {
+   "name": "berry-bush",
+   "x": 312,
+   "y": 112,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 264,
+   "y": 144,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 432,
+   "y": 104,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 368,
+   "y": 104,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 352,
+   "y": 104,
+   "scale": 1.2,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 400,
+   "y": 96,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 248,
+   "y": 128,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 456,
+   "y": 64,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 400,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 312,
+   "y": 96,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 424,
+   "y": 64,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 512,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 536,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 576,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 608,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 624,
+   "y": 16,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 672,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 768,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 728,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 656,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 624,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 688,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 696,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 760,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 704,
+   "y": 32,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 656,
+   "y": 24,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 656,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree",
+   "x": 664,
+   "y": 40,
+   "scale": 0.8
+  },
+  {
+   "name": "berry-bush",
+   "x": 688,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 768,
+   "y": 40,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 952,
+   "y": 128,
+   "scale": 0.85
+  },
+  {
+   "name": "sea-stack",
+   "x": 984,
+   "y": 104,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 880,
+   "y": 136,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 1400,
+   "y": 88,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 1384,
+   "y": 64,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 1376,
+   "y": 88,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 656,
+   "y": 40,
+   "scale": 0.55
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 320,
+   "y": 112,
+   "scale": 0.55
+  },
+  {
+   "name": "boulder-pile",
+   "x": 416,
+   "y": 104,
+   "scale": 0.55
+  },
+  {
+   "name": "boulder-pile",
+   "x": 856,
+   "y": 136,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 1104,
+   "y": 80,
+   "scale": 0.55
+  },
+  {
+   "name": "sea-stack",
+   "x": 1088,
+   "y": 72,
+   "scale": 0.55
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 904,
+   "y": 128,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 936,
+   "y": 112,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 920,
+   "y": 120,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 840,
+   "y": 56,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 872,
+   "y": 48,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 880,
+   "y": 64,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 904,
+   "y": 88,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 952,
+   "y": 88,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 984,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 960,
+   "y": 96,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 912,
+   "y": 120,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1016,
+   "y": 88,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1008,
+   "y": 56,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1048,
+   "y": 72,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1080,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-tall",
+   "x": 1032,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 1080,
+   "y": 64
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 1120,
+   "y": 88
+  },
+  {
+   "name": "berry-bush",
+   "x": 1040,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1072,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1144,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1152,
+   "y": 72,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1200,
+   "y": 64,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1168,
+   "y": 40,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1216,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1256,
+   "y": 80,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1264,
+   "y": 48,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1224,
+   "y": 32,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1240,
+   "y": 80,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1208,
+   "y": 72,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1280,
+   "y": 80,
+   "scale": 0.65
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1264,
+   "y": 72,
+   "scale": 0.65
+  },
+  {
+   "name": "sea-stack",
+   "x": 1296,
+   "y": 80,
+   "scale": 0.65
+  },
+  {
+   "name": "sea-stack",
+   "x": 1320,
+   "y": 88,
+   "scale": 0.65
+  },
+  {
+   "name": "sea-stack",
+   "x": 1344,
+   "y": 88,
+   "scale": 0.4
+  },
+  {
+   "name": "sea-stack",
+   "x": 1360,
+   "y": 88,
+   "scale": 0.4
+  },
+  {
+   "name": "sea-stack",
+   "x": 1352,
+   "y": 72,
+   "scale": 0.4
+  },
+  {
+   "name": "sea-stack",
+   "x": 1424,
+   "y": 80,
+   "scale": 0.4
+  },
+  {
+   "name": "boulder-pile",
+   "x": 1432,
+   "y": 80,
+   "scale": 0.4
+  },
+  {
+   "name": "boulder-pile",
+   "x": 1272,
+   "y": 80,
+   "scale": 0.4
+  },
+  {
+   "name": "berry-bush",
+   "x": 1296,
+   "y": 72,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1320,
+   "y": 64,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1336,
+   "y": 64,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1320,
+   "y": 80,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1312,
+   "y": 56,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1288,
+   "y": 64,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1352,
+   "y": 64,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1392,
+   "y": 64,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1424,
+   "y": 80,
+   "scale": 0.4
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 1312,
+   "y": 40,
+   "scale": 0.4
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1296,
+   "y": 40,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1312,
+   "y": 32,
+   "scale": 0.4,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1264,
+   "y": 40,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1312,
+   "y": 32,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1336,
+   "y": 48,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1344,
+   "y": 56,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1376,
+   "y": 48,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1424,
+   "y": 48,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1424,
+   "y": 56,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1392,
+   "y": 48,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1408,
+   "y": 40,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1368,
+   "y": 32,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1360,
+   "y": 32,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-leaning",
+   "x": 1336,
+   "y": 32,
+   "scale": 0.55
+  },
+  {
+   "name": "coconut-palm-leaning",
+   "x": 1344,
+   "y": 24,
+   "scale": 0.55
+  },
+  {
+   "name": "coconut-palm-leaning",
+   "x": 1432,
+   "y": 32,
+   "scale": 0.55
+  },
+  {
+   "name": "coconut-palm-leaning",
+   "x": 1432,
+   "y": 24,
+   "scale": 0.55
+  },
+  {
+   "name": "berry-bush",
+   "x": 1648,
+   "y": 88,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1696,
+   "y": 88,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1672,
+   "y": 88,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1680,
+   "y": 72,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1704,
+   "y": 80,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1704,
+   "y": 80,
+   "scale": 0.55,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1656,
+   "y": 88,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1488,
+   "y": 88,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1512,
+   "y": 64,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1528,
+   "y": 96,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1560,
+   "y": 96,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 1600,
+   "y": 80,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1488,
+   "y": 96,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1504,
+   "y": 56,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1560,
+   "y": 64,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1584,
+   "y": 72,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1624,
+   "y": 80,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1704,
+   "y": 64,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree",
+   "x": 1728,
+   "y": 56,
+   "scale": 0.75
+  },
+  {
+   "name": "banana",
+   "x": 1744,
+   "y": 56,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1680,
+   "y": 48,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1680,
+   "y": 72,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1640,
+   "y": 40,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 1768,
+   "y": 48,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1768,
+   "y": 56,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1784,
+   "y": 48,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1800,
+   "y": 48,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1784,
+   "y": 40,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1800,
+   "y": 40,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1768,
+   "y": 32,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 1664,
+   "y": 48,
+   "scale": 0.75
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 1616,
+   "y": 64,
+   "scale": 0.75
+  },
+  {
+   "name": "berry-bush",
+   "x": 1576,
+   "y": 72,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1640,
+   "y": 72,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1592,
+   "y": 32,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 1528,
+   "y": 80,
+   "scale": 0.75
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 464,
+   "y": 48,
+   "scale": 0.75
+  },
+  {
+   "name": "berry-bush",
+   "x": 744,
+   "y": 288,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 768,
+   "y": 296,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 768,
+   "y": 304,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree-fruit",
+   "x": 768,
+   "y": 296,
+   "scale": 0.75
+  },
+  {
+   "name": "banana",
+   "x": 736,
+   "y": 304,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "banana",
+   "x": 792,
+   "y": 304,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 864,
+   "y": 232,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 192,
+   "y": 568,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 184,
+   "y": 576,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 216,
+   "y": 584,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "bamboo",
+   "x": 224,
+   "y": 576,
+   "scale": 0.75,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 248,
+   "y": 576,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 248,
+   "y": 584,
+   "scale": 0.9,
+   "solid": false
+  },
+  {
+   "name": "barrel",
+   "x": 352,
+   "y": 512,
+   "scale": 0.9
+  },
+  {
+   "name": "barrel",
+   "x": 352,
+   "y": 520,
+   "scale": 0.9
+  },
+  {
+   "name": "barrel",
+   "x": 344,
+   "y": 512,
+   "scale": 0.9
+  },
+  {
+   "name": "barrel",
+   "x": 328,
+   "y": 512,
+   "scale": 0.9
+  },
+  {
+   "name": "rice-sacks",
+   "x": 328,
+   "y": 528,
+   "scale": 0.9
+  },
+  {
+   "name": "barrels-two",
+   "x": 312,
+   "y": 512,
+   "scale": 0.9
+  },
+  {
+   "name": "rock-cluster",
+   "x": 56,
+   "y": 664,
+   "scale": 0.8
+  },
+  {
+   "name": "banana",
+   "x": 24,
+   "y": 488,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 64,
+   "y": 520,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm",
+   "x": 8,
+   "y": 440,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 16,
+   "y": 480,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 64,
+   "y": 512,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 104,
+   "y": 544,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 88,
+   "y": 504,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 16,
+   "y": 448,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 128,
+   "y": 552,
+   "solid": false
+  },
+  {
+   "name": "jungle-tree",
+   "x": 72,
+   "y": 480,
+   "scale": 1.2
+  },
+  {
+   "name": "rock-cluster",
+   "x": 848,
+   "y": 840,
+   "scale": 1.15
+  },
+  {
+   "name": "rock-cluster",
+   "x": 824,
+   "y": 832,
+   "scale": 0.65
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 1080,
+   "y": 752,
+   "scale": 0.4
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 1008,
+   "y": 752,
+   "scale": 0.6
+  },
+  {
+   "name": "sea-stack",
+   "x": 1040,
+   "y": 752,
+   "scale": 0.35
+  },
+  {
+   "name": "sea-stack",
+   "x": 1056,
+   "y": 752,
+   "scale": 0.35
+  },
+  {
+   "name": "banana",
+   "x": 1160,
+   "y": 656,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1168,
+   "y": 672,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1200,
+   "y": 680,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1240,
+   "y": 680,
+   "scale": 0.95,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1216,
+   "y": 648,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 1248,
+   "y": 624,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1248,
+   "y": 640,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1248,
+   "y": 632,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "berry-bush",
+   "x": 1232,
+   "y": 656,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1200,
+   "y": 648,
+   "scale": 1.25
+  },
+  {
+   "name": "boulder-mossy",
+   "x": 1224,
+   "y": 616,
+   "scale": 1.25
+  },
+  {
+   "name": "coconut-palm",
+   "x": 120,
+   "y": 504,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "coconut-palm-trio",
+   "x": 152,
+   "y": 496,
+   "scale": 0.85,
+   "solid": false
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 248,
+   "y": 160,
+   "scale": 0.85
+  },
+  {
+   "name": "sea-stack-cluster",
+   "x": 312,
+   "y": 112,
+   "scale": 0.85
+  },
+  {
+   "name": "sea-stack",
+   "x": 256,
+   "y": 168,
+   "scale": 0.85
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 848,
+  "y": 592
+ },
+ "npcs": [
+  {
+   "npc": "npc_thit",
+   "x": 752,
+   "y": 592
+  },
+  {
+   "npc": "npc_hermit",
+   "x": 1744,
+   "y": 240
+  },
+  {
+   "npc": "npc_weapon",
+   "x": 912,
+   "y": 560
+  }
+ ],
+ "spawns": [
+  {
+   "monster": "lotus-frog",
+   "count": 6,
+   "x": 288,
+   "y": 224,
+   "w": 288,
+   "h": 192
+  },
+  {
+   "monster": "rice-crab",
+   "count": 7,
+   "x": 512,
+   "y": 64,
+   "w": 256,
+   "h": 192
+  },
+  {
+   "monster": "grasshopper",
+   "count": 7,
+   "x": 960,
+   "y": 96,
+   "w": 448,
+   "h": 224
+  },
+  {
+   "monster": "mudskipper",
+   "count": 6,
+   "x": 1536,
+   "y": 576,
+   "w": 224,
+   "h": 224
+  },
+  {
+   "monster": "monitor-lizard",
+   "count": 1,
+   "x": 1536,
+   "y": 960,
+   "w": 256,
+   "h": 160
+  },
+  {
+   "monster": "fiddler-crab",
+   "count": 6,
+   "x": 832,
+   "y": 736,
+   "w": 448,
+   "h": 256
+  }
+ ],
+ "entries": [
+  {
+   "name": "north",
+   "x": 768,
+   "y": 128
+  },
+  {
+   "name": "west",
+   "x": 176,
+   "y": 528
+  }
+ ],
+ "exits": [
+  {
+   "to": "nakhon-suwan",
+   "entry": "pakao",
+   "label": "นครสุวรรณ",
+   "x": 736,
+   "y": 64,
+   "w": 96,
+   "h": 32
+  },
+  {
+   "to": "siam-beach",
+   "entry": "east",
+   "label": "หาดสยาม",
+   "x": 64,
+   "y": 512,
+   "w": 64,
+   "h": 32
+  }
+ ]
+}

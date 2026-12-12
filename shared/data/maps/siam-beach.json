@@ -1,0 +1,1041 @@
+{
+ "id": "siam-beach",
+ "name": "หาดสยาม",
+ "width": 96,
+ "height": 64,
+ "tile": 32,
+ "legend": {
+  "G": "grass",
+  "S": "sand",
+  "W": "water",
+  "D": "dirt",
+  "P": "paddy",
+  "F": "forest"
+ },
+ "terrain": [
+  "WGGGGWWWWWWWWWWWWWWWGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWGGGGGGWWWWWWWWWWWGGGW",
+  "GGGGGGWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWGGGGG",
+  "GGGGGWWWWWWWWWWWWWWWGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGGG",
+  "GGGWWWWWWWWWWWWWWWWWWWWGWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGGG",
+  "GGGWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGG",
+  "GGGWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWGGGG",
+  "WGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWGW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWW",
+  "WWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWW",
+  "WWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWWW",
+  "WWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWW",
+  "WWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWW",
+  "WWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWW",
+  "WWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWW",
+  "WGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWW",
+  "GGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGW",
+  "GGGGGGGGGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGGGGGWWGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGGWWGWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "GGGWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WGWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWGGGGGGGGGGGGGGGGG",
+  "WWWWWWWWGGWWWWWWWWWWWWWWWWWWWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWGGGGGGGGGGGGGGGG",
+  "WWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWWWWWGWWWGGGGGGWWGGGGGGGGGGGGGGGGGGGGGGGGGGGGGWWWWWGGGGGGGGGGGGGGG",
+  "WWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWGGGGGGGGGGGGGGWWWWWWGGGGGGGGGGGGGG",
+  "WWWWWWWGGGGGWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWGGGGGGWWWWWWWWGGGGWWGWWWGGG",
+  "WWWWWGWWGGGGWWWWWWWWWWWWWWGGGGWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWGGGG",
+  "WWWWGGGWWGGGGWWGGWWWGGGWGWGGGGWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGG",
+  "WWWWWGWWWWGGWWGGGGWGGGGGGGGGGWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGG",
+  "WWWWWGGWWWWWWWGGGGWWGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGG",
+  "WWWWGGGGGWWGGGGGGGWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGW",
+  "WWWWWGGGGGGGGGGGGGWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWGGGGGGGGGGWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWGGGGGGWGWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWGWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWGGGWGGWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWGGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWGGGGGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWGWGWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW",
+  "WWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWWW"
+ ],
+ "props": [
+  {
+   "name": "sb-bch-bridge-lantern",
+   "x": 1608,
+   "y": 1312,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-bridge-lantern",
+   "x": 1608,
+   "y": 1456,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-bridge-lantern",
+   "x": 1608,
+   "y": 1592,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-pier-sala",
+   "x": 1616,
+   "y": 1728,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-fountain",
+   "x": 1584,
+   "y": 552
+  },
+  {
+   "name": "sb-bch-lotus-pond",
+   "x": 2256,
+   "y": 552
+  },
+  {
+   "name": "sb-bch-pier-stub",
+   "x": 1608,
+   "y": 1208,
+   "scale": 0.65,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-bridge-lantern",
+   "x": 1608,
+   "y": 1160,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 1720,
+   "y": 952,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 1512,
+   "y": 952,
+   "flipX": true,
+   "scale": 1.1,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 1184,
+   "y": 912,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 680,
+   "y": 776,
+   "flipX": true,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 2224,
+   "y": 968,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 2520,
+   "y": 912,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 1776,
+   "y": 480,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 1320,
+   "y": 520,
+   "flipX": true,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 992,
+   "y": 232,
+   "flipX": true,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 1504,
+   "y": 256,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 2208,
+   "y": 408,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 2552,
+   "y": 544,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 976,
+   "y": 664,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-rock-surf",
+   "x": 848,
+   "y": 368,
+   "scale": 1.25
+  },
+  {
+   "name": "sb-decal-beach-shell-scallop",
+   "x": 1064,
+   "y": 1008,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-scallop",
+   "x": 1248,
+   "y": 984,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-scallop",
+   "x": 960,
+   "y": 896,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-pebble",
+   "x": 904,
+   "y": 1000,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-starfish",
+   "x": 832,
+   "y": 936,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-starfish",
+   "x": 1016,
+   "y": 1048,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-starfish",
+   "x": 1304,
+   "y": 1056,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-starfish",
+   "x": 1368,
+   "y": 904,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-coral",
+   "x": 1360,
+   "y": 1160,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-coral",
+   "x": 1520,
+   "y": 1152,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-crab-hole",
+   "x": 1792,
+   "y": 1104,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-crab-hole",
+   "x": 2056,
+   "y": 1056,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shells-pair",
+   "x": 1920,
+   "y": 968,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shells-pair",
+   "x": 2208,
+   "y": 1080,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shells-pair",
+   "x": 2392,
+   "y": 1024,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-spiral",
+   "x": 2424,
+   "y": 920,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-spiral",
+   "x": 2440,
+   "y": 1096,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-spiral",
+   "x": 2320,
+   "y": 1104,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-conch",
+   "x": 1976,
+   "y": 1104,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-shell-conch",
+   "x": 584,
+   "y": 776,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-palm-frond",
+   "x": 736,
+   "y": 800,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-beach-palm-frond",
+   "x": 1056,
+   "y": 256,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1464,
+   "y": 264,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1504,
+   "y": 288,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1360,
+   "y": 528,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1392,
+   "y": 552,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1784,
+   "y": 496,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1048,
+   "y": 256,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-grass-clump-l",
+   "x": 1040,
+   "y": 216,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1264,
+   "y": 304,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1432,
+   "y": 344,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1712,
+   "y": 168,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1952,
+   "y": 320,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1920,
+   "y": 536,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1712,
+   "y": 680,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 1592,
+   "y": 680,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 2040,
+   "y": 728,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 2216,
+   "y": 568,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-pink",
+   "x": 2416,
+   "y": 736,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1936,
+   "y": 720,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1968,
+   "y": 584,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 2144,
+   "y": 456,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1928,
+   "y": 352,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 2032,
+   "y": 312,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 2352,
+   "y": 744,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1544,
+   "y": 688,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1432,
+   "y": 664,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1144,
+   "y": 224,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-flower-red",
+   "x": 1120,
+   "y": 408,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-leaves",
+   "x": 1248,
+   "y": 80,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-leaves",
+   "x": 1400,
+   "y": 96,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-decal-meadow-leaves",
+   "x": 1376,
+   "y": 160,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-lighthouse",
+   "x": 2720,
+   "y": 1256,
+   "scale": 2.8
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 528,
+   "y": 1392,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 192,
+   "y": 1392,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-a",
+   "x": 784,
+   "y": 1264,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 504,
+   "y": 1576,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-palm-b",
+   "x": 296,
+   "y": 1488,
+   "flipX": true,
+   "scale": 1.25,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-hawaii-surf",
+   "x": 976,
+   "y": 800,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-shaveice",
+   "x": 2024,
+   "y": 784,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-lei",
+   "x": 2256,
+   "y": 792,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-tiki",
+   "x": 1200,
+   "y": 584,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-bar-large",
+   "x": 1584,
+   "y": 776,
+   "scale": 1.7,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-hawaii-bar-mid",
+   "x": 1864,
+   "y": 560,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-kiosk",
+   "x": 2000,
+   "y": 560,
+   "flipX": true,
+   "scale": 1.05,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-stall-fruit",
+   "x": 1432,
+   "y": 360,
+   "flipX": true,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-stall-fish",
+   "x": 1704,
+   "y": 376,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-stall-cloth",
+   "x": 2616,
+   "y": 616,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-cart",
+   "x": 2752,
+   "y": 656,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-stall-green",
+   "x": 1280,
+   "y": 376,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-stall-red",
+   "x": 1856,
+   "y": 376,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-hawaii-kiosk",
+   "x": 1992,
+   "y": 384,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 1664,
+   "y": 200,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 1448,
+   "y": 200,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 1136,
+   "y": 336,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 880,
+   "y": 144,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 784,
+   "y": 80,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 2080,
+   "y": 456,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-yellow",
+   "x": 2392,
+   "y": 728,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-hibiscus",
+   "x": 2448,
+   "y": 688,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-hibiscus",
+   "x": 2160,
+   "y": 464,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-hibiscus",
+   "x": 1080,
+   "y": 184,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-hibiscus",
+   "x": 1128,
+   "y": 704,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-bch-bush-hibiscus",
+   "x": 1216,
+   "y": 760,
+   "scale": 1.05
+  },
+  {
+   "name": "sb-bch-banana",
+   "x": 1200,
+   "y": 720,
+   "scale": 0.8,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-banana",
+   "x": 1144,
+   "y": 344,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-banana",
+   "x": 2104,
+   "y": 504,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-banana",
+   "x": 2648,
+   "y": 496,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-wishtree",
+   "x": 2368,
+   "y": 288,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-jungle-cluster",
+   "x": 1808,
+   "y": 64,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-jungle-cluster",
+   "x": 1240,
+   "y": 112,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 1112,
+   "y": 320,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 2384,
+   "y": 448,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 2488,
+   "y": 840,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 1152,
+   "y": 736,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 1792,
+   "y": 320,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 696,
+   "y": 1336,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 2632,
+   "y": 968,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-palm3",
+   "x": 2704,
+   "y": 528,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-treecluster",
+   "x": 2544,
+   "y": 104,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-cliff",
+   "x": 184,
+   "y": 56,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-cliff",
+   "x": -16,
+   "y": 264,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-boulders",
+   "x": -8,
+   "y": 376,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-boulders",
+   "x": 112,
+   "y": 144,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-boulders",
+   "x": 24,
+   "y": 64,
+   "scale": 1.15
+  },
+  {
+   "name": "sb-ns-tree-pink",
+   "x": 1664,
+   "y": 80,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-ns-tree-pink",
+   "x": 1408,
+   "y": 56,
+   "scale": 1.15,
+   "solid": false
+  },
+  {
+   "name": "sb-bch-hut-umbrella-stools",
+   "x": 1864,
+   "y": 856,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-hammock-posts",
+   "x": 2520,
+   "y": 992,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-loungers",
+   "x": 1824,
+   "y": 960,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-loungers",
+   "x": 1416,
+   "y": 960,
+   "flipX": true,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-hut-umbrella-stools",
+   "x": 1384,
+   "y": 864,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-umbrella-table",
+   "x": 1288,
+   "y": 856,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-longtail-boat-l",
+   "x": 1168,
+   "y": 1072,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-longtail-boat-r",
+   "x": 2088,
+   "y": 1128,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-barrels",
+   "x": 2240,
+   "y": 432,
+   "scale": 0.7
+  },
+  {
+   "name": "sb-bch-banner-lantern",
+   "x": 2352,
+   "y": 416,
+   "scale": 0.7
+  }
+ ],
+ "blocked": [],
+ "bridge": [],
+ "start": {
+  "x": 1616,
+  "y": 944
+ },
+ "entries": [
+  {
+   "name": "east",
+   "x": 1616,
+   "y": 944
+  }
+ ],
+ "exits": [
+  {
+   "to": "ban-pak-ao",
+   "entry": "west",
+   "label": "บ้านปากอ่าว",
+   "x": 3008,
+   "y": 896,
+   "w": 64,
+   "h": 256
+  }
+ ],
+ "npcs": [],
+ "spawns": []
+}

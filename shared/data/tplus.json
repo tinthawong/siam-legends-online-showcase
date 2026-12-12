@@ -1,0 +1,529 @@
+{
+ "_note": "ข้อมูลระบบอุปกรณ์ T+ (T1+ ถึง T5+) และหน้ายักษ์ช่างทอง · ตัวเลขทั้งหมดผู้ใช้อนุมัติแล้ว 2026-11-17 · ใช้ไฟล์นี้เป็นแหล่งเดียว",
+ "tiers": [
+  {
+   "tier": 1,
+   "quality": "green",
+   "qualityTh": "เขียว",
+   "color": "#3fd06a",
+   "mainStatMul": 1.15,
+   "requireRebirth": 1,
+   "requireLv": 250,
+   "plaque": "assets/ui/tier_plaque_t1.png",
+   "plaqueTextBox": {
+    "left%": 25.3,
+    "right%": 25.3,
+    "top%": 52.9,
+    "height%": 19.2,
+    "aspectRatio": "1942/809"
+   }
+  },
+  {
+   "tier": 2,
+   "quality": "blue",
+   "qualityTh": "ฟ้า",
+   "color": "#3a9cff",
+   "mainStatMul": 1.3,
+   "requireRebirth": 2,
+   "requireLv": 280,
+   "plaque": "assets/ui/tier_plaque_t2.png",
+   "plaqueTextBox": {
+    "left%": 27,
+    "right%": 27.1,
+    "top%": 52,
+    "height%": 15.2,
+    "aspectRatio": "1944/809"
+   }
+  },
+  {
+   "tier": 3,
+   "quality": "purple",
+   "qualityTh": "ม่วง",
+   "color": "#b45aff",
+   "mainStatMul": 1.45,
+   "requireRebirth": 3,
+   "requireLv": 310,
+   "plaque": "assets/ui/tier_plaque_t3.png",
+   "plaqueTextBox": {
+    "left%": 26.5,
+    "right%": 26.8,
+    "top%": 51.8,
+    "height%": 18.3,
+    "aspectRatio": "1891/807"
+   }
+  },
+  {
+   "tier": 4,
+   "quality": "orange",
+   "qualityTh": "ส้ม",
+   "color": "#ff9a2a",
+   "mainStatMul": 1.6,
+   "requireRebirth": 4,
+   "requireLv": 340,
+   "plaque": "assets/ui/tier_plaque_t4.png",
+   "plaqueTextBox": {
+    "left%": 26.8,
+    "right%": 27.1,
+    "top%": 50.8,
+    "height%": 14.8,
+    "aspectRatio": "1983/793"
+   }
+  },
+  {
+   "tier": 5,
+   "quality": "red",
+   "qualityTh": "แดง",
+   "color": "#ff3a3a",
+   "mainStatMul": 1.8,
+   "requireRebirth": 5,
+   "requireLv": 370,
+   "plaque": "assets/ui/tier_plaque_t5.png",
+   "plaqueTextBox": {
+    "left%": 25.3,
+    "right%": 25.3,
+    "top%": 51.6,
+    "height%": 18.7,
+    "aspectRatio": "1980/793"
+   }
+  }
+ ],
+ "classes": {
+  "kotchasi": "muay (นักมวยไทย) ชุดคชสีห์",
+  "garuda": "dual (นักดาบคู่)",
+  "hunter": "gun (พลแม่นปืน)",
+  "hermit": "นักบุญ/ฤาษี",
+  "spell": "shaman (หมอผี)"
+ },
+ "slots": {
+  "weapon": {
+   "nameTh": "สนับมือ",
+   "mainStat": "ATK",
+   "baseBeforeTierMul": 1776
+  },
+  "helm": {
+   "nameTh": "ผ้าคาดหัว",
+   "mainStat": "DEF",
+   "baseBeforeTierMul": 300
+  },
+  "armor": {
+   "nameTh": "เกราะอก",
+   "mainStat": "DEF",
+   "baseBeforeTierMul": 520
+  },
+  "cape": {
+   "nameTh": "ผ้าคลุม",
+   "mainStat": "MDEF",
+   "baseBeforeTierMul": 300
+  },
+  "boots": {
+   "nameTh": "รองเท้า",
+   "mainStat": "DEF",
+   "baseBeforeTierMul": 220
+  }
+ },
+ "slotsNote": "ค่าฐานในตารางเป็นของสายมวย (ใช้ในหน้าต้นแบบ) · สายอื่นใช้สัดส่วนเดียวกับชุดเดิมของสายนั้น · ค่าหลักจริง = round(base × mainStatMul[tier] × (1 + bonus%[lv]/100))",
+ "gearIcons": "assets/gear/{class}_t{tier}_{slot}.png (5 สาย × 5 เทียร์ × 5 ช่อง = 125 ไฟล์)",
+ "setBonus": [
+  {
+   "pieces": 2,
+   "effect": "HP สูงสุด +15% (ช่อง PK +8%)"
+  },
+  {
+   "pieces": 4,
+   "effect": "ATK +36% · ดาเมจกับบอส +10% (ช่อง PK ATK +30%)"
+  },
+  {
+   "pieces": 5,
+   "effect": "ท่าไม้ตายประจำสาย คูลดาวน์ -15%"
+  }
+ ],
+ "randomStatRows": {
+  "T1+": "2 ถึง 3 แถว",
+  "T2+": "3 แถว",
+  "T3+": "3 ถึง 4 แถว",
+  "T4+": "4 แถว",
+  "T5+": "4 ถึง 5 แถว",
+  "note": "ค่าร่างจากหน้าต้นแบบ ถามผมก่อนกำหนดช่วงค่าจริง"
+ },
+ "binding": "ดรอปมา = ซื้อขายได้ · สวมใส่ครั้งแรก = ผูกตัวละคร",
+ "enhance": {
+  "maxLevel": 20,
+  "material": "rainbow_bar (บาร์รุ้ง)",
+  "where": "NPC ยักษ์ช่างทอง (ลานบัวทิพย์) เท่านั้น",
+  "failDropFrom": 6,
+  "failRule": "ตีไป +1 ถึง +5 ล้มไม่ลด · ตีไป +6 ขึ้นไป ล้มแล้วลด 1 ระดับ · ของไม่แตก",
+  "luckYantra": "+10% โอกาส หายทุกครั้งที่ใช้",
+  "guardYantra": "กันลดระดับ หายเฉพาะตอนล้มจริง ใช้ได้ตั้งแต่ตีไป +6",
+  "normalStonesAllowed": false,
+  "normalMoveYantraAllowed": false,
+  "table": [
+   {
+    "to": 1,
+    "ratePct": 100,
+    "bars": 1,
+    "bia": 50000,
+    "dropOnFail": false,
+    "bonusPctAtLevel": 4
+   },
+   {
+    "to": 2,
+    "ratePct": 100,
+    "bars": 1,
+    "bia": 60000,
+    "dropOnFail": false,
+    "bonusPctAtLevel": 8
+   },
+   {
+    "to": 3,
+    "ratePct": 100,
+    "bars": 1,
+    "bia": 80000,
+    "dropOnFail": false,
+    "bonusPctAtLevel": 12
+   },
+   {
+    "to": 4,
+    "ratePct": 85,
+    "bars": 1,
+    "bia": 100000,
+    "dropOnFail": false,
+    "bonusPctAtLevel": 16
+   },
+   {
+    "to": 5,
+    "ratePct": 75,
+    "bars": 1,
+    "bia": 120000,
+    "dropOnFail": false,
+    "bonusPctAtLevel": 20
+   },
+   {
+    "to": 6,
+    "ratePct": 65,
+    "bars": 1,
+    "bia": 150000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 25
+   },
+   {
+    "to": 7,
+    "ratePct": 55,
+    "bars": 1,
+    "bia": 180000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 30
+   },
+   {
+    "to": 8,
+    "ratePct": 45,
+    "bars": 1,
+    "bia": 220000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 35
+   },
+   {
+    "to": 9,
+    "ratePct": 35,
+    "bars": 1,
+    "bia": 260000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 40
+   },
+   {
+    "to": 10,
+    "ratePct": 25,
+    "bars": 1,
+    "bia": 300000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 45
+   },
+   {
+    "to": 11,
+    "ratePct": 22,
+    "bars": 2,
+    "bia": 400000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 52
+   },
+   {
+    "to": 12,
+    "ratePct": 20,
+    "bars": 2,
+    "bia": 500000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 59
+   },
+   {
+    "to": 13,
+    "ratePct": 18,
+    "bars": 2,
+    "bia": 650000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 66
+   },
+   {
+    "to": 14,
+    "ratePct": 16,
+    "bars": 2,
+    "bia": 800000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 73
+   },
+   {
+    "to": 15,
+    "ratePct": 10,
+    "bars": 2,
+    "bia": 1000000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 80
+   },
+   {
+    "to": 16,
+    "ratePct": 8,
+    "bars": 2,
+    "bia": 1200000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 90
+   },
+   {
+    "to": 17,
+    "ratePct": 4,
+    "bars": 2,
+    "bia": 1400000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 100
+   },
+   {
+    "to": 18,
+    "ratePct": 3,
+    "bars": 3,
+    "bia": 1600000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 110
+   },
+   {
+    "to": 19,
+    "ratePct": 2,
+    "bars": 3,
+    "bia": 1800000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 120
+   },
+   {
+    "to": 20,
+    "ratePct": 1,
+    "bars": 3,
+    "bia": 2000000,
+    "dropOnFail": true,
+    "bonusPctAtLevel": 130
+   }
+  ],
+  "bonusRule": "+1..+5 = 4%/ระดับ · +6..+10 = 5% · +11..+15 = 7% · +16..+20 = 10% (รวม +20 = 130% ของค่าฐาน)",
+  "rateNote": "อัตราเท่าตารางตีบวกของเดิมทุกขั้น (enhance.json rate[0..19]) เพราะสืบทอดของเก่า +N ได้ +N เต็ม"
+ },
+ "autoEnhance": {
+  "target": "เลือก +ระดับถัดไป ถึง +20 (ค่าเริ่ม +10)",
+  "barBudget": "ปรับทีละ 5 ขั้นต่ำ 5 (ค่าเริ่ม 30)",
+  "options": [
+   "ใช้ยันต์เสริมโชค (ถ้ามี)",
+   "ใช้ยันต์กันลดระดับเฉพาะตีไป +6 ขึ้นไป (ถ้ามี) ค่าเริ่มเปิด",
+   "หยุดเมื่อระดับลดลง"
+  ],
+  "stopWhen": [
+   "ถึงเป้า",
+   "ครบงบบาร์",
+   "บาร์ไม่พอ",
+   "เบี้ยไม่พอ",
+   "ระดับลดลง (ถ้าติ๊ก)",
+   "ผู้เล่นกดหยุด"
+  ],
+  "speedMs": 700,
+  "serverRule": "ทุกครั้งที่ตีต้องสุ่มและหักของที่ server · client แค่ส่งคำสั่งต่อเนื่อง · ล็อกการเลือกของ/แท็บระหว่างออโต้",
+  "summary": "จำนวนครั้ง สำเร็จ ล้ม บาร์ เบี้ย ยันต์ที่ใช้ ระดับก่อนและหลัง เหตุผลที่หยุด"
+ },
+ "smelt": {
+  "input": {
+   "rainbow_ore": 4,
+   "bia": 200000
+  },
+  "output": {
+   "rainbow_bar": 1
+  },
+  "fail": false,
+  "maxPerClick": "เท่าที่แร่และเบี้ยพอ",
+  "reverse": false
+ },
+ "items": {
+  "rainbow_ore": {
+   "nameTh": "แร่รุ้ง",
+   "icon": "assets/items/item_rainbow_ore.png",
+   "tradeable": true,
+   "source": "มอนและดันเจี้ยนบนแดนสวรรค์เท่านั้น (สระอโนดาต 0.3% ถึง 1.2% ต่อรอบ)"
+  },
+  "rainbow_bar": {
+   "nameTh": "บาร์รุ้ง",
+   "icon": "assets/items/item_rainbow_bar.png",
+   "bound": true,
+   "source": "หลอมเท่านั้น · โปรเติมลอยกระทง ฿3,000 ×30 และ ฿10,000 ×50"
+  },
+  "scroll_transfer": {
+   "nameTh": "ใบย้ายทิพย์",
+   "icon": "assets/items/scroll_transfer.png",
+   "effect": "ย้ายค่าบวก T+ ไป T+ ลดลง 2 ขั้น",
+   "cost": {
+    "rainbow_bar": 5,
+    "bia": 1000000
+   },
+   "source": "ร้านแลกกิจกรรม · ดรอปแดนสวรรค์ (หายาก)",
+   "inMall": false
+  },
+  "scroll_transfer_supreme": {
+   "nameTh": "ใบย้ายทิพย์ชั้นเอก",
+   "icon": "assets/items/scroll_transfer_supreme.png",
+   "effect": "ย้ายค่าบวก T+ ไป T+ ได้ครบทุกขั้น",
+   "cost": {
+    "rainbow_bar": 10,
+    "bia": 2000000
+   },
+   "source": "มอลล์ 100 ทอง · โปรเติม",
+   "mallPriceGold": 100
+  }
+ },
+ "transferRules": [
+  "ใช้ได้เฉพาะของ T+ ไปของ T+",
+  "ช่องสวมใส่เดียวกัน",
+  "ปลายทางเทียร์เท่ากันหรือสูงกว่า",
+  "ปลายทางต้อง +0",
+  "สำเร็จแน่นอน ไม่มีล้ม",
+  "ต้นทางกลับเป็น +0 (ไม่หาย)",
+  "ยันต์ การ์ด ปลุกเสก ไม่ย้ายด้วยใบนี้ (ย้ายด้วยเครื่องมือเดิม)",
+  "ใบย้ายของธรรมดาใช้กับ T+ ไม่ได้ และใบย้ายทิพย์ใช้กับของธรรมดาไม่ได้",
+  "ยืนยันในหน้าต่างเกม (ห้าม confirm ของเบราว์เซอร์)"
+ ],
+ "inheritOld": {
+  "nameTh": "สืบทอดของเก่า",
+  "rule": "สละของธรรมดา (เช่น T10 +20) ให้ของ T+ ช่องเดียวกันที่ยัง +0 · ได้ระดับเท่าของเก่า เต็มทุกขั้น",
+  "feeBia": 500000,
+  "oldItemDestroyed": true,
+  "oncePerItem": true,
+  "yantraAndCard": "ย้ายตามมาถ้าช่องของใหม่ว่าง",
+  "permanent": "เปิดถาวร (ผู้ใช้ตกลง 2026-11-17)",
+  "targetBound": true
+ },
+ "dropRates": {
+  "source": "สระอโนดาตต้องสาป (ต่อการเคลียร์ 1 รอบ สุ่ม 1 ชิ้นตามอาชีพผู้เล่น ช่องสุ่ม)",
+  "byDifficulty": {
+   "ง่าย": {
+    "T1+": 0.1,
+    "T2+": 0.02
+   },
+   "ปกติ": {
+    "T1+": 0.2,
+    "T2+": 0.05,
+    "T3+": 0.01
+   },
+   "ยาก": {
+    "T1+": 0.3,
+    "T2+": 0.08,
+    "T3+": 0.02,
+    "T4+": 0.003
+   },
+   "นรก": {
+    "T1+": 0.5,
+    "T2+": 0.1,
+    "T3+": 0.03,
+    "T4+": 0.005,
+    "T5+": 0.0005
+   }
+  },
+  "unit": "%",
+  "otherSources": "กล่องเลือกชุด T1+ (โปรเติม ฿5,000) และชุด T2+ +5 (โปรเติม ฿10,000) ในกิจกรรมลอยกระทง · มอนแดนสวรรค์ยังไม่กำหนด (ถามผมก่อน)"
+ },
+ "yantraOnTplus": {
+  "narai": {
+   "nameTh": "ยันต์นารายณ์ทรงครุฑ",
+   "tier": "l",
+   "category": "ล่าบอส",
+   "effect": "ดาเมจกับบอส +{v}% และเจาะเกราะ 10%",
+   "range": [
+    18,
+    25
+   ]
+  },
+  "krut": {
+   "nameTh": "ยันต์พญาครุฑ",
+   "tier": "e",
+   "category": "ล่าบอส",
+   "effect": "ดาเมจกับบอส +{v}%",
+   "range": [
+    10,
+    16
+   ]
+  },
+  "hanu": {
+   "nameTh": "ยันต์หนุมานเชิญธง",
+   "tier": "r",
+   "category": "โจมตี",
+   "effect": "โจมตีมีโอกาส 8% ได้ ATK +{v}% นาน 5 วิ",
+   "range": [
+    10,
+    16
+   ]
+  },
+  "kanes": {
+   "nameTh": "ยันต์พระพิฆเนศ",
+   "tier": "r",
+   "category": "สกิล",
+   "effect": "ใช้สกิลมีโอกาส {v}% ไม่เสีย MP",
+   "range": [
+    8,
+    14
+   ]
+  }
+ },
+ "awakenBonusPct": [
+  0,
+  2,
+  4,
+  7,
+  10,
+  15
+ ],
+ "materialTooltips": {
+  "bar": {
+   "name": "บาร์รุ้ง",
+   "color": "#e07aff",
+   "line1": "วัสดุตีบวกของ T1+ ถึง T5+",
+   "line2": "หลอมจากแร่รุ้ง 5 ก้อน + 200,000 เบี้ย",
+   "tag": "ผูกตัวละคร"
+  },
+  "ore": {
+   "name": "แร่รุ้ง",
+   "color": "#5ac8ff",
+   "line1": "แร่จากแดนสวรรค์ ใช้หลอมเป็นบาร์รุ้ง",
+   "line2": "ดรอปจากมอนและดันเจี้ยนบนแดนสวรรค์เท่านั้น · โอกาสต่ำมาก",
+   "tag": "ลงตลาดได้"
+  },
+  "bia": {
+   "name": "เบี้ย",
+   "color": "#ffd27a",
+   "line1": "เงินหลักของเกม",
+   "line2": "ใช้จ่ายค่าตีบวกและค่าหลอม",
+   "tag": ""
+  },
+  "luck": {
+   "name": "ยันต์เสริมโชค",
+   "color": "#6ae07a",
+   "line1": "โอกาสตีบวกสำเร็จ +10%",
+   "line2": "หายทุกครั้งที่ใช้ ทั้งสำเร็จและล้ม",
+   "tag": "ใช้กับของ T1+ ได้"
+  },
+  "guard": {
+   "name": "ยันต์กันลดระดับ",
+   "color": "#5ac8ff",
+   "line1": "ตีล้มแล้วไม่ลดระดับ",
+   "line2": "หายเฉพาะตอนที่ล้มจริง · ใช้ได้ตั้งแต่ +6 ขึ้นไป",
+   "tag": "ใช้กับของ T1+ ได้"
+  }
+ }
+}
