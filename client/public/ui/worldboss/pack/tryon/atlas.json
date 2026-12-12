@@ -1,0 +1,122 @@
+{
+ "tryon_tsk_south_idle.png": {
+  "frames": 9,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "tsk",
+  "element": "fire",
+  "view": "south"
+ },
+ "tryon_tsk_south-east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "tsk",
+  "element": "fire",
+  "view": "south-east"
+ },
+ "tryon_tsk_east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "tsk",
+  "element": "fire",
+  "view": "east"
+ },
+ "tryon_tsk_north_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "tsk",
+  "element": "fire",
+  "view": "north"
+ },
+ "tryon_nag_south_idle.png": {
+  "frames": 9,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "nag",
+  "element": "water",
+  "view": "south"
+ },
+ "tryon_nag_south-east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "nag",
+  "element": "water",
+  "view": "south-east"
+ },
+ "tryon_nag_east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "nag",
+  "element": "water",
+  "view": "east"
+ },
+ "tryon_nag_north_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "nag",
+  "element": "water",
+  "view": "north"
+ },
+ "tryon_erw_south_idle.png": {
+  "frames": 9,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "erw",
+  "element": "storm",
+  "view": "south"
+ },
+ "tryon_erw_south-east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "erw",
+  "element": "storm",
+  "view": "south-east"
+ },
+ "tryon_erw_east_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "erw",
+  "element": "storm",
+  "view": "east"
+ },
+ "tryon_erw_north_idle.png": {
+  "frames": 11,
+  "frameW": 104,
+  "frameH": 80,
+  "fps": 7,
+  "loop": true,
+  "boss": "erw",
+  "element": "storm",
+  "view": "north"
+ }
+}

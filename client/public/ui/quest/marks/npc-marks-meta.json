@@ -1,0 +1,78 @@
+{
+ "marks": {
+  "offer": {
+   "meaning": "เควสใหม่ให้รับ (!)",
+   "color": "ทอง",
+   "files": [
+    "npc-mark-offer.png",
+    "npc-mark-offer@L.png"
+   ]
+  },
+  "ready": {
+   "meaning": "พร้อมส่งเควส (?)",
+   "color": "เขียว",
+   "files": [
+    "npc-mark-ready.png",
+    "npc-mark-ready@L.png"
+   ]
+  },
+  "progress": {
+   "meaning": "รับเควสแล้วแต่ยังทำไม่เสร็จ (…)",
+   "color": "ครีม",
+   "files": [
+    "npc-mark-progress.png",
+    "npc-mark-progress@L.png"
+   ]
+  }
+ },
+ "sizesPx": {
+  "npc-mark-offer.png": [
+   12,
+   28
+  ],
+  "npc-mark-offer@L.png": [
+   18,
+   42
+  ],
+  "npc-mark-progress.png": [
+   24,
+   24
+  ],
+  "npc-mark-progress@L.png": [
+   36,
+   36
+  ],
+  "npc-mark-ready.png": [
+   19,
+   28
+  ],
+  "npc-mark-ready@L.png": [
+   29,
+   42
+  ]
+ },
+ "render": {
+  "imageRendering": "pixelated",
+  "scale": "จำนวนเต็มเท่านั้น (1x, 2x, 3x) ห้ามย่อ/ขยายเศษส่วน ห้ามเปิด antialias/smoothing ของภาพ",
+  "useS": "ใช้ไฟล์ S (ความสูง 28/24) ที่สเกลเกมปกติ; ใช้ไฟล์ @L (สูง 42/36) ถ้าสเกลหน้าจอเกม >= 2x หรืออยากเห็นรายละเอียดมากขึ้น"
+ },
+ "placement": {
+  "anchor": "bottom-center",
+  "offsetAboveHeadPx": 4,
+  "note": "วางกึ่งกลางเหนือหัว NPC ห่างจากยอดหัว 4 พิกเซลเกม ไม่ทับชื่อ NPC ที่อยู่ใต้ตัว"
+ },
+ "animation": {
+  "bob": "ลอยขึ้นลง ±2 พิกเซลเกม (เป็นจำนวนเต็ม) คาบ 1.2 วินาที",
+  "appear": "ตอนสถานะเปลี่ยน (! → … → ?) เด้งสเกล 1.0→1.15→1.0 ใน 200ms",
+  "reducedMotion": "ปิดการลอย"
+ },
+ "priority": {
+  "rule": "NPC เดียวแสดงได้ทีละเครื่องหมาย: ? (พร้อมส่ง) > ! (เควสใหม่) > … (กำลังทำ)"
+ },
+ "colorsHex": {
+  "offer": "#e9c76a",
+  "ready": "#9fdc92",
+  "progress": "#f1e4c8"
+ },
+ "sourceNote": "ย่อจากภาพต้นฉบับด้วยการเลือกสีที่พบมากสุดต่อช่อง (ไม่เฉลี่ยสี) จึงไม่เบลอ จุด 3 จุดในฟองวาดใหม่เป็นสี่เหลี่ยมเท่ากัน"
+}

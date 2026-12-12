@@ -1,0 +1,44 @@
+{
+ "icons": {
+  "money": {
+   "name": "เบี้ยทอง",
+   "note": "เงินปกติ (หาในเกม) เรียกว่า เบี้ยทอง",
+   "files": [
+    "money-16.png",
+    "money-32.png",
+    "money-64.png"
+   ]
+  },
+  "exp": {
+   "name": "EXP",
+   "files": [
+    "exp-16.png",
+    "exp-32.png",
+    "exp-64.png"
+   ]
+  },
+  "gold": {
+   "name": "ทอง",
+   "note": "เงินเติมจริง ยังไม่มีในเกม ห้ามใช้เรียกเงินปกติ",
+   "files": [
+    "gold-16.png",
+    "gold-32.png",
+    "gold-64.png"
+   ]
+  },
+  "money-pile": {
+   "name": "กองเบี้ยทอง",
+   "files": [
+    "money-pile-32.png",
+    "money-pile-64.png"
+   ]
+  }
+ },
+ "frame": 64,
+ "fit": 60,
+ "render": {
+  "imageRendering": "pixelated",
+  "scale": "จำนวนเต็มเท่านั้น (16/32/64 ลงตัว)"
+ },
+ "source": "ภาพต้นฉบับพื้นเขียวจากผู้ใช้ อยู่ที่ art/ui/quest/icons/ (สคริปต์ tools/make_quest_icons.py)"
+}
