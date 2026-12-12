@@ -1,0 +1,36 @@
+{
+ "id": "flame-barge",
+ "name": "ลานเพลิงเรือทอง",
+ "subtitle": "ลานเพลิงเหนือเมฆ",
+ "levelMin": 310,
+ "levelMax": 325,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ลานเพลิงเรือทอง ต่อจากต้นไม้ทองคำ · มอน Lv.310–325",
+  "พลทหารเพลิงทำให้ติดไฟ นักธนูถอยหนีเมื่อเข้าใกล้",
+  "ทศกัณฐ์เลือด 60% เรียกพลยักษ์ 30% เข้าร่างคลั่ง"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

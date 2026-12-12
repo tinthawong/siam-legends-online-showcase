@@ -1,0 +1,4 @@
+/* Kanit (SIL OFL 1.1) — ย่อเฉพาะอักษรไทย ละติน ตัวเลข และเครื่องหมายทั่วไป */
+@font-face{font-family:"Kanit";font-style:normal;font-weight:400;font-display:swap;src:url("Kanit-Regular-th.woff2") format("woff2");}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:500;font-display:swap;src:url("Kanit-Medium-th.woff2") format("woff2");}
+@font-face{font-family:"Kanit";font-style:normal;font-weight:700;font-display:swap;src:url("Kanit-Bold-th.woff2") format("woff2");}

@@ -1,0 +1,3 @@
+Lilita One — Copyright 2011 The Lilita One Project Authors (https://github.com/librefonts/lilita)
+Licensed under the SIL Open Font License, Version 1.1 — https://openfontlicense.org
+ใช้เป็นฟอนต์ตัวเลขดาเมจ/คริติคอลในเกม (ดีไซน์ผู้ใช้ 2026-10-16)

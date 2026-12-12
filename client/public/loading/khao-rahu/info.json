@@ -1,0 +1,36 @@
+{
+ "id": "khao-rahu",
+ "name": "เขาราหู",
+ "subtitle": "",
+ "levelMin": 200,
+ "levelMax": 225,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "right",
+   "x": 0.94,
+   "y": 0.74
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "แมพสุดท้าย บอสอสูรราหูอมจันทร์ (ร่างอวตาร) ร่ายสกิลวงใหญ่ ดูวงเตือนสีแดงแล้วเดินหนีให้ทัน",
+  "ลานหินเชื่อมกันด้วยบันได ไล่เก็บมอนจากซ้ายไปขวาจนถึงลานบอสด้านเหนือ ดรอปอุปกรณ์ T25–T26",
+  "ขอบตะวันตกพากลับภูผายักษ์"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

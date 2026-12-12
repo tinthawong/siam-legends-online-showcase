@@ -1,0 +1,18 @@
+{
+ "id": "dungeon-lobby",
+ "name": "ล็อบบี้ดันเจี้ยน",
+ "subtitle": "ห้องรอเข้าดันเจี้ยน",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "center", "x": 0.5, "y": 0.66 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "เปิดหน้าต่างดันเจี้ยนเพื่อเข้าคนเดียว สร้างห้อง หรือหาปาร์ตี้",
+  "แม่ค้ายาในล็อบบี้ซื้อยาและขายของได้ เตรียมให้พร้อมก่อนลง",
+  "หุ่นซ้อมในล็อบบี้ตีทดสอบดาเมจได้"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

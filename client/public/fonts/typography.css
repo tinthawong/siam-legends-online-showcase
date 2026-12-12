@@ -1,0 +1,25 @@
+/* โทเค็นตัวหนังสือของเกม (ผู้ใช้เลือกจากห้องทดลองฟอนต์: Sarabun หนา 14px ขอบบาง) — ที่เดียวที่กำหนดฟอนต์/น้ำหนัก/ขนาด/ขอบ
+   ฟอนต์: Sarabun 600/700 + Pridi 600 (เฉพาะหัวข้อประดับ) · ไฟล์ WOFF2 ตัดเฉพาะไทย+ละติน อยู่ในโฟลเดอร์นี้ · ใบอนุญาต OFL ดู OFL-sarabun.txt / OFL-pridi.txt
+   ฟอนต์สำรอง: Kanit (client/public/fonts/kanit/kanit.css ยังโหลดอยู่ จะลบเมื่อผู้ใช้สั่ง) แล้วฟอนต์ระบบ
+   น้ำหนัก 400/500 ที่ CSS เดิมขอ จะได้ 600 (ใกล้สุด) ตามที่ผู้ใช้เลือกฟอนต์หนา */
+@font-face{font-family:'Sarabun';font-style:normal;font-weight:600;src:url('Sarabun-SemiBold.subset.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Sarabun';font-style:normal;font-weight:700;src:url('Sarabun-Bold.subset.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Pridi';font-style:normal;font-weight:600;src:url('Pridi-SemiBold.subset.woff2') format('woff2');font-display:block}
+@font-face{font-family:'Lilita One';font-style:normal;font-weight:400;src:url('LilitaOne-Regular.ttf') format('truetype');font-display:block}   /* ตัวเลขดาเมจ/คริติคอล (client/src/ui/damageFx.ts) */
+:root{
+  --font-ui:'Sarabun','Kanit','Noto Sans Thai',system-ui,sans-serif;   /* ข้อความทั่วไปทุกที่ */
+  --font-deco:'Pridi','Chonburi',serif;                                /* หัวข้อประดับเท่านั้น (เช่น ชื่อแมพหน้าโหลด) */
+  --fw-body:600; --fw-strong:700;
+  --fs-label-world:16px;   /* ชื่อ NPC/ผู้เล่น/มอนเหนือหัว: Sarabun 700 · 16px = ค่าทดลองชั่วคราวในเกมจริง (สเปกเดิม 14px ขั้นต่ำ · ป้ายเดิมแสดง ~24px) ผู้ใช้จะบอกขนาดสุดท้าย — ค่าเดียว แก้ที่นี่ที่เดียว */
+  --fs-ui:14px; --fs-small:12px; --fs-title-window:18px; --fs-num-big:22px;
+  --lh-th:1.45;            /* ระยะบรรทัดภาษาไทย (วรรณยุกต์ไม่ถูกตัด) */
+  --ol-world:#1b0f08;      /* สีขอบข้อความบนฉาก */
+  --ol-world-w:1.5px;      /* ขอบบางนอกตัวอักษร 1.5px (Phaser: strokeThickness = 3) */
+}
+.t-world{font-family:var(--font-ui);font-weight:var(--fw-strong);font-size:var(--fs-label-world);line-height:var(--lh-th);color:#fff;
+  text-shadow:1.5px 0 #1b0f08,-1.5px 0 #1b0f08,0 1.5px #1b0f08,0 -1.5px #1b0f08,1.1px 1.1px #1b0f08,-1.1px 1.1px #1b0f08,1.1px -1.1px #1b0f08,-1.1px -1.1px #1b0f08,0 1.5px 3px rgba(0,0,0,.55)}
+.t-ui{font-family:var(--font-ui);font-weight:var(--fw-body);font-size:var(--fs-ui);line-height:var(--lh-th)}
+.t-small{font-family:var(--font-ui);font-weight:var(--fw-body);font-size:var(--fs-small);line-height:var(--lh-th)}
+.t-strong{font-family:var(--font-ui);font-weight:var(--fw-strong)}
+.t-num{font-variant-numeric:tabular-nums}
+.t-deco{font-family:var(--font-deco);font-weight:600}

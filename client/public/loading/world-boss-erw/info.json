@@ -1,0 +1,34 @@
+{
+ "id": "world-boss-erw",
+ "name": "คชาสามเศียรสายฟ้า",
+ "subtitle": "บอสโลก · ลานฟ้าเอราวัณ",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.05,
+   "y": 0.74
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.78
+  }
+ },
+ "tips": [
+  "ลานเปิดก่อนบอสเกิด 10 นาที · บอสอยู่ 30 นาที",
+  "ระวังวงเตือนสีแดง · ท่าไม้ตายต้องเข้าวงปลอดภัยสีเขียว",
+  "ทำดาเมจให้ถึง 75,000 เพื่อรับรางวัลร่วมรบเมื่อปราบสำเร็จ"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.1,
+  "portrait": 0.07
+ }
+}

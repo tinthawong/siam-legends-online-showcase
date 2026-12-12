@@ -1,0 +1,36 @@
+{
+ "id": "golden-tree",
+ "name": "ต้นไม้ทองคำ",
+ "subtitle": "ต้นไม้ศักดิ์สิทธิ์เหนือเมฆ",
+ "levelMin": 290,
+ "levelMax": 305,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "เกาะต้นไม้ทองคำ ต่อจากบึงบัวมังกรทอง · มอน Lv.290–305",
+  "ภมรติดพิษ นกยูงลดความแม่น พฤกษ์รากตรึงขา",
+  "ท้าวยักษ์ทองเลือดเหลือ 30% เข้าร่างคลั่ง ตีแรงและเร็วขึ้น"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

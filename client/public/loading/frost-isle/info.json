@@ -1,0 +1,36 @@
+{
+ "id": "frost-isle",
+ "name": "เกาะน้ำแข็งทิพย์",
+ "subtitle": "เกาะหิมะเหนือเมฆ",
+ "levelMin": 390,
+ "levelMax": 405,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "เกาะน้ำแข็งทิพย์ ต่อจากซากประตูลม · มอน Lv.390–405",
+  "พื้นน้ำแข็งลื่น เดินเข้าไปแล้วไถลจนพ้นวง",
+  "เพื่อนโดนสาปเป็นรูปปั้น ช่วยกันตีให้แตกภายใน 3 วิ"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

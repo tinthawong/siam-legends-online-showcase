@@ -1,0 +1,35 @@
+{
+ "id": "bamboo-lion",
+ "name": "ป่าไผ่สิงห์หิน",
+ "subtitle": "ป่าไผ่เหนือเมฆ",
+ "levelMin": 250,
+ "levelMax": 265,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ป่าไผ่ลอยฟ้า ต่อจากสวนซากุระทิพย์ · มอน Lv.250–265",
+  "ประตูมิติฝั่งซ้ายพากลับสวนซากุระทิพย์"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

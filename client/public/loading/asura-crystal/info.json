@@ -1,0 +1,36 @@
+{
+ "id": "asura-crystal",
+ "name": "ผลึกอสุรา",
+ "subtitle": "เกาะผลึกม่วงเหนือเมฆ",
+ "levelMin": 330,
+ "levelMax": 345,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ผลึกอสุรา ต่อจากลานเพลิงเรือทอง · มอน Lv.330–345",
+  "ตะขาบร้อยมือจับรัดหยุดเดิน · ปีศาจหงายหลังหายตัวโผล่ข้างหลัง",
+  "ราหูอมจันทร์: จอมืดลง รีบเข้าวงแสงจันทร์"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

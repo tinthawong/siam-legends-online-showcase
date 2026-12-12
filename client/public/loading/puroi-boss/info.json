@@ -1,0 +1,18 @@
+{
+ "id": "puroi-boss",
+ "name": "ตำหนักปู่ร้อยพระ",
+ "subtitle": "ดันเจี้ยนบอส",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "left", "x": 0.05, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.8 }
+ },
+ "tips": [
+  "ทุกท่าของบอสมีวงเตือนบนพื้นก่อนโดน ดูสีวงแล้ววิ่งออก",
+  "พระคุ้มกายลอยรอบตัวบอส ตีให้แตกก่อน บอสจึงรับดาเมจเต็ม",
+  "บอสร่ายคาถาฮีล ขัดได้ด้วยสกิลมึน หรือรุมตีให้แรงพอ"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.1, "portrait": 0.07 }
+}

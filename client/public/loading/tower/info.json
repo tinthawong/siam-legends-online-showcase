@@ -1,0 +1,18 @@
+{
+ "id": "tower",
+ "name": "หอคอย 100 ชั้น",
+ "subtitle": "ลานสู้ลอยฟ้า",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "left", "x": 0.05, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "มอนมาเป็นระลอก เคลียร์หมดระลอกแล้วระลอกใหม่จะตามมา",
+  "ทุก 10 ชั้นมีบอส ชนะแล้วได้กล่องสุ่ม (เบี้ย / เหล็กกล้า / เสริมแกร่ง / ยันต์)",
+  "ทุก 25 ชั้นได้ยันต์กันลดระดับ 1 ใบ"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

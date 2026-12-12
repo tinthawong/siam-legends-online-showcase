@@ -1,0 +1,36 @@
+{
+ "id": "violet-storm",
+ "name": "พายุฟ้าม่วง",
+ "subtitle": "เกาะพายุเหนือเมฆ",
+ "levelMin": 350,
+ "levelMax": 365,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "พายุฟ้าม่วง ต่อจากผลึกอสุรา · มอน Lv.350–365",
+  "ยักษ์ตีกลองทำให้มึน คชสารพุ่งชนผลักถอย",
+  "รามสูรเลือด 50% เรียกภูตเมฆ 30% เข้าร่างคลั่ง ฟ้าผ่าทั้งลาน"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

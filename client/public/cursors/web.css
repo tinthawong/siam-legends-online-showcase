@@ -1,0 +1,8 @@
+/* เคอร์เซอร์เกมสำหรับหน้าเว็บ (landing / ข้อกำหนด / วิกิ · ผู้ใช้สั่ง 2026-11-01) · ภาพและจุดคลิกเดียวกับในเกม (client/src/ui/gameCursors.ts · hotspots.json) · จอสัมผัสไม่ใช้ */
+@media (any-pointer: fine) {
+  html, body { cursor: url("/cursors/cursor_default_32.png") 1 0, auto; cursor: image-set(url("/cursors/cursor_default_32.png") 1x, url("/cursors/cursor_default_64.png") 2x) 1 0, auto; }
+  :is(a[href], button, [role="button"], [role="tab"], summary, label, select, input[type="checkbox"], input[type="radio"]):not(:disabled) {
+    cursor: url("/cursors/cursor_pointer_32.png") 2 0, pointer !important; cursor: image-set(url("/cursors/cursor_pointer_32.png") 1x, url("/cursors/cursor_pointer_64.png") 2x) 2 0, pointer !important; }
+  :is(button, input, select):disabled { cursor: url("/cursors/cursor_disabled_32.png") 1 0, not-allowed !important; cursor: image-set(url("/cursors/cursor_disabled_32.png") 1x, url("/cursors/cursor_disabled_64.png") 2x) 1 0, not-allowed !important; }
+  :is(input[type="text"], input[type="search"], input[type="email"], input[type="password"], input:not([type]), textarea) { cursor: text !important; }
+}

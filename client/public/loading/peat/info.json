@@ -1,0 +1,20 @@
+{
+ "id": "peat",
+ "name": "ป่าพรุสวนยาง",
+ "subtitle": "",
+ "levelMin": 30,
+ "levelMax": 45,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "right", "x": 0.94, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "บอสเสือสมิงแรงมาก ชวนเพื่อนและเตรียมยาก่อนเข้าล่า",
+  "มอนที่นี่ไม่ตีก่อน แต่จะสู้กลับทันทีที่ถูกตี",
+  "ทางออกด้านใต้พากลับป่าชายเลน"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

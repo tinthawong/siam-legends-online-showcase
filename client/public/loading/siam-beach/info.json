@@ -1,0 +1,18 @@
+{
+ "id": "siam-beach",
+ "name": "หาดสยาม",
+ "subtitle": "หาดพักผ่อน",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "right", "x": 0.94, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "หาดสยามเป็นที่พักผ่อน ไม่มีมอนสเตอร์",
+  "ทางออกด้านขวาพากลับบ้านปากอ่าว",
+  "เดินชมท่าเรือและศาลาริมน้ำได้ตามสบาย"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

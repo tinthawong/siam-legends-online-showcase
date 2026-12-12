@@ -1,0 +1,36 @@
+{
+ "id": "lotus-landing",
+ "name": "ลานบัวทิพย์",
+ "subtitle": "ลานพักเหนือเมฆ",
+ "levelMin": 180,
+ "levelMax": 250,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ลานพักเหนือเมฆ ไม่มีมอน ตีกันไม่ได้ นัดพบเพื่อนได้สบายใจ",
+  "เข้าได้ด้วยการคุยกับเทพธิดาในนครสุวรรณ (เลเวล 180 ขึ้นไป)",
+  "ประตูมิติฝั่งซ้ายพากลับนครสุวรรณ"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

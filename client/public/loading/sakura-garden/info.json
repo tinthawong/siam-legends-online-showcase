@@ -1,0 +1,35 @@
+{
+ "id": "sakura-garden",
+ "name": "สวนซากุระทิพย์",
+ "subtitle": "เกาะซากุระเหนือเมฆ",
+ "levelMin": 230,
+ "levelMax": 245,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "เกาะซากุระลอยฟ้า ต่อจากลานบัวทิพย์ · มอน Lv.230–245",
+  "ประตูมิติฝั่งซ้ายพากลับลานบัวทิพย์"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "id": "world-boss-nag",
+ "name": "พญานาคเจ็ดเศียร",
+ "subtitle": "บอสโลก · บึงบัวนาคา",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.05,
+   "y": 0.74
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.78
+  }
+ },
+ "tips": [
+  "ยืนชิดตัวพญานาคหลบหางกวาดได้",
+  "ม่านน้ำ: รุมทำลายโล่ใน 8 วิ ไม่งั้นพญานาคฟื้นเลือด",
+  "คลื่นนาคาคำราม: วิ่งไปยืนบนดอกบัวทิพย์"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.1,
+  "portrait": 0.07
+ }
+}

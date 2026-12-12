@@ -1,0 +1,20 @@
+{
+ "id": "pa-chai-len",
+ "name": "ป่าชายเลน",
+ "subtitle": "",
+ "levelMin": 20,
+ "levelMax": 30,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "right", "x": 0.94, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "บอสพรายน้ำแรงมาก ชวนเพื่อนและเตรียมยาก่อนเข้าล่า",
+  "ลิงแสมไม่ตีก่อน แต่จะสู้กลับทันทีที่ถูกตี",
+  "ทางออกด้านใต้พากลับทุ่งนาริมคลอง ส่วนทางเหนือยังไม่เปิด"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

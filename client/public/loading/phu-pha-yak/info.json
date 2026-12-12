@@ -1,0 +1,36 @@
+{
+ "id": "phu-pha-yak",
+ "name": "ภูผายักษ์",
+ "subtitle": "",
+ "levelMin": 180,
+ "levelMax": 200,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "right",
+   "x": 0.94,
+   "y": 0.74
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ที่ราบสูงเชื่อมกันด้วยบันไดหินโบราณ ไล่ขึ้นไปหาบอสท้าวอสูรภูผาบนยอดเหนือสุด",
+  "มอนที่นี่สู้กลับทันทีที่ถูกตี อย่าตีหลายตัวพร้อมกัน ดรอปอุปกรณ์ T23–T24",
+  "ขอบตะวันตกพากลับป่าหิมพานต์ · ลำธารมุมล่างขวาไปเขาราหู"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

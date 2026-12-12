@@ -1,0 +1,34 @@
+{
+ "id": "anodat-boss",
+ "name": "สระอโนดาตต้องสาป",
+ "subtitle": "ดันเจี้ยนแดนสวรรค์",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.05,
+   "y": 0.74
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.8
+  }
+ },
+ "tips": [
+  "คำสาปอโนดาต: คนที่ถูกสาปต้องวิ่งแยกกัน ยืนทับกันโดนซ้ำ",
+  "สระท่วมลาน: ขึ้นใบบัวทอง 3 จุด จุดละไม่เกิน 2 คน",
+  "บัวบานกลืนแสง: รุมตีบอสให้แรงพอ ดอกบัวจะหยุดดูดเลือด"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.1,
+  "portrait": 0.07
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "id": "mirror-dungeon",
+ "name": "ถ้ำกระจกมายา",
+ "subtitle": "ดันเจี้ยนบอส",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "left", "x": 0.05, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "บอสถ้ำกระจกมีสามร่าง ชวนเพื่อนและเตรียมยาให้พร้อมก่อนเริ่ม",
+  "หลังบอสตาย กดปุ่มกลับเมืองในหน้าสรุปผลเพื่อออกจากถ้ำ"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}

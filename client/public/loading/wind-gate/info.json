@@ -1,0 +1,36 @@
+{
+ "id": "wind-gate",
+ "name": "ซากประตูลม",
+ "subtitle": "เกาะซากประตูลมเหนือเมฆ",
+ "levelMin": 370,
+ "levelMax": 385,
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": {
+   "align": "left",
+   "x": 0.06,
+   "y": 0.62
+  },
+  "portrait": {
+   "align": "center",
+   "x": 0.5,
+   "y": 0.72
+  }
+ },
+ "tips": [
+  "ซากประตูลม ต่อจากพายุฟ้าม่วง · มอน Lv.370–385",
+  "ยักษ์สังข์เป่าลมผลักถอย 3 ช่อง ระวังตกขอบทาง",
+  "พายุหมุนของพระพายไล่ตามตัว โดนแล้วลอยขึ้น 1 วิ"
+ ],
+ "font": {
+  "title": "Pridi",
+  "weightTitle": 600,
+  "body": "Sarabun",
+  "weightBody": 600
+ },
+ "titleSize": {
+  "wide": 0.115,
+  "portrait": 0.075
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "id": "nakhon-suwan",
+ "name": "นครสุวรรณ",
+ "subtitle": "เมืองหลัก",
+ "image": "wide.webp",
+ "imagePortrait": "tall.webp",
+ "layout": {
+  "wide": { "align": "right", "x": 0.94, "y": 0.74 },
+  "portrait": { "align": "center", "x": 0.5, "y": 0.72 }
+ },
+ "tips": [
+  "นครสุวรรณเป็นเมืองปลอดภัย ไม่มีมอนสเตอร์",
+  "ทางออกด้านใต้พากลับทุ่งนาริมคลอง",
+  "เมืองนี้ยังเงียบอยู่ ผู้คนและร้านค้าจะทยอยมาในภายหลัง"
+ ],
+ "font": { "title": "Pridi", "weightTitle": 600, "body": "Sarabun", "weightBody": 600 },
+ "titleSize": { "wide": 0.115, "portrait": 0.075 }
+}
