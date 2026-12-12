@@ -1,0 +1,242 @@
+{
+ "decor-hv-cloud": {
+  "file": "decor-hv-cloud.png",
+  "width": 134,
+  "height": 94,
+  "anchor": {
+   "x": 66,
+   "y": 90
+  },
+  "shadowWidth": 91
+ },
+ "decor-hv-flowers-pink": {
+  "file": "decor-hv-flowers-pink.png",
+  "width": 124,
+  "height": 97,
+  "anchor": {
+   "x": 61,
+   "y": 93
+  },
+  "shadowWidth": 104
+ },
+ "decor-hv-flowers-white": {
+  "file": "decor-hv-flowers-white.png",
+  "width": 116,
+  "height": 76,
+  "anchor": {
+   "x": 58,
+   "y": 72
+  },
+  "shadowWidth": 98
+ },
+ "decor-hv-grass": {
+  "file": "decor-hv-grass.png",
+  "width": 112,
+  "height": 118,
+  "anchor": {
+   "x": 54,
+   "y": 114
+  },
+  "shadowWidth": 72
+ },
+ "decor-hv-petals": {
+  "file": "decor-hv-petals.png",
+  "width": 134,
+  "height": 79,
+  "anchor": {
+   "x": 66,
+   "y": 75
+  },
+  "shadowWidth": 105
+ },
+ "decor-hv-stepping": {
+  "file": "decor-hv-stepping.png",
+  "width": 119,
+  "height": 76,
+  "anchor": {
+   "x": 59,
+   "y": 72
+  },
+  "shadowWidth": 97
+ },
+ "hv-bell": {
+  "file": "hv-bell.png",
+  "width": 93,
+  "height": 134,
+  "anchor": {
+   "x": 46,
+   "y": 130
+  },
+  "shadowWidth": 78
+ },
+ "hv-boulder": {
+  "file": "hv-boulder.png",
+  "width": 127,
+  "height": 93,
+  "anchor": {
+   "x": 62,
+   "y": 89
+  },
+  "shadowWidth": 106
+ },
+ "hv-bush-round": {
+  "file": "hv-bush-round.png",
+  "width": 104,
+  "height": 89,
+  "anchor": {
+   "x": 54,
+   "y": 85
+  },
+  "shadowWidth": 82
+ },
+ "hv-bush-square": {
+  "file": "hv-bush-square.png",
+  "width": 110,
+  "height": 98,
+  "anchor": {
+   "x": 59,
+   "y": 94
+  },
+  "shadowWidth": 85
+ },
+ "hv-crystal": {
+  "file": "hv-crystal.png",
+  "width": 116,
+  "height": 101,
+  "anchor": {
+   "x": 57,
+   "y": 97
+  },
+  "shadowWidth": 97
+ },
+ "hv-lantern-big": {
+  "file": "hv-lantern-big.png",
+  "width": 165,
+  "height": 256,
+  "anchor": {
+   "x": 82,
+   "y": 252
+  },
+  "shadowWidth": 139
+ },
+ "hv-lantern-small": {
+  "file": "hv-lantern-small.png",
+  "width": 83,
+  "height": 113,
+  "anchor": {
+   "x": 42,
+   "y": 109
+  },
+  "shadowWidth": 69
+ },
+ "hv-pavilion": {
+  "file": "hv-pavilion.png",
+  "width": 222,
+  "height": 250,
+  "anchor": {
+   "x": 114,
+   "y": 246
+  },
+  "shadowWidth": 168
+ },
+ "hv-pillar": {
+  "file": "hv-pillar.png",
+  "width": 152,
+  "height": 250,
+  "anchor": {
+   "x": 76,
+   "y": 246
+  },
+  "shadowWidth": 128
+ },
+ "hv-pillar-stub": {
+  "file": "hv-pillar-stub.png",
+  "width": 112,
+  "height": 115,
+  "anchor": {
+   "x": 54,
+   "y": 111
+  },
+  "shadowWidth": 91
+ },
+ "hv-ribbon-pole": {
+  "file": "hv-ribbon-pole.png",
+  "width": 94,
+  "height": 128,
+  "anchor": {
+   "x": 40,
+   "y": 124
+  },
+  "shadowWidth": 62
+ },
+ "hv-rocks": {
+  "file": "hv-rocks.png",
+  "width": 112,
+  "height": 78,
+  "anchor": {
+   "x": 56,
+   "y": 74
+  },
+  "shadowWidth": 94
+ },
+ "hv-sapling": {
+  "file": "hv-sapling.png",
+  "width": 110,
+  "height": 115,
+  "anchor": {
+   "x": 58,
+   "y": 111
+  },
+  "shadowWidth": 66
+ },
+ "hv-shrine-tiny": {
+  "file": "hv-shrine-tiny.png",
+  "width": 109,
+  "height": 120,
+  "anchor": {
+   "x": 55,
+   "y": 116
+  },
+  "shadowWidth": 90
+ },
+ "hv-tree-big": {
+  "file": "hv-tree-big.png",
+  "width": 280,
+  "height": 253,
+  "anchor": {
+   "x": 136,
+   "y": 249
+  },
+  "shadowWidth": 133
+ },
+ "hv-tree-mid": {
+  "file": "hv-tree-mid.png",
+  "width": 223,
+  "height": 217,
+  "anchor": {
+   "x": 114,
+   "y": 213
+  },
+  "shadowWidth": 96
+ },
+ "hv-tree-rock": {
+  "file": "hv-tree-rock.png",
+  "width": 205,
+  "height": 238,
+  "anchor": {
+   "x": 92,
+   "y": 234
+  },
+  "shadowWidth": 150
+ },
+ "hv-tree-twin": {
+  "file": "hv-tree-twin.png",
+  "width": 264,
+  "height": 202,
+  "anchor": {
+   "x": 128,
+   "y": 198
+  },
+  "shadowWidth": 185
+ }
+}

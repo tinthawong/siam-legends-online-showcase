@@ -1,0 +1,432 @@
+{
+ "decor-dg-chains": {
+  "file": "decor-dg-chains.png",
+  "width": 110,
+  "height": 85,
+  "anchor": {
+   "x": 55,
+   "y": 42
+  },
+  "shadowWidth": 0
+ },
+ "decor-dg-cracked-slab": {
+  "file": "decor-dg-cracked-slab.png",
+  "width": 150,
+  "height": 107,
+  "anchor": {
+   "x": 75,
+   "y": 53
+  },
+  "shadowWidth": 0
+ },
+ "decor-dg-moss-patch": {
+  "file": "decor-dg-moss-patch.png",
+  "width": 150,
+  "height": 103,
+  "anchor": {
+   "x": 75,
+   "y": 51
+  },
+  "shadowWidth": 0
+ },
+ "decor-dg-rune-circle": {
+  "file": "decor-dg-rune-circle.png",
+  "width": 200,
+  "height": 127,
+  "anchor": {
+   "x": 100,
+   "y": 63
+  },
+  "shadowWidth": 0
+ },
+ "decor-dg-water-puddle": {
+  "file": "decor-dg-water-puddle.png",
+  "width": 150,
+  "height": 96,
+  "anchor": {
+   "x": 75,
+   "y": 48
+  },
+  "shadowWidth": 0
+ },
+ "dg-crates-barrels": {
+  "file": "dg-crates-barrels.png",
+  "width": 120,
+  "height": 102,
+  "anchor": {
+   "x": 60,
+   "y": 99
+  },
+  "shadowWidth": 60
+ },
+ "dg-fallen-pillar": {
+  "file": "dg-fallen-pillar.png",
+  "width": 130,
+  "height": 109,
+  "anchor": {
+   "x": 65,
+   "y": 106
+  },
+  "shadowWidth": 65
+ },
+ "dg-gem-cluster-dark": {
+  "file": "dg-gem-cluster-dark.png",
+  "width": 100,
+  "height": 98,
+  "anchor": {
+   "x": 50,
+   "y": 95
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-cluster-earth": {
+  "file": "dg-gem-cluster-earth.png",
+  "width": 100,
+  "height": 92,
+  "anchor": {
+   "x": 50,
+   "y": 89
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-cluster-fire": {
+  "file": "dg-gem-cluster-fire.png",
+  "width": 100,
+  "height": 92,
+  "anchor": {
+   "x": 50,
+   "y": 89
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-cluster-light": {
+  "file": "dg-gem-cluster-light.png",
+  "width": 100,
+  "height": 94,
+  "anchor": {
+   "x": 50,
+   "y": 91
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-cluster-water": {
+  "file": "dg-gem-cluster-water.png",
+  "width": 100,
+  "height": 96,
+  "anchor": {
+   "x": 50,
+   "y": 93
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-cluster-wind": {
+  "file": "dg-gem-cluster-wind.png",
+  "width": 100,
+  "height": 98,
+  "anchor": {
+   "x": 50,
+   "y": 95
+  },
+  "shadowWidth": 50
+ },
+ "dg-gem-dark": {
+  "file": "dg-gem-dark.png",
+  "width": 110,
+  "height": 178,
+  "anchor": {
+   "x": 55,
+   "y": 173
+  },
+  "shadowWidth": 55
+ },
+ "dg-gem-earth": {
+  "file": "dg-gem-earth.png",
+  "width": 110,
+  "height": 155,
+  "anchor": {
+   "x": 55,
+   "y": 150
+  },
+  "shadowWidth": 55
+ },
+ "dg-gem-fire": {
+  "file": "dg-gem-fire.png",
+  "width": 110,
+  "height": 175,
+  "anchor": {
+   "x": 55,
+   "y": 170
+  },
+  "shadowWidth": 55
+ },
+ "dg-gem-water": {
+  "file": "dg-gem-water.png",
+  "width": 110,
+  "height": 177,
+  "anchor": {
+   "x": 55,
+   "y": 172
+  },
+  "shadowWidth": 55
+ },
+ "dg-gem-wind": {
+  "file": "dg-gem-wind.png",
+  "width": 110,
+  "height": 193,
+  "anchor": {
+   "x": 55,
+   "y": 187
+  },
+  "shadowWidth": 55
+ },
+ "dg-low-wall": {
+  "file": "dg-low-wall.png",
+  "width": 130,
+  "height": 113,
+  "anchor": {
+   "x": 65,
+   "y": 110
+  },
+  "shadowWidth": 65
+ },
+ "dg-mirror-dark": {
+  "file": "dg-mirror-dark.png",
+  "width": 100,
+  "height": 108,
+  "anchor": {
+   "x": 50,
+   "y": 105
+  },
+  "shadowWidth": 50
+ },
+ "dg-mirror-fire": {
+  "file": "dg-mirror-fire.png",
+  "width": 100,
+  "height": 112,
+  "anchor": {
+   "x": 50,
+   "y": 109
+  },
+  "shadowWidth": 50
+ },
+ "dg-mirror-light": {
+  "file": "dg-mirror-light.png",
+  "width": 100,
+  "height": 117,
+  "anchor": {
+   "x": 50,
+   "y": 114
+  },
+  "shadowWidth": 50
+ },
+ "dg-mirror-water": {
+  "file": "dg-mirror-water.png",
+  "width": 100,
+  "height": 115,
+  "anchor": {
+   "x": 50,
+   "y": 112
+  },
+  "shadowWidth": 50
+ },
+ "dg-mirror-wind": {
+  "file": "dg-mirror-wind.png",
+  "width": 100,
+  "height": 120,
+  "anchor": {
+   "x": 50,
+   "y": 116
+  },
+  "shadowWidth": 50
+ },
+ "dg-pedestal-dark": {
+  "file": "dg-pedestal-dark.png",
+  "width": 120,
+  "height": 143,
+  "anchor": {
+   "x": 60,
+   "y": 139
+  },
+  "shadowWidth": 60
+ },
+ "dg-pedestal-earth": {
+  "file": "dg-pedestal-earth.png",
+  "width": 120,
+  "height": 141,
+  "anchor": {
+   "x": 60,
+   "y": 137
+  },
+  "shadowWidth": 60
+ },
+ "dg-pedestal-fire": {
+  "file": "dg-pedestal-fire.png",
+  "width": 120,
+  "height": 141,
+  "anchor": {
+   "x": 60,
+   "y": 137
+  },
+  "shadowWidth": 60
+ },
+ "dg-pedestal-light": {
+  "file": "dg-pedestal-light.png",
+  "width": 120,
+  "height": 143,
+  "anchor": {
+   "x": 60,
+   "y": 139
+  },
+  "shadowWidth": 60
+ },
+ "dg-pedestal-water": {
+  "file": "dg-pedestal-water.png",
+  "width": 120,
+  "height": 143,
+  "anchor": {
+   "x": 60,
+   "y": 139
+  },
+  "shadowWidth": 60
+ },
+ "dg-pedestal-wind": {
+  "file": "dg-pedestal-wind.png",
+  "width": 120,
+  "height": 139,
+  "anchor": {
+   "x": 60,
+   "y": 135
+  },
+  "shadowWidth": 60
+ },
+ "dg-rubble": {
+  "file": "dg-rubble.png",
+  "width": 130,
+  "height": 91,
+  "anchor": {
+   "x": 65,
+   "y": 88
+  },
+  "shadowWidth": 65
+ },
+ "dg-silver-crystal-cracked": {
+  "file": "dg-silver-crystal-cracked.png",
+  "width": 130,
+  "height": 134,
+  "anchor": {
+   "x": 65,
+   "y": 130
+  },
+  "shadowWidth": 65
+ },
+ "dg-silver-crystal-lean": {
+  "file": "dg-silver-crystal-lean.png",
+  "width": 130,
+  "height": 148,
+  "anchor": {
+   "x": 65,
+   "y": 144
+  },
+  "shadowWidth": 65
+ },
+ "dg-silver-crystal-tall": {
+  "file": "dg-silver-crystal-tall.png",
+  "width": 120,
+  "height": 162,
+  "anchor": {
+   "x": 60,
+   "y": 157
+  },
+  "shadowWidth": 60
+ },
+ "dg-silver-crystal-trio": {
+  "file": "dg-silver-crystal-trio.png",
+  "width": 90,
+  "height": 89,
+  "anchor": {
+   "x": 45,
+   "y": 87
+  },
+  "shadowWidth": 45
+ },
+ "dg-silver-crystal-wide": {
+  "file": "dg-silver-crystal-wide.png",
+  "width": 170,
+  "height": 150,
+  "anchor": {
+   "x": 85,
+   "y": 145
+  },
+  "shadowWidth": 85
+ },
+ "dg-stalagmite-broken": {
+  "file": "dg-stalagmite-broken.png",
+  "width": 150,
+  "height": 173,
+  "anchor": {
+   "x": 75,
+   "y": 168
+  },
+  "shadowWidth": 75
+ },
+ "dg-stalagmite-lean": {
+  "file": "dg-stalagmite-lean.png",
+  "width": 150,
+  "height": 186,
+  "anchor": {
+   "x": 75,
+   "y": 180
+  },
+  "shadowWidth": 75
+ },
+ "dg-stalagmite-small": {
+  "file": "dg-stalagmite-small.png",
+  "width": 100,
+  "height": 92,
+  "anchor": {
+   "x": 50,
+   "y": 89
+  },
+  "shadowWidth": 50
+ },
+ "dg-stalagmite-tall": {
+  "file": "dg-stalagmite-tall.png",
+  "width": 150,
+  "height": 214,
+  "anchor": {
+   "x": 75,
+   "y": 207
+  },
+  "shadowWidth": 75
+ },
+ "dg-stalagmite-twin": {
+  "file": "dg-stalagmite-twin.png",
+  "width": 170,
+  "height": 204,
+  "anchor": {
+   "x": 85,
+   "y": 198
+  },
+  "shadowWidth": 85
+ },
+ "dg-stalagmite-wide": {
+  "file": "dg-stalagmite-wide.png",
+  "width": 170,
+  "height": 173,
+  "anchor": {
+   "x": 85,
+   "y": 168
+  },
+  "shadowWidth": 85
+ },
+ "dg-torch-stand": {
+  "file": "dg-torch-stand.png",
+  "width": 60,
+  "height": 123,
+  "anchor": {
+   "x": 30,
+   "y": 119
+  },
+  "shadowWidth": 30
+ }
+}

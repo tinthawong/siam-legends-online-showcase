@@ -1,0 +1,39 @@
+{
+ "frameWidth": 48,
+ "frameHeight": 110,
+ "anchor": {
+  "x": 24,
+  "y": 106
+ },
+ "animations": {
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png"
+   ],
+   "frameMs": 180,
+   "loop": true
+  },
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "walk": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png"
+   ],
+   "frameMs": 180,
+   "loop": true
+  }
+ }
+}

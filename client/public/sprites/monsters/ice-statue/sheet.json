@@ -1,0 +1,46 @@
+{
+ "frameWidth": 70,
+ "frameHeight": 64,
+ "anchor": {
+  "x": 35,
+  "y": 60,
+  "note": "จุดกึ่งกลางเท้า"
+ },
+ "animations": {
+  "walk": {
+   "frames": [
+    "walk_0.png"
+   ],
+   "frameMs": 200,
+   "loop": true
+  },
+  "idle": {
+   "frames": [
+    "idle_0.png"
+   ],
+   "frameMs": 200,
+   "loop": true
+  },
+  "hit": {
+   "frames": [
+    "hit_0.png"
+   ],
+   "frameMs": 200,
+   "loop": false
+  },
+  "attack": {
+   "frames": [
+    "attack_0.png"
+   ],
+   "frameMs": 200,
+   "loop": false
+  },
+  "death": {
+   "frames": [
+    "death_0.png"
+   ],
+   "frameMs": 200,
+   "loop": false
+  }
+ }
+}

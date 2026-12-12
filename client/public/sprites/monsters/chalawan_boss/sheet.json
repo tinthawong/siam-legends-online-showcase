@@ -1,0 +1,447 @@
+{
+ "frameWidth": 172,
+ "frameHeight": 172,
+ "anchor": {
+  "x": 86,
+  "y": 145,
+  "note": "เท้าบอส (bbox ล่าง 145 เกือบทุกแถว)"
+ },
+ "animations": {
+  "hit": {
+   "frames": [
+    "hit_0.png",
+    "hit_1.png",
+    "hit_2.png",
+    "hit_3.png",
+    "hit_4.png",
+    "hit_5.png",
+    "hit_6.png",
+    "hit_7.png",
+    "hit_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 9
+  },
+  "sweep": {
+   "frames": [
+    "sweep_0.png",
+    "sweep_1.png",
+    "sweep_2.png",
+    "sweep_3.png",
+    "sweep_4.png",
+    "sweep_5.png",
+    "sweep_6.png",
+    "sweep_7.png",
+    "sweep_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "summon": {
+   "frames": [
+    "summon_0.png",
+    "summon_1.png",
+    "summon_2.png",
+    "summon_3.png",
+    "summon_4.png",
+    "summon_5.png",
+    "summon_6.png",
+    "summon_7.png",
+    "summon_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "charge": {
+   "frames": [
+    "charge_0.png",
+    "charge_1.png",
+    "charge_2.png",
+    "charge_3.png",
+    "charge_4.png",
+    "charge_5.png",
+    "charge_6.png",
+    "charge_7.png",
+    "charge_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "dbite": {
+   "frames": [
+    "dbite_0.png",
+    "dbite_1.png",
+    "dbite_2.png",
+    "dbite_3.png",
+    "dbite_4.png",
+    "dbite_5.png",
+    "dbite_6.png",
+    "dbite_7.png",
+    "dbite_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "roar": {
+   "frames": [
+    "roar_0.png",
+    "roar_1.png",
+    "roar_2.png",
+    "roar_3.png",
+    "roar_4.png",
+    "roar_5.png",
+    "roar_6.png",
+    "roar_7.png",
+    "roar_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "curse": {
+   "frames": [
+    "curse_0.png",
+    "curse_1.png",
+    "curse_2.png",
+    "curse_3.png",
+    "curse_4.png",
+    "curse_5.png",
+    "curse_6.png",
+    "curse_7.png",
+    "curse_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png",
+    "death_3.png",
+    "death_4.png",
+    "death_5.png",
+    "death_6.png",
+    "death_7.png",
+    "death_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false
+  },
+  "frenzy": {
+   "frames": [
+    "frenzy_0.png",
+    "frenzy_1.png",
+    "frenzy_2.png",
+    "frenzy_3.png",
+    "frenzy_4.png",
+    "frenzy_5.png",
+    "frenzy_6.png",
+    "frenzy_7.png",
+    "frenzy_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "burst": {
+   "frames": [
+    "burst_0.png",
+    "burst_1.png",
+    "burst_2.png",
+    "burst_3.png",
+    "burst_4.png",
+    "burst_5.png",
+    "burst_6.png",
+    "burst_7.png",
+    "burst_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "roll": {
+   "frames": [
+    "roll_0.png",
+    "roll_1.png",
+    "roll_2.png",
+    "roll_3.png",
+    "roll_4.png",
+    "roll_5.png",
+    "roll_6.png",
+    "roll_7.png",
+    "roll_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "dive": {
+   "frames": [
+    "dive_0.png",
+    "dive_1.png",
+    "dive_2.png",
+    "dive_3.png",
+    "dive_4.png",
+    "dive_5.png",
+    "dive_6.png",
+    "dive_7.png",
+    "dive_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "bite": {
+   "frames": [
+    "bite_0.png",
+    "bite_1.png",
+    "bite_2.png",
+    "bite_3.png",
+    "bite_4.png",
+    "bite_5.png",
+    "bite_6.png",
+    "bite_7.png",
+    "bite_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "spit": {
+   "frames": [
+    "spit_0.png",
+    "spit_1.png",
+    "spit_2.png",
+    "spit_3.png",
+    "spit_4.png",
+    "spit_5.png",
+    "spit_6.png",
+    "spit_7.png",
+    "spit_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "slam": {
+   "frames": [
+    "slam_0.png",
+    "slam_1.png",
+    "slam_2.png",
+    "slam_3.png",
+    "slam_4.png",
+    "slam_5.png",
+    "slam_6.png",
+    "slam_7.png",
+    "slam_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "armor": {
+   "frames": [
+    "armor_0.png",
+    "armor_1.png",
+    "armor_2.png",
+    "armor_3.png",
+    "armor_4.png",
+    "armor_5.png",
+    "armor_6.png",
+    "armor_7.png",
+    "armor_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 100,
+   "loop": true
+  },
+  "emerge": {
+   "frames": [
+    "emerge_0.png",
+    "emerge_1.png",
+    "emerge_2.png",
+    "emerge_3.png",
+    "emerge_4.png",
+    "emerge_5.png",
+    "emerge_6.png",
+    "emerge_7.png",
+    "emerge_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false
+  },
+  "walk": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@N": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@S": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@W": {
+   "frames": [
+    "walk_W_0.png",
+    "walk_W_1.png",
+    "walk_W_2.png",
+    "walk_W_3.png",
+    "walk_W_4.png",
+    "walk_W_5.png",
+    "walk_W_6.png",
+    "walk_W_7.png",
+    "walk_W_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@NW": {
+   "frames": [
+    "walk_W_0.png",
+    "walk_W_1.png",
+    "walk_W_2.png",
+    "walk_W_3.png",
+    "walk_W_4.png",
+    "walk_W_5.png",
+    "walk_W_6.png",
+    "walk_W_7.png",
+    "walk_W_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@SW": {
+   "frames": [
+    "walk_W_0.png",
+    "walk_W_1.png",
+    "walk_W_2.png",
+    "walk_W_3.png",
+    "walk_W_4.png",
+    "walk_W_5.png",
+    "walk_W_6.png",
+    "walk_W_7.png",
+    "walk_W_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@E": {
+   "frames": [
+    "walk_E_0.png",
+    "walk_E_1.png",
+    "walk_E_2.png",
+    "walk_E_3.png",
+    "walk_E_4.png",
+    "walk_E_5.png",
+    "walk_E_6.png",
+    "walk_E_7.png",
+    "walk_E_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@NE": {
+   "frames": [
+    "walk_E_0.png",
+    "walk_E_1.png",
+    "walk_E_2.png",
+    "walk_E_3.png",
+    "walk_E_4.png",
+    "walk_E_5.png",
+    "walk_E_6.png",
+    "walk_E_7.png",
+    "walk_E_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "walk@SE": {
+   "frames": [
+    "walk_E_0.png",
+    "walk_E_1.png",
+    "walk_E_2.png",
+    "walk_E_3.png",
+    "walk_E_4.png",
+    "walk_E_5.png",
+    "walk_E_6.png",
+    "walk_E_7.png",
+    "walk_E_8.png"
+   ],
+   "frameMs": 110,
+   "loop": true
+  },
+  "attack": {
+   "frames": [
+    "bite_0.png",
+    "bite_1.png",
+    "bite_2.png",
+    "bite_3.png",
+    "bite_4.png",
+    "bite_5.png",
+    "bite_6.png",
+    "bite_7.png",
+    "bite_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  }
+ }
+}

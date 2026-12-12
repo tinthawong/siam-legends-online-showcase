@@ -1,0 +1,152 @@
+{
+ "frameWidth": 180,
+ "frameHeight": 180,
+ "anchor": {
+  "x": 90,
+  "y": 146,
+  "note": "เท้าบอส (bbox ล่างของท่ายืน) · ไม่มีเงาวงรี"
+ },
+ "animations": {
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 100,
+   "loop": true
+  },
+  "leap": {
+   "frames": [
+    "leap_0.png",
+    "leap_1.png",
+    "leap_2.png",
+    "leap_3.png",
+    "leap_4.png",
+    "leap_5.png",
+    "leap_6.png",
+    "leap_7.png",
+    "leap_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "water": {
+   "frames": [
+    "water_0.png",
+    "water_1.png",
+    "water_2.png",
+    "water_3.png",
+    "water_4.png",
+    "water_5.png",
+    "water_6.png",
+    "water_7.png",
+    "water_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png",
+    "death_3.png",
+    "death_4.png",
+    "death_5.png",
+    "death_6.png",
+    "death_7.png",
+    "death_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false
+  },
+  "tail": {
+   "frames": [
+    "tail_0.png",
+    "tail_1.png",
+    "tail_2.png",
+    "tail_3.png",
+    "tail_4.png",
+    "tail_5.png",
+    "tail_6.png",
+    "tail_7.png",
+    "tail_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "storm": {
+   "frames": [
+    "storm_0.png",
+    "storm_1.png",
+    "storm_2.png",
+    "storm_3.png",
+    "storm_4.png",
+    "storm_5.png",
+    "storm_6.png",
+    "storm_7.png",
+    "storm_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 3
+  },
+  "roar": {
+   "frames": [
+    "roar_0.png",
+    "roar_1.png",
+    "roar_2.png",
+    "roar_3.png",
+    "roar_4.png",
+    "roar_5.png",
+    "roar_6.png",
+    "roar_7.png",
+    "roar_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 3
+  },
+  "walk": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 120,
+   "loop": true
+  },
+  "attack": {
+   "frames": [
+    "tail_0.png",
+    "tail_1.png",
+    "tail_2.png",
+    "tail_3.png",
+    "tail_4.png",
+    "tail_5.png",
+    "tail_6.png",
+    "tail_7.png",
+    "tail_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  }
+ }
+}

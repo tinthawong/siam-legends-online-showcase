@@ -1,0 +1,412 @@
+{
+ "red-boulder-4": {
+  "file": "red-boulder-4.png",
+  "width": 57,
+  "height": 36,
+  "anchor": {
+   "x": 28,
+   "y": 35
+  },
+  "shadowWidth": 43
+ },
+ "red-boulder-3": {
+  "file": "red-boulder-3.png",
+  "width": 80,
+  "height": 53,
+  "anchor": {
+   "x": 40,
+   "y": 52
+  },
+  "shadowWidth": 60
+ },
+ "red-boulder-2": {
+  "file": "red-boulder-2.png",
+  "width": 107,
+  "height": 74,
+  "anchor": {
+   "x": 53,
+   "y": 73
+  },
+  "shadowWidth": 80
+ },
+ "red-boulder-1": {
+  "file": "red-boulder-1.png",
+  "width": 151,
+  "height": 105,
+  "anchor": {
+   "x": 75,
+   "y": 104
+  },
+  "shadowWidth": 113
+ },
+ "red-rockpile-1": {
+  "file": "red-rockpile-1.png",
+  "width": 106,
+  "height": 92,
+  "anchor": {
+   "x": 53,
+   "y": 91
+  },
+  "shadowWidth": 80
+ },
+ "red-rockpile-2": {
+  "file": "red-rockpile-2.png",
+  "width": 114,
+  "height": 72,
+  "anchor": {
+   "x": 57,
+   "y": 71
+  },
+  "shadowWidth": 86
+ },
+ "red-termite-1": {
+  "file": "red-termite-1.png",
+  "width": 128,
+  "height": 142,
+  "anchor": {
+   "x": 64,
+   "y": 141
+  },
+  "shadowWidth": 96
+ },
+ "red-termite-2": {
+  "file": "red-termite-2.png",
+  "width": 106,
+  "height": 107,
+  "anchor": {
+   "x": 53,
+   "y": 106
+  },
+  "shadowWidth": 80
+ },
+ "red-pillar-1": {
+  "file": "red-pillar-1.png",
+  "width": 100,
+  "height": 151,
+  "anchor": {
+   "x": 50,
+   "y": 150
+  },
+  "shadowWidth": 75
+ },
+ "red-pillar-2": {
+  "file": "red-pillar-2.png",
+  "width": 71,
+  "height": 121,
+  "anchor": {
+   "x": 35,
+   "y": 120
+  },
+  "shadowWidth": 53
+ },
+ "red-mesa-1": {
+  "file": "red-mesa-1.png",
+  "width": 169,
+  "height": 107,
+  "anchor": {
+   "x": 84,
+   "y": 106
+  },
+  "shadowWidth": 127
+ },
+ "red-mesa-2": {
+  "file": "red-mesa-2.png",
+  "width": 141,
+  "height": 135,
+  "anchor": {
+   "x": 70,
+   "y": 134
+  },
+  "shadowWidth": 106
+ },
+ "red-arch": {
+  "file": "red-arch.png",
+  "width": 377,
+  "height": 166,
+  "anchor": {
+   "x": 188,
+   "y": 165
+  },
+  "shadowWidth": 283
+ },
+ "decor-red-cracked-bones": {
+  "file": "decor-red-cracked-bones.png",
+  "width": 349,
+  "height": 164,
+  "anchor": {
+   "x": 174,
+   "y": 163
+  },
+  "shadowWidth": 174
+ },
+ "red-hut-ruined": {
+  "file": "red-hut-ruined.png",
+  "width": 232,
+  "height": 178,
+  "anchor": {
+   "x": 116,
+   "y": 177
+  },
+  "shadowWidth": 174
+ },
+ "red-hut-thatched": {
+  "file": "red-hut-thatched.png",
+  "width": 163,
+  "height": 172,
+  "anchor": {
+   "x": 81,
+   "y": 171
+  },
+  "shadowWidth": 122
+ },
+ "red-well": {
+  "file": "red-well.png",
+  "width": 113,
+  "height": 128,
+  "anchor": {
+   "x": 56,
+   "y": 127
+  },
+  "shadowWidth": 85
+ },
+ "red-cart-hay": {
+  "file": "red-cart-hay.png",
+  "width": 193,
+  "height": 145,
+  "anchor": {
+   "x": 96,
+   "y": 144
+  },
+  "shadowWidth": 145
+ },
+ "red-cart-empty": {
+  "file": "red-cart-empty.png",
+  "width": 202,
+  "height": 116,
+  "anchor": {
+   "x": 101,
+   "y": 115
+  },
+  "shadowWidth": 152
+ },
+ "red-haystack-3": {
+  "file": "red-haystack-3.png",
+  "width": 122,
+  "height": 97,
+  "anchor": {
+   "x": 61,
+   "y": 96
+  },
+  "shadowWidth": 92
+ },
+ "red-haystack-2": {
+  "file": "red-haystack-2.png",
+  "width": 136,
+  "height": 78,
+  "anchor": {
+   "x": 68,
+   "y": 77
+  },
+  "shadowWidth": 102
+ },
+ "red-scarecrow": {
+  "file": "red-scarecrow.png",
+  "width": 112,
+  "height": 114,
+  "anchor": {
+   "x": 56,
+   "y": 113
+  },
+  "shadowWidth": 84
+ },
+ "red-fence-straight": {
+  "file": "red-fence-straight.png",
+  "width": 204,
+  "height": 70,
+  "anchor": {
+   "x": 102,
+   "y": 69
+  },
+  "shadowWidth": 153
+ },
+ "red-fence-corner": {
+  "file": "red-fence-corner.png",
+  "width": 107,
+  "height": 67,
+  "anchor": {
+   "x": 53,
+   "y": 66
+  },
+  "shadowWidth": 80
+ },
+ "red-fence-gate": {
+  "file": "red-fence-gate.png",
+  "width": 150,
+  "height": 77,
+  "anchor": {
+   "x": 75,
+   "y": 76
+  },
+  "shadowWidth": 112
+ },
+ "red-jar-large": {
+  "file": "red-jar-large.png",
+  "width": 73,
+  "height": 76,
+  "anchor": {
+   "x": 36,
+   "y": 75
+  },
+  "shadowWidth": 55
+ },
+ "red-jar-small": {
+  "file": "red-jar-small.png",
+  "width": 53,
+  "height": 61,
+  "anchor": {
+   "x": 26,
+   "y": 60
+  },
+  "shadowWidth": 40
+ },
+ "red-trough": {
+  "file": "red-trough.png",
+  "width": 181,
+  "height": 87,
+  "anchor": {
+   "x": 90,
+   "y": 86
+  },
+  "shadowWidth": 136
+ },
+ "red-signpost": {
+  "file": "red-signpost.png",
+  "width": 65,
+  "height": 104,
+  "anchor": {
+   "x": 32,
+   "y": 103
+  },
+  "shadowWidth": 49
+ },
+ "decor-red-campfire-pit": {
+  "file": "decor-red-campfire-pit.png",
+  "width": 116,
+  "height": 72,
+  "anchor": {
+   "x": 58,
+   "y": 71
+  },
+  "shadowWidth": 58
+ },
+ "red-tree-big": {
+  "file": "red-tree-big.png",
+  "width": 307,
+  "height": 212,
+  "anchor": {
+   "x": 153,
+   "y": 211
+  },
+  "shadowWidth": 230
+ },
+ "red-tree-mid": {
+  "file": "red-tree-mid.png",
+  "width": 214,
+  "height": 178,
+  "anchor": {
+   "x": 107,
+   "y": 177
+  },
+  "shadowWidth": 160
+ },
+ "red-tree-small": {
+  "file": "red-tree-small.png",
+  "width": 174,
+  "height": 155,
+  "anchor": {
+   "x": 87,
+   "y": 154
+  },
+  "shadowWidth": 130
+ },
+ "red-dead-big": {
+  "file": "red-dead-big.png",
+  "width": 229,
+  "height": 186,
+  "anchor": {
+   "x": 114,
+   "y": 185
+  },
+  "shadowWidth": 172
+ },
+ "red-dead-small": {
+  "file": "red-dead-small.png",
+  "width": 151,
+  "height": 158,
+  "anchor": {
+   "x": 75,
+   "y": 157
+  },
+  "shadowWidth": 113
+ },
+ "red-thorn-1": {
+  "file": "red-thorn-1.png",
+  "width": 112,
+  "height": 90,
+  "anchor": {
+   "x": 56,
+   "y": 89
+  },
+  "shadowWidth": 56
+ },
+ "red-thorn-2": {
+  "file": "red-thorn-2.png",
+  "width": 183,
+  "height": 113,
+  "anchor": {
+   "x": 91,
+   "y": 112
+  },
+  "shadowWidth": 92
+ },
+ "red-grass-1": {
+  "file": "red-grass-1.png",
+  "width": 151,
+  "height": 114,
+  "anchor": {
+   "x": 75,
+   "y": 113
+  },
+  "shadowWidth": 76
+ },
+ "red-grass-2": {
+  "file": "red-grass-2.png",
+  "width": 131,
+  "height": 122,
+  "anchor": {
+   "x": 65,
+   "y": 121
+  },
+  "shadowWidth": 66
+ },
+ "red-shrub-red": {
+  "file": "red-shrub-red.png",
+  "width": 175,
+  "height": 104,
+  "anchor": {
+   "x": 87,
+   "y": 103
+  },
+  "shadowWidth": 88
+ },
+ "red-log": {
+  "file": "red-log.png",
+  "width": 214,
+  "height": 101,
+  "anchor": {
+   "x": 107,
+   "y": 100
+  },
+  "shadowWidth": 107
+ }
+}

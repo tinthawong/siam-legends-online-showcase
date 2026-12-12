@@ -1,0 +1,492 @@
+{
+ "decor-him-campfire": {
+  "file": "decor-him-campfire.png",
+  "width": 100,
+  "height": 62,
+  "anchor": {
+   "x": 50,
+   "y": 31
+  },
+  "shadowWidth": 0
+ },
+ "decor-him-rune-slab": {
+  "file": "decor-him-rune-slab.png",
+  "width": 150,
+  "height": 100,
+  "anchor": {
+   "x": 75,
+   "y": 50
+  },
+  "shadowWidth": 0
+ },
+ "him-clay-jars": {
+  "file": "him-clay-jars.png",
+  "width": 110,
+  "height": 90,
+  "anchor": {
+   "x": 55,
+   "y": 87
+  },
+  "shadowWidth": 55
+ },
+ "him-col-broken-pile": {
+  "file": "him-col-broken-pile.png",
+  "width": 150,
+  "height": 105,
+  "anchor": {
+   "x": 75,
+   "y": 102
+  },
+  "shadowWidth": 75
+ },
+ "him-col-low-ridge": {
+  "file": "him-col-low-ridge.png",
+  "width": 180,
+  "height": 82,
+  "anchor": {
+   "x": 90,
+   "y": 80
+  },
+  "shadowWidth": 90
+ },
+ "him-col-low-three": {
+  "file": "him-col-low-three.png",
+  "width": 140,
+  "height": 85,
+  "anchor": {
+   "x": 70,
+   "y": 83
+  },
+  "shadowWidth": 70
+ },
+ "him-col-med-four": {
+  "file": "him-col-med-four.png",
+  "width": 190,
+  "height": 165,
+  "anchor": {
+   "x": 95,
+   "y": 160
+  },
+  "shadowWidth": 95
+ },
+ "him-col-med-three": {
+  "file": "him-col-med-three.png",
+  "width": 170,
+  "height": 162,
+  "anchor": {
+   "x": 85,
+   "y": 157
+  },
+  "shadowWidth": 85
+ },
+ "him-col-pair": {
+  "file": "him-col-pair.png",
+  "width": 170,
+  "height": 159,
+  "anchor": {
+   "x": 85,
+   "y": 154
+  },
+  "shadowWidth": 85
+ },
+ "him-col-short-single": {
+  "file": "him-col-short-single.png",
+  "width": 90,
+  "height": 79,
+  "anchor": {
+   "x": 45,
+   "y": 77
+  },
+  "shadowWidth": 45
+ },
+ "him-col-thick-single": {
+  "file": "him-col-thick-single.png",
+  "width": 140,
+  "height": 167,
+  "anchor": {
+   "x": 70,
+   "y": 162
+  },
+  "shadowWidth": 70
+ },
+ "him-col-two-tier": {
+  "file": "him-col-two-tier.png",
+  "width": 220,
+  "height": 266,
+  "anchor": {
+   "x": 110,
+   "y": 258
+  },
+  "shadowWidth": 110
+ },
+ "him-crystal-amber": {
+  "file": "him-crystal-amber.png",
+  "width": 104,
+  "height": 101,
+  "anchor": {
+   "x": 52,
+   "y": 98
+  },
+  "shadowWidth": 52
+ },
+ "him-crystal-rock": {
+  "file": "him-crystal-rock.png",
+  "width": 110,
+  "height": 113,
+  "anchor": {
+   "x": 55,
+   "y": 110
+  },
+  "shadowWidth": 55
+ },
+ "him-crystal-teal": {
+  "file": "him-crystal-teal.png",
+  "width": 100,
+  "height": 99,
+  "anchor": {
+   "x": 50,
+   "y": 96
+  },
+  "shadowWidth": 50
+ },
+ "him-crystal-violet": {
+  "file": "him-crystal-violet.png",
+  "width": 100,
+  "height": 109,
+  "anchor": {
+   "x": 50,
+   "y": 106
+  },
+  "shadowWidth": 50
+ },
+ "him-giant-leaf": {
+  "file": "him-giant-leaf.png",
+  "width": 90,
+  "height": 94,
+  "anchor": {
+   "x": 45,
+   "y": 91
+  },
+  "shadowWidth": 45
+ },
+ "him-glow-fern": {
+  "file": "him-glow-fern.png",
+  "width": 110,
+  "height": 95,
+  "anchor": {
+   "x": 55,
+   "y": 92
+  },
+  "shadowWidth": 55
+ },
+ "him-glow-well": {
+  "file": "him-glow-well.png",
+  "width": 130,
+  "height": 111,
+  "anchor": {
+   "x": 65,
+   "y": 108
+  },
+  "shadowWidth": 65
+ },
+ "him-lantern-pole": {
+  "file": "him-lantern-pole.png",
+  "width": 90,
+  "height": 129,
+  "anchor": {
+   "x": 45,
+   "y": 125
+  },
+  "shadowWidth": 45
+ },
+ "him-lily-bush": {
+  "file": "him-lily-bush.png",
+  "width": 100,
+  "height": 85,
+  "anchor": {
+   "x": 50,
+   "y": 83
+  },
+  "shadowWidth": 50
+ },
+ "him-log-gold-mushrooms": {
+  "file": "him-log-gold-mushrooms.png",
+  "width": 124,
+  "height": 93,
+  "anchor": {
+   "x": 62,
+   "y": 90
+  },
+  "shadowWidth": 62
+ },
+ "him-mtn-broken-crystals": {
+  "file": "him-mtn-broken-crystals.png",
+  "width": 170,
+  "height": 102,
+  "anchor": {
+   "x": 85,
+   "y": 99
+  },
+  "shadowWidth": 85
+ },
+ "him-mtn-cliff-wall": {
+  "file": "him-mtn-cliff-wall.png",
+  "width": 260,
+  "height": 278,
+  "anchor": {
+   "x": 130,
+   "y": 269
+  },
+  "shadowWidth": 130
+ },
+ "him-mtn-hill": {
+  "file": "him-mtn-hill.png",
+  "width": 210,
+  "height": 193,
+  "anchor": {
+   "x": 105,
+   "y": 187
+  },
+  "shadowWidth": 105
+ },
+ "him-mtn-ledge-tree": {
+  "file": "him-mtn-ledge-tree.png",
+  "width": 170,
+  "height": 139,
+  "anchor": {
+   "x": 85,
+   "y": 135
+  },
+  "shadowWidth": 85
+ },
+ "him-mtn-ridge": {
+  "file": "him-mtn-ridge.png",
+  "width": 190,
+  "height": 92,
+  "anchor": {
+   "x": 95,
+   "y": 89
+  },
+  "shadowWidth": 95
+ },
+ "him-mtn-spire": {
+  "file": "him-mtn-spire.png",
+  "width": 130,
+  "height": 244,
+  "anchor": {
+   "x": 65,
+   "y": 236
+  },
+  "shadowWidth": 65
+ },
+ "him-mtn-three-peaks": {
+  "file": "him-mtn-three-peaks.png",
+  "width": 230,
+  "height": 212,
+  "anchor": {
+   "x": 115,
+   "y": 205
+  },
+  "shadowWidth": 115
+ },
+ "him-mtn-twin-spires": {
+  "file": "him-mtn-twin-spires.png",
+  "width": 170,
+  "height": 264,
+  "anchor": {
+   "x": 85,
+   "y": 256
+  },
+  "shadowWidth": 85
+ },
+ "him-mushroom-blue-big": {
+  "file": "him-mushroom-blue-big.png",
+  "width": 120,
+  "height": 122,
+  "anchor": {
+   "x": 60,
+   "y": 118
+  },
+  "shadowWidth": 60
+ },
+ "him-mushroom-blue-cluster": {
+  "file": "him-mushroom-blue-cluster.png",
+  "width": 120,
+  "height": 108,
+  "anchor": {
+   "x": 60,
+   "y": 105
+  },
+  "shadowWidth": 60
+ },
+ "him-mushroom-teal-giant": {
+  "file": "him-mushroom-teal-giant.png",
+  "width": 116,
+  "height": 148,
+  "anchor": {
+   "x": 58,
+   "y": 144
+  },
+  "shadowWidth": 58
+ },
+ "him-mushroom-violet": {
+  "file": "him-mushroom-violet.png",
+  "width": 104,
+  "height": 143,
+  "anchor": {
+   "x": 52,
+   "y": 139
+  },
+  "shadowWidth": 52
+ },
+ "him-pillar": {
+  "file": "him-pillar.png",
+  "width": 100,
+  "height": 134,
+  "anchor": {
+   "x": 50,
+   "y": 130
+  },
+  "shadowWidth": 50
+ },
+ "him-pillars-fallen": {
+  "file": "him-pillars-fallen.png",
+  "width": 170,
+  "height": 163,
+  "anchor": {
+   "x": 85,
+   "y": 158
+  },
+  "shadowWidth": 85
+ },
+ "him-rock-flat": {
+  "file": "him-rock-flat.png",
+  "width": 120,
+  "height": 88,
+  "anchor": {
+   "x": 60,
+   "y": 86
+  },
+  "shadowWidth": 60
+ },
+ "him-ruin-steps": {
+  "file": "him-ruin-steps.png",
+  "width": 150,
+  "height": 133,
+  "anchor": {
+   "x": 75,
+   "y": 129
+  },
+  "shadowWidth": 75
+ },
+ "him-ruin-tree": {
+  "file": "him-ruin-tree.png",
+  "width": 150,
+  "height": 149,
+  "anchor": {
+   "x": 75,
+   "y": 145
+  },
+  "shadowWidth": 75
+ },
+ "him-rune-stone": {
+  "file": "him-rune-stone.png",
+  "width": 110,
+  "height": 123,
+  "anchor": {
+   "x": 55,
+   "y": 119
+  },
+  "shadowWidth": 55
+ },
+ "him-signpost": {
+  "file": "him-signpost.png",
+  "width": 70,
+  "height": 101,
+  "anchor": {
+   "x": 35,
+   "y": 98
+  },
+  "shadowWidth": 35
+ },
+ "him-tree-blue": {
+  "file": "him-tree-blue.png",
+  "width": 190,
+  "height": 189,
+  "anchor": {
+   "x": 95,
+   "y": 183
+  },
+  "shadowWidth": 95
+ },
+ "him-tree-gold": {
+  "file": "him-tree-gold.png",
+  "width": 190,
+  "height": 203,
+  "anchor": {
+   "x": 95,
+   "y": 197
+  },
+  "shadowWidth": 95
+ },
+ "him-tree-green": {
+  "file": "him-tree-green.png",
+  "width": 180,
+  "height": 190,
+  "anchor": {
+   "x": 90,
+   "y": 184
+  },
+  "shadowWidth": 90
+ },
+ "him-tree-lilac": {
+  "file": "him-tree-lilac.png",
+  "width": 180,
+  "height": 178,
+  "anchor": {
+   "x": 90,
+   "y": 173
+  },
+  "shadowWidth": 90
+ },
+ "him-tree-pink": {
+  "file": "him-tree-pink.png",
+  "width": 190,
+  "height": 203,
+  "anchor": {
+   "x": 95,
+   "y": 197
+  },
+  "shadowWidth": 95
+ },
+ "him-tree-red": {
+  "file": "him-tree-red.png",
+  "width": 180,
+  "height": 196,
+  "anchor": {
+   "x": 90,
+   "y": 190
+  },
+  "shadowWidth": 90
+ },
+ "him-tree-teal": {
+  "file": "him-tree-teal.png",
+  "width": 190,
+  "height": 196,
+  "anchor": {
+   "x": 95,
+   "y": 190
+  },
+  "shadowWidth": 95
+ },
+ "him-tree-violet": {
+  "file": "him-tree-violet.png",
+  "width": 190,
+  "height": 205,
+  "anchor": {
+   "x": 95,
+   "y": 199
+  },
+  "shadowWidth": 95
+ }
+}

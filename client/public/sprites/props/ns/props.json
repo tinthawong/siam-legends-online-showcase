@@ -1,0 +1,182 @@
+{
+ "ns-lb-pavilion": {
+  "file": "ns-lb-pavilion.png",
+  "width": 250,
+  "height": 260,
+  "anchor": {
+   "x": 125,
+   "y": 256
+  },
+  "shadowWidth": 0
+ },
+ "ns-lb-pond": {
+  "file": "ns-lb-pond.png",
+  "width": 190,
+  "height": 195,
+  "anchor": {
+   "x": 95,
+   "y": 191
+  },
+  "shadowWidth": 0
+ },
+ "ns-lb-pot-flower": {
+  "file": "ns-lb-pot-flower.png",
+  "width": 70,
+  "height": 81,
+  "anchor": {
+   "x": 35,
+   "y": 77
+  },
+  "shadowWidth": 0
+ },
+ "ns-lb-signpost": {
+  "file": "ns-lb-signpost.png",
+  "width": 72,
+  "height": 125,
+  "anchor": {
+   "x": 36,
+   "y": 121
+  },
+  "shadowWidth": 0
+ },
+ "ns-lb-tree-planter": {
+  "file": "ns-lb-tree-planter.png",
+  "width": 90,
+  "height": 125,
+  "anchor": {
+   "x": 45,
+   "y": 121
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-chedi": {
+  "file": "ns-ns-chedi.png",
+  "width": 288,
+  "height": 410,
+  "anchor": {
+   "x": 144,
+   "y": 402
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-gatehouse": {
+  "file": "ns-ns-gatehouse.png",
+  "width": 400,
+  "height": 260,
+  "anchor": {
+   "x": 200,
+   "y": 252
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-palace": {
+  "file": "ns-ns-palace.png",
+  "width": 448,
+  "height": 388,
+  "anchor": {
+   "x": 224,
+   "y": 380
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-palace-main": {
+  "file": "ns-ns-palace-main.png",
+  "width": 600,
+  "height": 397,
+  "anchor": {
+   "x": 300,
+   "y": 389
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-sala": {
+  "file": "ns-ns-sala.png",
+  "width": 352,
+  "height": 286,
+  "anchor": {
+   "x": 176,
+   "y": 278
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns-stage-main": {
+  "file": "ns-ns-stage-main.png",
+  "width": 352,
+  "height": 347,
+  "anchor": {
+   "x": 176,
+   "y": 339
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-hall_dual": {
+  "file": "ns-ns7-hall_dual.png",
+  "width": 280,
+  "height": 255,
+  "anchor": {
+   "x": 140,
+   "y": 251
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-hall_gun": {
+  "file": "ns-ns7-hall_gun.png",
+  "width": 280,
+  "height": 268,
+  "anchor": {
+   "x": 140,
+   "y": 264
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-hall_hermit": {
+  "file": "ns-ns7-hall_hermit.png",
+  "width": 280,
+  "height": 300,
+  "anchor": {
+   "x": 140,
+   "y": 296
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-hall_monk": {
+  "file": "ns-ns7-hall_monk.png",
+  "width": 280,
+  "height": 276,
+  "anchor": {
+   "x": 140,
+   "y": 272
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-hall_muay": {
+  "file": "ns-ns7-hall_muay.png",
+  "width": 280,
+  "height": 272,
+  "anchor": {
+   "x": 140,
+   "y": 268
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-pharmacy_px": {
+  "file": "ns-ns7-pharmacy_px.png",
+  "width": 260,
+  "height": 249,
+  "anchor": {
+   "x": 130,
+   "y": 245
+  },
+  "shadowWidth": 0
+ },
+ "ns-ns7-smithy_px": {
+  "file": "ns-ns7-smithy_px.png",
+  "width": 260,
+  "height": 252,
+  "anchor": {
+   "x": 130,
+   "y": 248
+  },
+  "shadowWidth": 0
+ }
+}

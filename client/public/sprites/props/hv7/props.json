@@ -1,0 +1,152 @@
+{
+ "h7a-00": {
+  "file": "h7a-00.png",
+  "width": 139,
+  "height": 159,
+  "anchor": {
+   "x": 69,
+   "y": 156
+  },
+  "shadowWidth": 0
+ },
+ "h7a-01": {
+  "file": "h7a-01.png",
+  "width": 123,
+  "height": 159,
+  "anchor": {
+   "x": 61,
+   "y": 156
+  },
+  "shadowWidth": 0
+ },
+ "h7a-02": {
+  "file": "h7a-02.png",
+  "width": 131,
+  "height": 157,
+  "anchor": {
+   "x": 65,
+   "y": 154
+  },
+  "shadowWidth": 0
+ },
+ "h7a-11": {
+  "file": "h7a-11.png",
+  "width": 103,
+  "height": 138,
+  "anchor": {
+   "x": 51,
+   "y": 135
+  },
+  "shadowWidth": 0
+ },
+ "h7a-12": {
+  "file": "h7a-12.png",
+  "width": 168,
+  "height": 104,
+  "anchor": {
+   "x": 83,
+   "y": 101
+  },
+  "shadowWidth": 0
+ },
+ "h7a-20": {
+  "file": "h7a-20.png",
+  "width": 75,
+  "height": 167,
+  "anchor": {
+   "x": 36,
+   "y": 164
+  },
+  "shadowWidth": 0
+ },
+ "h7a-22": {
+  "file": "h7a-22.png",
+  "width": 121,
+  "height": 133,
+  "anchor": {
+   "x": 60,
+   "y": 130
+  },
+  "shadowWidth": 0
+ },
+ "h7b-00": {
+  "file": "h7b-00.png",
+  "width": 141,
+  "height": 137,
+  "anchor": {
+   "x": 69,
+   "y": 134
+  },
+  "shadowWidth": 0
+ },
+ "h7b-01": {
+  "file": "h7b-01.png",
+  "width": 116,
+  "height": 106,
+  "anchor": {
+   "x": 57,
+   "y": 103
+  },
+  "shadowWidth": 0
+ },
+ "h7b-02": {
+  "file": "h7b-02.png",
+  "width": 111,
+  "height": 63,
+  "anchor": {
+   "x": 60,
+   "y": 60
+  },
+  "shadowWidth": 0
+ },
+ "h7b-10": {
+  "file": "h7b-10.png",
+  "width": 160,
+  "height": 155,
+  "anchor": {
+   "x": 76,
+   "y": 152
+  },
+  "shadowWidth": 0
+ },
+ "h7b-11": {
+  "file": "h7b-11.png",
+  "width": 107,
+  "height": 114,
+  "anchor": {
+   "x": 53,
+   "y": 111
+  },
+  "shadowWidth": 0
+ },
+ "h7b-12": {
+  "file": "h7b-12.png",
+  "width": 111,
+  "height": 83,
+  "anchor": {
+   "x": 54,
+   "y": 80
+  },
+  "shadowWidth": 0
+ },
+ "h7b-21": {
+  "file": "h7b-21.png",
+  "width": 144,
+  "height": 97,
+  "anchor": {
+   "x": 73,
+   "y": 94
+  },
+  "shadowWidth": 0
+ },
+ "h7b-22": {
+  "file": "h7b-22.png",
+  "width": 131,
+  "height": 86,
+  "anchor": {
+   "x": 68,
+   "y": 83
+  },
+  "shadowWidth": 0
+ }
+}

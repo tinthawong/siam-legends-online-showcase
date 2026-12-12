@@ -1,0 +1,202 @@
+{
+ "karst-pillar-1": {
+  "file": "karst-pillar-1.png",
+  "width": 99,
+  "height": 220,
+  "anchor": {
+   "x": 49,
+   "y": 219
+  },
+  "shadowWidth": 74
+ },
+ "karst-pillar-2": {
+  "file": "karst-pillar-2.png",
+  "width": 132,
+  "height": 222,
+  "anchor": {
+   "x": 66,
+   "y": 221
+  },
+  "shadowWidth": 99
+ },
+ "karst-pillar-3": {
+  "file": "karst-pillar-3.png",
+  "width": 98,
+  "height": 210,
+  "anchor": {
+   "x": 49,
+   "y": 209
+  },
+  "shadowWidth": 74
+ },
+ "karst-cluster-1": {
+  "file": "karst-cluster-1.png",
+  "width": 133,
+  "height": 159,
+  "anchor": {
+   "x": 66,
+   "y": 158
+  },
+  "shadowWidth": 100
+ },
+ "karst-cluster-2": {
+  "file": "karst-cluster-2.png",
+  "width": 127,
+  "height": 152,
+  "anchor": {
+   "x": 63,
+   "y": 151
+  },
+  "shadowWidth": 95
+ },
+ "karst-arch": {
+  "file": "karst-arch.png",
+  "width": 180,
+  "height": 158,
+  "anchor": {
+   "x": 90,
+   "y": 157
+  },
+  "shadowWidth": 135
+ },
+ "karst-ledge": {
+  "file": "karst-ledge.png",
+  "width": 176,
+  "height": 126,
+  "anchor": {
+   "x": 88,
+   "y": 125
+  },
+  "shadowWidth": 132
+ },
+ "karst-boulder": {
+  "file": "karst-boulder.png",
+  "width": 144,
+  "height": 132,
+  "anchor": {
+   "x": 72,
+   "y": 131
+  },
+  "shadowWidth": 108
+ },
+ "crystal-small": {
+  "file": "crystal-small.png",
+  "width": 72,
+  "height": 77,
+  "anchor": {
+   "x": 36,
+   "y": 76
+  },
+  "shadowWidth": 54
+ },
+ "crystal-medium": {
+  "file": "crystal-medium.png",
+  "width": 109,
+  "height": 104,
+  "anchor": {
+   "x": 54,
+   "y": 103
+  },
+  "shadowWidth": 82
+ },
+ "crystal-large": {
+  "file": "crystal-large.png",
+  "width": 136,
+  "height": 143,
+  "anchor": {
+   "x": 68,
+   "y": 142
+  },
+  "shadowWidth": 102
+ },
+ "crystal-rock": {
+  "file": "crystal-rock.png",
+  "width": 117,
+  "height": 130,
+  "anchor": {
+   "x": 58,
+   "y": 129
+  },
+  "shadowWidth": 88
+ },
+ "stalagmite-1": {
+  "file": "stalagmite-1.png",
+  "width": 78,
+  "height": 123,
+  "anchor": {
+   "x": 39,
+   "y": 122
+  },
+  "shadowWidth": 58
+ },
+ "stalagmite-2": {
+  "file": "stalagmite-2.png",
+  "width": 114,
+  "height": 134,
+  "anchor": {
+   "x": 57,
+   "y": 133
+  },
+  "shadowWidth": 86
+ },
+ "stalagmite-3": {
+  "file": "stalagmite-3.png",
+  "width": 109,
+  "height": 127,
+  "anchor": {
+   "x": 54,
+   "y": 126
+  },
+  "shadowWidth": 82
+ },
+ "stalactite-1": {
+  "file": "stalactite-1.png",
+  "width": 126,
+  "height": 146,
+  "anchor": {
+   "x": 63,
+   "y": 145
+  },
+  "shadowWidth": 94
+ },
+ "stalactite-2": {
+  "file": "stalactite-2.png",
+  "width": 124,
+  "height": 141,
+  "anchor": {
+   "x": 62,
+   "y": 140
+  },
+  "shadowWidth": 93
+ },
+ "rock-crystal-1": {
+  "file": "rock-crystal-1.png",
+  "width": 141,
+  "height": 106,
+  "anchor": {
+   "x": 70,
+   "y": 105
+  },
+  "shadowWidth": 106
+ },
+ "rock-crystal-2": {
+  "file": "rock-crystal-2.png",
+  "width": 146,
+  "height": 122,
+  "anchor": {
+   "x": 73,
+   "y": 121
+  },
+  "shadowWidth": 110
+ },
+ "crystal-flat": {
+  "file": "crystal-flat.png",
+  "width": 133,
+  "height": 88,
+  "anchor": {
+   "x": 66,
+   "y": 87
+  },
+  "shadowWidth": 100
+ }
+}

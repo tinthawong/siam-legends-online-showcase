@@ -1,0 +1,147 @@
+{
+ "frameWidth": 168,
+ "frameHeight": 168,
+ "anchor": {
+  "x": 84,
+  "y": 143,
+  "note": "เท้าบอส (ตาม TigerSkills.js)"
+ },
+ "animations": {
+  "walk": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 100,
+   "loop": true
+  },
+  "attack": {
+   "frames": [
+    "attack_0.png",
+    "attack_1.png",
+    "attack_2.png",
+    "attack_3.png",
+    "attack_4.png",
+    "attack_5.png",
+    "attack_6.png",
+    "attack_7.png",
+    "attack_8.png"
+   ],
+   "frameMs": 77,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "slam": {
+   "frames": [
+    "slam_0.png",
+    "slam_1.png",
+    "slam_2.png",
+    "slam_3.png",
+    "slam_4.png",
+    "slam_5.png",
+    "slam_6.png",
+    "slam_7.png",
+    "slam_8.png"
+   ],
+   "frameMs": 91,
+   "loop": false
+  },
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 167,
+   "loop": true
+  },
+  "hit": {
+   "frames": [
+    "hit_0.png",
+    "hit_1.png",
+    "hit_2.png",
+    "hit_3.png",
+    "hit_4.png",
+    "hit_5.png",
+    "hit_6.png",
+    "hit_7.png",
+    "hit_8.png"
+   ],
+   "frameMs": 83,
+   "loop": false
+  },
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png",
+    "death_3.png",
+    "death_4.png",
+    "death_5.png",
+    "death_6.png",
+    "death_7.png",
+    "death_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false
+  },
+  "skill": {
+   "frames": [
+    "skill_0.png",
+    "skill_1.png",
+    "skill_2.png",
+    "skill_3.png",
+    "skill_4.png",
+    "skill_5.png",
+    "skill_6.png",
+    "skill_7.png",
+    "skill_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false
+  },
+  "tail": {
+   "frames": [
+    "tail_0.png",
+    "tail_1.png",
+    "tail_2.png",
+    "tail_3.png",
+    "tail_4.png",
+    "tail_5.png",
+    "tail_6.png",
+    "tail_7.png",
+    "tail_8.png"
+   ],
+   "frameMs": 83,
+   "loop": false
+  },
+  "roar": {
+   "frames": [
+    "roar_0.png",
+    "roar_1.png",
+    "roar_2.png",
+    "roar_3.png",
+    "roar_4.png",
+    "roar_5.png",
+    "roar_6.png",
+    "roar_7.png",
+    "roar_8.png"
+   ],
+   "frameMs": 91,
+   "loop": false
+  }
+ }
+}

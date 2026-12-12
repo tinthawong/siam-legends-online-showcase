@@ -1,0 +1,104 @@
+{
+ "boats": [
+  "boat-sail",
+  "boat-row",
+  "boat-longtail",
+  "boat-canoe",
+  "boat-upturned",
+  "boat-raft"
+ ],
+ "buildings": [
+  "house-large",
+  "house-small",
+  "hut-round",
+  "shed-fishing",
+  "sala-hex",
+  "granary",
+  "stall-white",
+  "stall-blue",
+  "stall-red",
+  "stall-teal",
+  "spirit-house",
+  "sala-open"
+ ],
+ "cliffs": [
+  "karst-spire",
+  "karst-cluster",
+  "cliff-wall",
+  "cliff-corner",
+  "cliff-waterfall",
+  "islet-palms"
+ ],
+ "docks": [
+  "dock-straight-h",
+  "dock-straight-v",
+  "dock-corner-tr",
+  "dock-corner-br",
+  "dock-t-down",
+  "dock-t-up",
+  "dock-t-right",
+  "dock-cross",
+  "dock-stub-up",
+  "dock-stub-down",
+  "dock-stub-left",
+  "dock-platform"
+ ],
+ "fences": [
+  "v2-fence-wood",
+  "gate-wood",
+  "v2-fence-bamboo",
+  "v2-lantern-post",
+  "torch",
+  "brazier"
+ ],
+ "fishing": [
+  "v2-net-rack",
+  "v2-fish-rack",
+  "net-heap",
+  "rope-buoys",
+  "clay-jars",
+  "fish-traps"
+ ],
+ "rocks": [
+  "rock-cluster",
+  "boulder-mossy",
+  "boulder-pile",
+  "sea-stack",
+  "sea-stack-cluster",
+  "tide-pool-rocks"
+ ],
+ "storage": [
+  "v2-barrel",
+  "barrels-two",
+  "v2-crate",
+  "crates-stack",
+  "rice-sacks",
+  "baskets-goods"
+ ],
+ "trees": [
+  "v2-coconut-palm",
+  "v2-coconut-palm-leaning",
+  "coconut-palm-trio",
+  "jungle-tree",
+  "jungle-tree-fruit",
+  "jungle-tree-tall",
+  "mangrove",
+  "mangrove-small-clump",
+  "mangrove-large-clump",
+  "banana",
+  "v2-bamboo",
+  "berry-bush"
+ ],
+ "boardwalk": [
+  "boardwalk-post"
+ ],
+ "stairs": [
+  "stairs-stone-2",
+  "stairs-stone-3",
+  "stairs-wood-1",
+  "ramp-dirt-2",
+  "stairs-stone-4",
+  "stairs-stone-walled-2",
+  "stairs-test"
+ ]
+}

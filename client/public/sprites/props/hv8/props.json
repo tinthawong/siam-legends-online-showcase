@@ -1,0 +1,132 @@
+{
+ "h8a-00": {
+  "file": "h8a-00.png",
+  "width": 88,
+  "height": 146,
+  "anchor": {
+   "x": 43,
+   "y": 143
+  },
+  "shadowWidth": 0
+ },
+ "h8a-01": {
+  "file": "h8a-01.png",
+  "width": 124,
+  "height": 146,
+  "anchor": {
+   "x": 61,
+   "y": 143
+  },
+  "shadowWidth": 0
+ },
+ "h8a-02": {
+  "file": "h8a-02.png",
+  "width": 148,
+  "height": 146,
+  "anchor": {
+   "x": 74,
+   "y": 143
+  },
+  "shadowWidth": 0
+ },
+ "h8a-12": {
+  "file": "h8a-12.png",
+  "width": 78,
+  "height": 146,
+  "anchor": {
+   "x": 39,
+   "y": 143
+  },
+  "shadowWidth": 0
+ },
+ "h8a-21": {
+  "file": "h8a-21.png",
+  "width": 146,
+  "height": 130,
+  "anchor": {
+   "x": 72,
+   "y": 127
+  },
+  "shadowWidth": 0
+ },
+ "h8b-00": {
+  "file": "h8b-00.png",
+  "width": 173,
+  "height": 151,
+  "anchor": {
+   "x": 67,
+   "y": 148
+  },
+  "shadowWidth": 0
+ },
+ "h8b-01": {
+  "file": "h8b-01.png",
+  "width": 99,
+  "height": 94,
+  "anchor": {
+   "x": 30,
+   "y": 91
+  },
+  "shadowWidth": 0
+ },
+ "h8b-02": {
+  "file": "h8b-02.png",
+  "width": 110,
+  "height": 90,
+  "anchor": {
+   "x": 53,
+   "y": 87
+  },
+  "shadowWidth": 0
+ },
+ "h8b-10": {
+  "file": "h8b-10.png",
+  "width": 130,
+  "height": 111,
+  "anchor": {
+   "x": 64,
+   "y": 108
+  },
+  "shadowWidth": 0
+ },
+ "h8b-11": {
+  "file": "h8b-11.png",
+  "width": 124,
+  "height": 71,
+  "anchor": {
+   "x": 58,
+   "y": 68
+  },
+  "shadowWidth": 0
+ },
+ "h8b-12": {
+  "file": "h8b-12.png",
+  "width": 147,
+  "height": 78,
+  "anchor": {
+   "x": 72,
+   "y": 75
+  },
+  "shadowWidth": 0
+ },
+ "h8b-21": {
+  "file": "h8b-21.png",
+  "width": 117,
+  "height": 122,
+  "anchor": {
+   "x": 61,
+   "y": 119
+  },
+  "shadowWidth": 0
+ },
+ "h8b-22": {
+  "file": "h8b-22.png",
+  "width": 114,
+  "height": 72,
+  "anchor": {
+   "x": 59,
+   "y": 69
+  },
+  "shadowWidth": 0
+ }
+}

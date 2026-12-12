@@ -1,0 +1,502 @@
+{
+ "mh-arch": {
+  "file": "mh-arch.png",
+  "width": 99,
+  "height": 67,
+  "anchor": {
+   "x": 49,
+   "y": 62
+  },
+  "shadowWidth": 49
+ },
+ "mh-bamboo": {
+  "file": "mh-bamboo.png",
+  "width": 89,
+  "height": 86,
+  "anchor": {
+   "x": 44,
+   "y": 79
+  },
+  "shadowWidth": 44
+ },
+ "mh-boulder-l": {
+  "file": "mh-boulder-l.png",
+  "width": 97,
+  "height": 76,
+  "anchor": {
+   "x": 48,
+   "y": 70
+  },
+  "shadowWidth": 48
+ },
+ "mh-boulder-m": {
+  "file": "mh-boulder-m.png",
+  "width": 81,
+  "height": 58,
+  "anchor": {
+   "x": 40,
+   "y": 53
+  },
+  "shadowWidth": 40
+ },
+ "mh-bridge-rope": {
+  "file": "mh-bridge-rope.png",
+  "width": 211,
+  "height": 123,
+  "anchor": {
+   "x": 105,
+   "y": 61
+  },
+  "shadowWidth": 0
+ },
+ "mh-bridge-wood": {
+  "file": "mh-bridge-wood.png",
+  "width": 162,
+  "height": 123,
+  "anchor": {
+   "x": 81,
+   "y": 61
+  },
+  "shadowWidth": 0
+ },
+ "mh-cliff-chunk": {
+  "file": "mh-cliff-chunk.png",
+  "width": 87,
+  "height": 81,
+  "anchor": {
+   "x": 43,
+   "y": 75
+  },
+  "shadowWidth": 43
+ },
+ "mh-dead-trunk": {
+  "file": "mh-dead-trunk.png",
+  "width": 84,
+  "height": 125,
+  "anchor": {
+   "x": 42,
+   "y": 116
+  },
+  "shadowWidth": 42
+ },
+ "mh-fence-bamboo": {
+  "file": "mh-fence-bamboo.png",
+  "width": 145,
+  "height": 96,
+  "anchor": {
+   "x": 72,
+   "y": 89
+  },
+  "shadowWidth": 72
+ },
+ "mh-fence-broken": {
+  "file": "mh-fence-broken.png",
+  "width": 149,
+  "height": 88,
+  "anchor": {
+   "x": 74,
+   "y": 81
+  },
+  "shadowWidth": 74
+ },
+ "mh-fern": {
+  "file": "mh-fern.png",
+  "width": 96,
+  "height": 64,
+  "anchor": {
+   "x": 48,
+   "y": 59
+  },
+  "shadowWidth": 0
+ },
+ "mh-firewood-tent": {
+  "file": "mh-firewood-tent.png",
+  "width": 145,
+  "height": 132,
+  "anchor": {
+   "x": 72,
+   "y": 122
+  },
+  "shadowWidth": 72
+ },
+ "mh-flower-patch": {
+  "file": "mh-flower-patch.png",
+  "width": 92,
+  "height": 50,
+  "anchor": {
+   "x": 46,
+   "y": 46
+  },
+  "shadowWidth": 0
+ },
+ "mh-grass": {
+  "file": "mh-grass.png",
+  "width": 75,
+  "height": 62,
+  "anchor": {
+   "x": 37,
+   "y": 57
+  },
+  "shadowWidth": 0
+ },
+ "mh-ladder": {
+  "file": "mh-ladder.png",
+  "width": 48,
+  "height": 162,
+  "anchor": {
+   "x": 24,
+   "y": 81
+  },
+  "shadowWidth": 0
+ },
+ "mh-lantern": {
+  "file": "mh-lantern.png",
+  "width": 85,
+  "height": 122,
+  "anchor": {
+   "x": 42,
+   "y": 113
+  },
+  "shadowWidth": 42
+ },
+ "mh-log": {
+  "file": "mh-log.png",
+  "width": 105,
+  "height": 57,
+  "anchor": {
+   "x": 52,
+   "y": 53
+  },
+  "shadowWidth": 52
+ },
+ "mh-marker": {
+  "file": "mh-marker.png",
+  "width": 114,
+  "height": 110,
+  "anchor": {
+   "x": 57,
+   "y": 102
+  },
+  "shadowWidth": 57
+ },
+ "mh-mist-m1": {
+  "file": "mh-mist-m1.png",
+  "width": 192,
+  "height": 70,
+  "anchor": {
+   "x": 96,
+   "y": 35
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-m2": {
+  "file": "mh-mist-m2.png",
+  "width": 192,
+  "height": 85,
+  "anchor": {
+   "x": 96,
+   "y": 42
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-m3": {
+  "file": "mh-mist-m3.png",
+  "width": 192,
+  "height": 77,
+  "anchor": {
+   "x": 96,
+   "y": 38
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-m4": {
+  "file": "mh-mist-m4.png",
+  "width": 192,
+  "height": 92,
+  "anchor": {
+   "x": 96,
+   "y": 46
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-patch": {
+  "file": "mh-mist-patch.png",
+  "width": 224,
+  "height": 189,
+  "anchor": {
+   "x": 112,
+   "y": 94
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-s1": {
+  "file": "mh-mist-s1.png",
+  "width": 128,
+  "height": 61,
+  "anchor": {
+   "x": 64,
+   "y": 30
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-s2": {
+  "file": "mh-mist-s2.png",
+  "width": 128,
+  "height": 56,
+  "anchor": {
+   "x": 64,
+   "y": 28
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-s3": {
+  "file": "mh-mist-s3.png",
+  "width": 128,
+  "height": 68,
+  "anchor": {
+   "x": 64,
+   "y": 34
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-s4": {
+  "file": "mh-mist-s4.png",
+  "width": 128,
+  "height": 69,
+  "anchor": {
+   "x": 64,
+   "y": 34
+  },
+  "shadowWidth": 0
+ },
+ "mh-mist-swirl": {
+  "file": "mh-mist-swirl.png",
+  "width": 200,
+  "height": 173,
+  "anchor": {
+   "x": 100,
+   "y": 86
+  },
+  "shadowWidth": 0
+ },
+ "mh-mushrooms": {
+  "file": "mh-mushrooms.png",
+  "width": 77,
+  "height": 50,
+  "anchor": {
+   "x": 38,
+   "y": 46
+  },
+  "shadowWidth": 0
+ },
+ "mh-outcrop": {
+  "file": "mh-outcrop.png",
+  "width": 85,
+  "height": 68,
+  "anchor": {
+   "x": 42,
+   "y": 63
+  },
+  "shadowWidth": 42
+ },
+ "mh-pavilion": {
+  "file": "mh-pavilion.png",
+  "width": 138,
+  "height": 136,
+  "anchor": {
+   "x": 69,
+   "y": 126
+  },
+  "shadowWidth": 69
+ },
+ "mh-pebbles": {
+  "file": "mh-pebbles.png",
+  "width": 79,
+  "height": 52,
+  "anchor": {
+   "x": 39,
+   "y": 26
+  },
+  "shadowWidth": 0
+ },
+ "mh-pillar-rock": {
+  "file": "mh-pillar-rock.png",
+  "width": 73,
+  "height": 89,
+  "anchor": {
+   "x": 36,
+   "y": 82
+  },
+  "shadowWidth": 36
+ },
+ "mh-pine-cluster": {
+  "file": "mh-pine-cluster.png",
+  "width": 124,
+  "height": 131,
+  "anchor": {
+   "x": 62,
+   "y": 121
+  },
+  "shadowWidth": 62
+ },
+ "mh-pine-tall": {
+  "file": "mh-pine-tall.png",
+  "width": 92,
+  "height": 146,
+  "anchor": {
+   "x": 46,
+   "y": 135
+  },
+  "shadowWidth": 46
+ },
+ "mh-reeds": {
+  "file": "mh-reeds.png",
+  "width": 87,
+  "height": 68,
+  "anchor": {
+   "x": 43,
+   "y": 63
+  },
+  "shadowWidth": 0
+ },
+ "mh-rock-fern": {
+  "file": "mh-rock-fern.png",
+  "width": 94,
+  "height": 62,
+  "anchor": {
+   "x": 47,
+   "y": 57
+  },
+  "shadowWidth": 47
+ },
+ "mh-rock-pile": {
+  "file": "mh-rock-pile.png",
+  "width": 92,
+  "height": 59,
+  "anchor": {
+   "x": 46,
+   "y": 54
+  },
+  "shadowWidth": 46
+ },
+ "mh-rock-water": {
+  "file": "mh-rock-water.png",
+  "width": 74,
+  "height": 46,
+  "anchor": {
+   "x": 37,
+   "y": 42
+  },
+  "shadowWidth": 37
+ },
+ "mh-rocks-s": {
+  "file": "mh-rocks-s.png",
+  "width": 69,
+  "height": 46,
+  "anchor": {
+   "x": 34,
+   "y": 42
+  },
+  "shadowWidth": 34
+ },
+ "mh-shrub-flower": {
+  "file": "mh-shrub-flower.png",
+  "width": 80,
+  "height": 58,
+  "anchor": {
+   "x": 40,
+   "y": 53
+  },
+  "shadowWidth": 0
+ },
+ "mh-signpost": {
+  "file": "mh-signpost.png",
+  "width": 89,
+  "height": 137,
+  "anchor": {
+   "x": 44,
+   "y": 127
+  },
+  "shadowWidth": 44
+ },
+ "mh-slab": {
+  "file": "mh-slab.png",
+  "width": 93,
+  "height": 68,
+  "anchor": {
+   "x": 46,
+   "y": 63
+  },
+  "shadowWidth": 46
+ },
+ "mh-spire": {
+  "file": "mh-spire.png",
+  "width": 79,
+  "height": 89,
+  "anchor": {
+   "x": 39,
+   "y": 82
+  },
+  "shadowWidth": 39
+ },
+ "mh-stairs": {
+  "file": "mh-stairs.png",
+  "width": 139,
+  "height": 123,
+  "anchor": {
+   "x": 69,
+   "y": 61
+  },
+  "shadowWidth": 0
+ },
+ "mh-stepping": {
+  "file": "mh-stepping.png",
+  "width": 85,
+  "height": 58,
+  "anchor": {
+   "x": 42,
+   "y": 29
+  },
+  "shadowWidth": 0
+ },
+ "mh-tree-broadleaf": {
+  "file": "mh-tree-broadleaf.png",
+  "width": 115,
+  "height": 124,
+  "anchor": {
+   "x": 57,
+   "y": 115
+  },
+  "shadowWidth": 57
+ },
+ "mh-tree-twisted": {
+  "file": "mh-tree-twisted.png",
+  "width": 115,
+  "height": 129,
+  "anchor": {
+   "x": 57,
+   "y": 119
+  },
+  "shadowWidth": 57
+ },
+ "mh-vines": {
+  "file": "mh-vines.png",
+  "width": 77,
+  "height": 84,
+  "anchor": {
+   "x": 38,
+   "y": 78
+  },
+  "shadowWidth": 0
+ },
+ "mh-well": {
+  "file": "mh-well.png",
+  "width": 136,
+  "height": 141,
+  "anchor": {
+   "x": 68,
+   "y": 131
+  },
+  "shadowWidth": 68
+ }
+}

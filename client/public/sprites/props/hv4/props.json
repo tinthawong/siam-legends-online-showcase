@@ -1,0 +1,102 @@
+{
+ "h4a-00": {
+  "file": "h4a-00.png",
+  "width": 95,
+  "height": 160,
+  "anchor": {
+   "x": 45,
+   "y": 157
+  },
+  "shadowWidth": 68
+ },
+ "h4a-01": {
+  "file": "h4a-01.png",
+  "width": 94,
+  "height": 158,
+  "anchor": {
+   "x": 48,
+   "y": 155
+  },
+  "shadowWidth": 67
+ },
+ "h4a-12": {
+  "file": "h4a-12.png",
+  "width": 109,
+  "height": 158,
+  "anchor": {
+   "x": 54,
+   "y": 155
+  },
+  "shadowWidth": 78
+ },
+ "h4a-21": {
+  "file": "h4a-21.png",
+  "width": 66,
+  "height": 156,
+  "anchor": {
+   "x": 32,
+   "y": 153
+  },
+  "shadowWidth": 47
+ },
+ "h4c-01": {
+  "file": "h4c-01.png",
+  "width": 142,
+  "height": 98,
+  "anchor": {
+   "x": 65,
+   "y": 95
+  },
+  "shadowWidth": 102
+ },
+ "h4c-02": {
+  "file": "h4c-02.png",
+  "width": 137,
+  "height": 136,
+  "anchor": {
+   "x": 66,
+   "y": 133
+  },
+  "shadowWidth": 98
+ },
+ "h4c-10": {
+  "file": "h4c-10.png",
+  "width": 133,
+  "height": 132,
+  "anchor": {
+   "x": 62,
+   "y": 129
+  },
+  "shadowWidth": 95
+ },
+ "h4c-11": {
+  "file": "h4c-11.png",
+  "width": 147,
+  "height": 152,
+  "anchor": {
+   "x": 71,
+   "y": 149
+  },
+  "shadowWidth": 105
+ },
+ "h4c-12": {
+  "file": "h4c-12.png",
+  "width": 156,
+  "height": 155,
+  "anchor": {
+   "x": 76,
+   "y": 152
+  },
+  "shadowWidth": 112
+ },
+ "h4c-21": {
+  "file": "h4c-21.png",
+  "width": 136,
+  "height": 99,
+  "anchor": {
+   "x": 78,
+   "y": 96
+  },
+  "shadowWidth": 97
+ }
+}

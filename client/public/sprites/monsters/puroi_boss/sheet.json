@@ -1,0 +1,264 @@
+{
+ "frameWidth": 168,
+ "frameHeight": 168,
+ "anchor": {
+  "x": 84,
+  "y": 143,
+  "note": "เท้าบอส (bbox ล่าง 143 ทุกแถว)"
+ },
+ "animations": {
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png",
+    "death_3.png",
+    "death_4.png",
+    "death_5.png",
+    "death_6.png",
+    "death_7.png",
+    "death_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false
+  },
+  "laugh": {
+   "frames": [
+    "laugh_0.png",
+    "laugh_1.png",
+    "laugh_2.png",
+    "laugh_3.png",
+    "laugh_4.png",
+    "laugh_5.png",
+    "laugh_6.png",
+    "laugh_7.png",
+    "laugh_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 3
+  },
+  "rage": {
+   "frames": [
+    "rage_0.png",
+    "rage_1.png",
+    "rage_2.png",
+    "rage_3.png",
+    "rage_4.png",
+    "rage_5.png",
+    "rage_6.png",
+    "rage_7.png",
+    "rage_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 100,
+   "loop": true
+  },
+  "plant": {
+   "frames": [
+    "plant_0.png",
+    "plant_1.png",
+    "plant_2.png",
+    "plant_3.png",
+    "plant_4.png",
+    "plant_5.png",
+    "plant_6.png",
+    "plant_7.png",
+    "plant_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "blow": {
+   "frames": [
+    "blow_0.png",
+    "blow_1.png",
+    "blow_2.png",
+    "blow_3.png",
+    "blow_4.png",
+    "blow_5.png",
+    "blow_6.png",
+    "blow_7.png",
+    "blow_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "shield": {
+   "frames": [
+    "shield_0.png",
+    "shield_1.png",
+    "shield_2.png",
+    "shield_3.png",
+    "shield_4.png",
+    "shield_5.png",
+    "shield_6.png",
+    "shield_7.png",
+    "shield_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 5
+  },
+  "water": {
+   "frames": [
+    "water_0.png",
+    "water_1.png",
+    "water_2.png",
+    "water_3.png",
+    "water_4.png",
+    "water_5.png",
+    "water_6.png",
+    "water_7.png",
+    "water_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "throw": {
+   "frames": [
+    "throw_0.png",
+    "throw_1.png",
+    "throw_2.png",
+    "throw_3.png",
+    "throw_4.png",
+    "throw_5.png",
+    "throw_6.png",
+    "throw_7.png",
+    "throw_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "strike": {
+   "frames": [
+    "strike_0.png",
+    "strike_1.png",
+    "strike_2.png",
+    "strike_3.png",
+    "strike_4.png",
+    "strike_5.png",
+    "strike_6.png",
+    "strike_7.png",
+    "strike_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "takrut": {
+   "frames": [
+    "takrut_0.png",
+    "takrut_1.png",
+    "takrut_2.png",
+    "takrut_3.png",
+    "takrut_4.png",
+    "takrut_5.png",
+    "takrut_6.png",
+    "takrut_7.png",
+    "takrut_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "jump": {
+   "frames": [
+    "jump_0.png",
+    "jump_1.png",
+    "jump_2.png",
+    "jump_3.png",
+    "jump_4.png",
+    "jump_5.png",
+    "jump_6.png",
+    "jump_7.png",
+    "jump_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 7
+  },
+  "summon": {
+   "frames": [
+    "summon_0.png",
+    "summon_1.png",
+    "summon_2.png",
+    "summon_3.png",
+    "summon_4.png",
+    "summon_5.png",
+    "summon_6.png",
+    "summon_7.png",
+    "summon_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  },
+  "heal": {
+   "frames": [
+    "heal_0.png",
+    "heal_1.png",
+    "heal_2.png",
+    "heal_3.png",
+    "heal_4.png",
+    "heal_5.png",
+    "heal_6.png",
+    "heal_7.png",
+    "heal_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "walk": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 140,
+   "loop": true
+  },
+  "attack": {
+   "frames": [
+    "strike_0.png",
+    "strike_1.png",
+    "strike_2.png",
+    "strike_3.png",
+    "strike_4.png",
+    "strike_5.png",
+    "strike_6.png",
+    "strike_7.png",
+    "strike_8.png"
+   ],
+   "frameMs": 100,
+   "loop": false,
+   "hitFrame": 6
+  }
+ }
+}

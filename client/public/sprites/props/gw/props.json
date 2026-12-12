@@ -1,0 +1,32 @@
+{
+ "gw-crates": {
+  "file": "gw-crates.png",
+  "width": 350,
+  "height": 331,
+  "anchor": {
+   "x": 175,
+   "y": 330
+  },
+  "shadowWidth": 0
+ },
+ "gw-flag_red": {
+  "file": "gw-flag_red.png",
+  "width": 405,
+  "height": 318,
+  "anchor": {
+   "x": 202,
+   "y": 317
+  },
+  "shadowWidth": 0
+ },
+ "gw-flag_blue": {
+  "file": "gw-flag_blue.png",
+  "width": 404,
+  "height": 318,
+  "anchor": {
+   "x": 202,
+   "y": 317
+  },
+  "shadowWidth": 0
+ }
+}

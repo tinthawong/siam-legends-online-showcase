@@ -1,0 +1,422 @@
+{
+ "jc-pillar-small": {
+  "file": "jc-pillar-small.png",
+  "width": 81,
+  "height": 98,
+  "anchor": {
+   "x": 40,
+   "y": 97
+  },
+  "shadowWidth": 61
+ },
+ "jc-pillar-med": {
+  "file": "jc-pillar-med.png",
+  "width": 78,
+  "height": 138,
+  "anchor": {
+   "x": 39,
+   "y": 137
+  },
+  "shadowWidth": 58
+ },
+ "jc-pillar-tall": {
+  "file": "jc-pillar-tall.png",
+  "width": 102,
+  "height": 185,
+  "anchor": {
+   "x": 51,
+   "y": 184
+  },
+  "shadowWidth": 76
+ },
+ "jc-pillar-fallen-1": {
+  "file": "jc-pillar-fallen-1.png",
+  "width": 141,
+  "height": 98,
+  "anchor": {
+   "x": 70,
+   "y": 97
+  },
+  "shadowWidth": 106
+ },
+ "jc-pillar-fallen-2": {
+  "file": "jc-pillar-fallen-2.png",
+  "width": 147,
+  "height": 96,
+  "anchor": {
+   "x": 73,
+   "y": 95
+  },
+  "shadowWidth": 110
+ },
+ "jc-rubble-s": {
+  "file": "jc-rubble-s.png",
+  "width": 143,
+  "height": 92,
+  "anchor": {
+   "x": 71,
+   "y": 91
+  },
+  "shadowWidth": 72
+ },
+ "jc-rubble-m": {
+  "file": "jc-rubble-m.png",
+  "width": 190,
+  "height": 117,
+  "anchor": {
+   "x": 95,
+   "y": 116
+  },
+  "shadowWidth": 142
+ },
+ "jc-rubble-l": {
+  "file": "jc-rubble-l.png",
+  "width": 308,
+  "height": 152,
+  "anchor": {
+   "x": 154,
+   "y": 151
+  },
+  "shadowWidth": 231
+ },
+ "jc-basin": {
+  "file": "jc-basin.png",
+  "width": 113,
+  "height": 96,
+  "anchor": {
+   "x": 56,
+   "y": 95
+  },
+  "shadowWidth": 85
+ },
+ "jc-well": {
+  "file": "jc-well.png",
+  "width": 114,
+  "height": 105,
+  "anchor": {
+   "x": 57,
+   "y": 104
+  },
+  "shadowWidth": 86
+ },
+ "jc-trough": {
+  "file": "jc-trough.png",
+  "width": 131,
+  "height": 91,
+  "anchor": {
+   "x": 65,
+   "y": 90
+  },
+  "shadowWidth": 98
+ },
+ "jc-stairs-small": {
+  "file": "jc-stairs-small.png",
+  "width": 129,
+  "height": 133,
+  "anchor": {
+   "x": 64,
+   "y": 132
+  },
+  "shadowWidth": 97
+ },
+ "jc-lantern": {
+  "file": "jc-lantern.png",
+  "width": 73,
+  "height": 137,
+  "anchor": {
+   "x": 36,
+   "y": 136
+  },
+  "shadowWidth": 55
+ },
+ "jc-boulder": {
+  "file": "jc-boulder.png",
+  "width": 108,
+  "height": 98,
+  "anchor": {
+   "x": 54,
+   "y": 97
+  },
+  "shadowWidth": 81
+ },
+ "jc-complex-main": {
+  "file": "jc-complex-main.png",
+  "width": 222,
+  "height": 201,
+  "anchor": {
+   "x": 111,
+   "y": 200
+  },
+  "shadowWidth": 166
+ },
+ "jc-temple-stairs": {
+  "file": "jc-temple-stairs.png",
+  "width": 123,
+  "height": 161,
+  "anchor": {
+   "x": 61,
+   "y": 160
+  },
+  "shadowWidth": 92
+ },
+ "jc-tower-med-1": {
+  "file": "jc-tower-med-1.png",
+  "width": 118,
+  "height": 144,
+  "anchor": {
+   "x": 59,
+   "y": 143
+  },
+  "shadowWidth": 88
+ },
+ "jc-tower-tall": {
+  "file": "jc-tower-tall.png",
+  "width": 91,
+  "height": 142,
+  "anchor": {
+   "x": 45,
+   "y": 141
+  },
+  "shadowWidth": 68
+ },
+ "jc-tower-med-2": {
+  "file": "jc-tower-med-2.png",
+  "width": 96,
+  "height": 110,
+  "anchor": {
+   "x": 48,
+   "y": 109
+  },
+  "shadowWidth": 72
+ },
+ "jc-tower-small": {
+  "file": "jc-tower-small.png",
+  "width": 92,
+  "height": 118,
+  "anchor": {
+   "x": 46,
+   "y": 117
+  },
+  "shadowWidth": 69
+ },
+ "jc-collapsed-mound": {
+  "file": "jc-collapsed-mound.png",
+  "width": 144,
+  "height": 106,
+  "anchor": {
+   "x": 72,
+   "y": 105
+  },
+  "shadowWidth": 108
+ },
+ "jc-chamber-1": {
+  "file": "jc-chamber-1.png",
+  "width": 147,
+  "height": 124,
+  "anchor": {
+   "x": 73,
+   "y": 123
+  },
+  "shadowWidth": 110
+ },
+ "jc-chamber-2": {
+  "file": "jc-chamber-2.png",
+  "width": 147,
+  "height": 123,
+  "anchor": {
+   "x": 73,
+   "y": 122
+  },
+  "shadowWidth": 110
+ },
+ "jc-gateway": {
+  "file": "jc-gateway.png",
+  "width": 133,
+  "height": 119,
+  "anchor": {
+   "x": 66,
+   "y": 118
+  },
+  "shadowWidth": 100
+ },
+ "jc-wall-straight": {
+  "file": "jc-wall-straight.png",
+  "width": 155,
+  "height": 124,
+  "anchor": {
+   "x": 77,
+   "y": 123
+  },
+  "shadowWidth": 116
+ },
+ "jc-wall-corner": {
+  "file": "jc-wall-corner.png",
+  "width": 132,
+  "height": 124,
+  "anchor": {
+   "x": 66,
+   "y": 123
+  },
+  "shadowWidth": 99
+ },
+ "jc-stairs-large": {
+  "file": "jc-stairs-large.png",
+  "width": 190,
+  "height": 141,
+  "anchor": {
+   "x": 95,
+   "y": 140
+  },
+  "shadowWidth": 142
+ },
+ "jc-tower-small-2": {
+  "file": "jc-tower-small-2.png",
+  "width": 132,
+  "height": 124,
+  "anchor": {
+   "x": 66,
+   "y": 123
+  },
+  "shadowWidth": 99
+ },
+ "jc-tree-strangler-1": {
+  "file": "jc-tree-strangler-1.png",
+  "width": 216,
+  "height": 236,
+  "anchor": {
+   "x": 108,
+   "y": 235
+  },
+  "shadowWidth": 162
+ },
+ "jc-tree-strangler-2": {
+  "file": "jc-tree-strangler-2.png",
+  "width": 178,
+  "height": 218,
+  "anchor": {
+   "x": 89,
+   "y": 217
+  },
+  "shadowWidth": 134
+ },
+ "jc-tree-tall-1": {
+  "file": "jc-tree-tall-1.png",
+  "width": 146,
+  "height": 238,
+  "anchor": {
+   "x": 73,
+   "y": 237
+  },
+  "shadowWidth": 110
+ },
+ "jc-tree-tall-2": {
+  "file": "jc-tree-tall-2.png",
+  "width": 135,
+  "height": 239,
+  "anchor": {
+   "x": 67,
+   "y": 238
+  },
+  "shadowWidth": 101
+ },
+ "jc-tree-mid": {
+  "file": "jc-tree-mid.png",
+  "width": 146,
+  "height": 155,
+  "anchor": {
+   "x": 73,
+   "y": 154
+  },
+  "shadowWidth": 110
+ },
+ "jc-palm-1": {
+  "file": "jc-palm-1.png",
+  "width": 99,
+  "height": 155,
+  "anchor": {
+   "x": 49,
+   "y": 154
+  },
+  "shadowWidth": 74
+ },
+ "jc-palm-2": {
+  "file": "jc-palm-2.png",
+  "width": 112,
+  "height": 148,
+  "anchor": {
+   "x": 56,
+   "y": 147
+  },
+  "shadowWidth": 84
+ },
+ "jc-bush-1": {
+  "file": "jc-bush-1.png",
+  "width": 130,
+  "height": 107,
+  "anchor": {
+   "x": 65,
+   "y": 106
+  },
+  "shadowWidth": 65
+ },
+ "jc-bush-2": {
+  "file": "jc-bush-2.png",
+  "width": 134,
+  "height": 112,
+  "anchor": {
+   "x": 67,
+   "y": 111
+  },
+  "shadowWidth": 67
+ },
+ "jc-fern": {
+  "file": "jc-fern.png",
+  "width": 125,
+  "height": 108,
+  "anchor": {
+   "x": 62,
+   "y": 107
+  },
+  "shadowWidth": 62
+ },
+ "jc-grass": {
+  "file": "jc-grass.png",
+  "width": 113,
+  "height": 94,
+  "anchor": {
+   "x": 56,
+   "y": 93
+  },
+  "shadowWidth": 56
+ },
+ "jc-vines": {
+  "file": "jc-vines.png",
+  "width": 126,
+  "height": 124,
+  "anchor": {
+   "x": 63,
+   "y": 123
+  },
+  "shadowWidth": 94
+ },
+ "jc-root-wall": {
+  "file": "jc-root-wall.png",
+  "width": 159,
+  "height": 130,
+  "anchor": {
+   "x": 79,
+   "y": 129
+  },
+  "shadowWidth": 119
+ },
+ "jc-log": {
+  "file": "jc-log.png",
+  "width": 158,
+  "height": 96,
+  "anchor": {
+   "x": 79,
+   "y": 95
+  },
+  "shadowWidth": 118
+ }
+}

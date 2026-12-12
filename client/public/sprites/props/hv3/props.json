@@ -1,0 +1,268 @@
+{
+ "hv3-bamboo-giant": {
+  "file": "hv3-bamboo-giant.png",
+  "width": 220,
+  "height": 226,
+  "anchor": {
+   "x": 110,
+   "y": 222
+  },
+  "shadowWidth": 158,
+  "fadeBehind": true
+ },
+ "hv3-chedi": {
+  "file": "hv3-chedi.png",
+  "width": 200,
+  "height": 209,
+  "anchor": {
+   "x": 100,
+   "y": 205
+  },
+  "shadowWidth": 144
+ },
+ "hv3-grove-tall": {
+  "file": "hv3-grove-tall.png",
+  "width": 200,
+  "height": 240,
+  "anchor": {
+   "x": 100,
+   "y": 236
+  },
+  "shadowWidth": 144,
+  "fadeBehind": true
+ },
+ "hv3-grove-wide": {
+  "file": "hv3-grove-wide.png",
+  "width": 270,
+  "height": 218,
+  "anchor": {
+   "x": 135,
+   "y": 214
+  },
+  "shadowWidth": 194,
+  "fadeBehind": true
+ },
+ "hv3-s-00": {
+  "file": "hv3-s-00.png",
+  "width": 130,
+  "height": 139,
+  "anchor": {
+   "x": 61,
+   "y": 135
+  },
+  "shadowWidth": 82,
+  "fadeBehind": true
+ },
+ "hv3-s-01": {
+  "file": "hv3-s-01.png",
+  "width": 128,
+  "height": 149,
+  "anchor": {
+   "x": 61,
+   "y": 145
+  },
+  "shadowWidth": 81,
+  "fadeBehind": true
+ },
+ "hv3-s-02": {
+  "file": "hv3-s-02.png",
+  "width": 128,
+  "height": 117,
+  "anchor": {
+   "x": 64,
+   "y": 113
+  },
+  "shadowWidth": 97,
+  "fadeBehind": true
+ },
+ "hv3-s-03": {
+  "file": "hv3-s-03.png",
+  "width": 133,
+  "height": 104,
+  "anchor": {
+   "x": 54,
+   "y": 100
+  },
+  "shadowWidth": 88
+ },
+ "hv3-s-04": {
+  "file": "hv3-s-04.png",
+  "width": 121,
+  "height": 96,
+  "anchor": {
+   "x": 59,
+   "y": 92
+  },
+  "shadowWidth": 75
+ },
+ "hv3-s-05": {
+  "file": "hv3-s-05.png",
+  "width": 134,
+  "height": 112,
+  "anchor": {
+   "x": 58,
+   "y": 108
+  },
+  "shadowWidth": 86
+ },
+ "hv3-s-10": {
+  "file": "hv3-s-10.png",
+  "width": 123,
+  "height": 91,
+  "anchor": {
+   "x": 61,
+   "y": 87
+  },
+  "shadowWidth": 104
+ },
+ "hv3-s-11": {
+  "file": "hv3-s-11.png",
+  "width": 137,
+  "height": 86,
+  "anchor": {
+   "x": 64,
+   "y": 82
+  },
+  "shadowWidth": 92
+ },
+ "hv3-s-12": {
+  "file": "hv3-s-12.png",
+  "width": 116,
+  "height": 148,
+  "anchor": {
+   "x": 55,
+   "y": 144
+  },
+  "shadowWidth": 94
+ },
+ "hv3-s-13": {
+  "file": "hv3-s-13.png",
+  "width": 126,
+  "height": 131,
+  "anchor": {
+   "x": 62,
+   "y": 127
+  },
+  "shadowWidth": 92
+ },
+ "hv3-s-14": {
+  "file": "hv3-s-14.png",
+  "width": 141,
+  "height": 103,
+  "anchor": {
+   "x": 72,
+   "y": 99
+  },
+  "shadowWidth": 109
+ },
+ "hv3-s-15": {
+  "file": "hv3-s-15.png",
+  "width": 113,
+  "height": 113,
+  "anchor": {
+   "x": 52,
+   "y": 109
+  },
+  "shadowWidth": 86
+ },
+ "hv3-s-20": {
+  "file": "hv3-s-20.png",
+  "width": 155,
+  "height": 115,
+  "anchor": {
+   "x": 75,
+   "y": 111
+  },
+  "shadowWidth": 102
+ },
+ "hv3-s-21": {
+  "file": "hv3-s-21.png",
+  "width": 130,
+  "height": 97,
+  "anchor": {
+   "x": 62,
+   "y": 93
+  },
+  "shadowWidth": 106
+ },
+ "hv3-s-22": {
+  "file": "hv3-s-22.png",
+  "width": 113,
+  "height": 91,
+  "anchor": {
+   "x": 55,
+   "y": 87
+  },
+  "shadowWidth": 90
+ },
+ "hv3-s-23": {
+  "file": "hv3-s-23.png",
+  "width": 142,
+  "height": 94,
+  "anchor": {
+   "x": 70,
+   "y": 90
+  },
+  "shadowWidth": 119
+ },
+ "hv3-s-24": {
+  "file": "hv3-s-24.png",
+  "width": 138,
+  "height": 115,
+  "anchor": {
+   "x": 73,
+   "y": 111
+  },
+  "shadowWidth": 101
+ },
+ "hv3-s-31": {
+  "file": "hv3-s-31.png",
+  "width": 171,
+  "height": 113,
+  "anchor": {
+   "x": 85,
+   "y": 109
+  },
+  "shadowWidth": 145
+ },
+ "hv3-s-32": {
+  "file": "hv3-s-32.png",
+  "width": 133,
+  "height": 140,
+  "anchor": {
+   "x": 69,
+   "y": 136
+  },
+  "shadowWidth": 104
+ },
+ "hv3-s-33": {
+  "file": "hv3-s-33.png",
+  "width": 77,
+  "height": 153,
+  "anchor": {
+   "x": 37,
+   "y": 149
+  },
+  "shadowWidth": 61
+ },
+ "hv3-s-35": {
+  "file": "hv3-s-35.png",
+  "width": 115,
+  "height": 151,
+  "anchor": {
+   "x": 48,
+   "y": 147
+  },
+  "shadowWidth": 82
+ },
+ "hv3-tower": {
+  "file": "hv3-tower.png",
+  "width": 190,
+  "height": 233,
+  "anchor": {
+   "x": 95,
+   "y": 229
+  },
+  "shadowWidth": 105
+ }
+}

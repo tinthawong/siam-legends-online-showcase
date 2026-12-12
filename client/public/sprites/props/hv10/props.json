@@ -1,0 +1,152 @@
+{
+ "h10a-00": {
+  "file": "h10a-00.png",
+  "width": 54,
+  "height": 145,
+  "anchor": {
+   "x": 26,
+   "y": 142
+  },
+  "shadowWidth": 0
+ },
+ "h10a-01": {
+  "file": "h10a-01.png",
+  "width": 103,
+  "height": 143,
+  "anchor": {
+   "x": 50,
+   "y": 140
+  },
+  "shadowWidth": 0
+ },
+ "h10a-02": {
+  "file": "h10a-02.png",
+  "width": 125,
+  "height": 142,
+  "anchor": {
+   "x": 62,
+   "y": 139
+  },
+  "shadowWidth": 0
+ },
+ "h10a-10": {
+  "file": "h10a-10.png",
+  "width": 110,
+  "height": 146,
+  "anchor": {
+   "x": 54,
+   "y": 143
+  },
+  "shadowWidth": 0
+ },
+ "h10a-11": {
+  "file": "h10a-11.png",
+  "width": 134,
+  "height": 119,
+  "anchor": {
+   "x": 66,
+   "y": 116
+  },
+  "shadowWidth": 0
+ },
+ "h10a-12": {
+  "file": "h10a-12.png",
+  "width": 64,
+  "height": 134,
+  "anchor": {
+   "x": 31,
+   "y": 131
+  },
+  "shadowWidth": 0
+ },
+ "h10a-21": {
+  "file": "h10a-21.png",
+  "width": 133,
+  "height": 94,
+  "anchor": {
+   "x": 59,
+   "y": 91
+  },
+  "shadowWidth": 0
+ },
+ "h10a-22": {
+  "file": "h10a-22.png",
+  "width": 79,
+  "height": 118,
+  "anchor": {
+   "x": 38,
+   "y": 115
+  },
+  "shadowWidth": 0
+ },
+ "h10b-00": {
+  "file": "h10b-00.png",
+  "width": 166,
+  "height": 152,
+  "anchor": {
+   "x": 78,
+   "y": 149
+  },
+  "shadowWidth": 0
+ },
+ "h10b-01": {
+  "file": "h10b-01.png",
+  "width": 89,
+  "height": 115,
+  "anchor": {
+   "x": 42,
+   "y": 112
+  },
+  "shadowWidth": 0
+ },
+ "h10b-02": {
+  "file": "h10b-02.png",
+  "width": 111,
+  "height": 91,
+  "anchor": {
+   "x": 54,
+   "y": 88
+  },
+  "shadowWidth": 0
+ },
+ "h10b-10": {
+  "file": "h10b-10.png",
+  "width": 126,
+  "height": 129,
+  "anchor": {
+   "x": 62,
+   "y": 126
+  },
+  "shadowWidth": 0
+ },
+ "h10b-11": {
+  "file": "h10b-11.png",
+  "width": 74,
+  "height": 76,
+  "anchor": {
+   "x": 36,
+   "y": 73
+  },
+  "shadowWidth": 0
+ },
+ "h10b-12": {
+  "file": "h10b-12.png",
+  "width": 138,
+  "height": 107,
+  "anchor": {
+   "x": 68,
+   "y": 104
+  },
+  "shadowWidth": 0
+ },
+ "h10b-20": {
+  "file": "h10b-20.png",
+  "width": 145,
+  "height": 96,
+  "anchor": {
+   "x": 72,
+   "y": 93
+  },
+  "shadowWidth": 0
+ }
+}

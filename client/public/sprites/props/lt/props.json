@@ -1,0 +1,32 @@
+{
+ "lt-fountain": {
+  "file": "lt-fountain.png",
+  "width": 230,
+  "height": 215,
+  "anchor": {
+   "x": 115,
+   "y": 207
+  },
+  "shadowWidth": 161
+ },
+ "lt-pond-a": {
+  "file": "lt-pond-a.png",
+  "width": 290,
+  "height": 218,
+  "anchor": {
+   "x": 145,
+   "y": 210
+  },
+  "shadowWidth": 203
+ },
+ "lt-urn": {
+  "file": "lt-urn.png",
+  "width": 120,
+  "height": 142,
+  "anchor": {
+   "x": 60,
+   "y": 134
+  },
+  "shadowWidth": 72
+ }
+}

@@ -1,0 +1,532 @@
+{
+ "sb-bch-banana": {
+  "file": "sb-bch-banana.png",
+  "width": 140,
+  "height": 137,
+  "anchor": {
+   "x": 70,
+   "y": 129
+  },
+  "shadowWidth": 98
+ },
+ "sb-bch-banner-lantern": {
+  "file": "sb-bch-banner-lantern.png",
+  "width": 130,
+  "height": 158,
+  "anchor": {
+   "x": 65,
+   "y": 150
+  },
+  "shadowWidth": 91
+ },
+ "sb-bch-barrels": {
+  "file": "sb-bch-barrels.png",
+  "width": 120,
+  "height": 93,
+  "anchor": {
+   "x": 60,
+   "y": 85
+  },
+  "shadowWidth": 84
+ },
+ "sb-bch-bridge-lantern": {
+  "file": "sb-bch-bridge-lantern.png",
+  "width": 84,
+  "height": 180,
+  "anchor": {
+   "x": 42,
+   "y": 172
+  },
+  "shadowWidth": 59
+ },
+ "sb-bch-bush-hibiscus": {
+  "file": "sb-bch-bush-hibiscus.png",
+  "width": 85,
+  "height": 68,
+  "anchor": {
+   "x": 42,
+   "y": 60
+  },
+  "shadowWidth": 59
+ },
+ "sb-bch-bush-yellow": {
+  "file": "sb-bch-bush-yellow.png",
+  "width": 80,
+  "height": 55,
+  "anchor": {
+   "x": 40,
+   "y": 47
+  },
+  "shadowWidth": 56
+ },
+ "sb-bch-fountain": {
+  "file": "sb-bch-fountain.png",
+  "width": 210,
+  "height": 195,
+  "anchor": {
+   "x": 105,
+   "y": 187
+  },
+  "shadowWidth": 147
+ },
+ "sb-bch-hammock-posts": {
+  "file": "sb-bch-hammock-posts.png",
+  "width": 170,
+  "height": 123,
+  "anchor": {
+   "x": 85,
+   "y": 115
+  },
+  "shadowWidth": 119
+ },
+ "sb-bch-hawaii-bar-large": {
+  "file": "sb-bch-hawaii-bar-large.png",
+  "width": 250,
+  "height": 152,
+  "anchor": {
+   "x": 125,
+   "y": 144
+  },
+  "shadowWidth": 175
+ },
+ "sb-bch-hawaii-bar-mid": {
+  "file": "sb-bch-hawaii-bar-mid.png",
+  "width": 200,
+  "height": 156,
+  "anchor": {
+   "x": 100,
+   "y": 148
+  },
+  "shadowWidth": 140
+ },
+ "sb-bch-hawaii-cart": {
+  "file": "sb-bch-hawaii-cart.png",
+  "width": 120,
+  "height": 142,
+  "anchor": {
+   "x": 60,
+   "y": 134
+  },
+  "shadowWidth": 84
+ },
+ "sb-bch-hawaii-kiosk": {
+  "file": "sb-bch-hawaii-kiosk.png",
+  "width": 160,
+  "height": 148,
+  "anchor": {
+   "x": 80,
+   "y": 140
+  },
+  "shadowWidth": 112
+ },
+ "sb-bch-hawaii-lei": {
+  "file": "sb-bch-hawaii-lei.png",
+  "width": 230,
+  "height": 191,
+  "anchor": {
+   "x": 115,
+   "y": 183
+  },
+  "shadowWidth": 161
+ },
+ "sb-bch-hawaii-shaveice": {
+  "file": "sb-bch-hawaii-shaveice.png",
+  "width": 220,
+  "height": 203,
+  "anchor": {
+   "x": 110,
+   "y": 195
+  },
+  "shadowWidth": 154
+ },
+ "sb-bch-hawaii-stall-green": {
+  "file": "sb-bch-hawaii-stall-green.png",
+  "width": 180,
+  "height": 137,
+  "anchor": {
+   "x": 90,
+   "y": 129
+  },
+  "shadowWidth": 126
+ },
+ "sb-bch-hawaii-stall-red": {
+  "file": "sb-bch-hawaii-stall-red.png",
+  "width": 180,
+  "height": 112,
+  "anchor": {
+   "x": 90,
+   "y": 104
+  },
+  "shadowWidth": 126
+ },
+ "sb-bch-hawaii-surf": {
+  "file": "sb-bch-hawaii-surf.png",
+  "width": 240,
+  "height": 193,
+  "anchor": {
+   "x": 120,
+   "y": 185
+  },
+  "shadowWidth": 168
+ },
+ "sb-bch-hawaii-tiki": {
+  "file": "sb-bch-hawaii-tiki.png",
+  "width": 240,
+  "height": 215,
+  "anchor": {
+   "x": 120,
+   "y": 207
+  },
+  "shadowWidth": 168
+ },
+ "sb-bch-hut-umbrella-stools": {
+  "file": "sb-bch-hut-umbrella-stools.png",
+  "width": 140,
+  "height": 163,
+  "anchor": {
+   "x": 70,
+   "y": 155
+  },
+  "shadowWidth": 98
+ },
+ "sb-bch-lighthouse": {
+  "file": "sb-bch-lighthouse.png",
+  "width": 140,
+  "height": 234,
+  "anchor": {
+   "x": 70,
+   "y": 226
+  },
+  "shadowWidth": 98
+ },
+ "sb-bch-longtail-boat-l": {
+  "file": "sb-bch-longtail-boat-l.png",
+  "width": 190,
+  "height": 90,
+  "anchor": {
+   "x": 95,
+   "y": 82
+  },
+  "shadowWidth": 133
+ },
+ "sb-bch-longtail-boat-r": {
+  "file": "sb-bch-longtail-boat-r.png",
+  "width": 190,
+  "height": 96,
+  "anchor": {
+   "x": 95,
+   "y": 88
+  },
+  "shadowWidth": 133
+ },
+ "sb-bch-lotus-pond": {
+  "file": "sb-bch-lotus-pond.png",
+  "width": 180,
+  "height": 141,
+  "anchor": {
+   "x": 90,
+   "y": 133
+  },
+  "shadowWidth": 126
+ },
+ "sb-bch-loungers": {
+  "file": "sb-bch-loungers.png",
+  "width": 170,
+  "height": 121,
+  "anchor": {
+   "x": 85,
+   "y": 113
+  },
+  "shadowWidth": 119
+ },
+ "sb-bch-palm-a": {
+  "file": "sb-bch-palm-a.png",
+  "width": 150,
+  "height": 167,
+  "anchor": {
+   "x": 75,
+   "y": 159
+  },
+  "shadowWidth": 105
+ },
+ "sb-bch-palm-b": {
+  "file": "sb-bch-palm-b.png",
+  "width": 130,
+  "height": 169,
+  "anchor": {
+   "x": 65,
+   "y": 161
+  },
+  "shadowWidth": 91
+ },
+ "sb-bch-pier-sala": {
+  "file": "sb-bch-pier-sala.png",
+  "width": 230,
+  "height": 247,
+  "anchor": {
+   "x": 115,
+   "y": 239
+  },
+  "shadowWidth": 161
+ },
+ "sb-bch-pier-stub": {
+  "file": "sb-bch-pier-stub.png",
+  "width": 96,
+  "height": 192,
+  "anchor": {
+   "x": 48,
+   "y": 184
+  },
+  "shadowWidth": 67
+ },
+ "sb-bch-rock-surf": {
+  "file": "sb-bch-rock-surf.png",
+  "width": 100,
+  "height": 86,
+  "anchor": {
+   "x": 50,
+   "y": 78
+  },
+  "shadowWidth": 70
+ },
+ "sb-bch-stall-cloth": {
+  "file": "sb-bch-stall-cloth.png",
+  "width": 150,
+  "height": 132,
+  "anchor": {
+   "x": 75,
+   "y": 124
+  },
+  "shadowWidth": 105
+ },
+ "sb-bch-stall-fish": {
+  "file": "sb-bch-stall-fish.png",
+  "width": 150,
+  "height": 134,
+  "anchor": {
+   "x": 75,
+   "y": 126
+  },
+  "shadowWidth": 105
+ },
+ "sb-bch-stall-fruit": {
+  "file": "sb-bch-stall-fruit.png",
+  "width": 150,
+  "height": 127,
+  "anchor": {
+   "x": 75,
+   "y": 119
+  },
+  "shadowWidth": 105
+ },
+ "sb-bch-umbrella-table": {
+  "file": "sb-bch-umbrella-table.png",
+  "width": 130,
+  "height": 155,
+  "anchor": {
+   "x": 65,
+   "y": 147
+  },
+  "shadowWidth": 91
+ },
+ "sb-decal-beach-coral": {
+  "file": "sb-decal-beach-coral.png",
+  "width": 16,
+  "height": 16,
+  "anchor": {
+   "x": 12,
+   "y": 15
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-crab-hole": {
+  "file": "sb-decal-beach-crab-hole.png",
+  "width": 20,
+  "height": 12,
+  "anchor": {
+   "x": 6,
+   "y": 11
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-palm-frond": {
+  "file": "sb-decal-beach-palm-frond.png",
+  "width": 30,
+  "height": 25,
+  "anchor": {
+   "x": 25,
+   "y": 24
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-pebble": {
+  "file": "sb-decal-beach-pebble.png",
+  "width": 10,
+  "height": 8,
+  "anchor": {
+   "x": 5,
+   "y": 7
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-shell-conch": {
+  "file": "sb-decal-beach-shell-conch.png",
+  "width": 20,
+  "height": 16,
+  "anchor": {
+   "x": 15,
+   "y": 15
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-shell-scallop": {
+  "file": "sb-decal-beach-shell-scallop.png",
+  "width": 16,
+  "height": 14,
+  "anchor": {
+   "x": 8,
+   "y": 13
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-shell-spiral": {
+  "file": "sb-decal-beach-shell-spiral.png",
+  "width": 12,
+  "height": 12,
+  "anchor": {
+   "x": 6,
+   "y": 11
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-shells-pair": {
+  "file": "sb-decal-beach-shells-pair.png",
+  "width": 20,
+  "height": 14,
+  "anchor": {
+   "x": 15,
+   "y": 13
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-beach-starfish": {
+  "file": "sb-decal-beach-starfish.png",
+  "width": 16,
+  "height": 15,
+  "anchor": {
+   "x": 8,
+   "y": 14
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-meadow-flower-pink": {
+  "file": "sb-decal-meadow-flower-pink.png",
+  "width": 18,
+  "height": 16,
+  "anchor": {
+   "x": 9,
+   "y": 15
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-meadow-flower-red": {
+  "file": "sb-decal-meadow-flower-red.png",
+  "width": 14,
+  "height": 15,
+  "anchor": {
+   "x": 5,
+   "y": 14
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-meadow-grass-clump-l": {
+  "file": "sb-decal-meadow-grass-clump-l.png",
+  "width": 26,
+  "height": 22,
+  "anchor": {
+   "x": 12,
+   "y": 21
+  },
+  "shadowWidth": 0
+ },
+ "sb-decal-meadow-leaves": {
+  "file": "sb-decal-meadow-leaves.png",
+  "width": 18,
+  "height": 12,
+  "anchor": {
+   "x": 7,
+   "y": 11
+  },
+  "shadowWidth": 0
+ },
+ "sb-ns-boulders": {
+  "file": "sb-ns-boulders.png",
+  "width": 160,
+  "height": 135,
+  "anchor": {
+   "x": 80,
+   "y": 127
+  },
+  "shadowWidth": 112
+ },
+ "sb-ns-cliff": {
+  "file": "sb-ns-cliff.png",
+  "width": 192,
+  "height": 208,
+  "anchor": {
+   "x": 96,
+   "y": 200
+  },
+  "shadowWidth": 134
+ },
+ "sb-ns-jungle-cluster": {
+  "file": "sb-ns-jungle-cluster.png",
+  "width": 320,
+  "height": 286,
+  "anchor": {
+   "x": 160,
+   "y": 278
+  },
+  "shadowWidth": 224
+ },
+ "sb-ns-palm3": {
+  "file": "sb-ns-palm3.png",
+  "width": 176,
+  "height": 212,
+  "anchor": {
+   "x": 88,
+   "y": 204
+  },
+  "shadowWidth": 123
+ },
+ "sb-ns-tree-pink": {
+  "file": "sb-ns-tree-pink.png",
+  "width": 176,
+  "height": 186,
+  "anchor": {
+   "x": 88,
+   "y": 178
+  },
+  "shadowWidth": 123
+ },
+ "sb-ns-treecluster": {
+  "file": "sb-ns-treecluster.png",
+  "width": 288,
+  "height": 261,
+  "anchor": {
+   "x": 144,
+   "y": 253
+  },
+  "shadowWidth": 202
+ },
+ "sb-ns-wishtree": {
+  "file": "sb-ns-wishtree.png",
+  "width": 224,
+  "height": 224,
+  "anchor": {
+   "x": 112,
+   "y": 216
+  },
+  "shadowWidth": 157
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "frameWidth": 142,
+ "frameHeight": 133,
+ "anchor": {
+  "x": 71,
+  "y": 125,
+  "note": "จุดกึ่งกลางเท้า วางตรงตำแหน่งมอนในเกม"
+ },
+ "animations": {
+  "roar": {
+   "frames": [
+    "roar_0.png",
+    "roar_1.png",
+    "roar_2.png",
+    "roar_3.png",
+    "roar_4.png",
+    "roar_5.png",
+    "roar_6.png",
+    "roar_7.png",
+    "roar_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false
+  },
+  "spin": {
+   "frames": [
+    "spin_0.png",
+    "spin_1.png",
+    "spin_2.png",
+    "spin_3.png",
+    "spin_4.png",
+    "spin_5.png",
+    "spin_6.png",
+    "spin_7.png",
+    "spin_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false
+  },
+  "attack": {
+   "frames": [
+    "attack_0.png",
+    "attack_1.png",
+    "attack_2.png",
+    "attack_3.png",
+    "attack_4.png",
+    "attack_5.png",
+    "attack_6.png",
+    "attack_7.png",
+    "attack_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false,
+   "hitFrame": 4
+  },
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 125,
+   "loop": true
+  },
+  "walk": {
+   "frames": [
+    "walk_0.png",
+    "walk_1.png",
+    "walk_2.png",
+    "walk_3.png",
+    "walk_4.png",
+    "walk_5.png",
+    "walk_6.png",
+    "walk_7.png",
+    "walk_8.png"
+   ],
+   "frameMs": 125,
+   "loop": true
+  },
+  "death": {
+   "frames": [
+    "death_0.png",
+    "death_1.png",
+    "death_2.png",
+    "death_3.png",
+    "death_4.png",
+    "death_5.png",
+    "death_6.png",
+    "death_7.png",
+    "death_8.png"
+   ],
+   "frameMs": 125,
+   "loop": false
+  }
+ }
+}

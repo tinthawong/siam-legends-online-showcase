@@ -1,0 +1,132 @@
+{
+ "frameWidth": 142,
+ "frameHeight": 132,
+ "anchor": {
+  "x": 74,
+  "y": 125,
+  "note": "จุดกึ่งกลางเท้า วางตรงตำแหน่งมอนในเกม"
+ },
+ "animations": {
+  "idle": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 200,
+   "loop": true
+  },
+  "r1": {
+   "frames": [
+    "r1_0.png",
+    "r1_1.png",
+    "r1_2.png",
+    "r1_3.png",
+    "r1_4.png",
+    "r1_5.png",
+    "r1_6.png",
+    "r1_7.png",
+    "r1_8.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "r2": {
+   "frames": [
+    "r2_0.png",
+    "r2_1.png",
+    "r2_2.png",
+    "r2_3.png",
+    "r2_4.png",
+    "r2_5.png",
+    "r2_6.png",
+    "r2_7.png",
+    "r2_8.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "r3": {
+   "frames": [
+    "r3_0.png",
+    "r3_1.png",
+    "r3_2.png",
+    "r3_3.png",
+    "r3_4.png",
+    "r3_5.png",
+    "r3_6.png",
+    "r3_7.png",
+    "r3_8.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "r4": {
+   "frames": [
+    "r4_0.png",
+    "r4_1.png",
+    "r4_2.png",
+    "r4_3.png",
+    "r4_4.png",
+    "r4_5.png",
+    "r4_6.png",
+    "r4_7.png",
+    "r4_8.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "r5": {
+   "frames": [
+    "r5_0.png",
+    "r5_1.png",
+    "r5_2.png",
+    "r5_3.png",
+    "r5_4.png",
+    "r5_5.png",
+    "r5_6.png",
+    "r5_7.png",
+    "r5_8.png"
+   ],
+   "frameMs": 110,
+   "loop": false
+  },
+  "walk": {
+   "frames": [
+    "idle_0.png",
+    "idle_1.png",
+    "idle_2.png",
+    "idle_3.png",
+    "idle_4.png",
+    "idle_5.png",
+    "idle_6.png",
+    "idle_7.png",
+    "idle_8.png"
+   ],
+   "frameMs": 200,
+   "loop": true
+  },
+  "attack": {
+   "frames": [
+    "r2_0.png",
+    "r2_1.png",
+    "r2_2.png",
+    "r2_3.png",
+    "r2_4.png",
+    "r2_5.png",
+    "r2_6.png",
+    "r2_7.png",
+    "r2_8.png"
+   ],
+   "frameMs": 90,
+   "loop": false,
+   "hitFrame": 5
+  }
+ }
+}
