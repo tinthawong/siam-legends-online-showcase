@@ -1,0 +1,180 @@
+/* หน้าเข้าเล่น / หน้าบัญชี (แพ็ก play_pack ของผู้ใช้ 2026-11-01 · จาก design-reference.html) · คลาสขึ้นต้น pl- ทั้งหมด กันชน CSS เดิมของ index.html */
+#login.pl-host { display: block; padding: 0; }
+.pl-root { --pl-ink: #3b1f14; --pl-ink2: #6a4630; --pl-cream: #f8eed6; position: absolute; inset: 0; overflow-x: hidden; overflow-y: auto; -webkit-overflow-scrolling: touch;
+  touch-action: pan-y; -webkit-user-select: text; user-select: text; font-family: Sarabun, "Noto Sans Thai", system-ui, sans-serif; color: #fbecc8; background: #140a08; }
+.pl-root *, .pl-ld * { box-sizing: border-box; }
+:where(.pl-root, .pl-md) :where(button, input) { margin: 0; font: inherit; letter-spacing: normal; text-transform: none; }
+.pl-root[hidden], .pl-root [hidden], .pl-md[hidden], .pl-md [hidden], .pl-ld[hidden] { display: none !important; }
+.pl-scene { position: relative; min-height: 100%; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 470px); align-items: center; gap: 32px;
+  padding: calc(72px + env(safe-area-inset-top, 0px)) max(28px, env(safe-area-inset-right, 0px)) calc(40px + env(safe-area-inset-bottom, 0px)) max(28px, env(safe-area-inset-left, 0px));
+  background: linear-gradient(90deg, rgba(14,6,24,.15), rgba(14,6,24,.1) 45%, rgba(14,6,24,.35)), linear-gradient(180deg, rgba(14,6,24,.25), transparent 30%, rgba(14,6,24,.45)), url(/ui/play/play_bg.jpg) left center / cover; }
+.pl-dust { position: absolute; inset: 0; overflow: hidden; pointer-events: none; }
+.pl-dust i { position: absolute; bottom: -10px; border-radius: 50%; background: radial-gradient(circle, #ffe7a0, rgba(255,190,80,0) 70%); animation: pl-dust linear infinite; }
+@keyframes pl-dust { from { transform: translateY(0); opacity: 0 } 15% { opacity: .9 } to { transform: translateY(-105vh); opacity: 0 } }
+
+.pl-lang { position: absolute; top: calc(16px + env(safe-area-inset-top, 0px)); right: max(20px, env(safe-area-inset-right, 0px)); z-index: 5; display: flex; border-radius: 999px; overflow: hidden;
+  background: rgba(26,10,6,.85); box-shadow: 0 0 0 1px rgba(246,196,74,.6), 0 6px 14px rgba(0,0,0,.45); }
+.pl-lang button { font-weight: 800; font-size: 14px; border: 0; background: none; color: #e2c896; padding: 8px 14px; cursor: pointer; min-height: 0; border-radius: 0; box-shadow: none; }
+.pl-lang button.on { background: linear-gradient(180deg, #ffe08a, #c8860a); color: #5a1606; }
+.pl-back { position: absolute; top: calc(16px + env(safe-area-inset-top, 0px)); left: max(20px, env(safe-area-inset-left, 0px)); z-index: 5; font-weight: 800; font-size: 14px; color: #ffe2a0;
+  text-decoration: none; padding: 8px 14px; border-radius: 999px; background: rgba(26,10,6,.7); box-shadow: 0 0 0 1px rgba(246,196,74,.45); }
+
+.pl-left { position: relative; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; min-width: 0; }
+.pl-logo { width: min(620px, 96%); filter: drop-shadow(0 12px 24px rgba(0,0,0,.55)); }
+.pl-tag { margin: -6px 0 0; font-size: clamp(17px, 2vw, 24px); font-weight: 800; color: #ffe2a0; text-shadow: 0 2px 0 #3a0c04, 0 0 14px rgba(0,0,0,.7); }
+.pl-online { display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 16px; border-radius: 999px; font-weight: 800; font-size: 14.5px; color: #fbecc8;
+  background: rgba(26,10,6,.78); box-shadow: 0 0 0 1px rgba(246,196,74,.5); }
+.pl-online i { width: 9px; height: 9px; border-radius: 50%; background: #5df07a; box-shadow: 0 0 8px #5df07a; animation: pl-bl 1.4s infinite; }
+@keyframes pl-bl { 50% { opacity: .35 } }
+.pl-dls { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+.pl-dl { height: 56px; display: flex; align-items: center; gap: 12px; padding: 0 20px; border-radius: 12px; text-decoration: none; color: #fff; transition: transform .12s, filter .15s; }
+.pl-dl:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.pl-dl span { display: flex; flex-direction: column; align-items: flex-start; line-height: 1.2; }
+.pl-dl b { font-size: 16px; white-space: nowrap; } .pl-dl small { font-size: 12px; white-space: nowrap; }
+.pl-dl.and { background: linear-gradient(180deg, #5ef08f, #2fcf6a); box-shadow: inset 0 1px 0 rgba(255,255,255,.45), 0 5px 0 #1d9a4c, 0 10px 18px rgba(0,0,0,.35); color: #0b2414; }
+.pl-dl.and small { color: #14532d; } .pl-dl.and img { width: 28px; }
+.pl-dl.win { background: linear-gradient(180deg, #2a8cf0, #0a66d6); box-shadow: inset 0 1px 0 rgba(255,255,255,.35), 0 5px 0 #0848a0, 0 10px 18px rgba(0,0,0,.35); }
+.pl-dl.win small { color: #d6e8ff; }
+
+.pl-panel { position: relative; justify-self: end; width: 100%; max-width: 470px; border-radius: 10px;
+  box-shadow: 0 0 0 2px #c8901c, 0 0 0 6px #4a1208, 0 0 0 8px #e9bd55, 0 22px 44px rgba(0,0,0,.6); }
+.pl-ph { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 14px 18px 12px; border-radius: 10px 10px 0 0;
+  background: linear-gradient(180deg, #a3231f, #6e1417); border-bottom: 3px solid #e9bd55; }
+.pl-ph h1 { margin: 0; font-size: 20px; color: #fff3c8; text-shadow: 0 2px 0 #3a0603; }
+.pl-ph .pl-srv { font-size: 13px; font-weight: 700; color: #ffd9a0; white-space: nowrap; }
+.pl-ph::after { content: ""; position: absolute; left: 50%; bottom: -11px; width: 18px; height: 18px; transform: translateX(-50%) rotate(45deg);
+  background: linear-gradient(135deg, #ffe08a, #c8860a); box-shadow: 0 0 0 2px #5a1606; }
+.pl-pb { padding: 22px 20px 16px; display: flex; flex-direction: column; gap: 14px; border-radius: 0 0 10px 10px; color: var(--pl-ink);
+  background: linear-gradient(rgba(248,238,214,.62), rgba(248,238,214,.62)), var(--pl-cream) url(/ui/play/kranok_cream_tile.jpg) 0 0 / 220px 220px; }
+.pl-acct { display: flex; flex-direction: column; gap: 14px; }
+.pl-who { display: flex; gap: 14px; align-items: center; }
+.pl-avw { flex: none; display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.pl-ava { position: relative; flex: none; width: 72px; height: 72px; border-radius: 10px; display: grid; place-items: center; border: 0; padding: 0; cursor: pointer; overflow: visible;
+  background: linear-gradient(180deg, #fffaf0, #f1e1bd); box-shadow: inset 0 0 0 2px #c9ab76, 0 2px 0 #b8975c; }
+.pl-ava .pl-def svg { width: 42px; display: block; }
+.pl-ava img { position: absolute; inset: 4px; width: calc(100% - 8px); height: calc(100% - 8px); object-fit: cover; border-radius: 7px; box-shadow: 0 0 0 1.5px #c9ab76; }
+.pl-ava:hover { box-shadow: inset 0 0 0 2px #c8901c, 0 0 0 2px #e9bd55, 0 2px 0 #b8975c; }
+.pl-ava .pl-cam { position: absolute; right: -9px; bottom: -9px; z-index: 2; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle at 35% 30%, #c9382c, #6e1417); box-shadow: 0 0 0 2px #f6c44a, 0 2px 4px rgba(0,0,0,.4); transition: transform .15s; }
+.pl-ava:hover .pl-cam { transform: scale(1.12); } .pl-ava .pl-cam svg { display: block; width: 14px; height: 14px; }
+.pl-ava.drag { box-shadow: inset 0 0 0 3px #2f8f5b; }
+.pl-ava.busy { opacity: .6; cursor: progress; }
+.pl-avdel { border: 0; background: none; font-size: 11.5px; font-weight: 700; color: #8a1408; cursor: pointer; text-decoration: underline; padding: 0; min-height: 0; box-shadow: none; }
+.pl-who h2 { margin: 0; font-size: 21px; color: var(--pl-ink); word-break: break-all; }
+.pl-badge { display: inline-block; margin: 3px 0 4px; padding: 1px 10px; border-radius: 999px; font-size: 12.5px; font-weight: 800; }
+.pl-badge.guest { background: #f2dfa6; color: #7a4d14; box-shadow: inset 0 0 0 1px #c8932f; }
+.pl-badge.g { background: #e8f4ea; color: #1f6a34; box-shadow: inset 0 0 0 1px #4fb86a; }
+.pl-uid { font-size: 12px; color: var(--pl-ink2); font-weight: 600; word-break: break-all; }
+.pl-start { position: relative; display: block; width: 100%; aspect-ratio: 1328 / 349; max-height: 120px; border: 0; padding: 0; cursor: pointer; box-shadow: none; border-radius: 0;
+  background: url(/ui/landing/btn_hero.webp) center / 100% 100% no-repeat; filter: drop-shadow(0 8px 12px rgba(80,20,0,.4)); animation: pl-glow 2.6s ease-in-out infinite; transition: transform .15s; }
+.pl-start:hover { transform: scale(1.02); } .pl-start:active { transform: scale(.98); }
+.pl-start:disabled { animation: none; filter: grayscale(.6) brightness(.85); cursor: not-allowed; transform: none; }
+@keyframes pl-glow { 50% { filter: drop-shadow(0 8px 12px rgba(80,20,0,.4)) drop-shadow(0 0 16px rgba(255,190,60,.8)); } }
+.pl-start .pl-pi { position: absolute; left: 23.5%; top: 63%; width: 10%; aspect-ratio: 1; transform: translate(-50%, -50%); display: grid; place-items: center; }
+.pl-start .pl-pi svg { width: 52%; }
+.pl-start b { position: absolute; left: 33%; right: 24%; top: 63%; transform: translateY(-50%); font-size: clamp(20px, 2.4vw, 27px); font-weight: 800; color: #fff; white-space: nowrap;
+  text-shadow: 0 2px 0 #7a2208, 0 0 3px #5a1606; text-align: center; }
+.pl-start.sm { max-height: 96px; width: 94%; align-self: center; }
+.pl-start.sm b { font-size: clamp(16px, 1.8vw, 21px); right: 20%; }
+.pl-box { padding: 12px 14px; border-radius: 8px; background: rgba(255,250,236,.75); box-shadow: inset 0 0 0 1px #d9bf8a; display: flex; flex-direction: column; gap: 10px; text-align: center; }
+.pl-box h3 { margin: 0; font-size: 15px; color: #6a1a0e; }
+.pl-gbtn { display: flex; align-items: center; gap: 0; width: 100%; height: 46px; border: 0; padding: 0; border-radius: 8px; overflow: hidden; cursor: pointer;
+  background: #1f1f1f; color: #fff; font-weight: 700; font-size: 15px; box-shadow: 0 3px 0 #000; }
+.pl-gbtn .pl-gi { width: 46px; height: 100%; display: grid; place-items: center; background: #fff; border: 2px solid #1f1f1f; border-radius: 8px 0 0 8px; }
+.pl-gbtn span:last-child { flex: 1; }
+.pl-gbtn:hover { filter: brightness(1.15); }
+.pl-gbtn:disabled, .pl-sbtn:disabled { opacity: .5; cursor: not-allowed; filter: grayscale(.5); }
+.pl-row2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.pl-row2.one { grid-template-columns: 1fr; }
+.pl-sbtn { height: 42px; border: 0; border-radius: 8px; font-weight: 800; font-size: 14.5px; cursor: pointer; transition: filter .15s; padding: 0 10px; }
+.pl-sbtn:hover { filter: brightness(1.06); }
+.pl-sbtn.acc { background: linear-gradient(180deg, #fff4d0, #f0d48a); color: #5a1606; box-shadow: inset 0 0 0 1px #c8932f, 0 2px 0 #a37a2a; }
+.pl-sbtn.out { background: #e9dcc2; color: #5a3a24; box-shadow: inset 0 0 0 1px #c9ab76, 0 2px 0 #b8975c; }
+.pl-note { margin: 0; font-size: 13px; line-height: 1.55; color: var(--pl-ink2); text-align: center; }
+.pl-msg { margin: 0; font-size: 13.5px; font-weight: 700; line-height: 1.5; text-align: center; color: #b3261e; }
+.pl-msg:empty { display: none; }
+.pl-msg.ok { color: #1f6a34; }
+.pl-foot { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 14px; font-size: 13px; font-weight: 700; padding-top: 10px; border-top: 1px dashed #c9ab76; }
+.pl-foot a { color: #6a1a0e; }
+.pl-ver { text-align: center; font-size: 12px; color: var(--pl-ink2); margin-top: -6px; }
+.pl-lh { margin: 0; text-align: center; font-size: 20px; color: #8a1408; }
+.pl-login { display: flex; flex-direction: column; gap: 12px; }
+.pl-lf { display: flex; flex-direction: column; gap: 10px; }
+.pl-lf label, .pl-mb label { display: flex; flex-direction: column; gap: 4px; font-size: 13.5px; font-weight: 800; color: #6a1a0e; }
+.pl-lf input, .pl-mb input { width: 100%; font-size: 15px; height: 42px; padding: 0 12px; border-radius: 8px; border: 0; background: #fffaf0; color: var(--pl-ink, #3b1f14);
+  box-shadow: inset 0 0 0 1.5px #c9ab76; outline: none; -webkit-user-select: text; user-select: text; }
+.pl-lf input:focus, .pl-mb input:focus { box-shadow: inset 0 0 0 2px #c8901c, 0 0 0 3px rgba(246,196,74,.35); }
+.pl-or { display: flex; align-items: center; gap: 10px; font-size: 12.5px; font-weight: 700; color: var(--pl-ink2); }
+.pl-or::before, .pl-or::after { content: ""; flex: 1; height: 1px; background: #c9ab76; }
+.pl-err { margin: 0; font-size: 13px; font-weight: 700; color: #b3261e; }
+.pl-ok { margin: 0; font-size: 13px; font-weight: 700; color: #1f6a34; }
+.pl-signup { align-self: center; border: 0; background: none; padding: 0; font-size: 13px; font-weight: 700; color: #6a1a0e; text-decoration: underline; cursor: pointer; min-height: 0; box-shadow: none; }
+
+/* หน้าต่าง (ตั้งรหัสผ่าน / ออกจากระบบ) */
+.pl-md { position: fixed; inset: 0; z-index: 65; display: grid; place-items: center; padding: 16px; background: rgba(14,6,4,.6); backdrop-filter: blur(2px); animation: pl-fin .2s;
+  font-family: Sarabun, "Noto Sans Thai", system-ui, sans-serif; -webkit-user-select: text; user-select: text; touch-action: auto; }
+@keyframes pl-fin { from { opacity: 0 } }
+.pl-mbox { width: min(420px, 100%); max-height: 100%; overflow: auto; border-radius: 10px; color: #3b1f14;
+  background: linear-gradient(rgba(248,238,214,.7), rgba(248,238,214,.7)), #f8eed6 url(/ui/play/kranok_cream_tile.jpg) 0 0 / 220px 220px;
+  box-shadow: 0 0 0 2px #c8901c, 0 0 0 6px #4a1208, 0 0 0 8px #e9bd55, 0 22px 44px rgba(0,0,0,.6); animation: pl-pop .25s cubic-bezier(.2,.8,.2,1); }
+@keyframes pl-pop { from { transform: scale(.92); opacity: 0 } }
+.pl-mh { display: flex; align-items: center; justify-content: space-between; padding: 12px 16px; background: linear-gradient(180deg, #a3231f, #6e1417); border-bottom: 3px solid #e9bd55; }
+.pl-mh h3 { margin: 0; font-size: 17px; color: #fff3c8; }
+.pl-mx { width: 30px; height: 30px; min-height: 0; border-radius: 50%; border: 0; padding: 0; cursor: pointer; font-weight: 800; color: #5a1606;
+  background: linear-gradient(180deg, #ffe08a, #c8860a); box-shadow: 0 0 0 2px #5a1606; }
+.pl-mb { padding: 16px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; line-height: 1.6; }
+.pl-mb p { margin: 0; }
+.pl-mb .pl-row2 { margin-top: 4px; }
+
+/* หน้าโหลดเกม (หลังกดเริ่มเกม) */
+.pl-ld { position: fixed; inset: 0; z-index: 55; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+  padding: 4vh 16px calc(4vh + env(safe-area-inset-bottom, 0px)); font-family: Sarabun, "Noto Sans Thai", system-ui, sans-serif;
+  background: linear-gradient(180deg, rgba(14,6,4,.35), transparent 30%, transparent 55%, rgba(14,6,4,.85)), #140a08 url(/ui/play/loading_bg.jpg) center 35% / cover; animation: pl-fin .4s; transition: opacity .5s; }
+.pl-ld.out { opacity: 0; pointer-events: none; }
+.pl-ld .pl-llogo { width: min(440px, 62%); filter: drop-shadow(0 10px 20px rgba(0,0,0,.6)); animation: pl-floaty 5s ease-in-out infinite; }
+@keyframes pl-floaty { 50% { transform: translateY(-8px) } }
+.pl-lbot { width: min(720px, 100%); display: flex; flex-direction: column; align-items: center; gap: 10px; }
+.pl-lbar { position: relative; width: 100%; height: 18px; border-radius: 999px; background: rgba(26,10,6,.85); box-shadow: inset 0 0 0 1.5px #c8901c, 0 0 0 3px #4a1208, 0 6px 16px rgba(0,0,0,.5); }
+.pl-lbar span { position: absolute; right: 10px; top: 50%; transform: translateY(-50%); font-size: 12px; font-weight: 800; color: #fff3c8; text-shadow: 0 1px 2px #000; }
+.pl-lbar i { display: block; height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, #c8860a, #ffe08a, #c8860a); box-shadow: 0 0 10px rgba(255,200,80,.7); transition: width .25s; }
+.pl-ld p { margin: 0; font-weight: 700; color: #ffe2a0; text-shadow: 0 1px 3px #000; }
+.pl-ld .pl-tip { font-weight: 600; font-size: 14px; color: #f3dfb4; text-align: center; min-height: 1.5em; transition: opacity .3s; }
+.pl-ld .pl-tip b { padding: 1px 8px; border-radius: 999px; background: #8f1a10; color: #ffe2a0; font-size: 12px; margin-right: 4px; }
+
+/* แอนิเมชันเปิดหน้า */
+@keyframes pl-upIn { from { opacity: 0; transform: translateY(22px); filter: blur(5px) } to { opacity: 1; transform: none; filter: none } }
+@keyframes pl-logoIn { 0% { opacity: 0; transform: scale(.85); filter: blur(10px) brightness(2) } 100% { opacity: 1; transform: none; filter: drop-shadow(0 12px 24px rgba(0,0,0,.55)) } }
+@keyframes pl-panelIn { from { opacity: 0; transform: translateX(40px) scale(.97) } to { opacity: 1; transform: none } }
+.pl-root:not(.ready) .pl-left > *, .pl-root:not(.ready) .pl-panel { opacity: 0; }
+.pl-root.ready .pl-logo { animation: pl-logoIn 1s cubic-bezier(.2,.8,.2,1) both; }
+.pl-root.ready .pl-left > *:not(.pl-logo) { animation: pl-upIn .7s cubic-bezier(.2,.8,.2,1) both; }
+.pl-root.ready .pl-left > :nth-child(2) { animation-delay: .35s } .pl-root.ready .pl-left > :nth-child(3) { animation-delay: .5s } .pl-root.ready .pl-left > :nth-child(4) { animation-delay: .65s }
+.pl-root.ready .pl-panel { animation: pl-panelIn .8s .25s cubic-bezier(.2,.8,.2,1) both; }
+
+@media (max-width: 900px) {
+  .pl-scene { grid-template-columns: minmax(0, 1fr); gap: 14px; padding-top: calc(70px + env(safe-area-inset-top, 0px)); align-content: start; }
+  .pl-panel { justify-self: center; order: 3; }
+  .pl-left { display: contents; }
+  .pl-logo { width: min(420px, 90%); order: 1; justify-self: center; }
+  .pl-tag { order: 2; text-align: center; }
+  .pl-online { order: 4; justify-self: center; }
+  .pl-dls { order: 5; }
+}
+@media (max-width: 480px) { .pl-row2 { grid-template-columns: 1fr; } .pl-dl { width: 100%; } .pl-dls { width: 100%; } .pl-logo { width: min(300px, 80%); } }
+/* มือถือแนวนอน (จอเตี้ย): โลโก้เล็กลง กล่องบัญชีขึ้นมาใกล้ด้านบน */
+@media (max-height: 520px) { .pl-scene { padding-top: calc(60px + env(safe-area-inset-top, 0px)); padding-bottom: 20px; gap: 10px; } .pl-logo { width: auto; max-width: 80%; max-height: 30vh; } .pl-tag { font-size: 16px; } }
+@media (max-height: 520px) and (min-width: 640px) {   /* มือถือแนวนอน: ซ้ายโลโก้ ขวากล่องบัญชี ปุ่มเริ่มเกมเห็นตั้งแต่เปิดหน้า */
+  .pl-scene { grid-template-columns: minmax(0, 1fr) minmax(0, 400px); align-items: start; gap: 18px; }
+  .pl-left { display: flex; gap: 8px; } .pl-panel { justify-self: end; order: 0; }
+  .pl-logo { max-height: 34vh; } .pl-dl { height: 46px; padding: 0 14px; } .pl-dl b { font-size: 14px; }
+  .pl-pb { padding: 16px 16px 12px; gap: 10px; } .pl-acct { gap: 10px; } .pl-start { max-height: 90px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .pl-root *, .pl-root *::before, .pl-root *::after, .pl-ld * { animation: none !important; transition: none !important; }
+  .pl-root:not(.ready) .pl-left > *, .pl-root:not(.ready) .pl-panel { opacity: 1; }
+}
+/* แบนเนอร์ติดตั้งเกม (pwaInstall) บนหน้านี้: ชิดล่างสุด ไม่บังปุ่มเริ่มเกม · เว้นที่ท้ายหน้าให้เลื่อนพ้นแบนเนอร์ได้ */
+@media (max-width: 900px), (max-height: 520px) {
+  #login.pl-host #pwa-install { bottom: max(8px, env(safe-area-inset-bottom)); }
+  .pl-scene { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+}

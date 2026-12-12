@@ -1,0 +1,259 @@
+/* หน้าต่างแผนที่โลกใหม่ (ค่าเริ่มต้น · ?worldmap=0 = แบบเดิม) — ทุกกฎอยู่ใต้ .wm2 ไม่กระทบแผนที่เดิม · หน้าตาทั้งหมดผ่านตัวแปร --wm-* */
+.wm2 {
+  --wm-red: #8e2327; --wm-red-d: #3b0e12;
+  --wm-gold: var(--gold, #e8bb5c); --wm-gold-h: var(--gold-lite, #fbe3a0); --wm-gold-s: var(--gold-deep, #a8782a);
+  --wm-navy: #17264a; --wm-navy-d: #0e1830; --wm-cream: #f3e6c4; --wm-ink: #2a0d10;
+  --wm-sea: #1a6fb0; --wm-bg: #0b1224;
+  --wm-font: var(--font, Sarabun, system-ui, sans-serif); --wm-font-title: var(--font-title, var(--wm-font));
+  --wm-label-fs: 13px; --wm-label-sub-fs: 11px; --wm-node: 30px; --wm-hit: 48px; --wm-btn: 44px;
+  --wm-z: var(--z-wm, 7);
+  /* ขนาดหน้าต่าง: กว้างไม่เกิน --wm-maxw · สูงไม่เกิน --wm-maxh (รวมกรอบ) · ช่องภาพคงสัดส่วนภาพ (--wm-aspect ตั้งจากขนาดภาพใน TS) ไม่มีแถบว่างข้างภาพ */
+  --wm-maxw: 86vw; --wm-maxh: 88vh;
+  --wm-aspect: 1.2231;
+  --wm-side: 0px; --wm-gap: 0px; --wm-tabs-h: 54px; --wm-extra-y: 0px;   /* จอกว้างมีแผงข้าง (ดู media ท้ายไฟล์) */
+  --wm-head-mt: var(--win-header-mt); --wm-body-mt: 6px;                /* ช่องว่างเหนือหัว / เหนือเนื้อหา (กำหนดเองที่นี่ ไม่ใช้ค่าจาก index.html ตามขนาดจอ) */
+  --wm-chrome-x: 50px;                                   /* เส้นกรอบซ้าย+ขวา (23+23) + padding 2+2 */
+  --wm-chrome-y: calc(71px + var(--wm-head-mt) + var(--fl-hh, 56px) + var(--wm-body-mt) + var(--wm-tabs-h) + var(--wm-extra-y));   /* กรอบบน+ล่าง 67 + padding 4 + ช่องเหนือหัว + หัว + ช่องเหนือเนื้อหา */
+  --wm-vw: max(140px, min(calc(var(--wm-maxw) - var(--wm-chrome-x) - var(--wm-side) - var(--wm-gap)), calc((var(--wm-maxh) - var(--wm-chrome-y)) * var(--wm-aspect))));
+}
+@supports (height: 1dvh) { .wm2 { --wm-maxh: 88dvh; } }
+/* กรอบหน้าต่างใช้ชุดเดียวกับหน้าอื่น (.window.frame-lacquer จาก index.html + ภาพ ui/settings-frame) · ที่นี่ปรับเฉพาะขนาด/ตำแหน่ง: ลอยกลางจอ สัดส่วนตามภาพแผนที่ */
+#map-panel.wm2.frame-lacquer {
+  left: 50%; top: calc(50% + var(--fl-top-room, 56px) / 2); bottom: auto; transform: translate(-50%, -50%); z-index: var(--wm-z);
+  width: calc(var(--wm-vw) + var(--wm-chrome-x) + var(--wm-side) + var(--wm-gap)); max-width: none; height: auto; max-height: none;
+  padding: 2px;   /* ทับ padding ของกฎ #map-panel เดิมใน index.html (8/10/10) ให้เท่าหน้าต่างอื่น */
+  font-family: var(--wm-font); color: var(--wm-cream);
+}
+#map-panel.wm2[hidden] { display: none; }
+#map-panel.wm2 > .bag-head:not(.fl-head), #map-panel.wm2 > .wm-frame { display: none; }   /* ของเดิมซ่อน (ยังอยู่ใน DOM: ปิดแฟล็ก = กลับมาเหมือนเดิม) */
+.wm2 *, .wm2 *::before, .wm2 *::after { box-sizing: border-box; }
+#map-panel.wm2 .fl-body { flex: none; overflow: hidden; margin: var(--wm-body-mt) 0 0; padding: 0; }   /* ใช้ ID เพื่อชนะกฎ .frame-lacquer ใน index.html ไม่ว่าลำดับการโหลด CSS */
+#map-panel.wm2 .fl-foot { display: none; }
+/* ฉากเกมด้านหลังมืดลง (สร้างจาก TS ใต้ body เมื่อเปิดหน้าต่าง) */
+.wm-backdrop { position: fixed; inset: 0; z-index: var(--z-win, 6); background: rgba(8, 4, 2, 0.58); pointer-events: none; }   /* ไม่รับการแตะ: แตะผ่านไปยังเกมเหมือนหน้าต่างอื่น */
+.wm-backdrop[hidden] { display: none; }
+
+.wm2 .wm-view { position: relative; flex: none; width: var(--wm-vw); height: calc(var(--wm-vw) / var(--wm-aspect)); overflow: hidden; background: var(--wm-sea); touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+.wm2 .wm-view.drag { cursor: grabbing; }
+.wm2 .wm-stage { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+.wm2 .wm-stage img { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; pointer-events: none; }
+.wm2 svg.wm-route { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.wm2 .wm-seg { fill: none; stroke-linecap: round; stroke-width: 5; stroke-dasharray: 2 11; filter: drop-shadow(0 0 1.5px #000); }
+.wm2 .wm-seg.up { stroke: #fff6dc; } .wm2 .wm-seg.done { stroke: #ffd45c; } .wm2 .wm-seg.hub { stroke: #ffe27a; stroke-width: 6; }
+.wm2 .wm-seg.cur { stroke: #ffd45c; animation: wm-march 1s linear infinite; }
+@keyframes wm-march { to { stroke-dashoffset: -26; } }
+
+.wm2 .wm-node { position: absolute; width: 0; height: 0; transform: scale(var(--iz, 1)); transform-origin: 0 0; }
+.wm2 .wm-hit { position: absolute; left: calc(var(--wm-hit) / -2); top: calc(var(--wm-hit) / -2); width: var(--wm-hit); height: var(--wm-hit); border: 0; background: transparent; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.wm2 .wm-dot { position: absolute; left: 50%; top: 50%; width: var(--wm-node); height: var(--wm-node); transform: translate(-50%, -50%); border-radius: 50%; display: grid; place-items: center; font-weight: 700; font-size: 14px; color: var(--wm-ink);
+  background: radial-gradient(circle at 35% 30%, #fff3c4, var(--wm-gold) 55%, var(--wm-gold-s)); border: 2px solid var(--wm-ink); box-shadow: 0 0 0 2px var(--wm-gold-h), 0 2px 6px #000a; transition: transform .15s; }
+.wm2 .wm-hit:hover .wm-dot, .wm2 .wm-node.sel .wm-dot { transform: translate(-50%, -50%) scale(1.18); }
+.wm2 .wm-node.hub .wm-dot { background: radial-gradient(circle at 35% 30%, #ff9a8c, #c9272d 55%, #7a1015); color: #fff; border-radius: 8px; transform: translate(-50%, -50%) rotate(45deg); }
+.wm2 .wm-node.hub .wm-dot span { transform: rotate(-45deg); }
+.wm2 .wm-node.hub .wm-hit:hover .wm-dot, .wm2 .wm-node.hub.sel .wm-dot { transform: translate(-50%, -50%) rotate(45deg) scale(1.18); }
+.wm2 .wm-node.cleared .wm-dot { background: radial-gradient(circle at 35% 30%, #d8f5c8, #6fbf6a 55%, #2f7a3a); }
+.wm2 .wm-node.far .wm-dot { filter: saturate(.35) brightness(.8); }
+.wm2 .wm-node.here .wm-dot::after { content: ""; position: absolute; inset: -9px; border-radius: 50%; border: 2px solid #fff; animation: wm-ping 1.6s ease-out infinite; }
+@keyframes wm-ping { from { transform: scale(.7); opacity: 1; } to { transform: scale(1.5); opacity: 0; } }
+.wm2 .wm-lab { position: absolute; white-space: nowrap; pointer-events: none; text-align: center; padding: 3px 9px 4px; border-radius: 7px; background: linear-gradient(#1c2d57, var(--wm-navy-d)); border: 2px solid var(--wm-gold); box-shadow: 0 2px 5px #000a; line-height: 1.15; }
+.wm2 .wm-lab b { display: block; font-size: var(--wm-label-fs); font-weight: 700; color: #fff; }
+.wm2 .wm-lab i { display: block; font-style: normal; font-size: var(--wm-label-sub-fs); color: var(--wm-gold); font-weight: 600; }
+.wm2 .wm-node.hub .wm-lab { background: linear-gradient(#a82a2f, #5a1216); }
+.wm2 .wm-node.far .wm-lab { opacity: .75; }
+.wm2 .wm-stage.nolab .wm-lab { display: none; }
+.wm2 .wm-stage.nolab .wm-node.sel .wm-lab, .wm2 .wm-stage.nolab .wm-node.here .wm-lab { display: block; }
+.wm2 .wm-lab.b { left: 0; top: 22px; transform: translateX(-50%); } .wm2 .wm-lab.t { left: 0; bottom: 22px; transform: translateX(-50%); }
+.wm2 .wm-lab.l { right: 22px; top: -18px; } .wm2 .wm-lab.r { left: 22px; top: -18px; }
+.wm2 .wm-pin { position: absolute; transform: scale(var(--iz, 1)) translate(-50%, -100%); transform-origin: 0 0; background: #e33; color: #fff; font-weight: 700; font-size: 12px; padding: 2px 9px; border-radius: 12px; border: 2px solid #fff; pointer-events: none; box-shadow: 0 2px 6px #000a; animation: wm-bob 1.4s ease-in-out infinite; white-space: nowrap; margin-top: -26px; }
+.wm2 .wm-pin::after { content: ""; position: absolute; left: 50%; bottom: -8px; transform: translateX(-50%); border: 5px solid transparent; border-top-color: #fff; }
+@keyframes wm-bob { 50% { margin-top: -30px; } }
+
+.wm2 .wm-zoom { position: absolute; right: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 6px; z-index: 4; }
+.wm2 .wm-zoom button { width: var(--wm-btn); height: var(--wm-btn); border-radius: 10px; border: 2px solid var(--wm-gold); background: linear-gradient(#4a1519, #2a0c0f); color: var(--wm-gold-h); font-size: 22px; font-weight: 700; cursor: pointer; padding: 0; }
+.wm2 .wm-card { position: absolute; left: 50%; bottom: 12px; transform: translate(-50%, 130%); width: min(420px, calc(100% - 24px)); padding: 12px 14px 14px; border-radius: 14px; background: linear-gradient(#f7edd0, #e7d6aa); color: var(--wm-ink); border: 3px solid var(--wm-gold-s); box-shadow: 0 0 0 2px var(--wm-red), 0 10px 28px #000b; transition: transform .22s ease; z-index: 5; visibility: hidden; }
+.wm2 .wm-card.on { transform: translate(-50%, 0); visibility: visible; }
+.wm2 .wm-card h3 { margin: 0; padding-right: 40px; font-family: var(--wm-font-title); font-size: 19px; color: var(--wm-red); }
+.wm2 .wm-card .lv { display: inline-block; margin: 4px 0 6px; font-weight: 700; font-size: 13px; padding: 1px 9px; border-radius: 10px; background: var(--wm-navy); color: var(--wm-gold-h); }
+.wm2 .wm-card .tag { margin-left: 6px; font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 10px; background: #2f7a3a; color: #fff; }
+.wm2 .wm-card .tag.warn { background: #b34a14; } .wm2 .wm-card .tag.here { background: #c9272d; }
+.wm2 .wm-card p { margin: 2px 0 8px; font-size: 14px; line-height: 1.4; }
+.wm2 .wm-card .why { margin: -2px 0 8px; font-size: 13px; font-weight: 700; color: #7a1d12; }
+.wm2 .wm-row { display: flex; gap: 8px; }
+.wm2 .wm-btn { flex: 1; min-height: 46px; border-radius: 10px; border: 2px solid var(--wm-ink); font: 700 15px var(--wm-font); cursor: pointer; color: var(--wm-ink); background: linear-gradient(#ffe08a, #e0a431); padding: 0 10px; }
+.wm2 .wm-btn.warp { background: linear-gradient(#cfe9ff, #5fa3e0); } .wm2 .wm-btn.warp.poor { opacity: .6; } .wm2 .wm-btn.warp.armed { background: linear-gradient(#ffb199, #e0592f); color: #fff; }
+.wm2 .wm-btn.s { flex: none; min-width: 84px; background: linear-gradient(#5a1b20, #2a0c0f); color: var(--wm-cream); }
+.wm2 .wm-btn[disabled] { opacity: .5; cursor: default; }
+.wm2 .wm-card .x { position: absolute; right: 4px; top: 4px; width: var(--wm-btn); height: var(--wm-btn); border: 0; background: transparent; font-size: 20px; font-weight: 700; color: var(--wm-red); cursor: pointer; }
+.wm2 .wm-toast { position: absolute; left: 50%; top: 12px; transform: translateX(-50%); background: #0e1830f0; border: 2px solid var(--wm-gold); border-radius: 10px; padding: 6px 14px; font-weight: 700; opacity: 0; transition: opacity .2s; pointer-events: none; z-index: 6; max-width: calc(100% - 24px); text-align: center; }
+.wm2 .wm-toast.on { opacity: 1; }
+.wm2 button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+/* จอเตี้ย (แนวนอนมือถือ): ลดกรอบให้ช่องภาพใหญ่ที่สุดเท่าที่พอดี — ซ่อนลายยอด ลดหัว/ช่องว่าง */
+@media (max-height: 450px) {
+  .wm2 { --wm-maxh: calc(100vh - 12px); --wm-body-mt: 4px; --wm-tabs-h: 44px; }
+  #map-panel.wm2.frame-lacquer { --fl-hh: 36px; --fl-top-room: 0px; top: 50%; }
+  #map-panel.wm2 .fl-top, #map-panel.wm2 .fl-gem { display: none; }
+  #map-panel.wm2 .fl-title { font-size: 18px; } #map-panel.wm2 .fl-t2 { font-size: 12px; }
+}
+@supports (height: 1dvh) { @media (max-height: 450px) { .wm2 { --wm-maxh: calc(100dvh - 12px); } } }
+/* จอกว้างน้อย (กว้าง ≤ 560): ใช้ความกว้างเพิ่มเป็น 94vw ให้ช่องภาพใหญ่ขึ้น */
+@media (max-width: 560px) { .wm2 { --wm-maxw: 94vw; } }
+/* การ์ดบนจอเล็ก: เต็มความกว้างช่องภาพ ชิดล่าง · ซ่อนปุ่มซูมระหว่างเปิดการ์ด ไม่ให้ทับกัน */
+@media (max-width: 560px), (max-height: 450px) {
+  .wm2 .wm-card { width: calc(100% - 16px); bottom: 8px; padding: 8px 10px 10px; max-height: calc(100% - 16px); overflow: auto; }
+  .wm2 .wm-card h3 { font-size: 17px; }
+  .wm2 .wm-card p { font-size: 13px; margin-bottom: 6px; }
+  .wm2 .wm-view.card-on .wm-zoom { visibility: hidden; }
+}
+/* ลดการเคลื่อนไหว: ระบบ (prefers-reduced-motion) หรือค่าตั้งของเกม (body.reduce-motion) */
+@media (prefers-reduced-motion: reduce) { .wm2 *, .wm2 *::before, .wm2 *::after { animation: none !important; transition: none !important; } }
+body.reduce-motion .wm2 *, body.reduce-motion .wm2 *::before, body.reduce-motion .wm2 *::after { animation: none !important; transition: none !important; }
+
+/* ===== ดีไซน์ใหม่: แท็บ + แผงข้าง + สมุดมอน + ปุ่มกรอบทองเบเวล ===== */
+.wm2 button { font-family: inherit; }
+.wm2 [hidden] { display: none !important; }
+.wm2 .wm-tabs { display: flex; align-items: center; gap: 12px; height: var(--wm-tabs-h); padding: 4px 8px 6px; width: calc(var(--wm-vw) + var(--wm-side) + var(--wm-gap)); }
+.wm2 .wm-tab { position: relative; flex: none; height: 40px; padding: 0 20px; border: 0; border-radius: 12px 12px 6px 6px; font: 800 16px var(--wm-font); color: #6a2a16; white-space: nowrap; cursor: pointer;
+  background: linear-gradient(#fffdf4, #ecd9a8); box-shadow: inset 0 0 0 2px #fff, 0 0 0 2px #b8893a, 0 0 0 4px #fff3c8, 0 0 0 5px #7a5018; margin: 0 4px; }
+.wm2 .wm-tab.on { color: #fff3d0; text-shadow: 0 1px 0 #3a0608; background: linear-gradient(#e0403a, #8a1418); box-shadow: inset 0 0 0 2px #ffd9a055, inset 0 -3px 0 #0003, 0 0 0 2px #4a0a0c, 0 0 0 4px #ffe9a0, 0 0 0 5px #3a0c08; }
+.wm2 .wm-tab .sm { display: none; }
+.wm2 .wm-hint { margin-left: auto; font: 600 13px var(--wm-font); color: var(--wm-ink); opacity: .75; text-align: right; }
+.wm2 .wm-btn.wm-qw { flex: none; flex-grow: 0; margin-left: auto; min-height: 38px; height: 38px; padding: 0 14px; font-size: 15px; }
+.wm2 .wm-qw small { font-size: 12px; opacity: .75; margin-left: 3px; }
+.wm2 .wm-hint + .wm-qw { margin-left: 8px; }
+
+.wm2 .wm-page { position: relative; width: calc(var(--wm-vw) + var(--wm-side) + var(--wm-gap)); height: calc(var(--wm-vw) / var(--wm-aspect)); }
+.wm2.wm-dextab .wm-page { height: max(calc(var(--wm-vw) / var(--wm-aspect)), var(--wm-dex-h, 0px)); }
+.wm2 .wm-main { position: relative; display: flex; gap: var(--wm-gap); width: 100%; height: 100%; }
+
+/* ปุ่มหลัก: กรอบทองเบเวล */
+.wm2 .wm-btn { position: relative; flex: 1; min-height: 44px; margin: 5px; border: 0; border-radius: 12px; font: 800 15px var(--wm-font); color: #4a2606; text-shadow: 0 1px 0 #fff8; cursor: pointer; white-space: nowrap; padding: 0 12px; transition: transform .08s, filter .15s;
+  background: linear-gradient(#ffe98a, #e09a12); box-shadow: inset 0 0 0 2px #fff7, inset 0 -3px 0 #0002, 0 0 0 2px #6a3a08, 0 0 0 4px #ffe9a0, 0 0 0 5px #3a0c08, 0 6px 8px -2px #0007; }
+.wm2 .wm-btn:hover:not(:disabled) { filter: brightness(1.07) saturate(1.1); }
+.wm2 .wm-btn:active:not(:disabled) { transform: translateY(2px); }
+.wm2 .wm-btn.cream { color: #6a2a16; text-shadow: 0 1px 0 #fff; background: linear-gradient(#fffdf4, #efdcae); box-shadow: inset 0 0 0 2px #fff, inset 0 -3px 0 #b8893a30, 0 0 0 2px #9a6f22, 0 0 0 4px #fff3c8, 0 0 0 5px #7a5018, 0 6px 8px -2px #0006; }
+.wm2 .wm-btn.warp { color: #0e2a4a; background: linear-gradient(#cfe9ff, #5fa3e0); box-shadow: inset 0 0 0 2px #fff7, inset 0 -3px 0 #0002, 0 0 0 2px #1b4f86, 0 0 0 4px #d8ecff, 0 0 0 5px #0e2a4a, 0 6px 8px -2px #0007; }
+.wm2 .wm-btn.warp.poor { opacity: .65; }
+.wm2 .wm-btn.s { flex: none; min-width: 84px; color: var(--wm-cream); text-shadow: 0 1px 0 #000a; background: linear-gradient(#7a2018, #3a0c08); box-shadow: inset 0 0 0 2px #ffd9a044, inset 0 -3px 0 #0005, 0 0 0 2px #e0b24a, 0 0 0 4px #3a0c08; }
+.wm2 .wm-btn:disabled { color: #fff; text-shadow: 0 1px 0 #0002; cursor: not-allowed; opacity: 1; background: linear-gradient(#e4dcc4, #bfb496); box-shadow: inset 0 0 0 2px #fff5, 0 0 0 2px #8f866c, 0 0 0 4px #d8cfb4, 0 0 0 5px #6a6350; }
+.wm2 .wm-btn:focus-visible, .wm2 .wm-tab:focus-visible { outline: 3px solid #fff; outline-offset: 4px; }
+.wm2 .wm-row { gap: 10px; padding: 4px 6px 6px; flex-wrap: wrap; }
+.wm2 .wm-row .wm-btn { min-width: 0; flex: 1 1 110px; }
+.wm2 .wm-zoom button { width: var(--wm-btn); height: var(--wm-btn); border: 0; border-radius: 12px; background: linear-gradient(#7a2018, #3a0c08); color: #ffe9a8; box-shadow: inset 0 0 0 2px #ffd9a044, inset 0 -3px 0 #0005, 0 0 0 2px #e0b24a, 0 0 0 4px #3a0c08, 0 6px 8px -2px #000a; margin: 3px; }
+
+/* การ์ดโซน / แผงข้าง */
+.wm2 .wm-card { display: flex; flex-direction: column; }
+.wm2 .wm-cbody { flex: 1 1 auto; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 6px; padding-right: 2px; }
+.wm2 .wm-card .ph { display: flex; align-items: center; gap: 8px; padding-right: 36px; }
+.wm2 .wm-card .ph h3 { padding: 0; flex: 1; min-width: 0; font-size: 22px; line-height: 1.15; }
+.wm2 .wm-card .num { flex: none; width: 36px; height: 36px; border-radius: 50%; display: grid; place-items: center; font: 800 19px var(--wm-font); color: #1f3a14; background: #e8c23a; border: 3px solid #f0c24a; box-shadow: 0 0 0 2px var(--wm-ink); }
+.wm2 .wm-card .num[data-st="cleared"] { background: #6fc86a; } .wm2 .wm-card .num[data-st="far"] { background: #8a8272; color: #fff; } .wm2 .wm-card .num[data-st="hub"] { background: #c9272d; color: #fff; }
+.wm2 .wm-card .lvrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.wm2 .wm-card .lvrow .lv { margin: 0; } .wm2 .wm-card .lvrow .tag { margin-left: 0; }
+.wm2 .wm-card .sep { height: 2px; background: #d9c08a; flex: none; }
+.wm2 .wm-card .sec { font: 700 16px var(--wm-font-title); color: var(--wm-red); }
+.wm2 .wm-card .wm-note, .wm2 .wm-dex .wm-note { font-size: 13px; font-weight: 600; opacity: .75; }
+.wm2 .wm-mons { display: flex; flex-direction: column; gap: 6px; }
+.wm2 .mon, .wm2 .li { display: flex; align-items: center; gap: 9px; width: 100%; padding: 6px 9px; border-radius: 10px; background: #fffaf0; border: 2px solid #e3d3a8; text-align: left; color: var(--wm-ink); cursor: pointer; min-height: 48px; font: inherit; }
+.wm2 .mon:hover, .wm2 .li:hover:not(.on) { border-color: #c0302c; background: #fff3d6; } .wm2 .li.on { background: #ffe9b8; border-color: #c0302c; }
+.wm2 .ico { flex: none; width: 36px; height: 36px; border-radius: 10px; display: grid; place-items: center; font: 700 17px var(--wm-font-title); color: #3f8a34; background: radial-gradient(circle at 35% 30%, #fff7de, #e9d7a6); border: 2px solid #3b9be0; }
+.wm2 .ico.big { width: 84px; height: 76px; font-size: 38px; border-radius: 14px; border-width: 3px; }
+.wm2 .mi { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.wm2 .mt { display: flex; justify-content: space-between; gap: 6px; align-items: baseline; } .wm2 .mt b { font-size: 15px; } .wm2 .mt small, .wm2 .mc small { font-size: 12px; font-weight: 600; opacity: .7; }
+.wm2 .mc { display: flex; align-items: center; gap: 4px; }
+.wm2 .chip { width: 22px; height: 22px; border-radius: 6px; display: inline-grid; place-items: center; font: 700 12px var(--wm-font-title); color: #8a6d4a; background: #fff6dc; border: 2px solid #8a6d4a; }
+.wm2 .wm-card .why { color: #7a1d12; font-size: 13px; font-weight: 700; }
+
+/* หน้าต่างย่อย (ยืนยันวาป / วาปด่วน) */
+.wm2 .wm-modal { position: absolute; inset: 0; z-index: 20; display: flex; align-items: center; justify-content: center; padding: 14px; background: rgba(26, 10, 10, .72); }
+.wm2 .wm-mdl { width: min(440px, 100%); max-height: 100%; display: flex; flex-direction: column; border-radius: 14px; overflow: hidden; background: var(--wm-cream); color: var(--wm-ink); border: 3px solid #e8c872; box-shadow: 0 0 0 3px #3a0c08, 0 16px 36px #000a; }
+.wm2 .wm-mdl .t { flex: none; padding: 10px 16px; font: 700 20px var(--wm-font-title); color: #fff3d0; background: linear-gradient(#a02024, #6a1014); border-bottom: 3px solid #e0b24a; }
+.wm2 .wm-mdl .c { display: flex; flex-direction: column; gap: 10px; padding: 14px 16px 12px; font: 600 16px/1.45 var(--wm-font); min-height: 0; }
+.wm2 .wm-mdl .why { color: #7a1d12; font-weight: 700; font-size: 14px; }
+.wm2 .wm-mdl .wm-note { font-size: 13px; opacity: .75; }
+.wm2 .wl { display: flex; flex-direction: column; gap: 6px; overflow: auto; max-height: min(52vh, 380px); padding: 2px 4px; }
+.wm2 .wi { display: flex; align-items: center; gap: 10px; width: 100%; padding: 7px 10px; border-radius: 10px; background: #fffaf0; border: 2px solid #e3d3a8; text-align: left; color: var(--wm-ink); cursor: pointer; min-height: 48px; font: inherit; }
+.wm2 .wi:hover:not(:disabled) { border-color: #c0302c; background: #fff3d6; } .wm2 .wi:disabled { opacity: .55; cursor: not-allowed; }
+.wm2 .wi .n { flex: none; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: #6fc86a; border: 2px solid #f0c24a; font: 800 15px var(--wm-font); }
+.wm2 .wi .wt { flex: 1; min-width: 0; display: flex; flex-direction: column; } .wm2 .wi .wt small { font-size: 12px; opacity: .7; }
+.wm2 .wi .cost { font: 700 13px var(--wm-font); color: #8c2a22; white-space: nowrap; }
+
+/* สมุดมอนสเตอร์ & ดรอป */
+.wm2 .wm-dex { position: absolute; inset: 0; display: grid; grid-template-columns: 290px minmax(0, 1fr); border-radius: 12px; overflow: hidden; background: #fbf2da; color: var(--wm-ink); border: 2px solid var(--wm-gold-s); }
+.wm2 .wm-dex .wm-dl { display: flex; flex-direction: column; min-height: 0; border-right: 2px solid #d9c08a; }
+.wm2 .wm-dex .dlf { flex: none; padding: 8px; border-bottom: 2px solid #e3d3a8; }
+.wm2 .wm-dex .fc { width: 100%; min-height: 44px; padding: 0 12px; border-radius: 10px; border: 2px solid #b8893a; background: linear-gradient(#fffdf4, #f3e2b6); font: 700 15px var(--wm-font); color: #5a2a1a; }
+.wm2 .wm-dex .dll { flex: 1; min-height: 0; overflow: auto; padding: 8px; display: flex; flex-direction: column; gap: 6px; }
+.wm2 .wm-dex .wt { flex: 1; min-width: 0; display: flex; flex-direction: column; } .wm2 .wm-dex .wt b { font-size: 15px; } .wm2 .wm-dex .wt small { font-size: 12px; opacity: .7; }
+.wm2 .wm-dex .dd { min-width: 0; min-height: 0; overflow: auto; padding: 12px 16px; display: flex; flex-direction: column; gap: 10px; }
+.wm2 .wm-dex .dd .wm-btn { flex: none; align-self: flex-start; margin: 5px; }
+.wm2 .wm-dex .wm-back { display: none; }
+.wm2 .wm-dex .dhd { display: flex; align-items: center; gap: 14px; }
+.wm2 .wm-dex .dnm { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; } .wm2 .wm-dex .dnm b { font: 700 24px var(--wm-font-title); color: var(--wm-red); }
+.wm2 .wm-dex .lv { font-weight: 700; font-size: 13px; padding: 1px 9px; border-radius: 10px; background: var(--wm-navy); color: var(--wm-gold-h); }
+.wm2 .wm-dex .tag { font-size: 12px; font-weight: 700; padding: 1px 8px; border-radius: 10px; color: #fff; background: #b34a14; }
+.wm2 .wm-dex .stats { display: flex; flex-wrap: wrap; gap: 8px; }
+.wm2 .wm-dex .stat { min-width: 76px; padding: 5px 10px; border-radius: 9px; background: #fff6dc; border: 2px solid #e3d3a8; } .wm2 .wm-dex .stat i { display: block; font: 600 12px var(--wm-font); opacity: .7; font-style: normal; } .wm2 .wm-dex .stat b { font-size: 16px; }
+.wm2 .wm-dex .sec { font: 700 17px var(--wm-font-title); color: var(--wm-red); }
+.wm2 .wm-dex .dr { display: flex; align-items: center; gap: 10px; padding: 6px 0; border-bottom: 1.5px dashed #e3d3a8; }
+.wm2 .wm-dex .dt { flex: 1; min-width: 0; display: flex; flex-direction: column; } .wm2 .wm-dex .dt b { font-size: 15px; } .wm2 .wm-dex .dt small { font-size: 12px; opacity: .7; line-height: 1.3; }
+.wm2 .wm-dex .pc { flex: none; max-width: 46%; text-align: right; color: var(--wm-red); font-size: 14px; }
+
+/* ===== จัดวาง: แผงโซนติดแผนที่ตลอด =====
+   แนวนอน (PC / มือถือแนวนอน) = แผงข้างขวา · แนวตั้ง (มือถือ/แท็บเล็ต) = แผงใต้แผนที่ */
+#map-panel.wm2 .wm-card { position: static; flex: none; transform: none; visibility: visible; left: auto; bottom: auto; max-height: none; overflow: hidden; padding: 12px 12px 8px; }
+@media (orientation: landscape) and (min-width: 640px) {
+  .wm2 { --wm-side: 250px; --wm-gap: 8px; }
+  #map-panel.wm2 .wm-card { width: var(--wm-side); height: 100%; padding: 8px 8px 4px; }
+  .wm2 .wm-card .ph h3 { font-size: 18px; }
+}
+@media (orientation: landscape) and (min-width: 900px) and (min-height: 560px) {
+  .wm2 { --wm-side: 318px; --wm-gap: 10px; }
+  #map-panel.wm2 .wm-card { padding: 12px 12px 8px; }
+  .wm2 .wm-card .ph h3 { font-size: 22px; }
+}
+/* แนวตั้ง: แผนที่อยู่บน แผงอยู่ล่าง (เผื่อความสูงแผง 170px ไว้ในสูตรขนาดหน้าต่าง) */
+@media not all and (orientation: landscape) , (max-width: 639px) {
+  .wm2 { --wm-extra-y: 178px; --wm-ch: clamp(170px, calc(var(--wm-maxh) - var(--wm-chrome-y) + var(--wm-extra-y) - var(--wm-vw) / var(--wm-aspect) - 8px), 340px); }
+  .wm2 .wm-main { flex-direction: column; gap: 8px; }
+  .wm2 .wm-page { height: calc(var(--wm-vw) / var(--wm-aspect) + 8px + var(--wm-ch)); }
+  #map-panel.wm2 .wm-card { width: 100%; height: var(--wm-ch); }
+}
+/* จอแคบ: สมุดมอนเป็นรายการ → รายละเอียด (กดย้อนกลับได้) · ปุ่ม/แท็บกะทัดรัด */
+@media (max-width: 899px), (max-height: 559px) {
+  .wm2 .wm-dex { grid-template-columns: 1fr; }
+  .wm2 .wm-dex .dd { display: none; } .wm2 .wm-dex.det .wm-dl { display: none; } .wm2 .wm-dex.det .dd { display: flex; }
+  .wm2 .wm-dex .wm-back { display: inline-flex; align-items: center; justify-content: center; }
+  .wm2 .wm-dex .dhd { gap: 10px; } .wm2 .ico.big { width: 64px; height: 58px; font-size: 30px; }
+  .wm2 .wm-dex .dnm b { font-size: 20px; }
+  .wm2 .wm-tabs { gap: 8px; padding: 2px 4px 4px; }
+  .wm2 .wm-tab { height: 38px; padding: 0 12px; font-size: 15px; margin: 0 3px; }
+  .wm2 .wm-tab .lg { display: none; } .wm2 .wm-tab .sm { display: inline; }
+  .wm2 .wm-hint { display: none; }
+  .wm2 .wm-qw { margin-left: auto; padding: 0 10px; } .wm2 .wm-qw small { display: none; }
+  .wm2 .wm-btn { min-height: 40px; font-size: 14px; margin: 4px; }
+  .wm2 .wm-row .wm-btn { flex: 1 1 90px; }
+  .wm2 .mon, .wm2 .li { min-height: 44px; padding: 4px 8px; }
+  .wm2 .wm-card .wm-note { font-size: 12px; }
+}
+@media (max-width: 899px) and (min-width: 400px) { .wm2 .wm-tab .lg { display: inline; } .wm2 .wm-tab .sm { display: none; } }
+@media (max-height: 450px) { .wm2 .wm-card p { display: none; } .wm2 .wm-card .sec { font-size: 14px; } }
+
+.wm2 .wm-btn .sm { display: none; }
+@media (max-width: 899px), (max-height: 559px), (orientation: landscape) and (max-width: 1100px) {
+  .wm2 .wm-btn .lg { display: none; } .wm2 .wm-btn .sm { display: inline; }
+  .wm2 .wm-row { gap: 4px; padding: 2px 2px 4px; flex-wrap: nowrap; }
+  .wm2 .wm-row .wm-btn { flex: 1 1 0; padding: 0 4px; font-size: 13px; min-height: 38px; margin: 4px 3px; }
+  .wm2 .wm-dex .wm-btn .sm { display: none; } .wm2 .wm-dex .wm-btn .lg { display: inline; }
+  .wm2 .wm-mdl .wm-btn .sm { display: none; } .wm2 .wm-mdl .wm-btn .lg { display: inline; }
+}
+@media (orientation: landscape) and (min-width: 640px) and (max-width: 1100px) { .wm2 .wm-row { flex-wrap: wrap; } .wm2 .wm-row .wm-btn { flex: 1 1 70px; } }
+
+@media (orientation: landscape) and (max-height: 559px) {
+  .wm2 .wm-row { flex-wrap: nowrap; }
+  .wm2 .wm-row .wm-btn { flex: 1 1 0; padding: 0 2px; font-size: 12px; min-height: 36px; margin: 3px 2px; }
+}
+.wm2 .wi .wt { line-height: 1.25; } .wm2 .wi { height: auto; }
+
+.wm2 .ico.has-img { background: radial-gradient(circle at 50% 80%, #fff4cf, #ecd18a); padding: 2px; }
+.wm2 .ico img { max-width: 100%; max-height: 100%; width: auto; height: auto; image-rendering: pixelated; object-fit: contain; pointer-events: none; }

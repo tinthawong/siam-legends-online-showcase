@@ -1,0 +1,15 @@
+/* กรอบภาพแบบ 9-slice ใช้ร่วมกันได้ (การ์ดตัวละคร ฯลฯ) — ตั้งค่าที่องค์ประกอบเอง:
+   --ns-url    url(...) ของภาพกรอบ
+   --ns-slice  ค่า border-image-slice ของไฟล์ภาพ (เช่น "104 fill" หรือ "0 25 fill")
+   --ns-width  ความหนาที่วาดจริง (border-image-width)
+   --ns-bw     (ไม่ใส่ = เท่า --ns-width) ความหนาของ border จริงที่กินที่ในเลย์เอาต์
+   .frame-lacquer (หน้าตั้งค่า) ไม่เกี่ยว ยังใช้ของเดิม */
+.nineslice {
+  border-style: solid;
+  border-color: transparent;
+  border-width: var(--ns-bw, var(--ns-width));
+  border-image-source: var(--ns-url);
+  border-image-slice: var(--ns-slice);
+  border-image-width: var(--ns-width);
+  border-image-repeat: stretch;
+}

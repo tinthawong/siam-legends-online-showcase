@@ -1,0 +1,384 @@
+/* หน้าต่างสกิลใหม่ (ค่าเริ่มต้น · ?skillui=0 = ปิด) — ทุกกฎอยู่ใต้ .sk2 · กรอบหน้าต่าง/หัวป้าย/ปุ่มปิดใช้ .frame-lacquer เดิม (ไม่ตั้ง z-index เอง: ใช้ --z-win ของ .panel-pop)
+   ภาพ: client/public/ui/skill/window/*.webp (จากซิป skill_window_assets · ยืดทั้งใบ ยกเว้น ribbon/divider/footer ใช้ 9-slice ตาม README)
+   หน่วยขนาด: --s = 1px บนมือถือ · บน PC = --u (ย่อตามความสูง/กว้างจอ ไม่เกิน 1px) → ทุกขนาดเขียนเป็น calc(N * var(--s)) */
+.sk2 {
+  --u: min(1px, calc((100vh - 228px) / 584), calc((100vw - 100px) / 1012));
+  --s: 1px;
+  --sk-ink: #3a1f0a; --sk-ink2: #5b4328; --sk-red: #7a1b24; --sk-gold: #fbe3a0; --sk-cream: #f6e9c9;
+  font-family: var(--font-ui, Sarabun, system-ui, sans-serif); color: var(--sk-ink);
+}
+@supports (height: 1dvh) { .sk2 { --u: min(1px, calc((100dvh - 228px) / 584), calc((100vw - 100px) / 1012)); } }
+.sk2 *, .sk2 *::before, .sk2 *::after { box-sizing: border-box; }
+.sk2 button { font-family: inherit; -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none; }
+.sk2 button:focus-visible { outline: 3px solid #7a1b24; outline-offset: 2px; }
+
+/* ----- ตำแหน่ง/ขนาดหน้าต่าง (มือถือ/จอเล็ก: เหมือนหน้าตั้งค่า) ----- */
+#skill-panel.sk2.frame-lacquer {
+  width: min(480px, calc(100vw - 32px)); max-height: calc(100vh - var(--fl-top-room) - 14px); max-height: calc(100dvh - var(--fl-top-room) - 14px);
+  top: calc(50% + (var(--fl-top-room) - 14px) / 2); left: 50%; bottom: auto; transform: translate(-50%, -50%); padding: 2px;
+}
+#skill-panel.sk2 .fl-body { display: flex; flex-direction: column; min-height: 0; overflow: hidden; margin: 6px 0 0; padding: 2px 0 0; }
+.sk-wrap { display: flex; flex-direction: column; gap: 6px; flex: 1 1 auto; min-height: 0; }
+
+/* ----- แถวแรก: คลาส/เลเวล + แท็บขั้น ----- */
+.sk-top { flex: none; display: flex; flex-direction: column; gap: 6px; padding: 0 2px; }
+.sk-class { font: 700 17px/1.25 var(--font-ui, Sarabun, sans-serif); color: #5a1620; text-align: center; }
+.sk-tabs { display: flex; gap: 6px; }
+.sk-tab { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 15px 4px 3px; border: 0; cursor: pointer; display: flex; align-items: center; justify-content: center; gap: 4px;
+  background: url(/ui/skill/window/tab_inactive.webp) 0 0 / 100% 100% no-repeat; color: #f6e3bd; font-weight: 700; font-size: 14px; line-height: 1.1; white-space: nowrap; }
+.sk-tab.active { background-image: url(/ui/skill/window/tab_active.webp); color: #3a1c08; }
+.sk-tab.locked { background-image: url(/ui/skill/window/tab_locked.webp); color: #cdb98f; cursor: not-allowed; flex-direction: column; gap: 0; padding: 16px 4px 3px 26px; }
+.sk-tab.locked .sk-tab-t { font-size: 12px; line-height: 1; }
+.sk-tab small { font-size: 10.5px; font-weight: 600; line-height: 1; opacity: 0.95; }
+
+/* ----- ส่วนที่เลื่อนได้ ----- */
+.sk-scroll { flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; padding: 4px 6px 6px; display: flex; flex-direction: column; gap: 12px; scrollbar-width: thin; scrollbar-color: #c98a1c #f1e2c0; overscroll-behavior: contain; }
+.sk-left, .sk-mid { min-width: 0; }
+.sk-rib { margin: 0 0 8px; height: 28px; display: flex; align-items: center; justify-content: center; border: solid transparent; border-width: 0 23px;
+  border-image: url(/ui/skill/window/ribbon.webp) 0 70 fill / 0 23px 0 23px stretch; }
+.sk-rib span { font: 600 15px/1.2 Pridi, var(--font-title, serif); background: linear-gradient(#fff6d0, #f0c25a); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1px 0 #3a0810); white-space: nowrap; }
+
+/* ----- การ์ดท่าต่อสู้ / แผ่นติดตัว-บัฟ ----- */
+.sk-cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 3px 4px; }
+.sk-tiles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 3px 4px; }
+.sk-card, .sk-tile { position: relative; display: block; padding: 0; border: 0; background: none; cursor: pointer; text-align: center; container-type: inline-size; color: var(--sk-ink); }
+.sk-card { aspect-ratio: 136 / 190; }
+.sk-tile { aspect-ratio: 2.15; }   /* มือถือแคบ: สูงกว่าสัดส่วนต้นฉบับ 2.6 เล็กน้อยให้ชื่อ+ป้ายพอดี · ห้ามใส่ min-height (aspect-ratio จะดันความกว้างจนล้นคอลัมน์) */
+@media (min-width: 440px) { .sk-tile { aspect-ratio: 218 / 84; } }
+.sk-card::before, .sk-tile::before { content: ""; position: absolute; inset: 0; pointer-events: none; background: 0 0 / 100% 100% no-repeat; }
+.sk-card::before { background-image: url(/ui/skill/window/card_normal.webp); }
+.sk-tile::before { background-image: url(/ui/skill/window/tile_normal.webp); }
+.sk-card.locked::before { background-image: url(/ui/skill/window/card_locked.webp); }
+.sk-tile.locked::before { background-image: url(/ui/skill/window/tile_locked.webp); }
+/* ภาพ selected ใหญ่กว่า normal ~10px (วงเรืองนอกกรอบ): ให้ตัวการ์ด/แผ่นเท่าเดิม ยื่นวงเรืองออกนอกด้วย inset ติดลบ → เลย์เอาต์ไม่ขยับตอนเลือก */
+.sk-card.sel::before { inset: -0.85% -2.3%; background-image: url(/ui/skill/window/card_selected.webp); }
+.sk-tile.sel::before { inset: -2.25% -1.7%; background-image: url(/ui/skill/window/tile_selected.webp); }
+.sk-card.locked.sel::before, .sk-tile.locked.sel::before { inset: 0; filter: drop-shadow(0 0 3px #e2362f) drop-shadow(0 0 2px #ff8a78); }
+.sk-card:active, .sk-tile:active { transform: scale(0.97); }
+
+.sk-in { position: relative; display: flex; flex-direction: column; align-items: center; height: 100%; }
+.sk-card .sk-in { padding: 15cqw 7cqw 9cqw; gap: 2.2cqw; }
+.sk-card .sk-sock { width: 40cqw; }
+.sk-card .sk-txt { display: flex; flex-direction: column; align-items: center; gap: 1.2cqw; min-width: 0; max-width: 100%; }
+.sk-name { display: block; font-weight: 700; line-height: 1.15; color: var(--sk-ink); overflow-wrap: anywhere; }
+.sk-card .sk-name { font-size: max(12px, 10.6cqw); }
+.sk-sub { color: #6b5638; font-weight: 600; line-height: 1.1; }
+.sk-card .sk-sub { font-size: max(10.5px, 8.4cqw); }
+.sk-card .sk-pips { margin-top: 0.6cqw; }
+.sk-card .sk-tag { margin-top: auto; width: 68cqw; height: 22.6cqw; min-height: 21px; }
+.sk-card.locked .sk-name, .sk-tile.locked .sk-name { color: #5b4a30; }
+.sk-card.locked .sk-sub, .sk-tile.locked .sk-sub { color: #6f5f46; }
+
+.sk-tile .sk-in { display: grid; grid-template-columns: 23cqw minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; column-gap: 3.5cqw; align-items: center; justify-items: start; padding: 12cqw 8cqw 5cqw 10cqw; text-align: left; }
+.sk-tile .sk-sock { grid-row: 1 / 3; width: 100%; align-self: center; }
+.sk-tile .sk-txt { grid-column: 2; grid-row: 1; display: flex; flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 0 3cqw; min-width: 0; align-self: end; }
+.sk-tile .sk-name { font-size: max(12px, 6.5cqw); }
+.sk-tile .sk-sub { font-size: max(10.5px, 5.4cqw); }
+.sk-tile .sk-pips { display: none; }
+.sk-tile .sk-tag { grid-column: 2; grid-row: 2; width: 35cqw; height: 11.6cqw; min-width: 56px; min-height: 19px; align-self: start; margin-top: 0.5cqw; }
+
+/* ช่องไอคอน */
+.sk-sock { flex: none; aspect-ratio: 1; display: grid; place-items: center; background: url(/ui/skill/window/socket_unlearned.webp) 0 0 / 100% 100% no-repeat; }
+.has > .sk-in .sk-sock, .sk-detail.has .sk-sock { background-image: url(/ui/skill/window/socket_learned.webp); }
+.sk-ico { width: 62%; height: 62%; display: grid; place-items: center; color: #dccfae; }
+.has > .sk-in .sk-ico, .sk-detail.has .sk-ico { color: var(--sk-gold); }
+.sk-ico svg, .sk-ico img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+/* จุดระดับ: ทอง=บันทึกแล้ว เขียว=รอยืนยัน ว่าง=ยังไม่ได้ */
+.sk-pips { display: flex; justify-content: center; align-items: center; gap: 2px; }
+.sk-pip { flex: none; display: inline-block; width: max(11px, calc(15 * var(--s))); aspect-ratio: 1; background: url(/ui/skill/window/pip_navy.webp) 0 0 / 100% 100% no-repeat; }
+.sk-pip.gold { background-image: url(/ui/skill/window/pip_gold.webp); }
+.sk-pip.green { background-image: url(/ui/skill/window/pip_green.webp); }
+.sk-card .sk-pip { width: max(11px, 9cqw); }
+
+/* ป้ายสถานะ: เรียนแล้ว=แดง · เพิ่ม +n=เขียว · ยังไม่เรียน/ต้อง Lv.n=เทา */
+.sk-tag { display: grid; place-items: center; padding: 0 2px 1px; background: url(/ui/skill/window/tag_grey.webp) 0 0 / 100% 100% no-repeat; color: #f6ecd2; text-shadow: 0 1px 1px #2a1c0c;
+  font-weight: 700; font-size: max(10.5px, 8.6cqw); line-height: 1; white-space: nowrap; }
+.sk-tag.learned { background-image: url(/ui/skill/window/tag_red.webp); color: #ffe9b8; text-shadow: 0 1px 1px #3a0810; }
+.sk-tag.added { background-image: url(/ui/skill/window/tag_green.webp); color: #fff; text-shadow: 0 1px 1px #0d3a1b; }
+.sk-tag.locked { background-image: url(/ui/skill/window/tag_grey.webp); }
+.sk-tile .sk-tag { font-size: max(10.5px, 5.8cqw); }
+
+.sk-hint { margin: 8px 2px 0; font-size: 13px; line-height: 1.45; color: var(--sk-ink2); }
+.sk-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 2px 0; font-size: 12px; color: #6b5638; }
+.sk-lg { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.sk-lg .sk-pip { width: 14px; }
+.sk-empty { padding: 22px 12px; text-align: center; font-size: 15px; font-weight: 600; color: #6b5638; border: 2px dashed #c99a3a; border-radius: 12px; background: rgba(255, 250, 240, 0.6); }
+.sk-empty[hidden], .sk2 [hidden] { display: none !important; }
+
+/* ----- แผงรายละเอียด (มือถือ: กรอบแผ่นแนวนอน ติดล่าง) ----- */
+.sk-detail { flex: none; display: flex; flex-direction: column; gap: 4px; max-height: 52%; overflow: hidden; padding: 76px 34px 24px; background: url(/ui/skill/window/tile_normal.webp) 0 0 / 100% 100% no-repeat; }
+.sk-d-scroll { flex: 1 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 5px; scrollbar-width: thin; scrollbar-color: #c98a1c transparent; }
+.sk-d-top { display: flex; align-items: center; gap: 10px; }
+.sk-d-top .sk-sock { width: 38px; }
+.sk-d-head { display: flex; flex-direction: column; gap: 1px; min-width: 0; max-width: 42%; }   /* มือถือ: ชื่ออยู่ซีกซ้าย เลี่ยงยอดมงกุฎกลางกรอบ */
+.sk-d-name { font-size: 15.5px; line-height: 1.2; color: var(--sk-ink); }
+.sk-d-kind { font-size: 12px; font-weight: 700; color: var(--sk-red); }
+.sk-d-desc { margin: 0; font-size: 12.5px; line-height: 1.4; color: var(--sk-ink2); }
+.sk-div { display: none; height: 12px; border: solid transparent; border-width: 0 12px; border-image: url(/ui/skill/window/divider.webp) 0 60 fill / 0 12px 0 12px stretch; }
+.sk-d-rows { display: flex; flex-direction: column; gap: 4px; }
+.sk-row { display: grid; grid-template-columns: 1fr 1fr; gap: 0 8px; align-items: end; }
+.sk-row-l { grid-column: 1 / -1; font-size: 12px; font-weight: 700; color: var(--sk-ink2); }
+.sk-row-n, .sk-row-x { display: flex; flex-direction: column; }
+.sk-row small { font-size: 10.5px; font-weight: 600; color: #7a6646; }
+.sk-row b { font-size: 16px; line-height: 1.15; }
+.sk-row-n b { color: var(--sk-red); }
+.sk-row-x b { color: #25683a; }
+.sk-d-meta { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.sk-chip { display: inline-flex; align-items: baseline; gap: 4px; padding: 2px 8px; border: 1.5px solid #c99a3a; border-radius: 999px; background: rgba(255, 250, 240, 0.7); white-space: nowrap; }
+.sk-chip small { font-size: 10.5px; font-weight: 600; color: #7a6646; }
+.sk-chip b { font-size: 12.5px; color: var(--sk-ink); }
+.sk-d-notes { display: flex; flex-wrap: wrap; gap: 4px 10px; }
+.sk-note { font-size: 12px; font-weight: 600; color: #8a2a1a; }
+.sk-note::before { content: "• "; }
+.sk-d-lv { flex: none; margin-top: auto; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding-top: 2px; }
+.sk-d-lvmid { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.sk-d-lvtext { font-size: 13px; color: var(--sk-ink); }
+.sk-d-why { min-height: 14px; font-size: 11.5px; font-weight: 600; color: var(--sk-red); text-align: center; line-height: 1.2; }
+.sk-rbtn { flex: none; width: 48px; height: 48px; padding: 0 0 3px; border: 0; cursor: pointer; display: grid; place-items: center; color: #fff3d6; font-size: 28px; font-weight: 700; line-height: 1; text-shadow: 0 1px 2px #3a0810;
+  background: url(/ui/skill/window/btn_round_a.webp) 0 0 / 100% 100% no-repeat; transition: transform 80ms, filter 120ms; }
+.sk-rbtn.minus { background-image: url(/ui/skill/window/btn_round_b.webp); }
+.sk-rbtn:active:not(:disabled) { transform: scale(0.92); }
+.sk-rbtn:disabled { cursor: not-allowed; filter: grayscale(0.85) brightness(0.8); opacity: 0.55; }
+.sk-detail.none .sk-d-desc { color: #6b5638; }
+
+/* ----- แถบล่าง (กรมท่า): เหรียญแต้ม + รีเซ็ต/ยืนยัน · ข้อความสถานะ: แนวตั้งอยู่เหนือแถบ / PC+แนวนอน ซ้อนบนแถบ ----- */
+.sk-foot { order: 6; flex: none; display: grid; grid-template-columns: auto 1fr 1fr; align-items: center; gap: 6px; min-height: 58px; padding: 2px 0; border: solid transparent; border-width: 0 26px; border-image: url(/ui/skill/window/footer_bar.webp) 0 70 fill / 0 26px 0 26px stretch; color: var(--sk-cream); }
+.sk-coin { position: relative; width: 50px; height: 52px; margin-left: -8px; display: grid; place-items: center; background: url(/ui/skill/window/badge_points.webp) 0 0 / 100% 100% no-repeat; }
+.sk-coin b { font-size: 20px; line-height: 1; color: var(--sk-red); text-shadow: 0 1px 0 #fff3d0; }
+.sk-btns { display: contents; }
+.sk-status { order: 5; flex: none; display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline; gap: 0 8px; padding: 0 6px; min-height: 18px; font-size: 12.5px; font-weight: 600; line-height: 1.3; color: var(--sk-ink2); text-align: center; }
+.sk-status small { font-size: 11px; color: #8a7654; font-weight: 600; }
+.sk-status.pend .msg { color: #25683a; }
+.sk-btn { width: 100%; min-width: 0; height: 46px; min-height: 44px; padding: 0 2px; border: solid transparent; border-width: 0 14px; cursor: pointer; background: transparent; font-size: 15px; font-weight: 700; white-space: nowrap; transition: transform 80ms, filter 120ms; }
+.sk-btn.p { border-image: url(/ui/quest/tracker/btn_primary.webp) 0 42.5 0 42.5 fill / 0 30px 0 30px stretch; color: #4a2a05; text-shadow: 0 1px 0 #ffe9a8; }
+.sk-btn.s { border-image: url(/ui/quest/tracker/btn_secondary.webp) 0 35 0 35 fill / 0 25px 0 25px stretch; color: var(--sk-cream); }
+.sk-btn:active:not(:disabled) { transform: scale(0.96); }
+.sk-btn:disabled { cursor: not-allowed; filter: grayscale(0.7) brightness(0.85); opacity: 0.6; }
+
+@media (max-width: 380px) {
+  .sk-btn { font-size: 14px; border-width: 0 12px; }
+  .sk-foot { gap: 4px; border-width: 0 22px; border-image-width: 0 22px; } .sk-status { font-size: 12px; }
+}
+
+/* ----- จอเตี้ย (แนวนอนมือถือ ≤450px): ซ้าย=การ์ด/แผ่น (เลื่อน) ขวา=รายละเอียด · ซ่อนลายยอด เหมือนแผนที่โลก ----- */
+@media (max-height: 450px), (orientation: landscape) and (max-height: 719px) {
+  #skill-panel.sk2.frame-lacquer { --fl-top-room: 0px; width: min(860px, calc(100vw - 24px)); top: 50%; max-height: calc(100vh - 12px); max-height: calc(100dvh - 12px); }
+  #skill-panel.sk2 .fl-top, #skill-panel.sk2 .fl-gem { display: none; }
+  #skill-panel.sk2 .fl-body { margin-top: 2px; }
+  .sk-wrap { display: grid; grid-template-columns: minmax(0, 1fr) min(300px, 38%); grid-template-rows: auto minmax(0, 1fr) auto; gap: 6px 10px; }
+  .sk-top { grid-column: 1; grid-row: 1; flex-direction: row; align-items: center; justify-content: space-between; gap: 8px; }
+  .sk-class { text-align: left; font-size: 15px; white-space: nowrap; }
+  .sk-tabs { flex: none; gap: 4px; } .sk-tab { flex: none; width: 104px; }
+  .sk-scroll { grid-column: 1; grid-row: 2; }
+  .sk-left > .sk-rib { display: none; }
+  .sk-cards { grid-template-columns: repeat(3, minmax(0, 104px)); gap: 8px; justify-content: start; }
+  .sk-tile { aspect-ratio: 218 / 84; }
+  .sk-hint, .sk-legend { display: none; }
+  .sk-detail { grid-column: 2; grid-row: 1 / 3; max-height: none; min-height: 0; padding: 52px 30px 16px; }
+  .sk-foot { grid-column: 1 / -1; grid-row: 3; order: 0; display: flex; justify-content: space-between; gap: 10px; min-height: 54px; }
+  .sk-btns { display: flex; gap: 8px; } .sk-btn { width: auto; } .sk-btn.p { min-width: 100px; } .sk-btn.s { min-width: 84px; }
+  .sk-status { grid-column: 1 / -1; grid-row: 3; order: 0; z-index: 2; align-self: center; justify-content: flex-start; text-align: left; margin: 0 450px 0 74px; color: var(--sk-cream); pointer-events: none; }
+  .sk-status small { color: #c8b894; } .sk-status.pend .msg { color: #9bf0b0; }
+}
+
+/* ----- PC (≥1040×720): ซ้าย การ์ด 136×190 · กลาง แผ่น 218×84 · ขวา แผงรายละเอียด 330 (เลย์เอาต์ตามต้นแบบ ย่อด้วย --u ตามจอ) ----- */
+@media (min-width: 1040px) and (min-height: 720px) {
+  .sk2 { --s: var(--u); }
+  #skill-panel.sk2.frame-lacquer { width: calc(1012 * var(--u) + 78px); max-height: none; }   /* +16px = ช่องแถบเลื่อนคอลัมน์ซ้าย */
+  #skill-panel.sk2 .fl-body { overflow: visible; padding: 0 6px; }
+  .sk-wrap { display: grid; grid-template-columns: calc(432 * var(--s) + 16px) calc(218 * var(--s)) calc(330 * var(--s)); column-gap: calc(16 * var(--s)); row-gap: calc(10 * var(--s)); align-content: start; flex: none; }
+  .sk-top { grid-column: 1 / -1; flex-direction: row; align-items: center; justify-content: space-between; gap: calc(16 * var(--s)); min-height: calc(54 * var(--s)); padding: 0; }
+  .sk-class { font-size: calc(20 * var(--s)); text-align: left; }
+  .sk-tabs { flex: none; gap: calc(8 * var(--s)); }
+  .sk-tab { flex: none; width: calc(132 * var(--s)); min-width: 104px; height: calc(54 * var(--s)); min-height: 46px; padding-top: calc(15 * var(--s)); font-size: max(13px, calc(15 * var(--s))); }
+  .sk-tab.locked { flex-direction: row; align-items: center; gap: calc(4 * var(--s)); padding: calc(15 * var(--s)) 4px 3px calc(32 * var(--s)); } .sk-tab.locked .sk-tab-t { font-size: max(12px, calc(13 * var(--s))); }
+  .sk-tab small { font-size: max(11px, calc(11 * var(--s))); }
+  .sk-scroll { display: contents; }
+  .sk-left { grid-column: 1; grid-row: 2; } .sk-mid { grid-column: 2; grid-row: 2; }
+  /* คอลัมน์ซ้ายสูงไม่เกินกรอบรายละเอียด (450) · เกิน = เลื่อนในคอลัมน์ · เดิมแถบชุดสกิล + กล่องสาย/Mastery ดันหน้าต่างสูงเกินจอ ปุ่มยืนยันหลุดจอ เลื่อนไม่ได้ (ผู้ใช้แจ้ง 2026-11-15)
+     ขอบซ้าย 4px กันแสงการ์ดที่เลือก (ยื่นออกนอกการ์ด) ถูกตัด · scrollbar-gutter จองที่แถบเลื่อนไว้ ไม่ให้การ์ดขยับตอนแถบโผล่ */
+  .sk-left { max-height: calc(450 * var(--s)); overflow-x: hidden; overflow-y: auto; padding: 3px 0 0 4px; scrollbar-gutter: stable; scrollbar-width: thin; scrollbar-color: #c98a1c transparent; overscroll-behavior: contain; }
+  .sk-rib { height: calc(28 * var(--s)); margin-bottom: calc(8 * var(--s)); border-width: 0 calc(23 * var(--s)); border-image-width: 0 calc(23 * var(--s)) 0 calc(23 * var(--s)); }
+  .sk-rib span { font-size: max(13px, calc(15 * var(--s))); }
+  .sk-cards { grid-template-columns: repeat(3, calc(136 * var(--s))); gap: calc(12 * var(--s)); padding: calc(3 * var(--s)) 0; }
+  .sk-tiles { display: flex; flex-direction: column; gap: calc(8 * var(--s)); padding: calc(3 * var(--s)) 0; }
+  .sk-tile { width: calc(218 * var(--s)); height: calc(84 * var(--s)); min-height: 0; aspect-ratio: auto; }
+  .sk-hint { margin-top: calc(10 * var(--s)); font-size: max(12.5px, calc(14 * var(--s))); }
+  .sk-legend { margin-top: calc(10 * var(--s)); font-size: max(11.5px, calc(12 * var(--s))); }
+  .sk-d-scroll { overflow-x: hidden; overflow-y: auto; gap: calc(8 * var(--s)); }   /* ข้อความยาว (สกิลขั้น 2) ต้องเลื่อนในกรอบ ไม่ล้นไปทับปุ่ม ± / ปุ่มตั้ง hotkey */
+  .sk-detail { grid-column: 3; grid-row: 2; max-height: none; height: calc(450 * var(--s)); overflow: hidden; gap: calc(8 * var(--s)); padding: calc(40 * var(--s)) calc(30 * var(--s)) calc(30 * var(--s));
+    background-image: url(/ui/skill/window/detail_panel.webp); }
+  .sk-d-top { gap: calc(12 * var(--s)); }
+  .sk-d-head { max-width: none; }
+  .sk-d-top .sk-sock { width: calc(60 * var(--s)); }
+  .sk-d-name { font-size: max(16px, calc(19 * var(--s))); }
+  .sk-d-kind { font-size: max(12px, calc(13 * var(--s))); }
+  .sk-d-desc { font-size: max(12.5px, calc(13.5 * var(--s))); }
+  .sk-div { display: block; height: calc(12 * var(--s)); border-width: 0 calc(12 * var(--s)); border-image-width: 0 calc(12 * var(--s)) 0 calc(12 * var(--s)); flex: none; }
+  .sk-d-rows { gap: calc(6 * var(--s)); }
+  .sk-row-l { font-size: max(12px, calc(13 * var(--s))); }
+  .sk-row small { font-size: max(10.5px, calc(11 * var(--s))); }
+  .sk-row b { font-size: max(15px, calc(18 * var(--s))); }
+  .sk-chip b { font-size: max(12px, calc(13 * var(--s))); }
+  .sk-chip small { font-size: max(10.5px, calc(11 * var(--s))); }
+  .sk-note { font-size: max(12px, calc(13 * var(--s))); }
+  .sk-rbtn { width: max(44px, calc(52 * var(--s))); height: max(44px, calc(52 * var(--s))); font-size: calc(30 * var(--s)); }
+  .sk-d-lvtext { font-size: max(13px, calc(14 * var(--s))); }
+  .sk-d-why { font-size: max(11.5px, calc(12 * var(--s))); }
+  .sk-foot { grid-column: 1 / -1; grid-row: 3; order: 0; display: flex; justify-content: space-between; min-height: calc(64 * var(--s)); height: calc(64 * var(--s)); gap: calc(14 * var(--s)); padding: 0; border-width: 0 calc(32 * var(--s)); border-image-width: 0 calc(32 * var(--s)) 0 calc(32 * var(--s)); }
+  .sk-btns { display: flex; gap: calc(10 * var(--s)); } .sk-btn { width: auto; }
+  .sk-status { grid-column: 1 / -1; grid-row: 3; order: 0; z-index: 2; align-self: center; justify-content: flex-start; text-align: left; margin: 0 calc(520 * var(--s)) 0 calc(96 * var(--s)); color: var(--sk-cream); pointer-events: none; font-size: max(12.5px, calc(14 * var(--s))); }
+  .sk-status small { color: #c8b894; font-size: max(11px, calc(12 * var(--s))); } .sk-status.pend .msg { color: #9bf0b0; }
+  .sk-coin { width: calc(60 * var(--s)); height: calc(63 * var(--s)); margin-left: calc(-10 * var(--s)); }
+  .sk-coin b { font-size: max(18px, calc(22 * var(--s))); }
+  .sk-btn { height: max(44px, calc(46 * var(--s))); font-size: max(14px, calc(16 * var(--s))); }
+  .sk-btn.p { min-width: calc(110 * var(--s)); } .sk-btn.s { min-width: calc(92 * var(--s)); }
+}
+
+/* มือถือแนวตั้งแคบ: ป้าย "ยกเลิกการเลือก" ยาวกว่าเดิม → ให้คอลัมน์ปุ่มซ้ายกว้างกว่าและตัวอักษรเล็กลงเล็กน้อย (ไม่ล้นปุ่ม) */
+@media (max-width: 440px) { .sk-foot { grid-template-columns: auto 1.4fr 1fr; } .sk-btn.s { font-size: 13px; border-width: 0 10px; } .sk-btns > .sk-btn.r { font-size: 13.5px; } }
+/* ----- รีเซ็ตสกิลทั้งหมด (จ่ายเบี้ย · ปุ่มแยกจาก "ยกเลิกการเลือก") + กล่องยืนยัน ----- */
+.sk-btn.r { grid-column: 1 / -1; border-image: url(/ui/quest/tracker/btn_secondary.webp) 0 35 0 35 fill / 0 25px 0 25px stretch; color: #ffd9cf; font-size: 14px; }
+.sk-confirm { position: absolute; inset: 0; display: grid; place-items: center; padding: 12px; background: rgba(20, 8, 4, 0.72); border-radius: inherit; }
+.sk-cf-card { width: min(100%, 340px); box-sizing: border-box; padding: 14px 14px 12px; border-radius: 14px; background: #f3e3bd; border: 3px solid #a8782a; box-shadow: 0 0 0 2px #5e1519, 0 14px 36px rgba(0, 0, 0, 0.55); text-align: center; color: #2a0d10; }
+.sk-cf-t { display: block; margin-bottom: 8px; font: 700 18px/1.3 Pridi, var(--font-title, serif); color: #8e2327; }
+.sk-cf-l { margin: 0 0 6px; font-size: 14px; line-height: 1.4; font-weight: 600; color: #3a1f0a; }
+.sk-cf-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 10px; }
+.sk-cf-row .sk-btn { width: 100%; grid-column: auto; }
+.sk-cf-row .sk-btn.r { background: transparent; color: #ffd9cf; }
+
+/* =====================================================================================================================
+   หน้าต่างสกิลบนมือถือ (v2 · ?skillwin2=0 = กลับของเดิม) — ทุกกฎอยู่ใต้ .sk-v2 และใช้เฉพาะนอกเลย์เอาต์ PC (≥1040×720 ไม่แตะ)
+   ปัญหาเดิม: แผงรายละเอียดสูงตามเนื้อหา (max-height เป็น % ของพ่อที่ความสูงไม่ตายตัว = ไม่ทำงาน) → รายการสกิลถูกบีบเหลือ ~10px
+   ทางแก้: รายการ = แถวเรียงลง (ช่องไอคอน 52px แถวสูง 60px) มีความสูงขั้นต่ำ ≥3 แถว · แผงรายละเอียดจำกัดด้วยหน่วย dvh (หดตามที่เหลือ เลื่อนในตัวเอง)
+   ปุ่ม +/− อยู่ใต้เนื้อหาของแผงเสมอ (นอก .sk-d-scroll) · กรอบประดับของแผงรายละเอียด/การ์ดเปลี่ยนเป็นกรอบ CSS เรียบ (ภาพกรอบยืดแล้วทับตัวหนังสือ/ปุ่ม)
+   ถ้าจอเตี้ยจนไม่พอ: .fl-body เลื่อนได้ทั้งก้อน (ปุ่มยืนยันยังเข้าถึงได้) แทนการตัดทิ้ง
+   ===================================================================================================================== */
+.sk-kind { display: none; }
+@media not all and (min-width: 1040px) and (min-height: 720px) {
+  /* ความสูงหน้าต่างคงที่ (ไม่ผันตามเนื้อหาแผงรายละเอียด · หน้าต่างจัดกลางจอ ถ้าสูงไม่คงที่ทั้งก้อนจะขยับตอนเลือกสกิล) */
+  #skill-panel.sk2.sk-v2.frame-lacquer { height: min(calc(100vh - var(--fl-top-room) - 14px), 780px); height: min(calc(100dvh - var(--fl-top-room) - 14px), 780px); }
+  #skill-panel.sk2.sk-v2 .fl-body { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+  .sk-v2 { --sk-row: 60px; --sk-sock: 52px; --sk-dh: clamp(132px, 23dvh, 250px); }
+  .sk-v2 .sk-top { gap: 4px; }
+  .sk-v2 .sk-scroll { flex: 1 1 0; min-height: calc(var(--sk-row) * 3 + 16px); gap: 6px; padding: 2px 4px 4px; }
+  .sk-v2 .sk-left, .sk-v2 .sk-mid { display: contents; }   /* ท่าต่อสู้ + ติดตัว/บัฟ เรียงต่อกันเป็นรายการเดียว · คำอธิบายจุด (legend) ไว้ท้ายสุด */
+  .sk-v2 .sk-legend, .sk-v2 .sk-empty { order: 99; }
+  .sk-v2 .sk-rib, .sk-v2 .sk-hint { display: none; }
+  .sk-v2 .sk-cards, .sk-v2 .sk-tiles { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; padding: 0; }
+  .sk-v2 .sk-legend { margin: 2px 2px 0; }
+
+  /* แถวสกิล (ใช้ทั้งท่าต่อสู้และติดตัว/บัฟ) */
+  .sk-v2 .sk-card, .sk-v2 .sk-tile { width: 100%; height: var(--sk-row); min-height: var(--sk-row); aspect-ratio: auto; container-type: normal; text-align: left;
+    border: 2px solid #c99a3a; border-radius: 12px; background: linear-gradient(180deg, #fff6dc, #f0dcaa); box-shadow: 0 2px 0 rgba(0, 0, 0, 0.16); }
+  .sk-v2 .sk-card::before, .sk-v2 .sk-tile::before { display: none; }
+  .sk-v2 .sk-card.sel, .sk-v2 .sk-tile.sel { border-color: #b3202c; background: linear-gradient(180deg, #fffaf0, #f6dfae); box-shadow: 0 0 0 2px #fbe3a0, 0 0 10px 2px rgba(214, 60, 50, 0.55); }
+  .sk-v2 .sk-card.locked, .sk-v2 .sk-tile.locked { background: linear-gradient(180deg, #e8dfc8, #d6caa9); border-color: #a89a78; }
+  .sk-v2 .sk-card.locked.sel, .sk-v2 .sk-tile.locked.sel { border-color: #b3202c; filter: none; }
+  .sk-v2 .sk-card:active, .sk-v2 .sk-tile:active { transform: scale(0.985); }
+  .sk-v2 .sk-card .sk-in, .sk-v2 .sk-tile .sk-in { display: grid; grid-template-columns: var(--sk-sock) minmax(0, 1fr) auto; grid-template-rows: none; column-gap: 10px; align-items: center; justify-items: start; padding: 3px 8px 3px 6px; gap: 0 10px; }
+  .sk-v2 .sk-card .sk-sock, .sk-v2 .sk-tile .sk-sock { grid-row: auto; grid-column: 1; width: var(--sk-sock); align-self: center; }
+  .sk-v2 .sk-ico { width: 84%; height: 84%; }
+  .sk-v2 .sk-card .sk-txt, .sk-v2 .sk-tile .sk-txt { grid-column: 2; grid-row: auto; display: grid; grid-template-columns: auto auto minmax(0, 1fr); column-gap: 6px; row-gap: 2px; align-items: center; align-self: center; min-width: 0; max-width: 100%; }
+  .sk-v2 .sk-card .sk-name, .sk-v2 .sk-tile .sk-name { grid-column: 1 / -1; font-size: 15px; line-height: 1.2; overflow-wrap: normal; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+  .sk-v2 .sk-card .sk-sub, .sk-v2 .sk-tile .sk-sub { font-size: 12px; white-space: nowrap; }
+  .sk-v2 .sk-kind { display: inline; font-size: 12px; font-weight: 600; color: #8a2a1a; white-space: nowrap; }
+  .sk-v2 .sk-txt { position: relative; }
+  .sk-v2 .sk-card .sk-pips, .sk-v2 .sk-tile .sk-pips { display: flex; margin: 0; justify-content: flex-start; }
+  .sk-v2 .sk-card .sk-pip, .sk-v2 .sk-tile .sk-pip { width: 12px; }
+  .sk-v2 .sk-card .sk-tag, .sk-v2 .sk-tile .sk-tag { grid-column: 3; grid-row: auto; align-self: center; margin: 0; width: 82px; min-width: 0; height: 28px; min-height: 0; font-size: 12px; }
+
+  /* แผงรายละเอียด: ความสูงจำกัดด้วย dvh · หดตามที่เหลือ · เลื่อนในตัวเอง · ปุ่ม +/− อยู่ล่างสุดนอกส่วนเลื่อน */
+  .sk-v2 .sk-detail { flex: 0 1 auto; min-height: 132px; max-height: var(--sk-dh); padding: 8px 10px 8px; gap: 6px; background: linear-gradient(180deg, #fff6dc, #f0dcaa); border: 2px solid #c99a3a; border-radius: 14px; box-shadow: 0 2px 0 rgba(0, 0, 0, 0.16); }
+  .sk-v2 .sk-d-scroll { flex: 1 1 auto; min-height: 48px; overscroll-behavior: contain; padding-right: 2px; }
+  .sk-v2 .sk-d-top { gap: 10px; }
+  .sk-v2 .sk-d-top .sk-sock { width: 46px; }
+  .sk-v2 .sk-d-head { max-width: none; }
+  .sk-v2 .sk-d-lv { margin-top: 0; padding-top: 0; }
+  .sk-v2 .sk-d-why { min-height: 0; }
+
+  /* แถบล่าง: ข้อความสถานะบรรทัดเดียว */
+  /* .msg ทั่วไปของหน้าล็อกอิน (index.html) ตั้ง margin 14px + สีชมพู !important ไว้ → ข้อความสถานะสูงเกินและอ่านยากบนพื้นครีม */
+  .sk-v2 .sk-status .msg { margin: 0 !important; min-height: 0; font-size: 12.5px !important; line-height: 1.3; color: var(--sk-ink2) !important; overflow: hidden; text-overflow: ellipsis; }
+  .sk-v2 .sk-status.pend .msg { color: #25683a !important; }
+  .sk-v2 .sk-status { align-items: center; flex-wrap: nowrap; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* จอกว้างแต่เตี้ย (แนวนอน ≤450px): รายการ 2 คอลัมน์ทางซ้าย · รายละเอียดทางขวา */
+@media (max-height: 450px), (orientation: landscape) and (max-height: 719px) {
+  .sk-v2 { --sk-row: 54px; --sk-sock: 46px; }
+  .sk-v2 .sk-scroll { min-height: 0; }
+  .sk-v2 .sk-scroll { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; align-content: start; }
+  .sk-v2 .sk-cards, .sk-v2 .sk-tiles { display: contents; }   /* ไหลต่อกันในตาราง 2 คอลัมน์เดียว */
+  .sk-v2 .sk-legend, .sk-v2 .sk-empty { grid-column: 1 / -1; }
+  .sk-v2 .sk-detail { max-height: none; min-height: 0; padding: 8px 10px; }
+  .sk-v2 .sk-tab { min-height: 44px; padding-top: 12px; }
+  .sk-v2 .sk-card .sk-pips, .sk-v2 .sk-tile .sk-pips, .sk-v2 .sk-kind { display: none; }   /* แถว 2 คอลัมน์แคบ: เหลือชื่อ + ระดับ + ป้าย (จุดระดับดูในแผงขวา) */
+  .sk-v2 .sk-card .sk-tag, .sk-v2 .sk-tile .sk-tag { width: 62px; font-size: 11px; }
+  .sk-v2 .sk-card .sk-in, .sk-v2 .sk-tile .sk-in { column-gap: 6px; }
+  .sk-v2 .sk-foot { min-height: 50px; }
+  .sk-v2 .sk-status .msg { color: var(--sk-cream) !important; }
+  .sk-v2 .sk-status.pend .msg { color: #9bf0b0 !important; }
+  .sk-v2 .sk-status small { display: none; }
+}
+@media (max-height: 360px) {
+  .sk-v2 { --sk-row: 48px; --sk-sock: 44px; }
+  .sk-v2 .sk-card .sk-in, .sk-v2 .sk-tile .sk-in { padding: 2px 6px 2px 4px; }
+  .sk-v2 .sk-card .sk-tag, .sk-v2 .sk-tile .sk-tag { width: 60px; height: 24px; }
+  .sk-v2 .sk-d-top .sk-sock { width: 44px; }
+  /* เตี้ยมาก (เช่น 932×320): แท็บขั้นย้ายไปคอลัมน์ขวาเหนือแผงรายละเอียด (ซ่อนชื่อคลาส) · รายการทางซ้ายสูงขึ้น เหลือแถบล่างอยู่ใต้รายการ → เห็น ≥3 แถว */
+  .sk-v2 .sk-wrap { grid-template-rows: auto minmax(0, 1fr) auto; }
+  .sk-v2 .sk-scroll { grid-column: 1; grid-row: 1 / 3; }
+  .sk-v2 .sk-top { grid-column: 2; grid-row: 1; }
+  .sk-v2 .sk-class { display: none; }
+  .sk-v2 .sk-tabs { flex: 1 1 auto; } .sk-v2 .sk-tab { flex: 1 1 0; width: auto; min-width: 0; }
+  .sk-v2 .sk-detail { grid-column: 2; grid-row: 2 / 4; }
+  .sk-v2 .sk-foot { grid-column: 1; grid-row: 3; min-height: 50px; }
+  .sk-v2 .sk-status { display: none; }
+}
+
+/* มือถือแนวตั้งเตี้ย (≤700px): ตัดลายยอด/อัญมณีข้าง (เหมือนแนวนอน) ได้ที่เพิ่ม ~56px · ย่อแถว/แผงรายละเอียด/ระยะห่าง ให้ปุ่มล่างยังอยู่ในจอ */
+@media (max-height: 700px) and (orientation: portrait) {
+  #skill-panel.sk2.sk-v2.frame-lacquer { --fl-top-room: 0px; top: 50%; max-height: calc(100vh - 12px); max-height: calc(100dvh - 12px); }
+  #skill-panel.sk2.sk-v2 .fl-top, #skill-panel.sk2.sk-v2 .fl-gem { display: none; }
+  .sk-v2 { --sk-row: 56px; --sk-sock: 48px; --sk-dh: 150px; }
+  .sk-v2 .sk-wrap { gap: 4px; }
+  .sk-v2 .sk-top { gap: 2px; }
+  .sk-v2 .sk-class { font-size: 15px; line-height: 1.15; }
+  .sk-v2 .sk-tab { min-height: 44px; padding-top: 12px; }
+  .sk-v2 .sk-detail { min-height: 112px; padding: 6px 10px; }
+  .sk-v2 .sk-d-desc { font-size: 12px; line-height: 1.3; }
+  .sk-v2 .sk-status small { display: none; }
+  .sk-v2 .sk-foot { gap: 4px; }
+}
+
+/* จอคอมเตี้ย (สูง < 720px เช่นแล็ปท็อป 768 ที่มีแถบเบราว์เซอร์) ที่ไม่ใช่เลย์เอาต์มือถือ: ทั้งหน้าต่างเลื่อนได้ และแถบล่าง (ยกเลิก/ยืนยัน/รีเซ็ต) ตรึงติดขอบล่างเสมอ
+   เดิมแผงรายละเอียดกินที่จนแถบล่างล้นออกนอกหน้าต่าง → ผู้เล่นคอมอัปสกิลแล้วไม่เห็นปุ่มยืนยัน */
+@media not all and (min-width: 1040px) and (min-height: 720px) {
+  #skill-panel.sk2:not(.sk-v2) .fl-body { overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; }
+  #skill-panel.sk2:not(.sk-v2) .sk-wrap { flex: 0 0 auto; min-height: 100%; }
+  #skill-panel.sk2:not(.sk-v2) .sk-scroll { flex: 0 0 auto; min-height: 0; }
+  #skill-panel.sk2:not(.sk-v2) .sk-foot { position: sticky; bottom: 0; margin-top: auto; }
+  #skill-panel.sk2.sk-v2 .sk-foot { position: sticky; bottom: 0; }
+}
+
+/* ระบบสาย: การ์ดเลือกสาย + สรุป Mastery */
+.sk-path { display: flex; flex-direction: column; gap: 6px; margin-bottom: 8px; }
+.sk-path-h { margin: 0 0 4px; font-size: 13px; font-weight: 700; color: #5a3a12; }
+.sk-pcard { display: flex; flex-direction: column; gap: 3px; padding: 8px 10px; border: 1px solid rgba(160, 110, 40, .55); border-radius: 8px; background: rgba(255, 244, 214, .55); }
+.sk-pname { font-size: 15px; color: #6a3a0a; }
+.sk-pblurb { margin: 0; font-size: 12.5px; color: #4a3a2a; }
+.sk-pstats, .sk-pm { font-size: 11.5px; color: #6b5a44; }
+.sk-pm.on { color: #2f6b2a; font-weight: 700; }
+.sk-note.warn { color: #b3261e; }
+/* ชุดสกิล (preset) 1–3: กดชุด = ใส่ชุดนั้น · บันทึกชุด = เก็บช่องที่ใส่อยู่ */
+.sk-preset { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 2px 8px; padding: 6px 8px; border: 1px solid rgba(160, 110, 40, .55); border-radius: 8px; background: rgba(255, 244, 214, .55); }
+.sk-preset[hidden] { display: none; }
+.sk-pre-l { font-size: 13px; font-weight: 700; color: var(--sk-red); margin-right: 2px; }
+.sk-pre-b { min-height: 34px; min-width: 56px; padding: 0 10px; border: 2px solid #b98a3c; border-radius: 8px; background: #f3e2b8; color: #8a7458; font: 700 13px var(--font-ui, Sarabun, sans-serif); cursor: pointer; }
+.sk-pre-b.has { color: var(--sk-ink); background: #fbe9c0; }
+.sk-pre-b.sel { border-color: #7a1b24; box-shadow: 0 0 0 1px #7a1b24 inset; }
+.sk-pre-b.on { background: #2f6b2a; border-color: #1f4d1b; color: #fff6d8; }
+.sk-pre-b.save { margin-left: auto; background: #7a1b24; border-color: #4f0f16; color: #fbe3a0; }
+.sk-pre-b:active { transform: scale(0.96); }

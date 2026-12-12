@@ -1,0 +1,180 @@
+/* หน้ากิจกรรมลอยกระทงสวรรค์ (ui/loyEvent.ts) · ทุกคลาสขึ้นต้น lk- ใต้ #lkev · กรอบ/ปุ่มใช้ภาพชุดเดียวกับหน้ากิจกรรมฮาโลวีน (/ui/halloween/ev/) */
+#lkev{position:fixed;inset:0;z-index:3000;display:grid;place-items:center;background:rgba(8,6,20,.62);font-family:"Sarabun","Noto Sans Thai",system-ui,sans-serif;font-weight:700;color:#3a1d12;-webkit-tap-highlight-color:transparent;
+  --bw:44px;--gold:#e0b050;--gold2:#ffe9a8;--lac:#7a1420;--lac2:#4a0a12;--ink:#3a1d12;--ink2:#7a5238;--cream:#fbf1d6;
+  --r0:#b58a4a;--r1:#3f8de0;--r2:#a35bea;--r3:#e8a020}
+#lkev[hidden]{display:none}
+#lkev *{box-sizing:border-box}
+#lkev button{font:inherit;cursor:pointer;color:inherit;border:0;background:none;padding:0}
+#lkev button:disabled{cursor:default}
+#lkev img{max-width:100%}
+#lkev .lk-win{position:relative;width:min(900px,calc(100vw - 8px));height:min(820px,calc(100dvh - 8px));border:var(--bw) solid transparent;display:flex;flex-direction:column;filter:drop-shadow(0 10px 26px #000a)}
+#lkev .lk-win::after{content:"";position:absolute;inset:calc(-1*var(--bw));border:var(--bw) solid transparent;border-image:url(/ui/halloween/ev/32c68d301bb6.png) 144 / var(--bw) round;pointer-events:none;z-index:5}
+#lkev .lk-in{position:relative;margin:calc(var(--bw)*-.55);flex:1;min-height:0;display:flex;flex-direction:column;border-radius:6px;background:#f9eed1 url(/ui/halloween/ev/b279dd366ba4.jpg) 0 0/300px 300px;overflow:hidden}
+#lkev .lk-head{position:absolute;left:50%;top:calc(var(--bw)*-1);translate:-50% -6px;z-index:6;min-width:230px;height:42px;padding:0 34px;display:grid;place-items:center;background:url(/ui/halloween/ev/eda103ec6d11.png) center/100% 100% no-repeat;color:#ffe9a8;font-size:18px;text-shadow:0 2px 0 #4a0a12;white-space:nowrap}
+#lkev .lk-x{position:absolute;right:calc(var(--bw)*-.85);top:calc(var(--bw)*-.85);z-index:7;width:40px;height:40px;background:url(/ui/halloween/ev/a3c53a04f345.png) center/contain no-repeat;filter:drop-shadow(0 3px 4px #0009)}
+#lkev .lk-x:hover{transform:scale(1.08)}
+#lkev .lk-top{position:relative;margin:8px 8px 0;border-radius:10px;border:2px solid #c99a3a;background:#0e1440 url(/ui/loy/event_header.webp) center 30%/cover no-repeat;color:#fff;padding:7px 10px;display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center;min-height:62px;box-shadow:inset 0 0 0 1px #0007}
+#lkev .lk-info{flex:1 1 280px;font-size:12.5px;line-height:1.45;text-shadow:0 1px 2px #000}
+#lkev .lk-info b{color:#ffe08a}
+#lkev .lk-moon{display:inline-block;margin-top:2px;padding:1px 8px;border-radius:99px;background:#fff3c8;color:#5a2a08;font-size:11.5px}
+#lkev .lk-moon.lk-on{background:#ffcf3a;box-shadow:0 0 10px #ffd86a}
+#lkev .lk-purse{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+#lkev .lk-pill{display:flex;align-items:center;gap:4px;padding:2px 10px 2px 3px;border-radius:99px;background:#140b1ecc;border:1px solid #c99a3a;font-size:14px;color:#fff3c8}
+#lkev .lk-pill img{width:24px;height:24px;object-fit:contain}
+#lkev .lk-tabs{display:flex;gap:4px;padding:8px 8px 4px;overflow-x:auto;scrollbar-width:none;flex:none}
+#lkev .lk-tabs::-webkit-scrollbar{display:none}
+#lkev .lk-tab{flex:1 0 auto;min-width:86px;height:38px;padding:0 12px;background:url(/ui/halloween/ev/9cddd14f52c7.png) center/100% 100% no-repeat;color:#f4dfb0;font-size:13.5px;white-space:nowrap;text-shadow:0 1px 0 #000}
+#lkev .lk-tab.lk-on{background-image:url(/ui/halloween/ev/3be2b28ed2e4.png);color:#fff6d8}
+#lkev .lk-tab .lk-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff3a3a;margin-left:4px;vertical-align:2px;box-shadow:0 0 4px #f00}
+#lkev .lk-page{flex:1;min-height:0;overflow-y:auto;padding:4px 10px 12px;overscroll-behavior:contain}
+#lkev .lk-sec{margin-top:8px;border-radius:10px;border:2px solid #d9b066;background:#fff8e6e8;overflow:hidden}
+#lkev .lk-sh{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:5px 12px;background:linear-gradient(#b21e2c,#7a1420);color:#ffe9a8;font-size:14px}
+#lkev .lk-sh small{font-size:11.5px;color:#ffd9a0;text-align:right}
+#lkev .lk-sb{padding:8px}
+#lkev .lk-note{font-size:12px;color:var(--ink2);text-align:center;margin:8px 4px;line-height:1.5}
+#lkev .lk-btn{display:inline-grid;place-items:center;min-width:82px;height:34px;padding:0 14px;border-radius:10px;background:url(/ui/halloween/ev/2fcee6cc7abb.png) center/100% 100% no-repeat;color:#5a2a08;font-size:13.5px;line-height:1.1;text-align:center}
+#lkev .lk-btn.lk-red{background-image:url(/ui/halloween/ev/230a45e554d5.png);color:#ffeccc}
+#lkev .lk-btn:disabled{background-image:url(/ui/halloween/ev/23c392a19b2e.png);color:#cdb89a}
+#lkev .lk-btn.lk-sm{min-width:64px;height:28px;font-size:12px;padding:0 10px}
+#lkev .lk-mini{display:inline-block;padding:2px 10px;border-radius:99px;background:linear-gradient(#c42a3a,#7a1420);color:#ffe9a8;font-size:11.5px;border:1px solid #e0b050}
+/* ลอยกระทง */
+#lkev .lk-river{position:relative;margin-top:6px;border-radius:10px;border:2px solid #c99a3a;aspect-ratio:1896/830;max-height:300px;width:100%;background:url(/ui/loy/event_bg.webp) center/cover;overflow:hidden}
+#lkev .lk-kt{position:absolute;bottom:8%;width:9%;aspect-ratio:1;background:url(/ui/loy/mat_krathong.png) center/contain no-repeat;animation:lk-drift 16s linear infinite;filter:drop-shadow(0 0 6px #ffd86a)}
+@keyframes lk-drift{0%{transform:translate(-20%,0) scale(1);opacity:0}8%{opacity:1}50%{transform:translate(260%,-60%) scale(.75)}92%{opacity:1}100%{transform:translate(520%,-110%) scale(.5);opacity:0}}
+#lkev .lk-grp{border-radius:10px;border:2px solid var(--rc);background:#fffaf0;margin:6px 0;padding:6px}
+#lkev .lk-gh{display:flex;justify-content:space-between;color:var(--rc);font-size:13px;padding:0 4px 4px}
+#lkev .lk-gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:5px}
+#lkev .lk-pz{display:flex;align-items:center;gap:6px;padding:4px 6px;border-radius:8px;background:#f6ead0;text-align:left;font-size:12.5px;min-height:42px}
+#lkev .lk-pz img{width:34px;height:34px;object-fit:contain;flex:none}
+#lkev .lk-pz small{display:block;color:var(--ink2);font-size:11px}
+#lkev button.lk-pz:hover{background:#f0dcb0}
+#lkev .lk-acts{position:sticky;bottom:-12px;display:flex;justify-content:center;gap:14px;padding:10px 0 4px;background:linear-gradient(#f9eed100,#f9eed1 30%)}
+#lkev .lk-big{min-width:150px;height:52px;font-size:16px}
+#lkev .lk-big small{display:block;font-size:11.5px;opacity:.85}
+/* แลกแต้มบุญ */
+#lkev .lk-npc{display:flex;align-items:center;gap:10px;margin-top:8px;padding:8px 10px;border-radius:10px;border:2px solid #c99a3a;background:#4a0a12;color:#ffeccc;font-size:13px;line-height:1.5}
+#lkev .lk-npc img{width:54px;height:54px;border-radius:50%;border:2px solid #e0b050;flex:none;background:#0d3a2a}
+#lkev .lk-npc b{color:#ffd86a}
+#lkev .lk-mat{display:flex;align-items:center;gap:8px;padding:6px 8px;margin:5px 0;border-radius:8px;background:#fffdf5;border:1px solid #e6cf9c}
+#lkev .lk-mat img{width:42px;height:42px;object-fit:contain;flex:none}
+#lkev .lk-mat .lk-mi{flex:1;min-width:0;font-size:13px}
+#lkev .lk-mat small{display:block;font-size:11px;color:var(--ink2)}
+#lkev .lk-step{display:flex;align-items:center;gap:4px}
+#lkev .lk-step button{width:28px;height:28px;border-radius:50%;background:#efdcb0;border:1px solid #b58a4a;font-size:16px}
+#lkev .lk-step .lk-all{width:auto;border-radius:99px;padding:0 8px;font-size:11.5px}
+#lkev .lk-step span{min-width:34px;text-align:center}
+#lkev .lk-quota{margin-top:8px;padding:8px 10px;border-radius:10px;background:#1c1e4a;color:#fff;font-size:13px}
+#lkev .lk-bar{height:8px;border-radius:99px;background:#0008;margin-top:5px;overflow:hidden}
+#lkev .lk-bar i{display:block;height:100%;background:linear-gradient(90deg,#ffd86a,#ff9a3a);border-radius:inherit}
+#lkev .lk-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:space-between;margin-top:8px}
+/* ร้านแลก */
+#lkev .lk-cats{display:flex;gap:5px;justify-content:center;flex-wrap:wrap;margin:4px 0 6px}
+#lkev .lk-cat{padding:3px 12px;border-radius:99px;border:1px solid #b58a4a;background:#f6ead0;font-size:12.5px}
+#lkev .lk-cat.lk-on{background:#ffd86a;border-color:#a06a10}
+#lkev .lk-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:7px}
+#lkev .lk-card{display:flex;flex-direction:column;align-items:center;gap:3px;padding:8px 6px;border-radius:10px;background:#fffdf5;border:1px solid #e0c48a;text-align:center;font-size:12.5px}
+#lkev .lk-card .lk-ic{height:54px;display:grid;place-items:center}
+#lkev .lk-card .lk-ic img{max-height:54px;max-width:120px;object-fit:contain}
+#lkev .lk-card small{font-size:11px;color:var(--ink2);line-height:1.35}
+#lkev .lk-card .lk-st{color:#2a7a2a;font-size:12px}
+#lkev .lk-card .lk-lim{font-size:11px;color:var(--ink2)}
+#lkev .lk-price{display:inline-flex;align-items:center;gap:4px;min-width:78px;justify-content:center}
+#lkev .lk-price img{width:18px;height:18px}
+/* ภารกิจ */
+#lkev .lk-mshead{display:flex;align-items:center;gap:10px;padding:10px;border-radius:10px;background:linear-gradient(#7a1420,#4a0a12);color:#ffe9a8;margin:6px 0}
+#lkev .lk-mshead .lk-mt{flex:1;font-size:16px}
+#lkev .lk-mshead small{display:block;font-size:11.5px;color:#f0c8a0}
+#lkev .lk-ms{display:flex;align-items:center;gap:8px;padding:6px 8px;margin:5px 0;border-radius:10px;background:#fffdf5;border:1px solid #e6cf9c}
+#lkev .lk-ms.lk-ok{background:#fff3c4;border-color:#e0b050}
+#lkev .lk-ms.lk-got{opacity:.65}
+#lkev .lk-ms img{width:40px;height:40px;object-fit:contain;flex:none}
+#lkev .lk-ms .lk-mi{flex:1;min-width:0;font-size:13px}
+#lkev .lk-ms small{display:block;font-size:11px;color:var(--ink2)}
+#lkev .lk-pbar{position:relative;height:13px;border-radius:99px;background:#e9dcc0;margin-top:3px;overflow:hidden}
+#lkev .lk-pbar i{display:block;height:100%;background:linear-gradient(90deg,#b21e2c,#ff9a3a)}
+#lkev .lk-pbar span{position:absolute;inset:0;font-size:10px;line-height:13px;text-align:center;color:#3a1d12}
+#lkev .lk-mr{display:flex;align-items:center;gap:3px;font-size:13px;color:#a05a10;white-space:nowrap}
+#lkev .lk-mr img{width:18px;height:18px}
+/* รางวัลสะสม */
+#lkev .lk-track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;padding:6px 0}
+#lkev .lk-node{display:flex;flex-direction:column;align-items:center;gap:3px;text-align:center;font-size:11.5px}
+#lkev .lk-node .lk-ring{width:52px;height:52px;border-radius:50%;background:#fffdf5;border:2px solid #d9b066;display:grid;place-items:center}
+#lkev .lk-node.lk-ok .lk-ring{border-color:#ff9a3a;box-shadow:0 0 8px #ffb84a}
+#lkev .lk-node .lk-ring img{max-width:36px;max-height:36px;object-fit:contain}
+#lkev .lk-node b{font-size:13px}
+#lkev .lk-node small{color:var(--ink2);font-size:10.5px;min-height:2.6em}
+#lkev .lk-ttl{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:8px;margin:6px 0;border-radius:10px;background:#231a44;color:#fff}
+#lkev .lk-plate{position:relative;flex:0 1 330px;background-size:100% 100%;background-repeat:no-repeat}
+#lkev .lk-plate span{position:absolute;display:grid;place-items:center;color:#fff1c4;text-shadow:0 0 4px #000,0 2px 0 #3a1d12;white-space:nowrap;line-height:1}
+#lkev .lk-ttl .lk-tinfo{flex:1 1 160px;font-size:13px}
+/* โปรเติม */
+#lkev .lk-topsum{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:8px;padding:10px 12px;border-radius:10px;background:#3a0c12;color:#ffe9a8;border:2px solid #c99a3a;font-size:13.5px}
+#lkev .lk-topsum b{font-size:20px;color:#ffd86a}
+#lkev .lk-tier{display:flex;align-items:center;gap:8px;padding:7px 8px;margin:6px 0;border-radius:10px;background:#fffdf5;border:1px solid #e0c48a}
+#lkev .lk-tier.lk-got{opacity:.7}
+#lkev .lk-tb{flex:none;width:76px;text-align:center;color:#b21e2c;font-size:17px;line-height:1.1}
+#lkev .lk-tb small{display:block;font-size:10.5px;color:var(--ink2)}
+#lkev .lk-rws{flex:1;display:flex;flex-wrap:wrap;gap:4px}
+#lkev .lk-rw{display:inline-flex;align-items:center;gap:4px;padding:2px 8px 2px 3px;border-radius:8px;background:#f6ead0;font-size:12px}
+#lkev .lk-rw img{width:26px;height:26px;object-fit:contain}
+/* การ์ด */
+#lkev .lk-cgh{margin:10px 2px 4px;padding-bottom:3px;border-bottom:1px solid #d9b066;color:var(--cc);font-size:14px}
+#lkev .lk-cgh small{color:var(--ink2)}
+#lkev .lk-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+#lkev .lk-cd{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;color:var(--ink2);text-align:center}
+#lkev .lk-cd img{width:100%;aspect-ratio:.635;object-fit:contain;filter:drop-shadow(0 3px 4px #0005)}
+/* ทับซ้อน (ผลลอย/ยืนยัน/ลองใส่/ตัวอย่าง) */
+#lkev .lk-ov{position:absolute;inset:0;z-index:20;display:grid;place-items:center;background:#000a;padding:10px}
+#lkev .lk-dlg{position:relative;width:min(560px,100%);max-height:100%;overflow-y:auto;border-radius:14px;border:3px solid #e0b050;background:linear-gradient(#3a0c18,#1c0610);color:#ffeccc;padding:14px;text-align:center}
+#lkev .lk-dlg h4{margin:0 0 8px;font-size:17px;color:#ffe08a}
+#lkev .lk-dlg p{margin:6px 0;font-size:13px;line-height:1.5}
+#lkev .lk-dlg .lk-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:10px}
+#lkev .lk-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:6px;margin:8px 0}
+#lkev .lk-rs{position:relative;padding:6px 4px;border-radius:10px;background:#fff1;border:2px solid var(--rc);font-size:11.5px;animation:lk-pop .35s both}
+#lkev .lk-rs img{width:46px;height:46px;object-fit:contain;display:block;margin:0 auto 3px}
+#lkev .lk-rs em{position:absolute;right:3px;top:3px;font-style:normal;font-size:10px;background:#ffcf3a;color:#5a2a08;border-radius:6px;padding:0 4px}
+@keyframes lk-pop{from{transform:scale(.6);opacity:0}}
+#lkev .lk-stage{position:relative;height:250px;margin:4px auto;width:100%;max-width:380px;border-radius:12px;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--wc,#ffcf3a) 35%,transparent),transparent 60%),url(/ui/loy/event_bg.webp) center/cover;overflow:hidden}
+#lkev .lk-wing{position:absolute;left:50%;top:44%;width:240px;translate:-50% -50%;filter:drop-shadow(0 0 10px var(--wc,#ffcf3a));animation:lk-glow 2.2s ease-in-out infinite}
+@keyframes lk-glow{50%{filter:drop-shadow(0 0 22px var(--wc,#ffcf3a)) brightness(1.12)}}
+#lkev .lk-char{position:absolute;left:50%;top:44%;width:128px;height:128px;translate:-50% -36%;background:url(/ui/halloween/ev/tryon/tr_muay_m.png) 0 0/1024px 128px;image-rendering:pixelated}
+#lkev .lk-spk{position:absolute;width:6px;height:6px;border-radius:50%;background:#fff;box-shadow:0 0 8px 2px var(--wc,#ffcf3a);animation:lk-spk 2.4s linear infinite}
+@keyframes lk-spk{0%{transform:translateY(0) scale(.4);opacity:0}20%{opacity:1}100%{transform:translateY(-90px) scale(1);opacity:0}}
+#lkev .lk-bigcard{width:min(300px,70vw);margin:0 auto;display:block;filter:drop-shadow(0 6px 10px #000a)}
+#lkev .lk-cls{display:flex;gap:4px;justify-content:center;flex-wrap:wrap;margin:6px 0}
+#lkev .lk-cls button{padding:4px 10px;border-radius:99px;border:1px solid #e0b050;font-size:12.5px;color:#ffeccc}
+#lkev .lk-cls button.lk-on{background:#e0b050;color:#3a1d12}
+#lkev .lk-gear{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin:8px 0}
+#lkev .lk-gear div{border-radius:8px;background:#fff1;padding:4px;font-size:11px}
+#lkev .lk-gear img{width:100%;aspect-ratio:1;object-fit:contain}
+#lkev .lk-mk{width:216px;height:216px;margin:0 auto;background:url(/sprites/mount/monkey/monkey.png) 0 0/1944px 3024px no-repeat;image-rendering:pixelated}
+#lkev .lk-toast{position:absolute;left:50%;bottom:16px;translate:-50% 0;z-index:30;padding:8px 16px;border-radius:10px;background:#1c0610ee;color:#ffe9a8;border:1px solid #e0b050;font-size:13.5px;pointer-events:none;animation:lk-pop .25s both}
+/* มือถือ */
+@media (max-width:640px){
+  #lkev{--bw:30px}
+  #lkev .lk-win{width:100vw;height:100dvh}
+  #lkev .lk-head{height:34px;font-size:15px;min-width:180px;translate:-50% -2px}
+  #lkev .lk-x{width:34px;height:34px}
+  #lkev .lk-tab{min-width:76px;height:34px;font-size:12.5px}
+  #lkev .lk-gl{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lkev .lk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #lkev .lk-track{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:10px}
+  #lkev .lk-tier{flex-wrap:wrap}
+  #lkev .lk-tb{width:auto;text-align:left}
+  #lkev .lk-big{min-width:130px}
+  #lkev .lk-cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-height:500px){
+  #lkev{--bw:26px}
+  #lkev .lk-win{width:100vw;height:100dvh}
+  #lkev .lk-head{height:30px;font-size:14px;translate:-50% 0}
+  #lkev .lk-x{width:32px;height:32px}
+  #lkev .lk-top{min-height:0;padding:4px 8px}
+  #lkev .lk-info{font-size:11.5px}
+  #lkev .lk-tabs{padding:4px 6px 2px}
+  #lkev .lk-tab{height:30px;font-size:12px}
+  #lkev .lk-river{aspect-ratio:auto;height:120px}
+  #lkev .lk-stage{height:190px}
+  #lkev .lk-big{height:44px}
+}
+#lkev .lk-dlg .lk-btn:not(.lk-sm){min-width:128px}

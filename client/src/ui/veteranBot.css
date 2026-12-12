@@ -1,0 +1,28 @@
+/* แถบบอทฟาร์ม "กำลังพาไปฟาร์ม / กำลังฟาร์ม … แตะเพื่อหยุด" — ทุกกฎอยู่ใต้ .vb · โหลดเมื่อบอททำงานเท่านั้น (dynamic import)
+   ชั้น: z-index 4 = ชั้น HUD ลอย (เหนือการ์ด/เมนู 3 · ใต้หน้าต่างหลัก --z-win 6 และแชท --z-chat 5 · บอทหยุดเองเมื่อเปิดหน้าต่าง) · วางตำแหน่งด้วย questTrackSlot (หลบ HUD/มินิแมพ/จอย/กล่องเควส) */
+.vb {
+  position: fixed; z-index: 4; left: 12px; top: 42px; box-sizing: border-box; width: 340px; max-width: calc(100vw - 24px); min-height: 56px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: "t x" "w x"; align-items: center; column-gap: 10px; row-gap: 1px; padding: 7px 12px; text-align: left;
+  border: 2px solid #e8bb5c; border-radius: 14px; cursor: pointer; color: #f3e3bd; font-family: var(--font-ui, Sarabun, system-ui, sans-serif);
+  background: linear-gradient(#a8323a, #6e1a1f 70%, #4a1014); box-shadow: 0 4px 14px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  -webkit-tap-highlight-color: transparent; touch-action: manipulation; user-select: none; -webkit-user-select: none;
+}
+.vb[hidden] { display: none; }
+.vb:focus-visible { outline: 3px solid #fff3c0; outline-offset: 2px; }
+.vb:active:not(:disabled) { filter: brightness(1.1); }
+.vb-t { grid-area: t; font-size: 15px; font-weight: 700; line-height: 1.25; overflow-wrap: anywhere; text-shadow: 0 1px 0 #2a0508; }
+.vb-w { grid-area: w; font-size: 12px; font-weight: 600; line-height: 1.25; color: #fbe3a0; }
+.vb-x { grid-area: x; align-self: center; min-width: 44px; min-height: 36px; display: grid; place-items: center; padding: 0 12px; border-radius: 999px; border: 1.5px solid #e8bb5c; background: rgba(0, 0, 0, 0.28); font-size: 13px; font-weight: 700; color: #fbe3a0; white-space: nowrap; }
+.vb-x:empty { display: none; }
+/* หยุด/เสร็จแล้ว: แสดงข้อความสาเหตุชั่วครู่ (ไม่มีปุ่มหยุด) */
+.vb.done { background: linear-gradient(#2f7a4b, #1d4f3a 70%, #123325); }
+.vb.stopped { background: linear-gradient(#3a2b1c, #241a10 70%, #181008); cursor: default; }
+.vb:disabled { opacity: 1; }
+@media (prefers-reduced-motion: no-preference) { .vb.farm .vb-t::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: #9bf0b0; vertical-align: middle; animation: vb-blink 1.4s ease-in-out infinite; } }
+@keyframes vb-blink { 0%, 100% { opacity: 0.25; } 50% { opacity: 1; } }
+@media (max-width: 380px) { .vb-t { font-size: 14px; } .vb-w { font-size: 11px; } }
+/* compact-hud (มือถือ): แถบเล็ก ทั้งแถบกดได้ (สูง ≥ 40px) ข้อความหลักบรรทัดเดียวไม่ตัด · วางโดย compactBarSlot */
+.vb.vb-c { min-height: 40px; padding: 4px 8px 4px 10px; border-radius: 10px; border-width: 1.5px; column-gap: 8px; row-gap: 0; }
+.vb.vb-c .vb-t { font-size: 13px; line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vb.vb-c .vb-w { font-size: 10px; line-height: 1.15; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.vb.vb-c .vb-x { min-width: 44px; min-height: 32px; padding: 0 10px; font-size: 12px; }

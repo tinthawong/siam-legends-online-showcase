@@ -1,0 +1,156 @@
+/* หน้าเลือกสายอาชีพ (เลเวล 10) ตามดีไซน์ ClassPick.dc.html / ClassPickMobile.dc.html · PC = เวทีขนาด 1440×860 ย่อตามจอ · มือถือ = การ์ดแถวเรียงแนวตั้ง */
+.cpk { position: fixed; inset: 0; z-index: 1900; font-family: var(--font-ui, 'Sarabun', system-ui, sans-serif); font-weight: 600; color: #2a0d10; line-height: 1.3;
+  background: radial-gradient(ellipse at 50% 45%, #26407a 0%, #17264a 52%, #0b1430 100%); overflow: hidden; }
+.cpk *, .cpk *::before, .cpk *::after { box-sizing: border-box; }
+.cpk[hidden], .cpk-bar[hidden] { display: none !important; }
+.cpk button { font-family: inherit; font-weight: 700; cursor: pointer; }
+.cpk .cpk-ray { position: absolute; left: 50%; top: 50%; width: 1100px; height: 1100px; margin: -550px 0 0 -550px; border-radius: 50%; pointer-events: none;
+  background: repeating-conic-gradient(rgba(232, 187, 92, .09) 0 5deg, transparent 5deg 15deg);
+  -webkit-mask-image: radial-gradient(circle, #000 0, rgba(0, 0, 0, 0) 68%); mask-image: radial-gradient(circle, #000 0, rgba(0, 0, 0, 0) 68%); }
+.cpk .cpk-sp { position: absolute; border-radius: 50%; background: #fbe3a0; box-shadow: 0 0 8px 2px rgba(251, 227, 160, .7); pointer-events: none; }
+
+/* เวที PC */
+.cpk .cpk-stage { position: absolute; left: 0; top: 0; width: 1440px; height: 860px; transform-origin: 0 0; transform: translate(var(--ox, 0px), var(--oy, 0px)) scale(var(--k, 1)); }
+.cpk .cpk-main { position: absolute; left: 0; right: 0; top: 20px; display: flex; flex-direction: column; align-items: center; }
+.cpk .cpk-title { width: 640px; height: 78px; background: url(/ui/classpick/title-banner.webp) center / 100% 100% no-repeat; display: flex; align-items: center; justify-content: center; }
+.cpk .cpk-title span { font-family: var(--font-deco, 'Pridi', serif); font-weight: 600; font-size: 30px; color: #fbe3a0; text-shadow: 0 2px 0 #3b0e12, 0 0 10px rgba(0, 0, 0, .5); }
+.cpk .cpk-sub { margin-top: 8px; display: flex; align-items: center; gap: 12px; font-size: 18px; font-weight: 600; color: #e8d9b0; }
+.cpk .cpk-sub b { padding: 3px 14px; border-radius: 999px; border: 2px solid #2a0d10; background: linear-gradient(#f2cf7d, #d7a444); color: #4a2a14; font-weight: 700; font-size: 16px; }
+.cpk .cpk-cards { display: flex; gap: 16px; margin-top: 14px; }   /* 5 การ์ด (เพิ่มหมอผี 2026-10-29): 5 × 326 × .82 + 4 × 16 ≈ 1400 พอดีเวที 1440 */
+.cpk .cpk-foot { display: flex; flex-direction: column; align-items: center; }
+.cpk .cpk-note { margin-top: 12px; font-size: 15px; font-weight: 700; color: #fbe3a0; display: flex; gap: 18px; }
+.cpk .cpk-note i { opacity: .5; font-style: normal; }
+
+/* การ์ด PC */
+.cpk .cd { zoom: .82; appearance: none; border: 0; background: none; padding: 0; transition: transform .2s ease, filter .2s ease; transform: none; filter: brightness(.78) saturate(.85) drop-shadow(0 6px 10px rgba(0, 0, 0, .45)); }
+.cpk .cd[aria-pressed="true"] { transform: translateY(-10px); filter: drop-shadow(0 0 16px rgba(251, 227, 160, .8)) drop-shadow(0 10px 14px rgba(0, 0, 0, .5)); }
+.cpk .cd:focus-visible, .cpk .go:focus-visible, .cpk .bt:focus-visible, .cpk .cpk-x:focus-visible { outline: 3px solid #fbe3a0; outline-offset: 5px; }
+.cpk .cd-in { display: block; width: 326px; height: 510px; position: relative; background: url(/ui/classpick/card-frame.webp) center / 100% 100% no-repeat; text-align: center; padding: 40px 34px 0; }
+.cpk .cd-art { display: flex; justify-content: center; align-items: flex-end; height: 228px; position: relative; }
+.cpk .cd-art::before { content: ""; position: absolute; bottom: 0; left: 50%; margin-left: -100px; width: 200px; height: 26px; border-radius: 50%; background: radial-gradient(ellipse, rgba(120, 70, 20, .35), rgba(120, 70, 20, 0) 70%); }
+.cpk .cd-art img { max-width: 250px; max-height: 228px; position: relative; }
+.cpk .cd-name { display: block; font-family: var(--font-deco, 'Pridi', serif); font-weight: 600; font-size: 30px; color: #6e1a1f; margin-top: 10px; }
+.cpk .cd-role { display: block; font-size: 16px; font-weight: 700; color: #8a5a1c; }
+.cpk .cd-l1 { display: block; font-size: 15px; font-weight: 600; color: #4a2a14; margin-top: 8px; line-height: 1.5; }
+.cpk .cd-l1m { display: none; }
+.cpk .cd-chips { display: flex; justify-content: center; gap: 8px; margin-top: 12px; }
+.cpk .chip { display: inline-block; padding: 3px 12px; border-radius: 999px; border: 2px solid #2a0d10; background: linear-gradient(#b3303a, #8e2327); color: #fff4d4; font-size: 13px; font-weight: 700; box-shadow: inset 0 1px 0 rgba(255, 255, 255, .3); }
+.cpk .chip.g { background: linear-gradient(#f2cf7d, #d7a444); color: #4a2a14; }
+.cpk .cd-on { display: none; position: absolute; left: 50%; bottom: 30px; transform: translateX(-50%); padding: 3px 16px; border-radius: 999px; background: #2a0d10; border: 2px solid #e8bb5c; color: #fbe3a0; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.cpk .cd[aria-pressed="true"] .cd-on { display: block; }
+
+.cpk .go { width: 400px; height: 58px; margin-top: 16px; border-radius: 14px; border: 3px solid #e8bb5c; outline: 2px solid #2a0d10; background: linear-gradient(#b3303a, #8e2327 55%, #6e1a1f);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .25), 0 4px 0 #2a0d10; color: #fff4d4; font-size: 21px; text-shadow: 0 2px 0 #3b0e12; }
+.cpk .cpk-x { position: absolute; right: 10px; top: 10px; width: 48px; height: 48px; border-radius: 50%; border: 2px solid #6f84b8; background: rgba(34, 54, 98, .85); color: #dbe4fb; font-size: 22px; line-height: 1; z-index: 1; }
+
+/* ปุ่มทั่วไป */
+.cpk .bt, .cpk-bar .bt { height: 48px; min-width: 44px; padding: 0 24px; border-radius: 10px; font-family: inherit; font-size: 17px; font-weight: 700; white-space: nowrap; cursor: pointer; }
+.cpk .gold { background: linear-gradient(#fbe3a0, #e8bb5c 45%, #b98a30); border: 2px solid #fff0b8; color: #2a0d10; box-shadow: 0 0 0 2px rgba(94, 21, 25, .9), 0 0 12px 2px rgba(255, 214, 102, .6), inset 0 2px 0 rgba(255, 255, 255, .65); }
+.cpk .navy, .cpk-bar .navy { background: #223662; border: 2px solid #6f84b8; color: #dbe4fb; }
+.cpk .gold:disabled, .cpk .navy:disabled { opacity: .55; cursor: default; }
+
+/* ขั้นยืนยัน */
+.cpk .cpk-cf { position: absolute; inset: 0; background: rgba(5, 8, 20, .72); display: flex; align-items: center; justify-content: center; padding: 12px; z-index: 2; }
+.cpk .cpk-cf[hidden] { display: none; }
+.cpk .cf-box { width: min(560px, 100%); max-height: 100%; overflow-y: auto; border-radius: 16px; background: #f3e3bd; border: 3px solid #a8782a; box-shadow: 0 0 0 2px #5e1519, 0 18px 50px rgba(0, 0, 0, .6); }
+.cpk .cf-h { height: 60px; background: linear-gradient(180deg, #a82b30, #6e1a1e); border-bottom: 3px solid #a8782a; display: flex; align-items: center; justify-content: center; font-family: var(--font-deco, 'Pridi', serif); font-weight: 600; font-size: 26px; color: #fbe3a0; text-shadow: 0 2px 0 #3b0e12; }
+.cpk .cf-b { padding: 22px 28px 26px; display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; }
+.cpk .cf-b img { height: 170px; max-width: 100%; object-fit: contain; }
+.cpk .cf-n { font-family: var(--font-deco, 'Pridi', serif); font-weight: 600; font-size: 30px; color: #6e1a1f; }
+.cpk .cf-t { font-size: 17px; font-weight: 600; color: #4a2a14; line-height: 1.55; }
+.cpk .cf-t b { color: #8e2327; }
+.cpk .cf-btns { display: flex; gap: 14px; margin-top: 10px; width: 100%; }
+.cpk .cf-btns .navy { flex: 1; padding: 0 12px; }
+.cpk .cf-btns .gold { flex: 1.3; padding: 0 12px; }
+
+/* แถบนำทางด้านบน (ขั้นหลังยืนยัน · อยู่บนฉากเกม ไม่บังการเล่น) */
+.cpk-bar { position: fixed; left: 50%; top: 26px; transform: translateX(-50%); width: min(640px, calc(100vw - 20px)); z-index: 60; border-radius: 14px; background: rgba(10, 14, 28, .88);
+  border: 3px solid #e8bb5c; box-shadow: 0 0 0 2px #2a0d10, 0 0 22px 4px rgba(251, 227, 160, .35); padding: 14px 18px; display: grid; align-items: center; column-gap: 16px; row-gap: 8px;
+  grid-template-columns: auto minmax(0, 1fr) auto; grid-template-areas: "im tx bt" "im pg bt";
+  font-family: var(--font-ui, 'Sarabun', system-ui, sans-serif); font-weight: 600; line-height: 1.3; box-sizing: border-box; }
+.cpk-bar *, .cpk-bar *::before { box-sizing: border-box; }
+.cpk-bar img { grid-area: im; height: 64px; width: auto; max-width: 25vw; object-fit: contain; }
+.cpk-bar .bar-tx { grid-area: tx; min-width: 0; }
+.cpk-bar .bt { grid-area: bt; }
+.cpk-bar .bar-t { font-family: var(--font-deco, 'Pridi', serif); font-weight: 600; font-size: 21px; color: #fbe3a0; }
+.cpk-bar .bar-s { font-size: 15px; font-weight: 600; color: #d7e0f5; }
+.cpk-bar .bar-pg { grid-area: pg; height: 8px; border-radius: 4px; background: #2a0d10; border: 1px solid #000; overflow: hidden; }
+.cpk-bar .bar-pg i { display: block; width: 0; height: 100%; background: linear-gradient(#f2cf7d, #c99a3c); transition: width .25s linear; }
+
+/* ---------- มือถือ / จอเตี้ย (แนวนอน) ---------- */
+.cpk.m .cpk-ray, .cpk.m .cpk-sp { display: none; }
+.cpk.m .cpk-stage { position: absolute; inset: 0; width: auto; height: auto; transform: none; }
+.cpk.m .cpk-main { position: absolute; inset: 0; top: 0; padding: 14px 12px; align-items: stretch; justify-content: flex-start; min-height: 0; }
+.cpk.m .cpk-title { width: calc(100% - 52px); height: 62px; flex: none; }
+.cpk.m .cpk-title span { font-size: 23px; }
+.cpk.m .cpk-sub { margin-top: 8px; justify-content: center; gap: 8px; font-size: 15px; flex: none; }
+.cpk.m .cpk-sub b { padding: 2px 10px; font-size: 14px; }
+.cpk.m .cpk-sub .cpk-sub-d { display: none; }
+.cpk.m .cpk-cards { flex: 1; min-height: 0; overflow-y: auto; flex-direction: column; gap: 10px; margin-top: 10px; padding: 4px 2px 6px; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; }
+.cpk.m .cd { zoom: 1; width: 100%; text-align: left; transform: none; filter: none; flex: none; }
+.cpk.m .cd[aria-pressed="true"] { transform: none; filter: none; }
+.cpk.m .cd-in { width: 100%; height: auto; min-height: 118px; display: flex; align-items: center; gap: 10px; padding: 8px 12px 8px 6px; text-align: left; border-radius: 14px;
+  background: linear-gradient(#fbf1d6, #f0dfb4); border: 3px solid #a8782a; box-shadow: 0 0 0 2px #2a0d10, inset 0 0 0 2px rgba(255, 255, 255, .4); }
+.cpk.m .cd[aria-pressed="true"] .cd-in { background: linear-gradient(#fff8e0, #f7e6b4); border-color: #e8bb5c; box-shadow: 0 0 0 2px #8e2327, 0 0 16px 3px rgba(251, 227, 160, .7), inset 0 0 0 2px rgba(255, 255, 255, .5); }
+.cpk.m .cd-art { flex: none; width: 104px; height: 100px; }
+.cpk.m .cd-art::before { display: none; }
+.cpk.m .cd-art img { max-width: 104px; max-height: 100px; }
+.cpk.m .cd-tx { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.cpk.m .cd-name { font-size: 23px; margin-top: 0; }
+.cpk.m .cd-role { font-size: 14px; }
+.cpk.m .cd-l1 { display: none; }
+.cpk.m .cd-l1m { display: block; font-size: 13px; font-weight: 600; color: #4a2a14; }
+.cpk.m .cd-chips { justify-content: flex-start; gap: 6px; margin-top: 3px; }
+.cpk.m .chip { padding: 2px 10px; font-size: 12px; box-shadow: none; }
+.cpk.m .cd-on { display: none !important; }
+.cpk.m .cpk-foot { flex: none; padding-top: 8px; gap: 8px; align-items: stretch; }
+.cpk.m .go { width: 100%; height: 56px; margin-top: 0; font-size: 19px; }
+.cpk.m .cpk-note { margin-top: 0; justify-content: center; font-size: 13px; gap: 6px; }
+.cpk.m .cpk-x { top: 23px; right: 12px; width: 44px; height: 44px; font-size: 20px; }
+.cpk.m .cpk-cf { align-items: flex-end; padding: 0; }
+.cpk.m .cf-box { width: 100%; border-radius: 18px 18px 0 0; border-bottom: 0; box-shadow: 0 0 0 2px #5e1519; animation: cpk-up .24s ease-out; }
+.cpk.m .cf-h { height: 54px; font-size: 22px; }
+.cpk.m .cf-b { padding: 16px 18px 22px; gap: 8px; }
+.cpk.m .cf-b img { height: 140px; }
+.cpk.m .cf-n { font-size: 26px; }
+.cpk.m .cf-t { font-size: 16px; line-height: 1.5; }
+.cpk.m .cf-btns { gap: 10px; margin-top: 8px; }
+.cpk.m .bt { padding: 0 14px; font-size: 16px; }
+@keyframes cpk-up { from { transform: translateY(100%); } to { transform: none; } }
+@media (prefers-reduced-motion: reduce) { .cpk.m .cf-box { animation: none; } .cpk .cd, .cpk-bar .bar-pg i { transition: none; } }
+
+/* จอเตี้ย (มือถือแนวนอน): การ์ด 2 คอลัมน์ ย่อส่วนหัว/ท้าย · ยืนยันเป็นกล่องกลางจอ */
+@media (max-height: 520px) {
+  .cpk.m .cpk-main { padding: 8px 12px; }
+  .cpk.m .cpk-title { height: 44px; }
+  .cpk.m .cpk-x { top: 10px; right: 12px; }
+  .cpk.m .cpk-title span { font-size: 19px; }
+  .cpk.m .cpk-sub { margin-top: 4px; font-size: 13px; }
+  .cpk.m .cpk-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; }
+  .cpk.m .cd-in { min-height: 96px; }
+  .cpk.m .cd-art { width: 84px; height: 80px; }
+  .cpk.m .cd-art img { max-width: 84px; max-height: 80px; }
+  .cpk.m .cd-name { font-size: 19px; }
+  .cpk.m .cpk-foot { flex-direction: row; align-items: center; gap: 12px; padding-top: 6px; }
+  .cpk.m .go { flex: 1; height: 48px; font-size: 17px; }
+  .cpk.m .cpk-note { flex: none; font-size: 12px; }
+  .cpk.m .cpk-cf { align-items: center; padding: 8px; }
+  .cpk.m .cf-box { width: min(560px, 100%); border-radius: 16px; border-bottom: 3px solid #a8782a; animation: none; }
+  .cpk.m .cf-h { height: 44px; font-size: 19px; }
+  .cpk.m .cf-b { padding: 10px 14px 12px; gap: 4px; }
+  .cpk.m .cf-b img { height: 72px; }
+  .cpk.m .cf-n { font-size: 20px; }
+  .cpk.m .cf-t { font-size: 14px; }
+  .cpk.m .cf-btns { margin-top: 4px; }
+  .cpk-bar { top: 8px; padding: 8px 12px; }
+  .cpk-bar img { height: 44px; }
+  .cpk-bar .bar-t { font-size: 17px; }
+}
+/* แถบนำทางบนมือถือแนวตั้ง: ปุ่มหยุดอยู่ใต้ เต็มความกว้าง */
+@media (max-width: 599px) and (min-height: 521px) {
+  .cpk-bar { top: 70px; padding: 12px; column-gap: 12px; row-gap: 10px; grid-template-columns: auto minmax(0, 1fr); grid-template-areas: "im tx" "pg pg" "bt bt"; }
+  .cpk-bar .bar-t { font-size: 18px; }
+  .cpk-bar .bar-s { font-size: 13px; }
+  .cpk-bar img { height: 54px; }
+  .cpk-bar .bt { width: 100%; padding: 0 14px; font-size: 16px; }
+}

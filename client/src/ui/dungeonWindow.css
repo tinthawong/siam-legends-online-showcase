@@ -1,0 +1,433 @@
+/* หน้าต่างดันเจี้ยน (แพ็กดีไซน์ dungeon_ui v2 2026-11-03 · ภาพ /ui/dungeon2/ ความละเอียดเต็ม ย่อตอนแสดงผลเท่านั้น · 9-slice ตามสเปก) · คลาสขึ้นต้น dg2- กันชน CSS เกม
+   พอดีจอ: สูง = จอ - 24px (ไม่เกิน 980) จัดกลาง · ข้างในเป็น flex แนวตั้ง แท็บ/แถบตำแหน่งสูงคงที่ เนื้อหาแท็บกินที่เหลือ (flex:1; min-height:0) และเลื่อนในตัว
+   ขนาดชิ้นส่วนอยู่ในตัวแปร --* ของ #dg2-ov แล้วปรับตาม media (จอเตี้ย ≤900/≤760 · จอแคบ ≤1150/≤1000 · มือถือแนวตั้ง · มือถือแนวนอนเตี้ย ≤520) */
+#dg2-ov {
+  --fb: 32px;                           /* ความหนากรอบ */
+  --tab-h: 56px; --tab-fs: 16.5px;
+  --loc-h: 48px; --loc-l: 62px; --loc-r: 26px; --loc-fs: 14px; --loc-ico: 40px;
+  --gap: 10px;
+  --list-w: 246px; --card-h: 62px;
+  --h3: 30px; --chip-fs: 13px;
+  --df-w: 104px; --df-h: 115px; --df-fs: 19px; --df-lv: 12.5px;
+  --pn-t: 40px; --pn-s: 30px; --pn-b: 22px; --pn-fs: 16px;    /* กล่อง panel.png */
+  --rw: 68px; --rw-gap: 16px 10px; --rw-q: 12px;
+  --ps: 112px; --ps-fs: 13px;            /* ช่องปาร์ตี้ (กว้างสูงสุด) */
+  --bar-h: 70px; --bar-fs: 17px; --bar-num: 20px; --key: 56px;
+  --go-h: 84px; --go-w: 330px; --go-fs: 25px;
+  position: fixed; inset: 0; z-index: 60; display: flex; align-items: center; justify-content: center; background: rgba(12, 5, 6, .62); font-family: Sarabun, "Noto Sans Thai", sans-serif; -webkit-tap-highlight-color: transparent; overflow: hidden;
+}
+#dg2-ov[hidden] { display: none; }
+#dg2-ov *, #dg2-ov *::before, #dg2-ov *::after { box-sizing: border-box; }
+#dg2-ov button { font-family: inherit; cursor: pointer; }
+:where(#dg2-ov) button { margin: 0; }
+#dg2-ov button:disabled { cursor: not-allowed; }
+#dg2-ov img { max-width: none; }
+.dg2-box { position: relative; flex: none; width: min(1068px, calc(100% - 80px)); height: min(980px, calc(100% - 24px)); }
+.dg2-win { position: relative; isolation: isolate; width: 100%; height: 100%; border: var(--fb) solid transparent; padding: 11px 8px 6px; color: #4a2410; display: flex; flex-direction: column; gap: var(--gap); }
+/* พื้นครีมลอดใต้ขอบกรอบด้านใน · กรอบ 9-slice วาดทับด้านบน */
+.dg2-win::before { content: ""; position: absolute; inset: calc(var(--fb) * -.45); z-index: -1; background: url(/ui/dungeon2/ui/kranok_cream_tile.jpg) 0 0 / 256px repeat; }
+.dg2-win::after { content: ""; position: absolute; inset: calc(var(--fb) * -1); z-index: 1; pointer-events: none; border: var(--fb) solid transparent; border-image: url(/ui/dungeon2/ui/frame_9slice.png) 150 stretch; }
+.dg2-plq { position: absolute; z-index: 2; top: calc(var(--fb) * -1 - 8px); left: 50%; width: 290px; height: 60px; transform: translateX(-50%); background: url(/ui/dungeon2/ui/title_plaque.png) center / 100% 100% no-repeat; display: flex; align-items: center; justify-content: center; color: #fff1c9; font-weight: 700; font-size: 20px; text-shadow: 0 2px 2px #4b0b04; pointer-events: none; }
+.dg2-x { position: absolute; z-index: 2; top: calc(var(--fb) * -1 - 8px); right: calc(var(--fb) * -1 - 16px); width: 48px; height: 48px; border: 0; padding: 0; background: url(/ui/dungeon2/ui/btn_close.png) center / contain no-repeat; }
+.dg2-x:hover { filter: brightness(1.12); }
+
+/* แท็บบน */
+.dg2-tabs { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 22px; flex: none; position: relative; z-index: 2; }
+.dg2-tab { height: var(--tab-h); min-width: 0; border-style: solid; border-width: 0 calc(var(--tab-h) * .647); border-image: url(/ui/dungeon2/ui/ui_btn_red.png) 0 90 fill stretch; background: none; color: #fff2d3; font-weight: 700; font-size: var(--tab-fs); text-shadow: 0 1px 2px #3a0703; padding: 0; white-space: nowrap; }
+.dg2-tab[aria-selected="true"] { border-width: 0 calc(var(--tab-h) * .66) 0 calc(var(--tab-h) * .64); border-image: url(/ui/dungeon2/ui/ui_btn.png) 0 165 0 160 fill stretch; color: #5a2400; text-shadow: 0 1px 0 #ffe9a0; }
+.dg2-tab:hover { filter: brightness(1.08); }
+
+/* แถบตำแหน่ง */
+.dg2-loc { position: relative; height: var(--loc-h); flex: none; border-style: solid; border-width: 0 var(--loc-r) 0 var(--loc-l); border-image: url(/ui/dungeon2/ui/locbar.webp) 0 157 0 367 fill stretch; display: flex; align-items: center; gap: 8px; font-size: var(--loc-fs); min-width: 0; }
+.dg2-loc .ico { position: absolute; left: calc(var(--loc-l) * -.9); top: 50%; width: var(--loc-ico); height: var(--loc-ico); transform: translateY(-50%); object-fit: contain; }
+.dg2-loc .ico.portal { animation: dg2-glow 1.6s ease-in-out infinite; }
+@keyframes dg2-glow { 0%, 100% { filter: drop-shadow(0 0 2px #39ff8a) brightness(1); } 50% { filter: drop-shadow(0 0 9px #39ff8a) brightness(1.25); } }
+.dg2-loc b { font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: none; max-width: 60%; }
+.dg2-loc .desc { color: #6a4020; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
+.dg2-pill { height: calc(var(--loc-h) * .7); flex: none; margin-left: auto; border-style: solid; border-width: 0 calc(var(--loc-h) * .5); border-image: url(/ui/dungeon2/ui/pill.png) 0 125 fill stretch; background: none; color: #fff2d3; font-weight: 700; font-size: 13px; padding: 0 2px; white-space: nowrap; text-shadow: 0 1px 2px #3a0703; }
+
+/* เนื้อหาแท็บ: กินพื้นที่ที่เหลือ */
+.dg2-body { flex: 1; min-height: 0; position: relative; }
+
+/* ---------- แท็บเข้าดันเจี้ยน ---------- */
+.dg2-enter { display: grid; grid-template-columns: var(--list-w) minmax(0, 1fr); gap: 16px; height: 100%; min-height: 0; }
+.dg2-list { display: flex; flex-direction: column; gap: 8px; overflow-y: auto; overflow-x: hidden; min-height: 0; scrollbar-width: none; }
+.dg2-list::-webkit-scrollbar { display: none; }
+.dg2-card { position: relative; flex: none; height: var(--card-h); border: 2px solid #b8873b; border-radius: 3px; background: #1d0f14 right center / auto 100% no-repeat; color: #fff; text-align: left; padding: 6px 10px; overflow: hidden; box-shadow: 0 1px 3px rgba(0, 0, 0, .35); }
+.dg2-card::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20, 8, 12, .95) 35%, rgba(20, 8, 12, .1) 80%); }
+.dg2-card > * { position: relative; }
+.dg2-card .n { display: block; font-weight: 700; font-size: 16px; line-height: 1.25; text-shadow: 0 1px 2px #000; }
+.dg2-card .l { display: block; font-size: 12px; color: #f2dcae; }
+.dg2-card[aria-selected="true"] { border-color: #ffd36b; box-shadow: inset 0 0 0 2px #8f1d12, 0 0 8px rgba(255, 196, 80, .7); }
+.dg2-card.lock { border: 0; padding: 7px 12px 7px 22px; background: url(/ui/dungeon2/ui/lock_card.webp) center / 100% 100% no-repeat; cursor: default; box-shadow: none; }
+.dg2-card.lock::before { display: none; }
+.dg2-card.lock .n, .dg2-card.lock .l { color: #e7d6ff; }
+.dg2-right { display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto auto; grid-template-areas: "hero" "boxes" "foot"; gap: 12px; min-height: 0; min-width: 0; }
+.dg2-hero { grid-area: hero; position: relative; border: 3px solid #4a1c10; background: #120a0c 50% 25% / cover no-repeat; overflow: hidden; min-height: 0; }
+.dg2-hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(10, 6, 8, .82) 0%, rgba(10, 6, 8, .45) 45%, rgba(10, 6, 8, 0) 70%); }
+.dg2-hero > * { position: relative; }
+.dg2-hero h3 { margin: 16px 0 8px 26px; font-size: var(--h3); line-height: 1.2; color: #fff1d0; text-shadow: 0 2px 3px #000; font-weight: 700; }
+.dg2-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 26px; max-width: 380px; }
+.dg2-chip { border: 1px solid #c79c4a; background: rgba(15, 8, 6, .72); color: #f6e6c4; font-size: var(--chip-fs); padding: 3px 8px; white-space: nowrap; }
+.dg2-chip b { color: #fff; }
+.dg2-tiers { position: absolute; left: 22px; bottom: 12px; display: flex; gap: 10px; }
+.dg2-df { position: relative; flex: none; width: var(--df-w); height: var(--df-h); border: 0; padding: calc(var(--df-h) * .22) 0 0; background: center / contain no-repeat; filter: brightness(.8); transition: transform .12s, filter .12s; color: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; text-shadow: 0 1px 2px #000, 0 0 3px #000; }
+.dg2-df .t { font-weight: 700; font-size: var(--df-fs); line-height: 1.05; }
+.dg2-df .v { font-size: var(--df-lv); font-weight: 700; }
+.dg2-df[aria-pressed="true"] { filter: brightness(1.12) drop-shadow(0 0 7px #ffd257); transform: scale(1.08); }
+.dg2-df.low { filter: brightness(.48); }
+.dg2-df.low[aria-pressed="true"] { filter: brightness(.62) drop-shadow(0 0 6px #ffd257); }
+.dg2-df .lk { position: absolute; right: 12%; bottom: 12%; font-size: calc(var(--df-lv) * .95); filter: none; }
+.dg2-boxes { grid-area: boxes; display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 14px; min-height: 0; }
+.dg2-panel { position: relative; border-style: solid; border-width: var(--pn-t) var(--pn-s) var(--pn-b); border-image: url(/ui/dungeon2/ui/panel.webp) 185 175 110 fill stretch; padding: 6px 4px 2px; min-height: 0; min-width: 0; }
+.dg2-panel > .hd { position: absolute; top: calc(var(--pn-t) * -.88); left: calc(var(--pn-s) * -.25); right: calc(var(--pn-s) * -.25); height: calc(var(--pn-t) * .72); display: flex; align-items: center; justify-content: space-between; color: #fff1c9; font-weight: 700; font-size: var(--pn-fs); text-shadow: 0 1px 2px #4b0b04; padding: 0 22px; }
+.dg2-panel > .hd span { white-space: nowrap; flex: none; }
+.dg2-panel > .hd small { font-size: 12px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; margin-left: 8px; }
+.dg2-rw { display: grid; grid-template-columns: repeat(4, var(--rw)); grid-template-rows: repeat(2, var(--rw)); gap: var(--rw-gap); justify-content: start; padding: 4px 0 0 12px; }
+.dg2-slot { position: relative; width: var(--rw); height: var(--rw); background: url(/ui/dungeon2/ui/ui_slot.png) center / 100% 100% no-repeat; display: flex; align-items: center; justify-content: center; }
+/* เกิน 8 ช่อง (พระ 8 องค์ / อโนดาตนรก 8 ช่อง + การ์ดบอสดันเจี้ยน · แพ็ก card_book_1203): 5 คอลัมน์ ช่องเล็กลง 80% กว้างรวมไม่เกินตาราง 4 คอลัมน์เดิม */
+.dg2-rw.dg2-rw5 { --rw5: calc(var(--rw) * .8); grid-template-columns: repeat(5, var(--rw5)); grid-template-rows: repeat(2, var(--rw5)); column-gap: max(6px, calc(var(--rw) * .12)); }
+.dg2-rw5 .dg2-slot { width: var(--rw5); height: var(--rw5); }
+.dg2-rw5 .dg2-slot .q, .dg2-rw5 .dg2-slot.qf .q { font-size: calc(var(--rw-q) - 2px); padding: 0 1px; right: -3px; }
+.dg2-rw5 .dg2-slot .ch { font-size: 10px; line-height: 13px; padding: 0 2px; }
+.dg2-slot img { width: 66%; height: 66%; object-fit: contain; }
+.dg2-slot .q { position: absolute; right: -4px; bottom: -3px; background: #5b1208; color: #fff; font-size: var(--rw-q); font-weight: 700; padding: 0 3px; border: 1px solid #e3b453; line-height: 1.2; }
+.dg2-slot .ch { position: absolute; left: -3px; top: -7px; background: #1f5fc0; color: #fff; font-size: 11px; font-weight: 700; padding: 0 3px; line-height: 14px; border: 1px solid #9cc3ff; }
+/* แพ็ก v3: ช่องพระเครื่อง = กรอบเรืองสีคุณภาพของระดับที่เลือก (--qc) · ป้าย ใหม่/เร็วๆ นี้ ในรายการ · ทูลทิปรางวัลธีมแดงทอง */
+.dg2-slot { cursor: help; outline: none; }
+.dg2-slot.qf { background: var(--qbg); border: 3px solid var(--qbd); border-radius: 10px; box-sizing: border-box; box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .18), 0 2px 4px rgba(0, 0, 0, .45); }   /* กล่องไอคอนแบบทูลทิปไอเทม (ไม่มีกรอบช่อง ui_slot) */
+.dg2-slot.qf img { position: relative; width: 80%; height: 80%; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, .5)); }
+.dg2-slot.qf .q { font-size: calc(var(--rw-q) - 1px); padding: 0 2px; }
+.dg2-slot:focus-visible { box-shadow: 0 0 0 2px #ffd36b; }
+.dg2-tag2 { position: absolute !important; right: 5px; bottom: 4px; font-size: 11px; font-weight: 700; line-height: 16px; padding: 0 6px; border-radius: 8px; color: #fff; border: 1px solid #ffe08a; }
+.dg2-tag2.new { background: linear-gradient(#e0412d, #9c1b10); }
+.dg2-tag2.soon { background: linear-gradient(#6f5a8c, #3d2c57); border-color: #cdb8ff; }
+.dg2-tip { position: fixed; z-index: 80; max-width: 260px; padding: 8px 11px; border: 2px solid #d6a64a; border-radius: 6px; background: linear-gradient(#5b1208, #2c0805); color: #f6e6c3; font-size: 13px; line-height: 1.45; box-shadow: 0 4px 14px rgba(0, 0, 0, .55); pointer-events: none; }
+.dg2-tip .nm { display: block; font-size: 14.5px; color: #ffd36b; margin-bottom: 2px; }
+.dg2-tip .st { font-size: 15px; font-weight: 700; color: #fff; }
+.dg2-tip .st2 { color: #ffe9b8; }
+.dg2-tip .ds { color: #e8c99a; font-size: 12px; }
+.dg2-tip .rt { margin-top: 3px; padding-top: 3px; border-top: 1px solid rgba(214, 166, 74, .45); color: #9cc3ff; font-weight: 700; }
+.dg2-pt { display: flex; gap: 10px; justify-content: center; align-items: center; height: 100%; padding: 0 2px; }
+.dg2-ps { flex: 1 1 0; min-width: 0; max-width: var(--ps); border: 0; padding: 0; background: none; display: flex; flex-direction: column; align-items: center; gap: 2px; color: #7a5636; font-size: var(--ps-fs); }
+.dg2-ps .fr { position: relative; width: 100%; aspect-ratio: 534 / 639; background: center / 100% 100% no-repeat; }
+.dg2-ps .av { position: absolute; left: 22%; top: 24%; width: 56%; height: 54%; border-radius: 4px; overflow: hidden; display: flex; align-items: center; justify-content: center; background: #efe2c6; }
+.dg2-ps .av img { width: 100%; height: 100%; object-fit: cover; }
+.dg2-ps .av svg { width: 70%; height: 70%; fill: #6e5a46; }
+.dg2-ps .nm { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; line-height: 1.3; }
+.dg2-ps.me .nm { color: #7a1a0c; font-weight: 700; }
+.dg2-ps.wait .nm { animation: dg2-blink 1s steps(2, start) infinite; color: #b0361d; }
+@keyframes dg2-blink { to { visibility: hidden; } }
+.dg2-panel:has(.dg2-reqs) .dg2-pt { height: auto; }
+.dg2-reqs { margin-top: 4px; display: flex; flex-direction: column; gap: 3px; max-height: 44px; overflow: auto; font-size: 12px; }
+.dg2-reqs > div { display: flex; align-items: center; gap: 4px; }
+.dg2-reqs span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dg2-mini { height: 20px; border: 1px solid #a5741f; background: #fff4d4; color: #5a2400; font-size: 11px; padding: 0 6px; border-radius: 3px; }
+.dg2-mini.ok { background: #b9281a; color: #fff; border-color: #6d0f07; }
+.dg2-foot { grid-area: foot; display: flex; align-items: center; gap: 24px; min-width: 0; }
+.dg2-bar { height: var(--bar-h); flex: 1 1 auto; min-width: 0; border-style: solid; border-width: 0 calc(var(--bar-h) * .54); border-image: url(/ui/dungeon2/ui/bar.webp) 0 400 fill stretch; display: flex; align-items: center; justify-content: center; gap: 8px; color: #fff1c9; font-size: var(--bar-fs); font-weight: 600; position: relative; padding-left: calc(var(--key) * .55); white-space: nowrap; text-shadow: 0 1px 2px #3a0703; }
+.dg2-bar img { position: absolute; left: calc(var(--bar-h) * -.3); top: 50%; height: var(--key); width: auto; transform: translateY(-50%); }
+.dg2-bar i { width: 1px; height: 50%; background: rgba(255, 220, 160, .5); margin: 0 6px; flex: none; }
+.dg2-bar b { font-size: var(--bar-num); }
+.dg2-go { margin-left: auto; height: var(--go-h); min-width: var(--go-w); flex: none; border-style: solid; border-width: 0 calc(var(--go-h) * .66) 0 calc(var(--go-h) * .64); border-image: url(/ui/dungeon2/ui/ui_btn.png) 0 165 0 160 fill stretch; background: none; color: #6a1606; font-size: var(--go-fs); font-weight: 700; padding: 0 4px; white-space: nowrap; text-shadow: 0 1px 0 #ffe9a0; }
+.dg2-go:hover:not(:disabled) { filter: brightness(1.08); }
+.dg2-go:disabled { border-image-source: url(/ui/dungeon2/ui/ui_btn_off.png); color: #303030; text-shadow: 0 1px 0 #ddd; }
+
+/* ---------- หาปาร์ตี้ ---------- */
+.dg2-find { display: flex; flex-direction: column; gap: 10px; height: 100%; min-height: 0; }
+.dg2-filt { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; flex: none; }
+.dg2-fc { height: 36px; border-style: solid; border-width: 0 24px; border-image: url(/ui/dungeon2/ui/chip_off.png) 0 95 fill stretch; background: none; color: #5a3010; font-weight: 700; font-size: 14px; padding: 0 2px; white-space: nowrap; }
+.dg2-fc[aria-pressed="true"] { border-image: url(/ui/dungeon2/ui/chip_on.png) 0 95 fill stretch; color: #fff2d3; text-shadow: 0 1px 2px #3a0703; }
+.dg2-dd { position: relative; height: 36px; border-style: solid; border-width: 0 47px 0 24px; border-image: url(/ui/dungeon2/ui/dd.png) 0 190 0 95 fill stretch; display: flex; align-items: center; }
+.dg2-dd select { min-width: 84px; appearance: none; -webkit-appearance: none; border: 0; background: transparent; font: 700 14px Sarabun, sans-serif; color: #5a3010; height: 100%; padding: 0 30px 0 2px; margin: 0 -44px 0 0; cursor: pointer; outline: none; }
+.dg2-cb { display: flex; align-items: center; gap: 6px; font-size: 14px; color: #5a3010; cursor: pointer; user-select: none; background: none; border: 0; padding: 0; text-align: left; }
+.dg2-cb i { width: 26px; height: 26px; background: url(/ui/dungeon2/ui/cb0.png) center / 100% 100% no-repeat; flex: none; }
+.dg2-cb[aria-checked="true"] i { background-image: url(/ui/dungeon2/ui/cb1.png); }
+.dg2-mk { margin-left: auto; height: 42px; min-width: 128px; border-style: solid; border-width: 0 28px; border-image: url(/ui/dungeon2/ui/ui_btn.png) 0 165 0 160 fill stretch; background: none; color: #5a1a04; font-weight: 700; font-size: 15px; padding: 0 2px; white-space: nowrap; }
+.dg2-mk:disabled { border-image-source: url(/ui/dungeon2/ui/ui_btn_off.png); color: #2e2e2e; }
+.dg2-rows { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 10px; padding-right: 4px; scrollbar-width: thin; }
+.dg2-row { flex: none; height: 86px; border-style: solid; border-width: 14px 18px 14px 26px; border-image: url(/ui/dungeon2/ui/row.webp) 106 121 106 189 fill stretch; display: grid; grid-template-columns: 86px minmax(0, 1fr) auto auto; align-items: center; gap: 14px; padding: 0 6px 0 0; }
+.dg2-th { width: 86px; height: 58px; border: 1px solid #6b4520; background: #1a0d10 center / cover no-repeat; overflow: hidden; display: flex; align-items: flex-end; justify-content: center; }
+.dg2-th img { height: 112%; width: auto; object-fit: contain; image-rendering: auto; }
+.dg2-ri { min-width: 0; }
+.dg2-ri .nm { font-weight: 700; font-size: 16px; color: #3a1608; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dg2-ri .mt { font-size: 12.5px; color: #6e4a2a; display: flex; align-items: center; gap: 5px; flex-wrap: wrap; margin-top: 3px; max-height: 40px; overflow: hidden; }
+.dg2-tag { color: #fff; font-weight: 700; font-size: 12px; padding: 0 7px; line-height: 19px; }
+.dg2-tag.t-easy { background: #2f8a3a; } .dg2-tag.t-normal { background: #2c62b8; } .dg2-tag.t-hard { background: #c46a1a; } .dg2-tag.t-hell { background: #a8201a; }
+.dg2-mem { display: flex; gap: 6px; }
+.dg2-mem i { width: 32px; height: 32px; border: 1px solid #c9a66a; background: #fffaf0; font-style: normal; font-size: 10.5px; font-weight: 700; color: #fff; display: flex; align-items: center; justify-content: center; }
+.dg2-mem i.e { color: #c0a77c; font-size: 16px; }
+.dg2-act { height: 40px; min-width: 128px; border-style: solid; border-width: 0 26px; border-image: url(/ui/dungeon2/ui/ui_btn_red.png) 0 90 fill stretch; background: none; color: #fff2d3; font-weight: 700; font-size: 14px; padding: 0 2px; white-space: nowrap; text-shadow: 0 1px 2px #3a0703; }
+.dg2-act.gold { border-width: 0 27px 0 26px; border-image: url(/ui/dungeon2/ui/ui_btn.png) 0 165 0 160 fill stretch; color: #5a1a04; text-shadow: none; }
+.dg2-act:disabled { border-image-source: url(/ui/dungeon2/ui/ui_btn_red_off.png); color: #f2f2f2; text-shadow: 0 1px 2px #000; }
+.dg2-act.gold:disabled { border-image-source: url(/ui/dungeon2/ui/ui_btn_off.png); color: #2a2a2a; }
+.dg2-leg { flex: none; display: flex; gap: 14px; font-size: 12.5px; color: #6e4a2a; flex-wrap: wrap; }
+.dg2-leg span::before { content: ""; display: inline-block; width: 11px; height: 11px; margin-right: 4px; vertical-align: -1px; background: var(--c); }
+.dg2-empty { text-align: center; color: #7a5636; padding: 40px 10px; font-size: 15px; }
+
+/* ---------- สถิติ ---------- */
+.dg2-stats { display: grid; grid-template-rows: auto minmax(0, 1fr); gap: 14px; height: 100%; min-height: 0; }
+.dg2-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+.dg2-sc { background: linear-gradient(#7a1a10, #4d0c08); border: 2px solid #d9a74c; color: #fff; padding: 7px 12px; min-width: 0; }
+.dg2-sc small { display: block; font-size: 12.5px; color: #f6dca5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dg2-sc b { font-size: 24px; line-height: 1.25; white-space: nowrap; }
+.dg2-sc b small { display: inline; font-size: 14px; color: #fff; font-weight: 600; }
+.dg2-two { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; min-height: 0; }
+.dg2-two .dg2-panel { display: flex; flex-direction: column; }
+.dg2-sb { flex: 1; min-height: 0; overflow: auto; scrollbar-width: thin; }
+.dg2-tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.dg2-tbl th { background: rgba(196, 160, 100, .28); text-align: center; padding: 8px 4px; font-weight: 700; }
+.dg2-tbl th:first-child, .dg2-tbl td:first-child { text-align: left; padding-left: 8px; }
+.dg2-tbl td { text-align: center; padding: 8px 4px; border-bottom: 1px solid rgba(160, 120, 70, .3); font-weight: 600; }
+.dg2-tbl td b { display: block; font-size: 14px; }
+.dg2-tbl td small { font-size: 11.5px; color: #7a5636; font-weight: 500; }
+.dg2-rk { display: flex; flex-direction: column; gap: 6px; padding: 4px 6px; }
+.dg2-rk .sw { display: flex; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+.dg2-rr { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; align-items: center; gap: 10px; background: #fffaf0; border: 1px solid #e3cf9f; padding: 6px 10px; flex: none; }
+.dg2-rr .no { width: 26px; height: 26px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-weight: 700; font-size: 12px; background: #b49a7a; }
+.dg2-rr .no.r1 { background: linear-gradient(#f1d27a, #c8961e); } .dg2-rr .no.r2 { background: linear-gradient(#e6eaf0, #9aa3ad); } .dg2-rr .no.r3 { background: linear-gradient(#e2a47a, #a8612d); }
+.dg2-rr .who { min-width: 0; }
+.dg2-rr .who b { display: block; font-size: 14px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dg2-rr .who small { font-size: 11.5px; color: #7a5636; }
+.dg2-rr .tm { font-weight: 700; color: #7a1a0c; font-size: 15px; }
+.dg2-rr.me { border: 2px solid #c9a24a; background: #fff3d6; }
+
+/* ---------- กล่องลอย (สร้างห้อง / เชิญ): จอเกมทั้งจอ · พอดีจอ = กลางจอ, ไม่พอ = ชิดบนแล้วเลื่อนในกล่อง ---------- */
+.dg2-scrim { position: fixed; inset: 0; z-index: 5; background: rgba(15, 6, 6, .58); display: flex; padding: 22px 16px 12px; }
+.dg2-modal { position: relative; margin: auto; width: min(610px, 100%); max-height: 100%; display: flex; flex-direction: column; border-style: solid; border-width: 40px 30px 22px; border-image: url(/ui/dungeon2/ui/panel.webp) 185 175 110 fill stretch; padding: 10px 6px 8px 10px; color: #4a2410; }
+.dg2-mb { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; padding-right: 4px; scrollbar-width: thin; display: flex; flex-direction: column; }
+.dg2-mb > * { flex: none; }
+.dg2-modal > .hd { position: absolute; top: -35px; left: 0; right: 0; height: 28px; text-align: center; color: #fff1c9; font-weight: 700; font-size: 17px; line-height: 28px; text-shadow: 0 1px 2px #4b0b04; }
+.dg2-modal > .dg2-x { top: -50px; right: -42px; width: 40px; height: 40px; }
+.dg2-fr { display: grid; grid-template-columns: 96px minmax(0, 1fr); align-items: center; gap: 8px; margin-bottom: 10px; font-size: 14px; }
+.dg2-fr > label, .dg2-fr > span:first-child { font-weight: 700; color: #6a2a10; }
+.dg2-fr .row { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.dg2-in { width: 100%; height: 38px; border-style: solid; border-width: 0 24px; border-image: url(/ui/dungeon2/ui/chip_off.png) 0 95 fill stretch; background: none; font: 600 15px Sarabun, sans-serif; color: #3a1608; outline: none; padding: 0 2px; margin: 0; }
+.dg2-cnt { text-align: right; font-size: 11.5px; color: #8a6a4a; margin-top: -6px; margin-bottom: 6px; }
+.dg2-df.sm { width: 52px; height: 58px; padding-top: 10px; }
+.dg2-df.sm .t { font-size: 12px; } .dg2-df.sm .v { font-size: 9px; } .dg2-df.sm .lk { right: 4px; bottom: 5px; font-size: 9px; }
+.dg2-step { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #e7b955; background: radial-gradient(#e0412e, #8d140d); color: #fff; font-weight: 700; font-size: 18px; line-height: 1; padding: 0; }
+.dg2-step:disabled { filter: grayscale(1); opacity: .6; }
+.dg2-lv { min-width: 64px; text-align: center; font-weight: 700; font-size: 17px; }
+.dg2-cls { height: 32px; border: 2px solid #d4b075; background: #fffaf0; color: #4a2410; font-weight: 600; font-size: 13px; padding: 0 9px; display: flex; align-items: center; gap: 5px; border-radius: 3px; }
+.dg2-cls::before { content: ""; width: 10px; height: 10px; border: 1px solid #a88a5a; background: #e9dcc0; }
+.dg2-cls[aria-pressed="true"] { background: linear-gradient(#f5d06a, #c58d1d); border-color: #8a5a10; color: #3a1608; }
+.dg2-cls[aria-pressed="true"]::before { background: #6a3a0a; }
+.dg2-pv { background: rgba(196, 160, 100, .22); border: 1px solid rgba(160, 120, 70, .4); padding: 8px 10px; font-size: 13px; margin: 6px 0 10px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dg2-pv b { color: #7a1a0c; }
+.dg2-mf { display: grid; grid-template-columns: 1fr 1.5fr; gap: 12px; }
+.dg2-mf > * { min-width: 0; }
+.dg2-mf .dg2-go { min-width: 0; width: 100%; margin: 0; height: 48px; border-width: 0 32px 0 31px; font-size: 19px; }
+.dg2-mf .dg2-act { height: 48px; font-size: 17px; border-width: 0 31px; }
+.dg2-iv { width: min(560px, 100%); }
+.dg2-ivt { display: flex; gap: 8px; margin-bottom: 10px; align-items: center; }
+.dg2-ivt .dg2-fc { height: 34px; }
+.dg2-ivt .dg2-in { flex: 1; height: 34px; min-width: 0; }
+.dg2-ivl { display: flex; flex-direction: column; gap: 6px; max-height: 360px; overflow: auto; }
+.dg2-ivr { display: grid; grid-template-columns: 42px minmax(0, 1fr) auto; gap: 10px; align-items: center; background: #fffaf0; border: 1px solid #e3cf9f; padding: 5px 8px; flex: none; }
+.dg2-ivr .av { position: relative; width: 40px; height: 40px; border: 2px solid #c9a24a; border-radius: 4px; background: #efe2c6; display: flex; align-items: center; justify-content: center; }
+.dg2-ivr .av img { width: 100%; height: 100%; object-fit: cover; border-radius: 2px; }
+.dg2-ivr .av svg { width: 24px; height: 24px; fill: #6e5a46; }
+.dg2-ivr .av .dot { position: absolute; right: -4px; bottom: -4px; width: 12px; height: 12px; border-radius: 50%; border: 2px solid #fff; background: #9c9488; }
+.dg2-ivr .av .dot.on { background: #33b05a; }
+.dg2-ivr.off { opacity: .6; }
+.dg2-ivr .who { min-width: 0; }
+.dg2-ivr .who b { display: block; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; } .dg2-ivr .who small { font-size: 12px; color: #7a5636; }
+.dg2-ivr .dg2-act { height: 36px; min-width: 104px; font-size: 13.5px; border-width: 0 23px; }
+.dg2-ivf { font-size: 12.5px; color: #7a5636; margin-top: 8px; }
+
+/* ---------- จอแคบ ---------- */
+@media (max-width: 1150px) { #dg2-ov { --go-w: 280px; } }
+@media (max-width: 1000px) {
+  #dg2-ov { --bar-h: 60px; --go-h: 74px; --go-fs: 22px; --df-w: 88px; --df-h: 97px; --df-fs: 17px; --df-lv: 11.5px; --list-w: 210px; }
+  .dg2-right { overflow-y: auto; scrollbar-width: thin; grid-template-rows: minmax(180px, 1fr) auto auto; }
+  .dg2-boxes { grid-template-columns: minmax(0, 1fr); gap: 34px; padding-top: 6px; min-height: auto; }
+  .dg2-boxes > .dg2-panel { min-height: auto; }
+  .dg2-foot { gap: 12px; }
+  .dg2-row { grid-template-columns: 72px minmax(0, 1fr) auto auto; gap: 10px; }
+  .dg2-th { width: 72px; height: 52px; }
+  .dg2-mem i { width: 28px; height: 28px; }
+}
+/* ---------- จอเตี้ย ---------- */
+@media (max-height: 900px) {
+  #dg2-ov { --tab-h: 46px; --rw: 54px; --rw-gap: 14px 10px; --ps: 60px; --df-w: 88px; --df-h: 97px; --df-fs: 17px; --df-lv: 11.5px; --bar-h: 56px; --bar-fs: 16px; --bar-num: 18px; --key: 50px; --go-h: 66px; --go-fs: 21px; --h3: 27px; --gap: 8px; }
+  .dg2-plq { width: 270px; height: 56px; font-size: 19px; }
+  .dg2-right { gap: 10px; }
+}
+@media (max-height: 760px) {
+  #dg2-ov { --loc-h: 40px; --loc-l: 52px; --loc-r: 22px; --loc-ico: 34px; --loc-fs: 13.5px; --rw: 46px; --rw-gap: 10px 10px; --rw-q: 11px; --ps: 52px; --ps-fs: 12px; --df-w: 72px; --df-h: 80px; --df-fs: 15px; --df-lv: 10.5px; --bar-h: 48px; --bar-fs: 15px; --bar-num: 17px; --key: 44px; --go-h: 56px; --go-fs: 19px; --go-w: 260px; --h3: 25px; --pn-t: 34px; --pn-s: 26px; --pn-b: 18px; --pn-fs: 15px; --card-h: 58px; }
+  .dg2-slot .ch { display: none; }
+  .dg2-chips > :nth-child(n + 3) { display: none; }
+  .dg2-hero h3 { margin: 12px 0 6px 22px; }
+  .dg2-tiers { bottom: 10px; gap: 8px; }
+  .dg2-row { height: 76px; }
+  .dg2-th { height: 50px; }
+  .dg2-tbl th, .dg2-tbl td { padding: 6px 4px; }
+  .dg2-sc b { font-size: 21px; }
+  .dg2-modal { border-width: 36px 26px 18px; }
+  .dg2-modal > .hd { top: -32px; }
+  .dg2-fr { margin-bottom: 7px; }
+}
+
+/* ---------- มือถือแนวตั้ง (กว้าง < 700): คอลัมน์เดียว เลื่อนขึ้นลงทั้งหน้า ---------- */
+@media (max-width: 699px) and (orientation: portrait), (max-width: 699px) and (min-height: 521px) {
+  #dg2-ov { --fb: 22px; --tab-h: 34px; --tab-fs: 11.5px; --loc-h: 40px; --loc-l: 50px; --loc-r: 20px; --loc-ico: 32px; --h3: 22px; --df-w: 74px; --df-h: 82px; --df-fs: 16px; --df-lv: 11px; --rw: 54px; --rw-gap: 14px 14px; --ps: 66px; --ps-fs: 12.5px; --pn-t: 40px; --pn-s: 24px; --pn-b: 20px; --pn-fs: 15px; --bar-h: 52px; --bar-fs: 14px; --bar-num: 17px; --key: 46px; --go-h: 70px; --go-fs: 22px; --go-w: 0px; --gap: 8px; }
+  #dg2-ov { display: block; overflow-y: auto; overscroll-behavior: contain; padding: 34px 6px 20px; }
+  .dg2-box { margin: 0 auto; width: min(100%, 440px); height: auto; }
+  .dg2-win { height: auto; padding: 18px 4px 8px; }
+  .dg2-win::before { inset: -11px; }
+  .dg2-plq { top: -46px; width: 210px; height: 46px; font-size: 17px; }
+  .dg2-x { top: -44px; right: -18px; width: 40px; height: 40px; }
+  .dg2-tabs { gap: 6px; }
+  .dg2-tab { border-width: 0 16px; }
+  .dg2-tab[aria-selected="true"] { border-width: 0 17px 0 16px; }
+  .dg2-loc .k, .dg2-loc .desc { display: none; }
+  .dg2-pill { font-size: 12px; border-width: 0 20px; }
+  .dg2-body { flex: none; }
+  .dg2-enter { display: flex; flex-direction: column; height: auto; gap: 10px; }
+  .dg2-list { flex-direction: row; overflow-x: auto; overflow-y: hidden; gap: 6px; }
+  .dg2-card { width: 196px; height: 78px; }
+  .dg2-right { display: flex; flex-direction: column; gap: 32px; overflow: visible; }
+  .dg2-hero { height: 400px; flex: none; }
+  .dg2-hero h3 { margin: 12px 0 8px 14px; }
+  .dg2-chips { margin: 0 14px; }
+  .dg2-chips > :nth-child(n + 3) { display: inline-block; }
+  .dg2-tiers { left: 50%; transform: translateX(-50%); bottom: 12px; gap: 6px; }
+  .dg2-boxes { display: flex; flex-direction: column; gap: 34px; padding-top: 0; }
+  .dg2-rw { justify-content: center; padding-left: 0; }
+  .dg2-slot .ch { display: block; }
+  .dg2-pt { padding: 4px 0; }
+  .dg2-foot { flex-direction: column; align-items: stretch; gap: 8px; margin-top: -20px; }
+  .dg2-bar { width: 100%; max-width: none; flex: none; }
+  .dg2-go { width: 100%; margin: 0; }
+  .dg2-mf .dg2-go, .dg2-mf .dg2-act { height: 44px; font-size: 15px; }
+  .dg2-panel > .hd { padding: 0 14px; font-size: 14px; }
+  .dg2-panel > .hd small { font-size: 11px; }
+  .dg2-find { height: auto; }
+  .dg2-filt { gap: 8px; }
+  .dg2-mk { margin-left: 0; }
+  .dg2-rows { overflow: visible; }
+  .dg2-row { height: auto; grid-template-columns: 72px minmax(0, 1fr) auto; grid-template-rows: auto auto; gap: 8px 10px; border-width: 14px 14px 14px 22px; padding: 4px 0; }
+  .dg2-th { width: 72px; height: 54px; }
+  .dg2-ri { grid-column: 2 / 4; }
+  .dg2-ri .mt { max-height: none; }
+  .dg2-mem { grid-column: 1 / 3; grid-row: 2; }
+  .dg2-ri .nm { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+  .dg2-mem i { width: 28px; height: 28px; }
+  .dg2-row .dg2-act { grid-column: 3; grid-row: 2; justify-self: end; min-width: 110px; height: 36px; font-size: 13px; border-width: 0 23px; }
+  .dg2-stats { display: flex; flex-direction: column; height: auto; }
+  .dg2-cards { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .dg2-sc b { font-size: 20px; }
+  .dg2-two { display: flex; flex-direction: column; gap: 36px; }
+  .dg2-sb { overflow: visible; }
+  .dg2-scrim { padding: 50px 8px 12px; }
+  .dg2-modal { margin: 0 auto; max-width: 440px; border-width: 40px 16px 18px; padding: 6px 4px; }
+  .dg2-modal > .hd { top: -35px; }
+  .dg2-fr { grid-template-columns: 1fr; gap: 4px; }
+  .dg2-modal > .dg2-x { right: -14px; }
+  .dg2-ivt { flex-wrap: wrap; }
+  .dg2-ivt .dg2-in { flex-basis: 100%; }
+  .dg2-ivl { max-height: none; }
+  .dg2-ivr .dg2-act { min-width: 88px; }
+}
+
+/* ---------- มือถือแนวนอน (จอเตี้ย ≤ 520): พอดีจอเดียว ไม่เลื่อนหน้า · 3 คอลัมน์ ---------- */
+@media (orientation: landscape) and (max-height: 520px) {
+  #dg2-ov { --fb: 18px; --tab-h: 32px; --tab-fs: 14px; --loc-h: 28px; --loc-l: 38px; --loc-r: 16px; --loc-ico: 26px; --loc-fs: 13px; --gap: 5px; --list-w: 132px; --card-h: 54px; --h3: 18px; --chip-fs: 11px; --df-w: 54px; --df-h: 60px; --df-fs: 12.5px; --df-lv: 9px; --pn-t: 26px; --pn-s: 16px; --pn-b: 8px; --pn-fs: 12.5px; --rw: 36px; --rw-gap: 5px 10px; --rw-q: 9px; --ps: 40px; --ps-fs: 10.5px; --bar-h: 40px; --bar-fs: 13px; --bar-num: 15px; --key: 36px; --go-h: 46px; --go-w: 170px; --go-fs: 16px; }
+  .dg2-box { width: calc(100% - 40px); height: calc(100% - 10px); max-height: 500px; }
+  .dg2-win { padding: 6px 4px 2px; }
+  .dg2-plq { top: calc(var(--fb) * -1 - 4px); width: 170px; height: 36px; font-size: 14px; }
+  .dg2-x { top: calc(var(--fb) * -1 - 4px); right: calc(var(--fb) * -1 - 12px); width: 34px; height: 34px; }
+  .dg2-tabs { gap: 14px; }
+  .dg2-loc .k, .dg2-loc .desc { display: none; }
+  .dg2-pill { font-size: 11px; height: 24px; border-width: 0 17px; }
+  .dg2-enter { gap: 8px; }
+  .dg2-list { gap: 5px; }
+  .dg2-card { padding: 3px 6px; }
+  .dg2-card .n { font-size: 12.5px; line-height: 1.15; }
+  .dg2-card .l { font-size: 10.5px; }
+  .dg2-card.lock { padding: 4px 8px 4px 12px; }
+  .dg2-right { grid-template-columns: minmax(0, 1fr) minmax(220px, 0.62fr); grid-template-rows: minmax(0, 1fr) auto; grid-template-areas: "hero boxes" "foot foot"; gap: 6px 8px; overflow: visible; }
+  .dg2-hero { border-width: 2px; }
+  .dg2-hero h3 { margin: 6px 0 4px 10px; }
+  .dg2-chips { margin: 0 10px; gap: 4px; }
+  .dg2-chip { padding: 1px 5px; }
+  .dg2-chips > :nth-child(n + 3) { display: none; }
+  .dg2-tiers { left: 8px; bottom: 6px; gap: 5px; }
+  .dg2-boxes { display: flex; flex-direction: column; justify-content: space-between; gap: 4px; padding-top: 0; min-height: 0; overflow-y: auto; scrollbar-width: none; }
+  .dg2-boxes > .dg2-panel { flex: none; }
+  .dg2-panel { padding: 3px 2px 0; }
+  .dg2-panel > .hd { padding: 0 12px; }
+  .dg2-panel > .hd small { font-size: 10px; }
+  .dg2-rw { justify-content: center; padding: 1px 0 0; }
+  .dg2-slot .ch { display: none; }
+  .dg2-slot .q { right: -3px; bottom: -2px; padding: 0 2px; }
+  .dg2-pt { gap: 8px; height: auto; }
+  .dg2-ps .fr { width: auto; height: calc(var(--ps) * 1.0); }
+  .dg2-ps { gap: 0; line-height: 1.2; }
+  .dg2-foot { gap: 10px; }
+  .dg2-bar { max-width: none; }
+  .dg2-go { min-width: var(--go-w); }
+  .dg2-reqs { max-height: 22px; }
+  /* หาปาร์ตี้ */
+  .dg2-find { gap: 5px; }
+  .dg2-filt { flex-wrap: nowrap; gap: 6px; overflow-x: auto; overflow-y: hidden; scrollbar-width: none; }
+  .dg2-fc { height: 28px; font-size: 12px; border-width: 0 18px; }
+  .dg2-dd { height: 28px; border-width: 0 36px 0 18px; }
+  .dg2-dd select { font-size: 12px; min-width: 64px; margin-right: -32px; padding-right: 22px; }
+  .dg2-cb { font-size: 12px; white-space: nowrap; gap: 4px; }
+  .dg2-cb i { width: 20px; height: 20px; }
+  .dg2-mk { height: 30px; min-width: 100px; font-size: 12.5px; border-width: 0 20px; flex: none; }
+  .dg2-rows { gap: 5px; }
+  .dg2-row { height: 60px; border-width: 9px 12px 9px 18px; grid-template-columns: 56px minmax(0, 1fr) auto auto; gap: 8px; }
+  .dg2-th { width: 56px; height: 40px; }
+  .dg2-ri .nm { font-size: 13px; }
+  .dg2-ri .mt { font-size: 11px; margin-top: 1px; max-height: 17px; }
+  .dg2-tag { font-size: 10.5px; line-height: 16px; padding: 0 5px; }
+  .dg2-mem { gap: 4px; }
+  .dg2-mem i { width: 24px; height: 24px; font-size: 9px; }
+  .dg2-act { height: 32px; min-width: 104px; font-size: 12.5px; border-width: 0 21px; }
+  .dg2-act.gold { border-width: 0 21px 0 20px; }
+  .dg2-leg { display: none; }
+  .dg2-empty { padding: 16px 10px; font-size: 13px; }
+  /* สถิติ */
+  .dg2-stats { gap: 8px; }
+  .dg2-cards { gap: 8px; }
+  .dg2-sc { padding: 3px 8px; }
+  .dg2-sc small { font-size: 11px; }
+  .dg2-sc b { font-size: 17px; }
+  .dg2-sc b small { font-size: 12px; }
+  .dg2-two { gap: 10px; }
+  .dg2-tbl { font-size: 12px; }
+  .dg2-tbl th, .dg2-tbl td { padding: 4px 3px; }
+  .dg2-tbl td b { font-size: 12.5px; }
+  .dg2-rk { gap: 4px; padding: 2px 4px; }
+  .dg2-rk .dg2-fc { height: 26px; }
+  .dg2-rr { padding: 3px 8px; gap: 8px; }
+  .dg2-rr .who b { font-size: 12.5px; }
+  .dg2-rr .tm { font-size: 13px; }
+  /* กล่องลอย: ชิดบน เลื่อนในกล่อง */
+  .dg2-scrim { padding: 12px 10px 6px; }
+  .dg2-modal { margin: 0 auto; border-width: 30px 20px 12px; padding: 4px 2px 4px 6px; }
+  .dg2-modal > .hd { top: -27px; height: 22px; line-height: 22px; font-size: 14px; }
+  .dg2-modal > .dg2-x { top: -36px; right: -30px; width: 32px; height: 32px; }
+  .dg2-fr { grid-template-columns: 84px minmax(0, 1fr); margin-bottom: 6px; font-size: 13px; }
+  .dg2-ivt { margin-bottom: 6px; }
+  .dg2-ivt .dg2-fc, .dg2-ivt .dg2-in { height: 30px; }
+  .dg2-ivl { max-height: none; gap: 4px; }
+  .dg2-ivr { padding: 3px 8px; }
+  .dg2-ivr .av { width: 34px; height: 34px; }
+  .dg2-ivr .dg2-act { height: 30px; min-width: 88px; font-size: 12.5px; border-width: 0 19px; }
+  .dg2-mf .dg2-go, .dg2-mf .dg2-act { height: 40px; font-size: 15px; }
+  .dg2-mf .dg2-go { border-width: 0 26px 0 25px; }
+  .dg2-mf .dg2-act { border-width: 0 26px; }
+}
+@media (orientation: landscape) and (max-height: 380px) {
+  #dg2-ov { --tab-h: 30px; --loc-h: 26px; --rw: 34px; --rw-gap: 4px 10px; --ps: 36px; --pn-t: 24px; --pn-b: 7px; --bar-h: 38px; --go-h: 44px; --card-h: 50px; }
+}
+
+/* สระอโนดาต (แพ็ก 03): ช่องรางวัลของ T+ กรอบสีตามเทียร์บนพื้นช่องเดิม · ทูลทิป "โอกาสดรอป" ซ้ายขวา · แถวอันดับว่าง */
+.dg2-slot.qf.tpf { background: url(/ui/dungeon2/ui/ui_slot.png) center / 100% 100% no-repeat, var(--qbg); border-color: var(--qbd); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, .12), 0 0 6px var(--qbd); }
+.dg2-tip .dg2-rt2 { display: flex; justify-content: space-between; gap: 12px; color: #f6e6c3; }
+.dg2-tip .dg2-rt2 b { color: #ffd36b; }
+.dg2-rr.dg2-rr-none { display: block; justify-content: center; color: #8a5a2a; font-weight: 600; padding: 10px 6px; text-align: center; white-space: normal; }

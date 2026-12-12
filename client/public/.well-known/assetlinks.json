@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.siamlegendsonline.app",
+      "sha256_cert_fingerprints": [
+        "4E:42:8D:31:15:75:CB:26:3C:B6:7C:78:C1:3D:30:25:F8:08:22:60:E1:52:49:7B:68:DD:84:49:54:BB:1F:D0"
+      ]
+    }
+  }
+]

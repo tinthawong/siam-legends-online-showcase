@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Siam Legends Online · ตำนานแห่งแผ่นดินทอง</title>
+<meta name="description" content="MMORPG ธีมไทย เล่นฟรีบนเว็บ ทั้งคอมและมือถือ ไม่ต้องดาวน์โหลด">
+<!-- หน้าเว็บเกม (แพ็ก landing_pack ของผู้ใช้ 2026-11-01 · สร้างจาก design-reference.html) · ภาพ /ui/landing/ · ข่าว /landing/news.json (node tools/build_landing_news.mjs) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;600;700;800&display=swap">
+<link rel="icon" href="/icons/v2/icon-192.png">
+<link rel="stylesheet" href="/cursors/web.css">
+<script>
+/* หน้าแรก = หน้าเว็บ · หน้าเกมอยู่ /play (ผู้ใช้สั่ง 2026-11-01) · ส่งต่อไปหน้าเกมทันทีเมื่อเป็น: แอป Android (TWA) / ติดตั้งลงหน้าจอโฮม / ตัวติดตั้ง PC (--app ไม่มีแถบที่อยู่)
+   / กลับจากล็อกอิน Google หรือยืนยันอีเมล (token ใน # หรือ ?code=) / ลิงก์เก่าที่มีพารามิเตอร์เกม (?topup= ?class=1 ฯลฯ) */
+(function () {
+  try {
+    var q = location.search.replace(/^\?/, "").split("&").filter(function (p) { return p && !/^(utm_[a-z]+|fbclid|gclid)=/i.test(p); });
+    var app = /^android-app:/.test(document.referrer) || matchMedia("(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)").matches || (window.locationbar && window.locationbar.visible === false);
+    if (app || q.length || /access_token|refresh_token|error/.test(location.hash)) location.replace("/play" + location.search + location.hash);
+  } catch (e) { /* อยู่หน้าเว็บต่อ */ }
+})();
+</script>
+<style>
+:root{--bg:#140a08;--ink:#fbecc8;--ink2:#e2c896;--mute:#b89a72;--gold:#f6c44a;--red:#8f1a10;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Sarabun,"Noto Sans Thai",system-ui,sans-serif;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+
+/* nav */
+.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:linear-gradient(180deg,rgba(26,10,6,.97),rgba(26,10,6,.9));backdrop-filter:blur(6px)}
+.nav .wrap{display:flex;align-items:center;gap:20px;height:70px}
+.brand{display:flex;align-items:center;gap:10px;font-family:Sarabun,"Noto Sans Thai",sans-serif;font-weight:800;font-size:21px;color:#f7d77a;text-shadow:0 2px 0 #3a0c04}
+.brand img{height:42px}
+.links{display:flex;gap:26px;margin-left:auto;font-weight:700;font-size:16px;color:var(--ink2)}
+.links a:hover{color:#fff3c8}
+.nav .divider{height:22px;margin-top:-11px;position:relative;z-index:2}
+.navbtns{display:flex;gap:10px}
+.bdisc{height:46px;min-width:150px;display:inline-flex;align-items:center;gap:8px;border-style:solid;border-width:0 31px 0 67px;border-image:url(/ui/landing/btn_blue.png) 0 100 0 215 fill / 0 31px 0 67px;padding:2px 6px 0 10px;font-weight:800;color:#f3e6ff;position:relative}
+.bdisc .ic{position:absolute;left:-18px;top:50%;width:22px;height:22px;transform:translate(-50%,-50%);display:grid;place-items:center}
+.bgold{height:46px;min-width:130px;display:inline-flex;align-items:center;justify-content:center;border-style:solid;border-width:0 28px;border-image:url(/ui/landing/btn_gold.png) 0 80 fill / 0 28px;padding-top:2px;font-weight:800;color:#5a1606;text-shadow:0 1px 0 rgba(255,245,200,.7)}
+.burger{display:none;margin-left:auto;background:none;border:0;color:var(--gold);font-size:26px;cursor:pointer}
+.divider{display:block;width:100%;height:28px;background:url(/ui/landing/divider.png) center/contain no-repeat}
+
+/* hero */
+.hero{position:relative;min-height:calc(100vh - 70px);display:flex;align-items:center;background:linear-gradient(180deg,rgba(20,8,4,.35),rgba(20,8,4,.15) 40%,rgba(20,8,4,.45) 75%,var(--bg)),url(/ui/login-bg.webp) center 40%/cover}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 42%,rgba(255,190,90,.18),transparent 55%);pointer-events:none}
+.hero .wrap{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:28px 60px;gap:14px}
+.logo{width:min(820px,98%);margin:-18px 0 -14px;filter:drop-shadow(0 12px 24px rgba(0,0,0,.5))}
+.tag{font-family:Sarabun,"Noto Sans Thai",sans-serif;font-weight:800;font-size:clamp(18px,2.6vw,28px);color:#ffe2a0;text-shadow:0 2px 0 #3a0c04,0 0 18px rgba(0,0,0,.6);margin:0;text-wrap:balance}
+.pill{height:38px;display:inline-flex;align-items:center;gap:8px;border-style:solid;border-width:0 18px 0 44px;border-image:url(/ui/landing/pill_red.png) 0 60 0 150 fill / 0 18px 0 44px;padding:1px 8px 0 4px;font-weight:700;font-size:14.5px;color:#ffe9c4}
+.pill i{width:8px;height:8px;border-radius:50%;background:#5df07a;box-shadow:0 0 8px #5df07a;animation:bl 1.4s infinite}
+@keyframes bl{50%{opacity:.35}}
+.hplay{position:relative;width:min(470px,96%);aspect-ratio:1328/349;margin-top:4px;display:block;background:url(/ui/landing/btn_hero.webp) 0 0/100% 100% no-repeat;filter:drop-shadow(0 10px 18px rgba(0,0,0,.55));transition:transform .15s,filter .2s}
+.hplay:hover{transform:translateY(-2px) scale(1.02);filter:drop-shadow(0 10px 18px rgba(0,0,0,.55)) drop-shadow(0 0 18px rgba(255,200,80,.6))}
+.hplay .pi{position:absolute;left:23.5%;top:63%;width:10%;aspect-ratio:1;transform:translate(-50%,-50%);display:grid;place-items:center}
+.hplay .pi svg{width:52%;filter:drop-shadow(0 1px 1px rgba(0,0,0,.6))}
+.hplay b{position:absolute;left:33%;right:24%;top:63%;transform:translateY(-50%);font-family:Sarabun,"Noto Sans Thai",sans-serif;font-weight:800;font-size:clamp(22px,3.2vw,34px);color:#fff;text-shadow:0 2px 0 #7a2208,0 0 3px #5a1606,0 0 10px rgba(90,22,6,.6)}
+.ctas{display:grid;grid-template-columns:repeat(2,minmax(0,390px));gap:12px 16px;justify-content:center;margin-top:4px}.ctas .cta{min-width:0}
+@media (max-width:760px){.ctas{grid-template-columns:minmax(0,360px);width:100%}}
+.cta{position:relative;height:64px;min-width:340px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;text-align:left;border-style:solid;border-width:0 44px 0 94px;border-image:url(/ui/landing/btn_blue.png) 0 100 0 215 fill / 0 44px 0 94px;padding:2px 10px 0 12px;line-height:1.25}
+.cta.dark{border-image-source:url(/ui/landing/btn_blue.png)}
+.cta.fb{border-image-source:url(/ui/landing/btn_blue.png)}.cta.fb small{color:#cfe0ff}
+.cta.jade{border-image-source:url(/ui/landing/btn_blue.png)}.cta.jade small{color:#c8f0d4}
+.cta .ic{position:absolute;left:-26px;top:50%;width:26px;height:26px;transform:translate(-50%,-50%);display:grid;place-items:center;color:#5a1606}
+.cta b{font-size:17px;color:#fff3dc;white-space:nowrap}.cta small{font-size:12.5px;white-space:nowrap;color:#e6e9ff}
+.cta.dark small{color:var(--mute)}
+.cta.soon{filter:saturate(.6) brightness(.85);cursor:default}
+.cta:not(.soon):hover{filter:brightness(1.12)}
+.note{font-size:14px;color:var(--ink2);text-shadow:0 1px 2px #000}
+
+/* sections */
+section{padding-block:56px}
+.sh{text-align:center;margin-bottom:26px}
+.sh h2{font-family:Sarabun,"Noto Sans Thai",sans-serif;font-weight:800;font-size:clamp(24px,3.4vw,36px);margin:0 0 6px;color:#f7d77a;text-shadow:0 2px 0 #3a0c04;text-wrap:balance}
+.sh p{margin:0 auto;max-width:62ch;color:var(--ink2);line-height:1.7}
+.sh .divider{max-width:520px;margin:10px auto 0}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:linear-gradient(180deg,#2a120b,#1c0c07);border:1px solid rgba(246,196,74,.35);box-shadow:inset 0 0 0 1px rgba(0,0,0,.6),0 10px 24px rgba(0,0,0,.35);padding:20px;border-radius:6px;min-width:0}
+.card h3{margin:0 0 8px;font-size:19px;color:#ffe2a0}
+.card p{margin:0;color:var(--ink2);line-height:1.65;font-size:15px}
+.stat{display:flex;gap:18px;margin-top:10px}.stat div{font-size:13px;color:var(--mute)}.stat b{display:block;font-family:Sarabun,"Noto Sans Thai",sans-serif;font-weight:800;font-size:28px;color:var(--gold)}
+.path{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;font-weight:800}
+.path span{padding:8px 14px;border:1px solid rgba(246,196,74,.4);border-radius:4px;background:#2a120b}
+.path em{font-style:normal;color:var(--gold)}
+.wikirow{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:16px}
+.wikirow a{padding:8px 14px;border-radius:4px;border:1px solid rgba(246,196,74,.35);color:var(--ink2);font-weight:700;font-size:14px}
+.wikirow a:hover{color:#fff3c8;border-color:var(--gold)}
+footer{padding-block:26px 40px;color:var(--mute);font-size:13px;text-align:center}
+footer nav{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:10px}
+footer a:hover{color:var(--ink)}
+
+@media (max-width:860px){.links,.navbtns .dflat{display:none}.burger{display:block;margin-left:0}.navbtns{margin-left:auto}.cards{grid-template-columns:1fr}}
+@media (max-width:860px){.nav.open .links{display:flex;position:absolute;top:70px;left:0;right:0;flex-direction:column;gap:0;background:#1a0a06;border-bottom:1px solid rgba(246,196,74,.35)}.nav.open .links a{padding:14px max(16px,env(safe-area-inset-left,0px))}}
+@media (max-width:480px){.brand span{display:none}.cta{min-width:0;width:100%}.hero{min-height:auto}}
+
+.dflat{height:60px;margin:2px 12px;display:flex;align-items:center;gap:14px;padding:0 22px;border-radius:14px;background:#5865f2;box-shadow:0 5px 0 #3c45c4,0 10px 18px rgba(0,0,0,.35);color:#fff;transition:transform .12s,filter .15s}
+.dflat:hover{filter:brightness(1.08);transform:translateY(-1px)}.dflat:active{transform:translateY(3px);box-shadow:0 2px 0 #3c45c4}
+.dflat img{width:36px;height:auto;flex:none}
+.dflat span{display:flex;flex-direction:column;align-items:flex-start;line-height:1.25;text-align:left}
+.dflat b{font-size:17px;white-space:nowrap}.dflat small{font-size:12.5px;color:#e6e9ff;white-space:nowrap}
+.dflat.sm{height:42px;margin:0;padding:0 16px;gap:8px;border-radius:10px;font-weight:800;box-shadow:0 3px 0 #3c45c4}.dflat.sm img{width:22px}
+.dflat.win{background:linear-gradient(180deg,#2a8cf0,#0a66d6);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 5px 0 #0848a0,0 10px 18px rgba(0,0,0,.35)}.dflat.win:active{box-shadow:0 2px 0 #0848a0}.dflat.win small{color:#d6e8ff}.dflat svg{flex:none}
+.dflat.and{background:linear-gradient(180deg,#5ef08f,#2fcf6a);box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 5px 0 #1d9a4c,0 10px 18px rgba(0,0,0,.35);color:#0b2414}.dflat.and:active{box-shadow:0 2px 0 #1d9a4c}.dflat.and img{width:30px}.dflat.and small{color:#14532d}
+
+/* transparent nav over hero like live site */
+.nav{position:fixed;left:0;right:0;top:0;background:transparent;backdrop-filter:none;transition:background .25s}
+.nav .divider{opacity:0;transition:opacity .25s}
+.nav.solid{background:linear-gradient(180deg,rgba(26,10,6,.97),rgba(26,10,6,.9));backdrop-filter:blur(6px)}.nav.solid .divider{opacity:1}
+.nav:not(.solid) .links a,.nav:not(.solid) .brand span{text-shadow:0 2px 4px rgba(0,0,0,.8)}
+.hero{min-height:100vh;padding-top:70px}
+
+.cls{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px}
+.cc{position:relative;display:flex;flex-direction:column;border-radius:8px;overflow:hidden;background:linear-gradient(180deg,#2a120b,#1a0b06);border:1px solid rgba(246,196,74,.4);box-shadow:0 10px 24px rgba(0,0,0,.4);transition:transform .2s,box-shadow .2s;min-width:0}
+.cc:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.5),0 0 0 1px var(--cc)}
+.ca{position:relative;aspect-ratio:1/1;display:grid;place-items:center;background:radial-gradient(circle at 50% 55%,color-mix(in srgb,var(--cc) 55%,transparent),transparent 68%)}
+.ca img{width:92%;height:92%;object-fit:contain;filter:drop-shadow(0 8px 10px rgba(0,0,0,.5));transition:transform .25s}
+.cc:hover .ca img{transform:scale(1.05) rotate(-1deg)}
+.ct{padding:4px 16px 18px;text-align:center}
+.ct h3{margin:0;font-size:24px;font-weight:800;color:#ffe2a0;text-shadow:0 2px 0 #3a0c04}
+.cr{display:inline-block;margin:4px 0 8px;padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff;background:var(--cc)}
+.ct p{margin:0 0 10px;font-size:14px;line-height:1.6;color:var(--ink2)}
+.cw{font-size:13px;font-weight:700;color:var(--gold)}
+@media (max-width:1100px){.cls{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:700px){.cls{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.cls{gap:10px}.ct{padding:2px 8px 12px}.ct h3{font-size:19px}.ct p{font-size:13px}}
+
+#classes{position:relative;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,10,8,.35) 18%,rgba(20,10,8,.25) 60%,var(--bg) 100%),url(/ui/landing/classes_bg.jpg) center 30%/cover}
+#classes .cc{background:linear-gradient(180deg,rgba(42,18,11,.72),rgba(26,11,6,.86));backdrop-filter:blur(3px)}
+#classes .sh p{text-shadow:0 1px 3px #000}
+
+.maps{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(260px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:22px;padding-bottom:12px;scrollbar-color:var(--gold) transparent}
+.mc{position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid rgba(246,196,74,.45);scroll-snap-align:start;box-shadow:0 10px 22px rgba(0,0,0,.45)}
+.mc img{width:100%;height:100%;object-fit:cover;transition:transform .3s}.mc:hover img{transform:scale(1.06)}
+.mt{position:absolute;inset:auto 0 0 0;padding:28px 14px 10px;background:linear-gradient(transparent,rgba(10,4,2,.9))}
+.mt b{display:block;font-size:20px;color:#ffe2a0;text-shadow:0 2px 0 #3a0c04}.mt span{font-size:13px;font-weight:700;color:var(--ink2)}
+
+#world{position:relative;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,10,8,.55) 14%,rgba(20,10,8,.5) 86%,var(--bg) 100%),url(/ui/landing/world_bg.jpg) center/cover}
+#world .card{background:linear-gradient(180deg,rgba(42,18,11,.82),rgba(26,11,6,.9));backdrop-filter:blur(3px)}
+#world .sh p{text-shadow:0 1px 3px #000}
+
+/* ===== transitions ===== */
+@keyframes heroIn{from{opacity:0;transform:translateY(24px) scale(.97);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+@keyframes logoIn{0%{opacity:0;transform:scale(.82) translateY(-10px);filter:blur(10px) brightness(2)}60%{opacity:1;filter:blur(0) brightness(1.4)}100%{opacity:1;transform:none;filter:drop-shadow(0 12px 24px rgba(0,0,0,.5))}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes glowPulse{0%,100%{filter:drop-shadow(0 10px 18px rgba(0,0,0,.55)) drop-shadow(0 0 0 rgba(255,200,80,0))}50%{filter:drop-shadow(0 10px 18px rgba(0,0,0,.55)) drop-shadow(0 0 22px rgba(255,200,80,.75))}}
+@keyframes shine{from{transform:translateX(-120%) skewX(-20deg)}to{transform:translateX(320%) skewX(-20deg)}}
+@keyframes bgZoom{from{background-size:auto,112% auto}to{background-size:auto,100% auto}}
+@keyframes dust{from{transform:translateY(0);opacity:0}15%{opacity:.9}to{transform:translateY(-110vh);opacity:0}}
+.js.ready .hero .logo{animation:logoIn 1.2s cubic-bezier(.2,.8,.2,1) both,floaty 6s ease-in-out 1.4s infinite}
+.js.ready .hero .tag{animation:heroIn .8s .45s cubic-bezier(.2,.8,.2,1) both}
+.js.ready .hero .pill{animation:heroIn .8s .6s cubic-bezier(.2,.8,.2,1) both}
+.js.ready .hero .hplay{animation:heroIn .8s .75s cubic-bezier(.2,.8,.2,1) both,glowPulse 2.6s ease-in-out 1.8s infinite}
+.js.ready .hero .ctas>*{animation:heroIn .7s cubic-bezier(.2,.8,.2,1) both}
+.js.ready .hero .ctas>*:nth-child(1){animation-delay:.9s}.js.ready .hero .ctas>*:nth-child(2){animation-delay:1s}.js.ready .hero .ctas>*:nth-child(3){animation-delay:1.1s}.js.ready .hero .ctas>*:nth-child(4){animation-delay:1.2s}
+.js.ready .hero .note{animation:heroIn .7s 1.35s both}
+.hplay{overflow:visible}.hplay::after{content:"";position:absolute;left:30%;top:42%;width:14%;height:42%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);border-radius:8px;animation:shine 3.2s ease-in-out 2.2s infinite;pointer-events:none;mix-blend-mode:overlay}
+.dust{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.dust i{position:absolute;bottom:-10px;width:4px;height:4px;border-radius:50%;background:radial-gradient(circle,#ffe7a0,rgba(255,190,80,0) 70%);animation:dust linear infinite}
+.js:not(.ready) .hero .logo,.js:not(.ready) .hero .tag,.js:not(.ready) .hero .pill,.js:not(.ready) .hero .hplay,.js:not(.ready) .hero .ctas>*,.js:not(.ready) .hero .note{opacity:0}
+/* scroll reveal */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1),filter .9s;filter:blur(4px);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none;filter:none}
+.js .rv.zoom{transform:scale(.92) translateY(30px)}.js .rv.zoom.in{transform:none}
+.js .sh .divider{transform:scaleX(0);transition:transform 1.1s .3s cubic-bezier(.2,.8,.2,1)}.js .sh.in .divider{transform:scaleX(1)}
+.cc,.mc,.card{will-change:transform}
+.cc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 40%,rgba(255,230,160,.18) 50%,transparent 60%);transform:translateX(-100%);transition:transform .8s;pointer-events:none}
+.cc:hover::after{transform:translateX(100%)}
+/* page fade between sections */
+.nav{transition:background .35s,box-shadow .35s}.nav.solid{box-shadow:0 6px 20px rgba(0,0,0,.45)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none;filter:none}}
+html{scroll-behavior:smooth}section{scroll-margin-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.mapwrap{position:relative;margin-top:22px}.mapwrap .maps{margin-top:0}
+.marr{position:absolute;top:calc(50% - 6px);transform:translateY(-50%);z-index:2;width:42px;height:42px;border-radius:50%;border:1px solid rgba(246,196,74,.7);background:rgba(26,10,6,.85);color:var(--gold);font-size:18px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.5)}
+.marr:hover{background:#3a160c}.marr.l{left:-14px}.marr.r{right:-14px}
+@media (max-width:760px){.marr{display:none}}
+
+/* richer headings */
+.eyebrow{display:inline-flex;align-items:center;height:32px;border-style:solid;border-width:0 16px 0 38px;border-image:url(/ui/landing/pill_red.png) 0 60 0 150 fill / 0 16px 0 38px;padding:1px 6px 0 2px;font-size:13px;font-weight:800;letter-spacing:.08em;color:#ffe9c4;margin-bottom:8px}
+.sh h2{font-size:clamp(30px,4.4vw,52px);background:linear-gradient(180deg,#fff6d0 0%,#ffd76a 45%,#c8860a 70%,#ffe08a 100%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none;filter:drop-shadow(0 3px 0 #3a0c04) drop-shadow(0 0 18px rgba(255,180,60,.35))}
+.sh p{font-size:16px;color:#f3dfb4}
+/* world cards */
+.wcards{gap:18px}
+.wc{padding:0;overflow:hidden;position:relative;border:0;background:linear-gradient(180deg,rgba(48,20,12,.9),rgba(24,10,6,.95))!important;box-shadow:0 0 0 1px rgba(255,214,120,.55),0 0 0 4px rgba(60,20,8,.9),0 0 0 5px rgba(246,196,74,.5),0 16px 30px rgba(0,0,0,.5);border-radius:6px;transition:transform .25s,box-shadow .25s}
+.wc:hover{transform:translateY(-6px);box-shadow:0 0 0 1px #ffe08a,0 0 0 4px rgba(60,20,8,.9),0 0 0 5px #f6c44a,0 0 30px rgba(255,190,80,.35),0 20px 36px rgba(0,0,0,.55)}
+.wh{position:relative;height:150px;background-size:cover;background-position:center;border-bottom:2px solid #c8901c}
+.wh::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(24,10,6,.85))}
+.wc:hover .wh{filter:brightness(1.12)}
+.wi{position:absolute;left:50%;bottom:-38px;transform:translateX(-50%);z-index:1;width:84px;height:84px;filter:drop-shadow(0 6px 10px rgba(0,0,0,.6));transition:transform .3s}.wi img{width:100%;height:100%;object-fit:contain}.wc:hover .wi{transform:translateX(-50%) rotate(-6deg) scale(1.08)}
+.wb{padding:48px 22px 22px;text-align:center}
+.wb h3{font-size:21px;margin-bottom:6px;color:#ffe2a0}
+.wb .stat{justify-content:center;gap:22px;margin-top:14px}.wb .stat b{font-size:34px;font-weight:800;background:linear-gradient(180deg,#fff2b8,#f6c44a 60%,#c8860a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:14px}
+.tags span{padding:3px 10px;border-radius:999px;font-size:12.5px;font-weight:800;color:#ffe9c4;background:rgba(143,26,16,.75);box-shadow:inset 0 0 0 1px rgba(246,196,74,.6)}
+.soonimg span{font-weight:800;color:#d8c0ff;opacity:.7;letter-spacing:.05em}
+
+#news{background:linear-gradient(180deg,var(--bg) 0%,rgba(20,10,8,.45) 14%,rgba(20,10,8,.45) 86%,var(--bg) 100%),url(/ui/landing/news_bg.jpg) center/cover}
+.news{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.nc{position:relative;background:linear-gradient(180deg,#fbf1d8,#f2e2bd);color:#3a1a0c;border-radius:10px;padding:18px 20px 16px;box-shadow:0 0 0 2px #c8901c,0 0 0 5px rgba(60,20,8,.85),0 0 0 6px rgba(246,196,74,.55),0 14px 26px rgba(0,0,0,.5);min-width:0;transition:transform .2s}
+.nc:hover{transform:translateY(-4px)}
+.nc::before{content:"";position:absolute;left:50%;top:-9px;width:18px;height:18px;transform:translateX(-50%) rotate(45deg);background:linear-gradient(135deg,#ffe08a,#c8860a);box-shadow:0 0 0 2px #5a1606}
+.nh{display:flex;align-items:center;gap:8px;margin-bottom:6px}
+.nt{padding:2px 10px;border-radius:999px;font-size:12.5px;font-weight:800;color:#fff}
+.nt.bug{background:#b3261e}.nt.new{background:#2f7a3e}.nt.upd{background:#8f1a10}
+.nh time{font-size:13px;font-weight:700;color:#9a6a20}
+.nc h3{margin:0 0 8px;font-size:17px;line-height:1.4;color:#8a1408;text-wrap:balance}
+.nc ul{margin:0;padding-left:18px;font-size:14px;line-height:1.6;color:#4a2a14}.nc li+li{margin-top:4px}
+@media (max-width:980px){.news{grid-template-columns:repeat(2,minmax(0,1fr))}}@media (max-width:640px){.news{grid-template-columns:1fr}}
+.wc:nth-child(3) .wh{background-position:center 45%}
+
+#wiki{position:relative;padding-block:90px 80px;background:linear-gradient(180deg,var(--bg) 0%,rgba(20,10,8,.4) 16%,rgba(20,10,8,.4) 80%,var(--bg) 100%),url(/ui/landing/wiki_bg.jpg) center 40%/cover}
+#wiki .sh p{text-shadow:0 1px 3px #000}
+.wikirow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;max-width:1020px;margin:22px auto 0}
+.wikirow a{display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;border:1px solid rgba(246,196,74,.55);background:linear-gradient(180deg,rgba(48,20,12,.82),rgba(24,10,6,.9));backdrop-filter:blur(3px);box-shadow:0 8px 18px rgba(0,0,0,.45);transition:transform .2s,box-shadow .2s,border-color .2s;text-align:left}
+.wikirow a:hover{transform:translateY(-3px);border-color:#ffd76a;box-shadow:0 0 18px rgba(255,190,80,.35),0 10px 20px rgba(0,0,0,.5)}
+.wi2{flex:none;width:56px;height:56px;margin:-6px 0;filter:drop-shadow(0 3px 5px rgba(0,0,0,.5));transition:transform .25s}.wi2 img{width:100%;height:100%;object-fit:contain}.wikirow a:hover .wi2{transform:rotate(-6deg) scale(1.08)}
+.wikirow b{display:block;font-size:14.5px;color:#ffe2a0;white-space:nowrap}.wikirow small{font-size:12px;color:var(--ink2);font-weight:600}
+@media (max-width:860px){.wikirow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* มือถือแคบ: แถบเมนูไม่ล้นจอ */
+@media (max-width:480px){.nav .wrap{gap:10px;min-width:0}.navbtns{min-width:0}.navbtns .bgold{min-width:0;padding-inline:6px}.burger{flex:none}.brand{flex:none}.wikirow a,.wikirow a>span{min-width:0}.wikirow b{white-space:normal}}
+</style>
+</head>
+<body>
+
+<script>document.documentElement.classList.add("js")</script>
+<header class="nav">
+ <div class="wrap">
+  <a class="brand" href="#"><img src="/ui/logo.webp" alt=""><span>Siam Legends</span></a>
+  <nav class="links"><a href="#classes">อาชีพ</a><a href="#world">โลกของเกม</a><a href="#news">อัปเดต</a><a href="#wiki">วิกิ</a></nav>
+  <div class="navbtns">
+   <a class="dflat sm" href="https://discord.gg/4nEa67wwS" target="_blank" rel="noopener"><img src="/ui/landing/icon_discord_white.png" alt="">Discord</a>
+   <a class="bgold" href="/play">เล่นเลย</a>
+  </div>
+  <button class="burger" aria-label="เมนู">☰</button>
+ </div>
+ <span class="divider"></span>
+</header>
+
+<main>
+ <div class="hero"><div class="dust"></div>
+  <div class="wrap">
+   <img class="logo" src="/ui/logo.webp" alt="Siam Legends Online">
+   <p class="tag">ตำนานแห่งแผ่นดินทอง · MMORPG ธีมไทย</p>
+   <span class="pill"><i></i>Open Beta · เล่นฟรีบนเว็บ</span>
+   <a class="hplay" href="/play" aria-label="เริ่มเล่นเลย"><span class="pi"><svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z" fill="#ffe9b0"/></svg></span><b>เริ่มเล่นเลย</b></a>
+   <div class="ctas">
+    <a class="dflat" href="https://discord.gg/4nEa67wwS" target="_blank" rel="noopener"><img src="/ui/landing/icon_discord_white.png" alt=""><span><b>เข้าร่วม Discord</b><small>ข่าวอัปเดต · หาปาร์ตี้ · แจ้งปัญหา</small></span></a>
+    <a class="dflat win" href="/download/SiamLegendsSetup.exe" download><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#fff" d="M3 5.5l7-1v7H3zm8-1.2L21 3v8.5H11zM3 12.5h7v7l-7-1zm8 0h10V21l-10-1.4z"/></svg><span><b>ดาวน์โหลดสำหรับ Windows</b><small>ตัวติดตั้งเกม · .exe · 231 KB</small></span></a>
+    <a class="cta fb" href="https://www.facebook.com/profile.php?id=61595146479959" target="_blank" rel="noopener"><span class="ic"><img src="/ui/landing/icon_facebook.png" alt="" style="width:28px;height:28px;filter:drop-shadow(0 1px 1px rgba(0,0,0,.45))"></span><b>เพจ Facebook</b><small>ข่าว · กิจกรรม · แจกของ</small></a>
+    <a class="dflat and" href="/download/SiamLegends.apk" download><img src="/ui/landing/icon_android_dark.png" alt=""><span><b>ดาวน์โหลดแอป Android</b><small>APK · v1.0.0 · 1.0 MB</small></span></a>
+   </div>
+   <p class="note">ไม่ต้องโหลด เล่นแบบ Guest ได้ทันที · รองรับ PC และมือถือ</p>
+  </div>
+ </div>
+
+ <section id="classes"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">อาชีพ</span><h2>เลือกเส้นทางของเจ้า</h2><p>เริ่มต้นเป็นชาวบ้านในหมู่บ้านริมทะเล ถึงเลเวล 10 ไปหาอาจารย์อาชีพ แล้วแยกสายให้แกร่งขึ้นเมื่อเลเวลสูงขึ้น</p><span class="divider"></span></div>
+  <div class="cls"><div class="cc rv zoom" style="--cc:#e0452a"><div class="ca"><img src="/ui/landing/cls_muay.webp" alt="นักมวย" loading="lazy"></div><div class="ct"><h3>นักมวย</h3><span class="cr">สายหมัดเข่าศอก</span><p>ประชิดตัว ออกหมัดรัว เข่าศอกหนักหน่วง แกร่งและบู๊ไม่ถอย</p><span class="cw">อาวุธ: ผ้าพันมือ</span></div></div><div class="cc rv zoom" style="--cc:#3a7fe0"><div class="ca"><img src="/ui/landing/cls_dual.webp" alt="ดาบคู่" loading="lazy"></div><div class="ct"><h3>ดาบคู่</h3><span class="cr">สายดาบโค้งและกริช</span><p>ว่องไว ฟันต่อเนื่อง หมุนดาบกวาดมอนรอบตัว</p><span class="cw">อาวุธ: ดาบโค้ง · กริช</span></div></div><div class="cc rv zoom" style="--cc:#2f9a52"><div class="ca"><img src="/ui/landing/cls_gun.webp" alt="ปืน" loading="lazy"></div><div class="ct"><h3>ปืน</h3><span class="cr">สายยิงไกล</span><p>ยิงจากระยะไกล แรงทีละนัด คุมพื้นที่ได้ดี</p><span class="cw">อาวุธ: ปืนยาว · ปืนคู่</span></div></div><div class="cc rv zoom" style="--cc:#d9a520"><div class="ca"><img src="/ui/landing/cls_hermit.webp" alt="ฤาษี" loading="lazy"></div><div class="ct"><h3>ฤาษี</h3><span class="cr">สายเวทและซัพพอร์ต</span><p>ร่ายเวท ฮีลเพื่อน บัฟปาร์ตี้ ขาดไม่ได้ในดันเจียน</p><span class="cw">อาวุธ: คฑา · ใบลาน</span></div></div><div class="cc rv zoom" style="--cc:#8a3fd0"><div class="ca"><img src="/ui/landing/cls_shaman.webp" alt="หมอผี" loading="lazy"></div><div class="ct"><h3>หมอผี</h3><span class="cr">สายอัญเชิญวิญญาณ</span><p>เรียกกุมารทองและภูตผีมาสู้แทน สาปศัตรูด้วยมนต์ดำ</p><span class="cw">อาวุธ: คฑา</span></div></div></div>
+  <div class="path rv" style="margin-top:22px"><span>ชาวบ้าน</span><em>❯</em><span>เลือกอาชีพ (Lv.10)</span><em>❯</em><span>แยกสายขั้นสูง</span></div>
+ </div></section>
+
+ <section id="world"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">โลกของเกม</span><h2>แผ่นดินทองที่รอการผจญภัย</h2><p>จากหมู่บ้านชาวประมง ผ่านป่าชายเลน ถ้ำมรกต ป่าหิมพานต์ จนถึงยอดเขา</p><span class="divider"></span></div>
+  <div class="cards wcards">
+   <div class="card wc rv"><div class="wh" style="background-image:url(/ui/landing/maps/hd_himmapan-forest.jpg)"><span class="wi"><img src="/ui/landing/ico_world.png" alt=""></span></div><div class="wb"><h3>โลกกว้างธีมไทย</h3><p>มอนสเตอร์จากตำนานไทยเต็มแผ่นดิน ตั้งแต่ปูนาจนถึงอสูรราหู</p><div class="stat"><div><b>14</b>แผนที่</div><div><b>84</b>มอนสเตอร์</div><div><b>250</b>เลเวลสูงสุด</div></div></div></div>
+   <div class="card wc rv"><div class="wh" style="background-image:url(/ui/landing/maps/hd_boss.jpg)"><span class="wi"><img src="/ui/landing/ico_boss.png" alt=""></span></div><div class="wb"><h3>บอสโลกและดันเจียน</h3><p>บอสโลกที่ทั้งเซิร์ฟมาลงพร้อมกัน ดันเจียนปาร์ตี้ และของแรงที่ต้องล่า</p><div class="tags"><span>12:00</span><span>18:00</span><span>21:00</span><span>หอคอย 100 ชั้น</span></div></div></div>
+   <div class="card wc rv"><div class="wh" style="background-image:url(/ui/landing/maps/hd_party.jpg)"><span class="wi"><img src="/ui/landing/ico_party.png" alt=""></span></div><div class="wb"><h3>เล่นกับเพื่อน</h3><p>ปาร์ตี้แชร์ EXP กิลด์ ตลาดกลาง และแชนแนล PK สำหรับสายบู๊</p><div class="tags"><span>ปาร์ตี้ 4 คน</span><span>กิลด์</span><span>ตลาด</span><span>PK</span></div></div></div>
+  </div>
+  <div class="mapwrap rv"><button class="marr l" aria-label="ก่อนหน้า">❮</button><div class="maps"><div class="mc"><img src="/ui/landing/maps/ban-pak-ao.jpg" alt="บ้านปากอ่าว" loading="lazy"><div class="mt"><b>บ้านปากอ่าว</b><span>Lv.1–12</span></div></div><div class="mc"><img src="/ui/landing/maps/thung-na.jpg" alt="ทุ่งนาริมคลอง" loading="lazy"><div class="mt"><b>ทุ่งนาริมคลอง</b><span>Lv.12–20</span></div></div><div class="mc"><img src="/ui/landing/maps/pa-chai-len.jpg" alt="ป่าชายเลน" loading="lazy"><div class="mt"><b>ป่าชายเลน</b><span>Lv.20–30</span></div></div><div class="mc"><img src="/ui/landing/maps/peat.jpg" alt="ป่าพรุสวนยาง" loading="lazy"><div class="mt"><b>ป่าพรุสวนยาง</b><span>Lv.30–45</span></div></div><div class="mc"><img src="/ui/landing/maps/emerald-cave.jpg" alt="ถ้ำมรกต" loading="lazy"><div class="mt"><b>ถ้ำมรกต</b><span>Lv.45–60</span></div></div><div class="mc"><img src="/ui/landing/maps/rainforest-waterfall.jpg" alt="ป่าดิบชื้นน้ำตก" loading="lazy"><div class="mt"><b>ป่าดิบชื้นน้ำตก</b><span>Lv.60–80</span></div></div><div class="mc"><img src="/ui/landing/maps/red-field.jpg" alt="ทุ่งดินแดง" loading="lazy"><div class="mt"><b>ทุ่งดินแดง</b><span>Lv.80–100</span></div></div><div class="mc"><img src="/ui/landing/maps/lost-jungle-city.jpg" alt="เมืองโบราณร้าง" loading="lazy"><div class="mt"><b>เมืองโบราณร้าง</b><span>Lv.100–120</span></div></div><div class="mc"><img src="/ui/landing/maps/mist-mountain.jpg" alt="ดอยหมอก" loading="lazy"><div class="mt"><b>ดอยหมอก</b><span>Lv.120–140</span></div></div><div class="mc"><img src="/ui/landing/maps/naga-river.jpg" alt="แม่น้ำนาคา" loading="lazy"><div class="mt"><b>แม่น้ำนาคา</b><span>Lv.140–160</span></div></div><div class="mc"><img src="/ui/landing/maps/himmapan-forest.jpg" alt="ป่าหิมพานต์" loading="lazy"><div class="mt"><b>ป่าหิมพานต์</b><span>Lv.160–180</span></div></div><div class="mc"><img src="/ui/landing/maps/phu-pha-yak.jpg" alt="ภูผายักษ์" loading="lazy"><div class="mt"><b>ภูผายักษ์</b><span>Lv.180–200</span></div></div><div class="mc"><img src="/ui/landing/maps/khao-rahu.jpg" alt="เขาราหู" loading="lazy"><div class="mt"><b>เขาราหู</b><span>Lv.200–225</span></div></div><div class="mc"><img src="/ui/landing/maps/sakura-garden.jpg" alt="สวนซากุระทิพย์" loading="lazy"><div class="mt"><b>สวนซากุระทิพย์</b><span>Lv.230–245</span></div></div></div><button class="marr r" aria-label="ถัดไป">❯</button></div>
+ </div></section>
+
+ <section id="news"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">อัปเดต</span><h2>อัปเดตล่าสุด</h2><p>ติดตามข่าวและแพตช์ทั้งหมดได้ใน Discord</p><span class="divider"></span></div>
+  <div class="news" id="news-list"></div>
+  <div style="display:flex;justify-content:center;margin-top:24px"><a class="dflat" href="https://discord.gg/4nEa67wwS" target="_blank" rel="noopener"><img src="/ui/landing/icon_discord_white.png" alt=""><span><b>ดูอัปเดตใน Discord</b><small>ประกาศ · แพตช์โน้ต · กิจกรรม</small></span></a></div>
+ </div></section>
+
+ <section id="wiki"><div class="wrap">
+  <div class="sh rv"><span class="eyebrow">คู่มือ</span><h2>วิกิ Siam Legends</h2><p>คู่มือทุกระบบ ข้อมูลมอนสเตอร์ ของดรอป อุปกรณ์ สกิล และสูตรคราฟ</p><span class="divider"></span></div>
+  <div style="display:flex;justify-content:center"><a class="bgold" style="height:52px;min-width:180px;font-size:17px" href="/wiki/">เปิดวิกิ</a></div>
+  <div class="wikirow rv"><a href="/wiki/start.html"><span class="wi2"><img src="/ui/landing/ico_wiki_start.png" alt=""></span><span><b>เริ่มต้นเล่น</b><small>คู่มือผู้เล่นใหม่</small></span></a><a href="/wiki/classes.html"><span class="wi2"><img src="/ui/landing/ico_wiki_class.png" alt=""></span><span><b>อาชีพและสกิล</b><small>5 สายอาชีพ</small></span></a><a href="/wiki/enhance.html"><span class="wi2"><img src="/ui/landing/ico_wiki_gear.png" alt=""></span><span><b>อุปกรณ์และตีบวก</b><small>ตีบวก รีออฟ ธาตุ</small></span></a><a href="/wiki/monsters.html"><span class="wi2"><img src="/ui/landing/ico_wiki_mon.png" alt=""></span><span><b>มอนสเตอร์และของดรอป</b><small>84 มอนสเตอร์</small></span></a></div>
+ </div></section>
+</main>
+
+<footer><div class="wrap">
+ <span class="divider" style="max-width:520px;margin:0 auto 14px"></span>
+ <nav><a href="/pricing.html">ราคาและเติมเหรียญ</a><a href="/terms.html">ข้อกำหนด</a><a href="/refund.html">นโยบายคืนเงิน</a><a href="/privacy.html">ความเป็นส่วนตัว</a></nav>
+ © Siam Legends Online · ตำนานแห่งแผ่นดินทอง
+</div></footer>
+<script>(()=>{const h=document.documentElement;const go=()=>{if(!h.classList.contains("ready"))requestAnimationFrame(()=>h.classList.add("ready"))};const imgs=[...document.querySelectorAll(".hero img")];Promise.all(imgs.map(i=>i.decode?i.decode().catch(()=>{}):Promise.resolve())).then(go);addEventListener("load",go);setTimeout(go,2500);
+const chk=()=>{const vh=innerHeight;document.querySelectorAll(".rv:not(.in)").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<vh-40&&r.bottom>0)e.classList.add("in")})};addEventListener("scroll",chk,{passive:true});addEventListener("resize",chk);document.addEventListener("scroll",chk,{passive:true,capture:true})})();</script>
+<script>(()=>{const esc=(t)=>String(t).replace(/[&<>"']/g,(c)=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"})[c]);
+const T={fx:["bug","แก้บั๊ก"],nw:["new","ใหม่"],ev:["new","กิจกรรม"],mt:["upd","ซ่อมบำรุง"],up:["upd","อัปเดต"]};
+const box=document.getElementById("news-list");
+fetch("/landing/news.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{box.innerHTML=d.items.map(n=>{const t=T[n.tag]||T.up;return `<article class="nc rv in"><div class="nh"><span class="nt ${t[0]}">${t[1]}</span><time>${esc(n.date)}</time></div><h3>${esc(n.title)}</h3><ul>${n.lines.map(l=>`<li>${esc(l.replace(/\s*—\s*/g," · "))}</li>`).join("")}</ul></article>`}).join("")}).catch(()=>{box.innerHTML='<p style="grid-column:1/-1;text-align:center">ติดตามข่าวล่าสุดได้ใน Discord</p>'});})();</script>
+<script>document.querySelectorAll(".mapwrap").forEach(w=>{const m=w.querySelector(".maps");w.querySelector(".l").onclick=()=>m.scrollBy({left:-m.clientWidth*.8,behavior:"smooth"});w.querySelector(".r").onclick=()=>m.scrollBy({left:m.clientWidth*.8,behavior:"smooth"})})</script>
+<script>(()=>{const d=document.querySelector(".dust");if(d&&!matchMedia("(prefers-reduced-motion:reduce)").matches){for(let i=0;i<26;i++){const e=document.createElement("i");const s=2+Math.random()*4;e.style.cssText=`left:${Math.random()*100}%;width:${s}px;height:${s}px;animation-duration:${9+Math.random()*10}s;animation-delay:${-Math.random()*15}s`;d.appendChild(e)}}
+const groups=new Map();document.querySelectorAll(".rv").forEach(el=>{const p=el.parentElement;const n=groups.get(p)||0;groups.set(p,n+1);el.style.setProperty("--d",(n*0.12)+"s")});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.15,rootMargin:"0px 0px -40px 0px"});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));})();</script>
+<script>(()=>{const n=document.querySelector(".nav");const f=()=>n.classList.toggle("solid",scrollY>40);addEventListener("scroll",f,{passive:true});f()})();document.querySelector(".burger").onclick=()=>document.querySelector(".nav").classList.toggle("open");document.querySelectorAll(".links a").forEach(a=>a.onclick=()=>document.querySelector(".nav").classList.remove("open"))</script>
+</body>
+</html>

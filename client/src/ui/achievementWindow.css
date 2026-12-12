@@ -1,0 +1,122 @@
+/* หน้าต่างความสำเร็จ + ฉายา (ต้นแบบ achievement_ui/source/achievements_demo.html) · คลาส ach- ขอบเขตอยู่ใน #ach-ov ทั้งหมด
+   index.html มีคลาส/ตัวเลือกทั่วไป (button, .btn ฯลฯ) จึงรีเซ็ต button/img ใต้ #ach-ov ก่อน · ภาพ /ui/achievement + กรอบ/ปุ่มชุดเดียวกับ /ui/mount */
+#ach-ov{--ink:#4a1a0a;--ink2:#8a5226;--gold:#f2c14e;--green:#2e7d32;--r0:#7a5a3a;--r1:#1f6fd0;--r2:#8a3ad8;--r3:#c8820a;
+  position:fixed;inset:0;z-index:64;display:flex;align-items:center;justify-content:center;box-sizing:border-box;overflow:hidden;
+  background:rgba(12,4,5,.55);color:var(--ink);font:15px/1.45 var(--font-ui,'Sarabun'),system-ui,sans-serif;
+  padding:max(26px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+#ach-ov[hidden]{display:none}
+#ach-ov *,#ach-ov *::before,#ach-ov *::after{box-sizing:border-box}
+#ach-ov button{font:inherit;cursor:pointer;margin:0;width:auto;min-width:0;box-shadow:none;border-radius:0;text-transform:none;letter-spacing:normal;-webkit-tap-highlight-color:transparent;overflow:visible;background-color:transparent;color:inherit}
+#ach-ov button:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#ach-ov img{max-width:none}
+
+#ach-ov .ach-win{position:relative;width:min(1080px,100%);height:min(760px,calc(100dvh - 40px));min-height:min(520px,calc(100dvh - 40px));display:flex;flex-direction:column;
+  background:url(/ui/achievement/kranok_cream_tile.jpg) 0 0/360px repeat;border-radius:10px;padding:46px 34px 30px;filter:drop-shadow(0 16px 26px rgba(0,0,0,.6))}
+#ach-ov .ach-win::before{content:"";position:absolute;inset:0;border:solid transparent;border-width:44px;border-image:url(/ui/mount/frame_9slice.png) 150 round;pointer-events:none;z-index:2}
+#ach-ov .ach-plaque{position:absolute;left:50%;top:-22px;transform:translateX(-50%);width:min(440px,78%);aspect-ratio:1050/222;background:center/100% 100% no-repeat;display:grid;place-items:center;z-index:3;
+  color:#ffe9a8;font-weight:800;font-size:clamp(18px,2.6vw,24px);text-shadow:0 2px 0 #3a0603,0 0 10px rgba(255,190,80,.5);padding-top:2px}
+#ach-ov .ach-x{position:absolute;right:-12px;top:-14px;width:52px;height:52px;border:0;background:center/100% no-repeat;z-index:4;padding:0}
+
+/* แถบบน */
+#ach-ov .ach-hd{position:relative;flex:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:18px;align-items:center;padding:6px 20px;border-radius:12px;
+  background:linear-gradient(180deg,#9e2216,#6e1009);border:2px solid #e8b84a;box-shadow:inset 0 0 0 2px #5a0c06,inset 0 0 30px rgba(0,0,0,.35),0 6px 16px rgba(60,10,0,.35);color:#ffeccb;margin-top:6px;z-index:1}
+#ach-ov .ach-pv{display:flex;flex-direction:column-reverse;align-items:center;gap:2px;min-width:110px;padding-top:4px}
+#ach-ov .ach-pv-img{height:84px;width:auto;image-rendering:pixelated;filter:drop-shadow(0 2px 2px rgba(0,0,0,.45))}
+#ach-ov .ach-np{text-align:center;line-height:1.2;max-width:200px}
+#ach-ov .ach-np .ach-tt{font-size:14px;display:block;white-space:normal}
+#ach-ov .ach-nm{font-size:13px;color:#fff;font-weight:700;text-shadow:0 1px 2px #000}
+#ach-ov .ach-cur small{display:block;font-size:13px;color:#f2cf8a;font-weight:600}
+#ach-ov .ach-cur .ach-tt{font-size:clamp(18px,2.4vw,24px)}
+#ach-ov .ach-none{color:#d8b88a;font-weight:600}
+#ach-ov .ach-cnt{text-align:right}
+#ach-ov .ach-cnt b{font-size:clamp(30px,4vw,40px);color:var(--gold);text-shadow:0 2px 0 #3a0603;font-weight:800}
+#ach-ov .ach-cnt span{font-size:18px;font-weight:700;color:#ffe2b0}
+#ach-ov .ach-cnt i{font-style:normal}
+#ach-ov .ach-cnt small{display:block;font-size:12.5px;color:#f0cfa0}
+
+/* ปุ่มกรองหมวด */
+#ach-ov .ach-chips{flex:none;display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;position:relative;z-index:1}
+#ach-ov .ach-chip{display:inline-flex;align-items:center;gap:6px;height:32px;padding:0 6px;border-style:solid;border-width:0 13px;border-image:url(/ui/achievement/ui_chip.webp) 0 70 fill / 0 13px;background:none;font-weight:800;font-size:13px;color:var(--ink);white-space:nowrap}
+#ach-ov .ach-chip img{width:18px;height:18px;object-fit:contain}
+#ach-ov .ach-chip em{font-style:normal;font-weight:700;color:var(--ink2);font-size:12px}
+#ach-ov .ach-chip.ach-on{border-image:url(/ui/mount/ui_btn_red.png) 0 90 fill / 0 13px;color:#ffe9b8;text-shadow:0 1px 0 #3a0603}
+#ach-ov .ach-chip.ach-on em{color:#ffd27a}
+
+/* รายการ (กล่องเลื่อน) */
+#ach-ov .ach-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px 10px 6px 2px;position:relative;z-index:1;scrollbar-width:thin;scrollbar-color:#c8902a #5a1a0e}
+#ach-ov .ach-scroll::-webkit-scrollbar{width:12px}
+#ach-ov .ach-scroll::-webkit-scrollbar-track{background:#5a1a0e;border-radius:99px;box-shadow:inset 0 0 0 2px #c8902a}
+#ach-ov .ach-scroll::-webkit-scrollbar-thumb{background:linear-gradient(90deg,#ffe28a,#d8962a,#a8641a);border-radius:99px;border:2px solid #5a1a0e}
+#ach-ov .ach-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#ach-ov .ach-card{position:relative;display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 14px;border-style:solid;border-width:20px 17px 18px;
+  border-image:url(/ui/achievement/ui_dlg.webp) 265 205 230 205 fill / 20px 17px 18px;min-height:132px}
+#ach-ov .ach-card>*{margin:-8px -4px}
+#ach-ov .ach-ic{width:62px;height:62px;object-fit:contain;border-radius:50%;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+#ach-ov .ach-lock .ach-ic{filter:grayscale(1) brightness(.85) opacity(.55)}
+#ach-ov .ach-nm2{font-weight:800;font-size:16px;line-height:1.25;color:var(--ink)}
+#ach-ov .ach-cd{font-size:14px;color:var(--ink2);margin-top:1px}
+#ach-ov .ach-tl{font-size:13.5px;margin-top:3px;color:var(--ink2);font-weight:600}
+#ach-ov .ach-dt{font-size:13px;color:var(--green);font-weight:700;margin-top:3px}
+#ach-ov .ach-eq{filter:drop-shadow(0 0 7px rgba(255,190,60,.9))}
+#ach-ov .ach-eq::after{content:"กำลังใส่";position:absolute;top:-14px;right:-6px;font-size:11.5px;font-weight:800;color:#5a1606;background:linear-gradient(180deg,#ffe9a0,#f2b43a);border:1px solid #a8641a;border-radius:99px;padding:1px 9px;line-height:1.5}
+#ach-ov .ach-pb{position:relative;height:18px;margin-top:6px;border-radius:99px;background:#5a2a14;box-shadow:inset 0 1px 3px rgba(0,0,0,.6),0 0 0 2px #d8a040;overflow:hidden}
+#ach-ov .ach-pb i{position:absolute;inset:0 auto 0 0;background:linear-gradient(180deg,#ffe28a,#ff9a2a 60%,#d8661a)}
+#ach-ov .ach-pb span{position:relative;display:block;text-align:center;font-size:12px;font-weight:800;color:#fff;line-height:18px;text-shadow:0 1px 1px #000}
+#ach-ov .ach-bt{height:44px;min-width:104px;border:0;background:none;font-weight:800;font-size:14.5px;padding:0 4px;white-space:nowrap;border-style:solid;border-width:0 22px;
+  border-image:url(/ui/mount/ui_btn.png) 0 160 0 165 fill / 0 22px;color:#5a1606;text-shadow:0 1px 0 rgba(255,245,200,.6)}
+#ach-ov .ach-bt.ach-off{border-image:url(/ui/mount/ui_btn_red.png) 0 90 fill / 0 22px;color:#ffe9b8;text-shadow:0 1px 0 #3a0603}
+#ach-ov .ach-bt:active{transform:translateY(1px)}
+#ach-ov .ach-empty{grid-column:1/-1;text-align:center;padding:40px;color:var(--ink2);font-weight:700}
+
+/* สีระดับฉายา · ไล่สี (background-clip:text) ตัดสระบน/ล่างไทย → เผื่อ padding บน/ล่างคู่กับ margin ติดลบ */
+#ach-ov .ach-tt{font-weight:800;white-space:nowrap}
+#ach-ov .ach-tt.ach-r0{color:var(--r0)} #ach-ov .ach-tt.ach-r1{color:var(--r1)}
+#ach-ov .ach-hd .ach-tt.ach-r0{color:#f6dcae} #ach-ov .ach-hd .ach-tt.ach-r1{color:#8ec4ff}
+#ach-ov .ach-tt.ach-r2,#ach-ov .ach-tt.ach-r3,#ach-ov .ach-tt.ach-r4{display:inline-block;padding:.4em .15em .3em;margin:-.4em -.15em -.3em;line-height:1.25;vertical-align:baseline;-webkit-background-clip:text;background-clip:text;color:transparent}
+#ach-ov .ach-tt.ach-r2{background-image:linear-gradient(180deg,#c47aff,#7a22c8);filter:drop-shadow(0 0 3px rgba(170,90,255,.55))}
+#ach-ov .ach-tt.ach-r3{background-image:linear-gradient(100deg,#b8740a 0,#ffd95a 30%,#fff6c8 45%,#ffd95a 60%,#b8740a 100%);background-size:220% 100%;animation:ach-sh 2.6s linear infinite;filter:drop-shadow(0 0 4px rgba(255,180,40,.7))}
+#ach-ov .ach-tt.ach-r4{background-image:linear-gradient(100deg,#ff2a4a 0,#ffb02a 25%,#fff3b0 40%,#ff6aa8 55%,#ff2a4a 75%,#ffb02a 100%);background-size:250% 100%;animation:ach-sh 2.2s linear infinite;filter:drop-shadow(0 0 4px rgba(255,60,90,.75)) drop-shadow(0 0 1px #5a0010)}
+#ach-ov .ach-card .ach-tt.ach-r4{background-image:linear-gradient(100deg,#b0001e 0,#e0600a 25%,#ff9a2a 40%,#d81a6a 55%,#b0001e 75%,#e0600a 100%);filter:drop-shadow(0 0 2px rgba(255,120,60,.6))}
+#ach-ov .ach-np .ach-tt.ach-r0{color:#f6dcae} #ach-ov .ach-np .ach-tt.ach-r1{color:#8ec4ff}
+#ach-ov .ach-np .ach-tt.ach-r2,#ach-ov .ach-np .ach-tt.ach-r3,#ach-ov .ach-np .ach-tt.ach-r4{display:block;margin:-.4em auto -.3em}
+@keyframes ach-sh{to{background-position:-220% 0}}
+#ach-ov .ach-rk{font-weight:700;font-size:12.5px}
+#ach-ov .ach-rk.ach-r0{color:var(--r0)} #ach-ov .ach-rk.ach-r1{color:var(--r1)} #ach-ov .ach-rk.ach-r2{color:var(--r2)} #ach-ov .ach-rk.ach-r3{color:var(--r3)} #ach-ov .ach-rk.ach-r4{color:#d0143a}
+/* การ์ดพิเศษ CBT */
+#ach-ov .ach-lim{background:radial-gradient(120% 140% at 0 50%,rgba(255,80,60,.18),transparent 60%)}
+#ach-ov .ach-lim .ach-ic{animation:ach-glo 2s ease-in-out infinite}
+#ach-ov .ach-lim.ach-lock .ach-ic{animation:none}
+@keyframes ach-glo{50%{filter:drop-shadow(0 0 10px rgba(255,200,60,.95))}}
+#ach-ov .ach-lim-tag{display:inline-block;margin-left:6px;font-size:11px;font-weight:800;color:#fff;background:linear-gradient(180deg,#e8283a,#9a0a16);border:1px solid #ffd27a;border-radius:6px;padding:0 6px;vertical-align:2px;line-height:1.5}
+@media (prefers-reduced-motion: reduce){#ach-ov .ach-tt.ach-r3,#ach-ov .ach-tt.ach-r4,#ach-ov .ach-lim .ach-ic{animation:none}}
+
+/* มือถือ: การ์ด 1 คอลัมน์ · ปุ่มกรองเลื่อนแนวนอน · แถบบนย่อ */
+@media (max-width:820px){
+  #ach-ov{padding-left:max(8px,env(safe-area-inset-left,0px));padding-right:max(8px,env(safe-area-inset-right,0px))}
+  #ach-ov .ach-win{height:calc(100dvh - 40px);min-height:0;padding:40px 14px 22px}
+  #ach-ov .ach-win::before{border-width:30px}
+  #ach-ov .ach-grid{grid-template-columns:minmax(0,1fr)}
+  #ach-ov .ach-hd{grid-template-columns:minmax(0,1fr) auto;gap:8px;padding:6px 10px}
+  #ach-ov .ach-cur{display:none}
+  #ach-ov .ach-pv{flex-direction:row;align-items:center;gap:10px;min-width:0}
+  #ach-ov .ach-pv-img{height:58px}
+  #ach-ov .ach-np{text-align:left;max-width:none;min-width:0}
+  #ach-ov .ach-np::before{content:"ฉายาที่ใส่";display:block;font-size:11.5px;color:#f2cf8a;font-weight:600}
+  #ach-ov .ach-np .ach-tt{font-size:15px}
+  #ach-ov .ach-np .ach-tt.ach-r2,#ach-ov .ach-np .ach-tt.ach-r3,#ach-ov .ach-np .ach-tt.ach-r4{margin-left:-.15em;margin-right:0}
+  #ach-ov .ach-np .ach-nm{font-size:12.5px}
+  #ach-ov .ach-cnt b{font-size:26px} #ach-ov .ach-cnt span{font-size:14px} #ach-ov .ach-cnt small{font-size:10.5px;max-width:80px;margin-left:auto}
+  #ach-ov .ach-chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+  #ach-ov .ach-chip{flex:none}
+  #ach-ov .ach-x{right:-6px;top:-12px;width:44px;height:44px}
+}
+@media (max-width:440px){
+  #ach-ov .ach-card{grid-template-columns:44px minmax(0,1fr) auto;gap:8px;min-height:0;padding:8px}
+  #ach-ov .ach-ic{width:44px;height:44px}
+  #ach-ov .ach-nm2{font-size:15px}
+  #ach-ov .ach-cd,#ach-ov .ach-tl{font-size:12.5px}
+  #ach-ov .ach-tl .ach-tt{white-space:normal}
+  #ach-ov .ach-bt{min-width:78px;height:38px;font-size:13px;border-width:0 16px}
+}
+/* ฉายาแบบป้ายภาพ (ไม่มีไอคอนซ้าย): เนื้อหาเต็มคอลัมน์แรก (เดิมไปอยู่ในช่องไอคอน 62 px ตัวหนังสือแคบ) */
+#ach-ov .ach-grid .ach-card.ach-pl{grid-template-columns:minmax(0,1fr) auto}

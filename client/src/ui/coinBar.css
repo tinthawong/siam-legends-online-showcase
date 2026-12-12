@@ -1,0 +1,32 @@
+/* เมนูเหรียญแถวเดียวชิดขอบบน + "เพิ่มเติม" (?hudbar=1) — โหลดพร้อม coinBar.ts เมื่อเปิด flag เท่านั้น (ไม่อยู่ใน main chunk) · ทุกกฎขึ้นต้น body.hudbar → ปิด flag = ไม่มีผลใด ๆ
+   ตำแหน่ง/ขนาด (top/left/right/--cm-s) ตั้งเป็น inline style โดย coinBar.ts จากพื้นที่ว่างที่วัดจริง · ที่นี่กำหนดรูปแบบแถว แผง และเลื่อนป้ายมือถือที่เคยพึ่งความสูงเมนูเดิม 126px */
+body.hudbar.coin-menu #coin-menu { flex-direction: row; align-items: flex-start; gap: 0; }
+body.hudbar.coin-menu #coin-menu .cm-grid { flex-wrap: nowrap; width: auto; max-width: none; justify-content: flex-start; }
+body.hudbar.coin-menu #coin-menu .cm-bar { display: none; }   /* ย่อเมนู/ตั้งค่าเดิม: ตั้งค่าย้ายเข้าแถว/แผง · ย่อเมนูรวมกับ "เพิ่มเติม" */
+
+/* ปุ่ม "เพิ่มเติม": ฐานเหรียญเดียวกับปุ่มอื่น + จุดสามจุดวาดด้วย CSS (ไม่ใช้/ไม่แก้ภาพไอคอนเดิม) */
+#coin-menu .cm-more .cm-dots { position: absolute; left: 50%; top: calc(40px * var(--cm-s)); transform: translate(-50%, -50%); color: #fff3d0; font-weight: 700; line-height: 1;
+  font-size: calc(22px * var(--cm-s)); letter-spacing: calc(1px * var(--cm-s)); text-shadow: 0 1px 0 #2a1206; pointer-events: none; }
+#coin-menu .cm-more .cm-dots::before { content: "\2022\2022\2022"; }
+
+/* แผง "เพิ่มเติม": ใต้แถว ลอยทับ (ไม่เพิ่มความสูงของ #coin-menu ที่ตัวจัดตำแหน่งอื่นอ่าน) 3 คอลัมน์ · สูงเกินจอเลื่อนในแผง (--cm-pmaxh จาก coinBar.ts) */
+#coin-menu .cm-panel { --cm-s: var(--cm-ps, 1); position: absolute; top: 100%; z-index: 4; margin-top: 4px; display: grid; grid-template-columns: repeat(var(--cm-pcols, 3), calc(84px * var(--cm-s))); gap: calc(4px * var(--cm-s)) 0;
+  max-height: var(--cm-pmaxh, 70vh); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: #f2c14e transparent;
+  padding: calc(6px * var(--cm-s)); border-radius: 14px; border: 2px solid #f2c14e; background: linear-gradient(180deg, rgba(86, 22, 28, 0.97), rgba(40, 10, 14, 0.97));
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.55); }
+#coin-menu .cm-panel[hidden] { display: none; }
+#coin-menu[data-drop="up"] .cm-panel { top: auto; bottom: 100%; margin-top: 0; margin-bottom: 4px; }   /* แถวอยู่ล่างจอ (ผู้เล่นลากย้ายเมนูลงล่าง · hudDrag.ts): แผงเปิดขึ้นด้านบน — coinBar.ts placePanel() ตั้ง data-drop */
+#coin-menu.cm-open { z-index: 6; }   /* แผงเปิดอยู่: ทับแผงเควส (5) แต่ไม่เกินหน้าต่างหลัก/แผนที่โลก (7) */
+#coin-menu[data-align="right"] .cm-panel { right: 0; }
+#coin-menu[data-align="left"] .cm-panel { left: 0; }
+#coin-menu .cm-panel .cm-btn[hidden] { display: none; }
+#coin-menu .cm-panel .cm-btn { justify-self: center; }
+#coin-menu .cm-panel .cm-label { overflow: hidden; text-overflow: ellipsis; padding: 0 1px; left: -6px; right: -6px; }   /* ป้ายในแผงกว้างเลยขอบปุ่มไปช่องว่างระหว่างปุ่ม (ป้ายยาว เช่น เปลี่ยนอาชีพ) · ยังยาวเกิน = ย่อตัวอักษร (menuGroups.fitPanelLabels) */   /* ป้ายยาว (Itemlimited) ไม่ล้นไปทับช่องข้าง ๆ */
+
+/* มือถือแนวตั้ง: ป้ายกลางจอ/การ์ดเควสที่เคยวางใต้เมนูเดิมสูง 126px → ใช้ "ขอบล่างจริงของเมนู" (--hudbar-bottom ตั้งโดย coinBar.ts) แทน */
+@media (max-width: 560px) {
+  body.hudbar.coin-menu #lvup { top: calc(var(--hudbar-bottom, 0px) + 6px); }
+  body.hudbar.coin-menu #quest-guide { top: calc(var(--hudbar-bottom, 0px) + 60px); }
+  body.hudbar.coin-menu #loot-log { top: calc(var(--hudbar-bottom, 0px) + 118px); }
+  body.hudbar.coin-menu #qa-card { top: calc(var(--hudbar-bottom, 0px) + 66px); }
+}

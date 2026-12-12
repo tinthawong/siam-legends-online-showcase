@@ -1,0 +1,26 @@
+/
+  Cache-Control: no-cache
+/index.html
+  Cache-Control: no-cache
+/assets/*.js
+  Cache-Control: public, max-age=31536000, immutable
+/assets/*.css
+  Cache-Control: public, max-age=31536000, immutable
+/sprites/*
+  Cache-Control: public, max-age=3600
+/ui/*
+  Cache-Control: public, max-age=3600
+/assets/ui/*
+  Cache-Control: public, max-age=3600
+/maps/*
+  Cache-Control: public, max-age=3600
+/tones/*
+  Cache-Control: public, max-age=3600
+/loading/*
+  Cache-Control: public, max-age=3600
+/audio/*
+  Cache-Control: public, max-age=3600
+/fonts/*
+  Cache-Control: public, max-age=604800
+/icons/*
+  Cache-Control: public, max-age=3600

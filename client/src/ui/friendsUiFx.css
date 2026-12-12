@@ -1,0 +1,265 @@
+/* หน้าต่างเพื่อนดีไซน์ใหม่ (friends_ui 2026-11-03) + หน้าต่างส่งของขวัญจากมอลล์ + หน้าต่างยืนยัน — คลาส fq- / fg- เท่านั้น
+   ภาพทุกชิ้นจาก /ui/friends2/ ขนาดต้นฉบับ (WebP lossless) · ค่า 9-slice ตามสเปก (อย่าย่อภาพต้นฉบับ ไม่งั้นค่า slice เพี้ยน)
+   ชั้น z: หน้าต่างเพื่อน = --z-win · เมนู ⋯ / ของขวัญ / ยืนยัน = --z-popup */
+.fq, .fq-menu, .fq-dlg-ov, .fg-ov {
+  --fq-ink: #3a1608; --fq-brown: #6b3a17; --fq-gold: #f6dc8c; --fq-red: #8e1b14; --fq-green: #2f8f3a;
+  font-family: Sarabun, var(--font-ui, system-ui), sans-serif; color: var(--fq-ink); -webkit-tap-highlight-color: transparent;
+}
+.fq *, .fq *::before, .fq *::after, .fq-menu *, .fq-dlg-ov *, .fg-ov * { box-sizing: border-box; }
+.fq button, .fq input, .fq-menu button, .fq-dlg-ov button, .fg-ov button, .fg-ov input { font-family: inherit; }
+.fq [hidden], .fg-ov [hidden] { display: none !important; }
+.fq button:focus-visible, .fq input:focus-visible, .fq-menu button:focus-visible, .fq-dlg-ov button:focus-visible, .fg-ov button:focus-visible, .fg-ov input:focus-visible { outline: 3px solid #ffd76a; outline-offset: 1px; }
+
+/* ---------- กรอบหน้าต่าง ---------- */
+.fq { --bw: 48px; position: fixed; z-index: var(--z-win, 6); left: 50%; top: calc(var(--game-vh, 100dvh) / 2 + 24px); transform: translate(-50%, -50%);
+  /* สูงไม่เกินจอ - 64px (แพ็กดีไซน์รอบ 2) · เลื่อนลง 8px เผื่อป้ายชื่อ/ปุ่มปิดที่ยื่นเหนือกรอบ ~22px (เดิมป้ายโดนตัดขอบบน · ผู้ใช้แจ้ง 2026-11-03) */
+  /* ขยับลงกลางจอเกม + เว้นบน/ล่างรวม 120 ให้ป้ายชื่อไม่ทับเมนูบน (ผู้ใช้สั่ง 2026-11-03 "ขยับลงมาอีกตรงกลางให้สมส่วน") */
+  width: min(628px, calc(100vw - 16px)); height: min(706px, calc(var(--game-vh, 100dvh) - 120px));
+  border: var(--bw) solid transparent; filter: drop-shadow(0 12px 26px rgba(0, 0, 0, 0.55)); }
+/* กรอบ 9-slice มีส่วนโปร่ง ~38% ด้านในของขอบ → พื้นครีมยื่นเข้าใต้กรอบ (::before) แล้ววาดกรอบทับ (::after) แบบหน้าต่างชวนเพื่อน (เดิมเห็นฉากเกม/ป้ายเมนูทะลุแถบซ้าย-บน · ผู้ใช้แจ้ง 2026-11-03) */
+.fq::before { content: ""; position: absolute; inset: calc(var(--bw) * -0.42); background: url(/ui/friends2/kranok_cream_tile.jpg) repeat 0 0 / 256px; z-index: -1; pointer-events: none; }
+.fq::after { content: ""; position: absolute; inset: calc(var(--bw) * -1); border: var(--bw) solid transparent; border-image: url(/ui/friends2/frame_9slice.webp) 150 / var(--bw) stretch; z-index: 3; pointer-events: none; }
+.fq[hidden] { display: none; }
+.fq-in { position: absolute; inset: -10px 0 10px; /* แถบล่างอยู่ในพื้นครีม เว้นถึงกรอบล่าง 10px · ซ้ายขวาเท่าพื้นครีม (เดิมยื่นเข้าขอบกรอบ เหรียญล้น · ผู้ใช้แจ้ง 2026-11-03) */ display: flex; flex-direction: column; gap: 8px; min-height: 0; }
+.fq-plaque { position: absolute; z-index: 4; left: 50%; top: -70px; transform: translateX(-50%); width: 210px; height: 45px; background: url(/ui/friends2/title_plaque.webp) center / 100% 100% no-repeat;
+  display: grid; place-items: center; padding-bottom: 2px; font-weight: 700; font-size: 19px; color: #fff4cf; text-shadow: 0 1px 0 #5a0d08, 0 0 6px rgba(80, 6, 0, 0.8); pointer-events: none; }
+.fq-x { position: absolute; z-index: 4; right: -68px; top: -70px; width: 46px; height: 46px; border: 0; padding: 0; background: url(/ui/friends2/btn_close.webp) center / 100% 100% no-repeat; cursor: pointer; touch-action: manipulation; }
+.fq-x:hover { filter: brightness(1.1); }
+
+/* ---------- แท็บ (ภาพ 624×245 คงสัดส่วน) ---------- */
+.fq-top { flex: none; display: flex; flex-direction: column; gap: 8px; }
+.fq-tabs { flex: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.fq-tab { position: relative; aspect-ratio: 624 / 245; width: 100%; border: 0; padding: 0 4% 0 26%; background: var(--off) center / 100% 100% no-repeat; cursor: pointer; touch-action: manipulation;
+  display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 17px; color: var(--fq-brown); }
+.fq-tab.on { background-image: var(--on); color: #ffeeb4; text-shadow: 0 1px 0 #4a0904, 0 0 4px #5a0b06, 0 2px 3px rgba(60, 0, 0, 0.9); }
+.fq-tl { white-space: nowrap; }
+.fq-cnt { position: absolute; right: 7%; top: -7px; min-width: 22px; height: 22px; padding: 0 5px; border-radius: 11px; background: radial-gradient(circle at 40% 35%, #ff5a4a, #c4120b); border: 2px solid #ffe9b0;
+  color: #fff; font-size: 12px; font-weight: 700; line-height: 18px; text-align: center; text-shadow: none; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.5); }
+
+/* ---------- ค้นหา + ปุ่ม ---------- */
+.fq-off { margin: 0; padding: 6px 10px; border-radius: 8px; background: rgba(142, 27, 20, 0.12); border: 1px solid var(--fq-red); font-size: 13px; font-weight: 700; color: var(--fq-red); }
+.fq-search { flex: none; display: flex; gap: 8px; align-items: center; }
+.fq-chip { flex: 1 1 auto; min-width: 0; height: 40px; display: flex; align-items: center; border-style: solid; border-width: 0 26px; border-image: url(/ui/friends2/chip_off.webp) 0 95 fill / 0 26px stretch; }
+.fq-input { width: 100%; height: 100%; min-width: 0; margin: 0 -10px; padding: 0 4px; border: 0; background: transparent; color: var(--fq-ink); font-size: 16px; font-weight: 600; }
+.fq-input::placeholder { color: #a98552; font-weight: 600; }
+.fq-input:focus-visible { outline: none; }
+.fq-chip:focus-within { filter: drop-shadow(0 0 3px #ffcf5a); }
+.fq-btn { flex: none; height: 40px; min-width: 96px; padding: 0 2px; border-style: solid; border-width: 0 27px; border-image: url(/ui/friends2/ui_btn.webp) 0 165 0 160 fill / 0 27px stretch; background: none;
+  color: #4a1a04; font-size: 15px; font-weight: 700; white-space: nowrap; cursor: pointer; touch-action: manipulation; text-shadow: 0 1px 0 rgba(255, 240, 190, 0.7); }
+.fq-btn > * { pointer-events: none; }
+.fq-btn:hover:not(:disabled) { filter: brightness(1.08); }
+.fq-btn:disabled, .fq-btn.fq-grey { cursor: not-allowed; filter: grayscale(1) brightness(0.92); opacity: 0.85; }
+.fq-btn.fq-cancel, .fq-btn.fq-unblock, .fq-btn.fq-danger { border-width: 0 22px; border-image: url(/ui/friends2/ui_btn_red.webp) 0 70 fill / 0 22px stretch; color: #ffeec2; text-shadow: 0 1px 1px #3a0402; }
+.fq-err { flex: none; margin-top: -4px; font-size: 12.5px; font-weight: 700; color: var(--fq-red); }
+.fq-err:empty { display: none; }
+
+/* ---------- รายการ ---------- */
+.fq-hd { flex: none; }   /* หัวข้อส่วนแรก: สูงคงที่ ไม่เลื่อนไปกับรายการ */
+.fq-scroll { flex: 1 1 0; min-height: 0; overflow-x: hidden; overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding: 0 2px 4px; scrollbar-width: thin; scrollbar-color: #b07a34 transparent; overscroll-behavior: contain; }
+.fq-bar { flex: none; height: 34px; display: flex; align-items: center; justify-content: space-between; gap: 8px; border-style: solid; border-width: 0 34px; border-image: url(/ui/friends2/bar.webp) 0 400 fill / 0 34px stretch;
+  color: #fff3cf; font-size: 14px; text-shadow: 0 1px 1px #3a0402; }
+.fq-bar b { font-weight: 700; margin-left: -6px; }
+.fq-bar span { font-weight: 700; font-size: 13px; margin-right: -6px; white-space: nowrap; }
+.fq-empty { margin: 2px 4px 6px; font-size: 13px; font-weight: 600; color: #7a5228; text-align: center; }
+.fq-card { position: relative; flex: none; height: 78px; display: flex; align-items: center; gap: 6px; border-style: solid; border-width: 0 30px 0 98px;
+  border-image: url(/ui/friends2/card_on.webp) 0 125 0 390 fill / 0 30px 0 98px stretch; }
+.fq-card.off { border-image-source: url(/ui/friends2/card_off.webp); }
+.fq-av { position: absolute; left: -79px; top: 22px; width: 48px; height: 47px; border-radius: 50%; overflow: hidden; background: radial-gradient(circle at 50% 40%, #fff8e6, #ead6aa);
+  display: grid; place-items: center; color: #7a5a33; }
+.fq-avi { display: grid; place-items: center; width: 62%; height: 62%; }
+.fq-avi svg, .fg-av .fq-avi svg { width: 100%; height: 100%; }
+.fq-av img, .fg-av img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.fq-av:not(.pic) img, .fg-av:not(.pic) img { opacity: 0; }
+.fq-av.grey { filter: grayscale(1) brightness(0.92); }
+.fq-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 3px; padding-top: 4px; }
+.fq-nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 16px; font-weight: 700; color: #3b1206; }
+.fq-card.off .fq-nm { color: #6d5a48; }
+.fq-l2 { display: flex; align-items: center; gap: 5px; min-width: 0; font-size: 12.5px; font-weight: 700; color: #6b4a22; white-space: nowrap; overflow: hidden; }
+.fq-l2 > * { flex: none; }
+.fq-cls { padding: 1px 6px; border-radius: 2px; color: #fff; font-size: 11.5px; line-height: 16px; box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.25); }
+.fq-card.off .fq-cls { filter: grayscale(0.55); }
+.fq-lv { color: #5a3a1a; }
+.fq-sep { font-style: normal; color: #9a7a52; }
+.fq-where { display: flex; align-items: center; gap: 5px; flex: 0 1 auto; min-width: 0; overflow: hidden; color: #2a6e2f; }
+.fq-where > span { overflow: hidden; text-overflow: ellipsis; }
+.fq-card.off .fq-where { color: #7a6a58; font-weight: 600; }
+.fq-dot { width: 9px; height: 9px; border-radius: 50%; background: #2f8f3a; box-shadow: 0 0 0 2px rgba(47, 143, 58, 0.25); }
+.fq-sub { flex: 0 1 auto !important; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-weight: 600; }
+.fq-acts { flex: none; display: flex; align-items: center; gap: 7px; padding-top: 2px; }
+.fq-rb { flex: none; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; cursor: pointer; touch-action: manipulation; display: grid; place-items: center; }
+.fq-rb.fq-img { background: var(--img) center / 100% 100% no-repeat; }
+.fq-rb.fq-red { background: radial-gradient(circle at 50% 35%, #d8332a, #8e1610 70%); border: 2px solid #f1c75a; box-shadow: inset 0 0 0 1px #7a3d08, 0 0 0 1px #6b3a0a, 0 2px 3px rgba(0, 0, 0, 0.45); color: #ffe7a6; }
+.fq-rb.fq-gift { width: 40px; height: 40px; background: radial-gradient(circle at 50% 35%, #c5352a, #7a120c 72%); border-width: 3px; }
+.fq-rb svg { width: 60%; height: 60%; }
+.fq-rb:hover:not(:disabled) { filter: brightness(1.12); }
+.fq-rb:disabled { cursor: not-allowed; filter: grayscale(1) brightness(1.05); opacity: 0.75; }
+.fq-add, .fq-unblock { height: 34px; min-width: 104px; font-size: 13.5px; }
+/* ยังไม่มีเพื่อน / ค้นหาไม่เจอ */
+.fq-none { flex: none; display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 8px 12px; text-align: center; }
+.fq-none-art { position: relative; flex: none; width: 104px; height: 66px; margin-bottom: 2px; }
+.fq-none-p { position: absolute; bottom: 0; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; color: #b78a45; background: rgba(255, 248, 228, 0.85); border: 3px solid #d2a656; }
+.fq-none-p:first-child { left: 0; z-index: 1; }
+.fq-none-p.ghost { right: 0; width: 52px; height: 52px; bottom: 2px; border: 2px dashed #d4b37a; background: rgba(255, 248, 228, 0.55); color: #d0b07c; }
+.fq-none-p svg { width: 58%; height: 58%; }
+.fq-heart { position: absolute; left: 40px; top: -2px; z-index: 2; width: 22px; height: 22px; color: #c8221a; filter: drop-shadow(0 1px 1px rgba(90, 10, 0, 0.45)); animation: fq-beat 1.2s ease-in-out infinite; transform-origin: 50% 60%; }
+.fq-heart svg { width: 100%; height: 100%; display: block; }
+@keyframes fq-beat { 0%, 100% { transform: scale(1); } 15% { transform: scale(1.22); } 30% { transform: scale(0.96); } 45% { transform: scale(1.12); } 60% { transform: scale(1); } }
+.fq-none-t { font-size: 17px; font-weight: 700; color: #7a1a0c; overflow-wrap: anywhere; }
+.fq-none-h { margin: 0; font-size: 14px; font-weight: 600; line-height: 1.5; color: #5a3a1a; }
+.fq-nomatch .fq-none-t { font-size: 15.5px; }
+.fq-invite { margin-top: 4px; min-width: 150px; }
+
+
+/* ---------- แถบล่าง: คัดลอกจาก footer_fix/friends_footer.html (แพ็กรอบ 4) · เพิ่มแค่ล้างค่าที่ชนกับ .cnt/.m ของแชท (chatStyles.ts) ----------
+   ทุกค่าคิดจาก --h (ความสูงแถบ) อย่างเดียว เปลี่ยน --h แล้วทุกอย่างสเกลตามกันเอง
+   foot.png 2041x430 : ฝั่งซ้าย 0-800 = เหรียญ+เด็ก+เมฆ (ห้ามยืด), ขวา 277px สุดท้าย = หัวกนก (ห้ามยืด)
+   แถบแดงจริงอยู่ y 137-351 ของภาพ = 32%-82% ของความสูง (ไม่ใช่กึ่งกลาง!) */
+.ffoot{--h:104px;position:relative;flex:none;margin:0;height:var(--h);display:flex;box-sizing:border-box;font-family:"Sarabun",sans-serif}
+.ffoot .l{flex:none;width:calc(var(--h)*800/430);background:url(/ui/friends2/foot.png) 0 0/auto 100% no-repeat}
+.ffoot .m{flex:1;min-width:0;position:relative;padding:0;border-radius:0;border:0 solid;border-image:url(/ui/friends2/foot.png) 0 277 0 800 fill / 0 / 0 stretch}  /* ยืดเฉพาะช่วงกลาง x800-1764 */
+.ffoot .r{flex:none;width:calc(var(--h)*277/430);background:url(/ui/friends2/foot.png) 100% 0/auto 100% no-repeat}
+/* ตัวเลขกลางเหรียญ: ภาพ x214-353 y138-272 */
+.ffoot .cnt{position:absolute;right:auto;transform:none;pointer-events:none;left:calc(var(--h)*214/430);top:calc(var(--h)*138/430);width:calc(var(--h)*139/430);height:calc(var(--h)*134/430);
+  display:grid;place-items:center;font-weight:800;font-size:calc(var(--h)*.17);color:#5a1606;line-height:1}
+/* ข้อความ: วางในแถบแดงเท่านั้น top 34% bottom 20% */
+.ffoot .txt{position:absolute;left:calc(var(--h)*.06);right:calc(var(--h)*.10);top:calc(var(--h)*.335);bottom:calc(var(--h)*.215);
+  display:flex;flex-direction:column;justify-content:center;gap:calc(var(--h)*.03);min-width:0;color:#f3d79a;text-shadow:0 1px 0 #3a0603}
+.ffoot .t1{font-weight:800;font-size:calc(var(--h)*.145);line-height:1;color:#fff3c8;white-space:nowrap}
+.ffoot .trk{height:calc(var(--h)*.075);border-radius:99px;background:#4a0806;box-shadow:inset 0 0 0 1px #e9bd55;overflow:hidden}
+.ffoot .trk i{display:block;height:100%;width:0;background:url(/ui/friends2/fill.png) 0 0/100% 100%}
+.ffoot .t2{font-weight:700;font-size:calc(var(--h)*.1);line-height:1.05;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media (max-width:560px){.ffoot{--h:90px}.ffoot .t2{display:none}}
+@media (orientation:landscape) and (max-height:520px){.ffoot{--h:76px}.ffoot .t2{display:none}}
+
+/* ---------- เมนู ⋯ ---------- */
+.fq-menu { position: fixed; z-index: var(--z-popup, 10); min-width: 176px; padding: 6px 0; border-radius: 6px; background: linear-gradient(#fffaf0, #f7ebd2); border: 2px solid #d9a74a;
+  box-shadow: 0 0 0 1px #8a5a1a, 0 10px 24px rgba(0, 0, 0, 0.45); }
+.fq-mi { display: block; width: 100%; min-height: 40px; padding: 0 16px; border: 0; background: none; text-align: left; font-size: 15px; font-weight: 600; color: #3b1206; cursor: pointer; }
+.fq-mi.dg { color: #a3150c; }
+.fq-mi:hover:not(:disabled), .fq-mi:focus-visible { background: rgba(232, 187, 92, 0.32); outline: none; }
+.fq-mi:disabled { color: #a9997f; cursor: not-allowed; }
+.fq-mhr { margin: 5px 10px; border: 0; border-top: 1px dashed #c9a46a; }
+
+/* ---------- หน้าต่างยืนยัน + ของขวัญ (panel.webp 1948×748 · slice 185 175 110) ---------- */
+.fq-dlg-ov, .fg-ov { position: fixed; inset: 0; z-index: var(--z-popup, 10); display: grid; place-items: center; padding: 8px; background: rgba(8, 4, 2, 0.6); }
+.fq-dlg-ov { z-index: calc(var(--z-popup, 10) + 1); }
+.fq-dlg, .fg { position: relative; border-style: solid; border-width: 46px 30px 24px; border-image: url(/ui/friends2/panel.webp) 185 175 110 fill / 46px 30px 24px stretch; filter: drop-shadow(0 10px 24px rgba(0, 0, 0, 0.6)); }
+.fq-dlg { width: min(420px, calc(100vw - 16px)); padding: 6px 6px 4px; }
+.fq-dlg-h, .fg-h { position: absolute; left: 0; right: 0; top: -40px; height: 34px; display: grid; place-items: center; font-weight: 700; font-size: 18px; color: #fff1c4; text-shadow: 0 1px 1px #3a0402, 0 0 5px #5a0b06; white-space: nowrap; overflow: hidden; }
+.fq-dlg-t { margin: 8px 6px 14px; font-size: 15.5px; font-weight: 600; line-height: 1.55; color: #3b1206; overflow-wrap: anywhere; }
+.fq-dlg-b { display: flex; gap: 10px; justify-content: center; }
+.fq-dlg-b .fq-btn { min-width: 128px; height: 42px; }
+
+.fg { width: min(560px, calc(100vw - 16px)); max-height: calc(var(--game-vh, 100dvh) - 16px); display: flex; flex-direction: column; }
+.fg-x { right: -18px; top: -48px; width: 40px; height: 40px; }
+.fg-body { flex: 1 1 auto; min-height: 0; overflow-y: auto; overflow-x: hidden; display: flex; flex-direction: column; gap: 8px; padding: 6px 4px 4px; scrollbar-width: thin; overscroll-behavior: contain; }
+.fg-body > * { flex: none; }
+.fg-who { display: flex; align-items: center; gap: 8px; padding: 6px 10px; border-radius: 4px; background: rgba(255, 248, 230, 0.8); border: 1px solid #e3c88f; }
+.fg-av { position: relative; flex: none; width: 36px; height: 36px; border-radius: 50%; overflow: hidden; display: grid; place-items: center; color: #7a5a33; background: #fff6e0; box-shadow: 0 0 0 2px #d9a74a; }
+.fg-whot { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14.5px; font-weight: 600; }
+.fg-whot b { color: #7a1a0c; }
+.fg-bound { flex: none; font-size: 12px; font-weight: 700; color: #7a5228; }
+.fg-cats { display: flex; flex-wrap: wrap; gap: 6px; padding-bottom: 2px; }
+.fg-chip { flex: none; height: 32px; padding: 0 2px; border-style: solid; border-width: 0 20px; border-image: url(/ui/friends2/chip_off.webp) 0 95 fill / 0 20px stretch; background: none;
+  font-size: 13.5px; font-weight: 700; color: #5a2a0a; white-space: nowrap; cursor: pointer; }
+.fg-chip.on { border-image-source: url(/ui/friends2/chip_on.webp); border-image-slice: 0 100 fill; color: #fff1c4; text-shadow: 0 1px 1px #3a0402; }
+.fg-grid { display: grid; grid-auto-rows: max-content; grid-template-columns: repeat(auto-fill, minmax(112px, 1fr)); gap: 8px; max-height: 300px; min-height: 120px; overflow-y: auto; padding: 2px; scrollbar-width: thin; }
+.fg-card { position: relative; display: flex; flex-direction: column; align-items: stretch; padding: 0; border: 2px solid #e2c27d; border-radius: 6px; background: #fffaf0; cursor: pointer; overflow: hidden; text-align: center; }
+.fg-card.on { border-color: #c4241a; box-shadow: 0 0 0 2px #f2c14e; }
+.fg-card:disabled { cursor: not-allowed; }
+.fg-art { height: 68px; display: grid; place-items: center; background: repeating-linear-gradient(45deg, #f5ecda 0 8px, #efe3cb 8px 16px); }
+.fg-art img { max-width: 92%; max-height: 60px; width: auto; height: auto; }
+.fg-nm { min-height: 34px; padding: 3px 4px; display: grid; place-items: center; font-size: 12.5px; font-weight: 700; line-height: 1.25; color: #3b1206; overflow-wrap: anywhere; }
+.fg-pr { display: flex; align-items: center; justify-content: center; gap: 4px; height: 24px; background: linear-gradient(#b8241a, #7c120c); color: #ffeab0; font-size: 13px; font-weight: 700; }
+.fg-pr img { width: 16px; height: auto; }
+.fg-card.owned { filter: grayscale(1); opacity: 0.7; }
+.fg-own { position: absolute; left: 50%; top: 30px; transform: translate(-50%, -50%) rotate(-8deg); padding: 2px 8px; border-radius: 4px; background: #5a4a3a; color: #fff; font-size: 12px; font-weight: 700; white-space: nowrap; }
+.fg-sel { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; min-height: 40px; padding: 6px 10px; border-radius: 4px; background: #fffaf0; border: 1px solid #e3c88f; font-size: 13.5px; }
+.fg-seln { font-size: 14.5px; color: #7a1a0c; }
+.fg-qty { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+.fg-qb { width: 30px; height: 30px; border-radius: 50%; border: 2px solid #d9a74a; background: #fff3d6; font-size: 18px; font-weight: 700; line-height: 1; color: #5a2a0a; cursor: pointer; }
+.fg-qb:disabled { opacity: 0.45; cursor: not-allowed; }
+.fg-qn { min-width: 20px; text-align: center; font-size: 16px; }
+.fg-one, .fg-hint { color: #7a5228; font-weight: 600; }
+.fg-got { flex-basis: 100%; font-size: 12.5px; color: #5a3a1a; font-weight: 600; }
+.fg-msg { display: flex; align-items: center; height: 40px; border-style: solid; border-width: 0 26px; border-image: url(/ui/friends2/chip_off.webp) 0 95 fill / 0 26px stretch; }
+.fg-msgi { flex: 1 1 auto; min-width: 0; height: 100%; margin-left: -10px; border: 0; background: transparent; font-size: 15px; font-weight: 600; color: var(--fq-ink); }
+.fg-msgi::placeholder { color: #a98552; }
+.fg-msgi:focus-visible { outline: none; }
+.fg-msgn { flex: none; margin-right: -10px; font-size: 11.5px; font-weight: 700; color: #a98552; }
+.fg-sum { display: flex; justify-content: space-between; gap: 8px; font-size: 14px; font-weight: 700; color: #3b1206; }
+.fg-sum b { color: #a3150c; font-size: 15px; }
+.fg-notes { margin: 0; padding-left: 18px; font-size: 12.5px; font-weight: 600; line-height: 1.6; color: #5a3a1a; }
+.fg-status { margin: 0; min-height: 0; font-size: 13.5px; font-weight: 700; color: #a3150c; text-align: center; }
+.fg-status:empty { display: none; }
+.fg-foot { flex: none; display: flex; gap: 10px; padding: 8px 4px 2px; }
+.fg-foot .fq-btn { flex: 1 1 0; min-width: 0; height: 44px; font-size: 15.5px; }
+.fg-foot .fq-cancel { flex: 0 0 34%; }
+
+/* ---------- มือถือ (แนวตั้ง 360–430) ---------- */
+@media (max-width: 560px) {
+  .fq { --bw: 30px; width: calc(100vw - 10px); top: calc(var(--game-vh, 100dvh) / 2 + 8px); height: min(706px, calc(var(--game-vh, 100dvh) - 64px)); }
+  .fq-in { inset: -4px 0 8px; gap: 7px; }
+  .fq-plaque { top: -50px; width: 168px; height: 36px; font-size: 16px; }
+  .fq-x { right: -32px; top: -50px; width: 38px; height: 38px; }
+  .fq-tabs { gap: 5px; }
+  .fq-tab { font-size: 12.5px; padding: 0 2% 0 27%; }
+  .fq-cnt { min-width: 19px; height: 19px; font-size: 11px; line-height: 15px; top: -6px; }
+  .fq-chip { height: 38px; border-width: 0 22px; border-image-width: 0 22px; }
+  .fq-btn { height: 38px; min-width: 84px; font-size: 14px; border-width: 0 24px; border-image-width: 0 24px; }
+  .fq-card { height: 68px; border-width: 0 20px 0 84px; border-image-width: 0 20px 0 84px; gap: 4px; }
+  .fq-av { left: -69px; top: 19px; width: 42px; height: 42px; }
+  .fq-nm { font-size: 14.5px; }
+  .fq-l2 { font-size: 11.5px; gap: 4px; }
+  .fq-where, .fq-wh { display: none !important; }
+  .fq-acts { gap: 5px; }
+  .fq-rb { width: 32px; height: 32px; }
+  .fq-rb.fq-gift { width: 34px; height: 34px; }
+  .fq-add, .fq-unblock { min-width: 86px; height: 32px; font-size: 12.5px; }
+  .fg { border-width: 40px 20px 18px; border-image-width: 40px 20px 18px; }
+  .fg-h { top: -35px; font-size: 16px; }
+  .fg-x { right: -10px; top: -44px; }
+  .fg-grid { grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); max-height: 260px; }
+  .fg-bound { display: none; }
+  .fg-cats { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+}
+@media (max-width: 380px) {
+  .fq-sub { display: none; }
+  .fq-rb { width: 30px; height: 30px; }
+  .fq-rb.fq-gift { width: 32px; height: 32px; }
+}
+/* ---------- จอเตี้ย (มือถือแนวนอน ~844×390) ---------- */
+@media (max-height: 520px) {
+  .fq { --bw: 30px; width: min(640px, calc(100vw - 16px)); top: calc(var(--game-vh, 100dvh) / 2 + 6px); height: calc(var(--game-vh, 100dvh) - 64px); }
+  .fq-in { inset: -6px 0 8px; gap: 5px; }
+  .fq-plaque { top: -42px; width: 150px; height: 32px; font-size: 15px; }
+  .fq-x { right: -38px; top: -40px; width: 38px; height: 38px; }
+  .fq-top { flex-direction: row; align-items: center; gap: 10px; }
+  .fq-tabs { flex: 0 0 auto; width: min(330px, 52%); gap: 5px; }
+  .fq-search { flex: 1 1 auto; min-width: 0; }
+  .fq-tab { font-size: 13px; }
+  .fq-chip { height: 34px; border-width: 0 22px; border-image-width: 0 22px; }
+  .fq-btn { height: 34px; border-width: 0 23px; border-image-width: 0 23px; font-size: 13.5px; }
+  .fq-bar { height: 28px; border-width: 0 28px; border-image-width: 0 28px; font-size: 13px; }
+  .fq-card { height: 68px; border-width: 0 20px 0 84px; border-image-width: 0 20px 0 84px; }
+  .fq-av { left: -69px; top: 19px; width: 42px; height: 42px; }
+  .fq-rb { width: 32px; height: 32px; }
+  .fq-rb.fq-gift { width: 34px; height: 34px; }
+  .fq-none { padding: 4px 8px 6px; gap: 4px; }
+  .fq-none-art { width: 88px; height: 54px; }
+  .fq-none-p { width: 46px; height: 46px; }
+  .fq-none-p.ghost { width: 42px; height: 42px; }
+  .fq-heart { left: 33px; width: 18px; height: 18px; }
+  .fq-none-t { font-size: 15px; }
+  .fq-none-h { font-size: 12.5px; }
+  .fg { max-height: calc(var(--game-vh, 100dvh) - 10px); width: min(640px, calc(100vw - 16px)); border-width: 38px 22px 16px; border-image-width: 38px 22px 16px; }
+  .fg-h { top: -33px; font-size: 15px; }
+  .fg-x { top: -40px; right: -12px; width: 36px; height: 36px; }
+  .fg-grid { max-height: 150px; min-height: 100px; }
+  .fg-notes { display: none; }
+  .fg-cats { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .fg-foot .fq-btn { height: 38px; }
+  .fq-mi { min-height: 32px; font-size: 14px; }
+  .fq-mhr { margin: 3px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .fq *, .fg-ov * { transition: none !important; animation: none !important; } }

@@ -1,0 +1,35 @@
+/* หน้าตาใหม่ของ UI ปาตี้ ตามดีไซน์ friends-ui (เปิดเป็นค่าเริ่มต้น · ?friendsui=0 = ไม่ใส่คลาส .fx → ใช้ partyUi.css เดิมล้วน ๆ) */
+@keyframes fx-aura {
+  0%, 100% { box-shadow: 0 0 0 2px rgba(94, 21, 25, 0.9), 0 0 8px 1px rgba(255, 214, 102, 0.6), 0 0 16px 3px rgba(255, 190, 70, 0.3), inset 0 2px 0 rgba(255, 255, 255, 0.65), inset 0 -3px 0 rgba(140, 90, 20, 0.45); }
+  50% { box-shadow: 0 0 0 2px rgba(94, 21, 25, 0.9), 0 0 14px 4px rgba(255, 224, 130, 0.95), 0 0 30px 10px rgba(255, 190, 70, 0.55), inset 0 2px 0 rgba(255, 255, 255, 0.65), inset 0 -3px 0 rgba(140, 90, 20, 0.45); }
+}
+/* ปุ่มหลักสีทอง: ออร่าเรืองแบบหายใจ 2.4 วินาที */
+#party-inv.fx .pi-ok, .pp.fx .gold { position: relative; background: linear-gradient(#fbe3a0 0%, #e8bb5c 45%, #b98a30 100%); border: 2px solid #fff0b8; color: var(--pt-ink); text-shadow: 0 1px 0 rgba(255, 244, 200, 0.8);
+  box-shadow: 0 0 0 2px rgba(94, 21, 25, 0.9), 0 0 10px 2px rgba(255, 214, 102, 0.75), 0 0 22px 6px rgba(255, 190, 70, 0.45), inset 0 2px 0 rgba(255, 255, 255, 0.65), inset 0 -3px 0 rgba(140, 90, 20, 0.45); animation: fx-aura 2.4s ease-in-out infinite; }
+#party-inv.fx .pi-ok { letter-spacing: 0.02em; }
+@media (prefers-reduced-motion: reduce) { #party-inv.fx .pi-ok, .pp.fx .gold { animation: none; } }
+/* กรอบสมาชิก: หัวปาตี้ + ปุ่ม "ออก" ทรงเม็ดยา */
+#party-ui.fx .pt-title { font: 700 16px/1 Pridi, var(--font-title, serif); }
+#party-ui.fx .pt-leave { display: flex; align-items: center; justify-content: center; gap: 5px; height: 26px; padding: 0 10px 1px 8px; border-radius: 13px; line-height: 1; letter-spacing: 0.02em; font-size: 13px; font-weight: 700;
+  background: linear-gradient(#3a5290, #1c2c58); border: 1.5px solid #f3cf6b; color: #fff4d4; text-shadow: 0 1px 1px rgba(0, 0, 0, 0.6);
+  box-shadow: 0 0 0 1px #2a0d10, inset 0 1px 0 rgba(255, 255, 255, 0.35), inset 0 -2px 0 rgba(0, 0, 10, 0.35), 0 0 8px 1px rgba(243, 207, 107, 0.35); }
+#party-ui.fx .pt-leave span { display: block; transform: translateY(-0.5px); }
+@media (pointer: coarse) { #party-ui.fx .pt-leave { height: 44px; min-width: 64px; border-radius: 22px; } }
+#party-ui.fx .pt-l1 { align-items: baseline; flex-wrap: wrap; row-gap: 2px; }
+#party-ui.fx .pt-tag { max-width: none; }
+#party-ui.fx .pt-sub { white-space: normal; overflow: visible; text-overflow: clip; }
+#party-ui.fx .pt-mem.far .pt-hp i { filter: saturate(0.4) brightness(0.8); }
+#party-ui.fx .pt-mem.far .pt-nm { color: #e6d9b5; }
+
+/* แผง "ปาร์ตี้" จากเมนู: โครงหน้าต่างเดียวกับหน้าต่างเพื่อน (ริบบิ้นชื่อ + ปุ่มปิดกลมแดง) */
+.pp.fx { border-radius: 16px; box-shadow: 0 0 0 2px var(--pt-red2), 0 18px 50px rgba(0, 0, 0, 0.55); font-weight: 600; }
+.pp.fx .pp-head { min-height: 56px; padding: 0 8px 0 12px; }
+.pp.fx .pp-rb { height: 42px; min-width: 130px; display: flex; align-items: center; justify-content: center; padding: 0 6px; border: solid transparent; border-width: 0 24px;
+  border-image: url(/ui/skill/window/ribbon.webp) 0 70 fill / 0 24px 0 24px stretch; filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.45)); }
+.pp.fx .pp-head b { font: 600 24px/1.2 Pridi, var(--font-title, serif); letter-spacing: 0.03em; background: linear-gradient(#fff6cf, #f3d27c 55%, #c99a3c); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 1px 0 #4a0f12); }
+.pp.fx .pp-x { width: 44px; height: 44px; padding: 0; border: 0; border-radius: 50%; font-size: 0; background: url(/ui/social/btn-close.svg) 0 0 / 100% 100% no-repeat; filter: drop-shadow(0 2px 2px rgba(0, 0, 0, 0.45)); }
+.pp.fx .pp-in { border-radius: 10px; background: #fff8e6; font-weight: 600; }
+.pp.fx .pp-in::placeholder { color: #a58a58; }
+.pp.fx .pp-go { font-size: 16px; font-weight: 700; letter-spacing: 0.02em; }
+.pp.fx .pp-row, .pp.fx .pp-mem { border-radius: 12px; border: 2px solid #c9a55a; background: linear-gradient(#fbf1d6, #f0dfb4); box-shadow: inset 0 0 0 2px rgba(255, 255, 255, 0.35); }
+.pp.fx .pp-head :focus-visible { outline-color: var(--pt-gold3); }

@@ -1,0 +1,120 @@
+/* หน้าต่างสัตว์ขี่ (ดีไซน์ผู้ใช้ mount_ui/design-reference.html 2026-11-01) · คลาส mount- ขอบเขตอยู่ใน #mount-ov ทั้งหมด
+   index.html มีคลาส/ตัวเลือกทั่วไป (.btn .row button h3 ...) จึงรีเซ็ต button/h3/p/kbd/canvas ใต้ #mount-ov ก่อน · ภาพจาก /ui/mount */
+#mount-ov{--page:#1a0d0f;--fg:#f6ead2;--red-0:#3a0a0c;--red-1:#6e1417;--red-2:#a3231f;--red-3:#c9382c;
+  --gold-0:#7a4d14;--gold-1:#c8932f;--gold-2:#e9bd55;--gold-3:#fbe6a0;--cream:#f8eed6;--paper:#fffaf0;
+  --ink:#3b1f14;--ink-2:#6a4630;--rule:#d9bf8a;--ok:#2f8f5b;
+  position:fixed;inset:0;z-index:64;display:flex;align-items:center;justify-content:center;box-sizing:border-box;overflow:hidden;
+  background:rgba(12,4,5,.55);color:var(--fg);font:15px/1.5 var(--font-ui,'Sarabun'),system-ui,sans-serif;
+  padding:max(18px,env(safe-area-inset-top,0px)) max(14px,env(safe-area-inset-right,0px)) max(12px,env(safe-area-inset-bottom,0px)) max(14px,env(safe-area-inset-left,0px))}
+#mount-ov[hidden]{display:none}
+#mount-ov *,#mount-ov *::before,#mount-ov *::after{box-sizing:border-box}
+#mount-ov button{font:inherit;cursor:pointer;margin:0;width:auto;min-width:0;box-shadow:none;border-radius:0;text-transform:none;letter-spacing:normal;-webkit-tap-highlight-color:transparent;overflow:visible}
+#mount-ov button:focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
+#mount-ov h3,#mount-ov p{margin:0}
+#mount-ov canvas{display:block;max-width:none}
+
+/* ---- กรอบ ---- */
+#mount-ov .mount-win{--s:.18;position:relative;width:min(1100px,100%);max-height:100%;display:flex;flex-direction:column;filter:drop-shadow(0 16px 26px rgba(0,0,0,.6))}
+#mount-ov .mount-fr{position:absolute;inset:0;border:solid transparent;border-width:calc(300px*var(--s));border-image:url(/ui/mount/frame_9slice.png) 150 round;pointer-events:none;z-index:3}
+#mount-ov .mount-cream{position:absolute;inset:calc(40px*var(--s));background:linear-gradient(rgba(248,238,214,.55),rgba(248,238,214,.55)),var(--cream) url(/ui/mount/kranok_cream_tile.jpg) 0 0/220px;box-shadow:inset 0 0 26px rgba(120,70,20,.25)}
+#mount-ov .mount-plaque{position:absolute;left:50%;top:-14px;transform:translateX(-50%);z-index:5;width:250px;aspect-ratio:1050/222;background:url(/ui/mount/title_plaque.png) center/100% 100% no-repeat;display:grid;place-items:center;color:var(--gold-3);font-weight:800;font-size:19px;line-height:1;text-shadow:0 2px 0 var(--red-0)}
+#mount-ov .mount-close{position:absolute;right:-8px;top:-10px;z-index:6;width:44px;height:44px;border:0;padding:0;background:url(/ui/mount/btn_close.png) center/100% 100% no-repeat;transition:filter .15s,transform .15s}
+#mount-ov .mount-close:hover{filter:brightness(1.15);transform:scale(1.06)}
+/* เนื้อหาเลื่อนได้ภายในกรอบ (margin แทน padding ให้ของที่เลื่อนไม่ทับลายกรอบ) */
+#mount-ov .mount-inner{position:relative;z-index:2;flex:1 1 auto;min-height:0;overflow-x:hidden;overflow-y:auto;overscroll-behavior:contain;margin:50px 34px 46px;padding:2px;color:var(--ink);display:grid;grid-template-columns:230px minmax(0,1fr) 330px;gap:14px;align-items:start;scrollbar-width:thin;scrollbar-color:#b08a55 transparent}
+#mount-ov .mount-inner.mount-wait{grid-template-columns:minmax(0,1fr);min-height:220px;place-items:center;font-weight:800;color:var(--ink-2)}
+
+/* ---- หัวข้อกลุ่ม (3-slice) ---- */
+#mount-ov .mount-h{--k:.1206;position:relative;height:calc(481px*var(--k));display:flex;align-items:center;justify-content:center;gap:6px;margin:0;padding:calc(96px*var(--k)) 0 0;color:#fff3cf;font-weight:800;font-size:16px;line-height:1;white-space:nowrap;text-shadow:0 2px 0 var(--red-0),0 0 6px rgba(0,0,0,.4);border-style:solid;border-width:0 calc(380px*var(--k));border-image:url(/ui/mount/hdr_bar.png) 0 380 fill / 0 calc(380px*var(--k))}
+#mount-ov .mount-h::after{content:"";position:absolute;left:50%;top:-1px;width:calc(597px*var(--k)*.85);aspect-ratio:597/245;transform:translateX(-50%);background:url(/ui/mount/hdr_crest.png) center/100% 100% no-repeat;pointer-events:none}
+#mount-ov .mount-h.mount-nocrest::after{display:none}
+#mount-ov .mount-h small{font-weight:700;color:#f3dca6;font-size:12px;margin-left:2px}
+
+/* ---- คอก ---- */
+#mount-ov .mount-stable{display:flex;flex-direction:column;gap:8px;min-width:0}
+#mount-ov .mount-list{display:flex;flex-direction:column;gap:8px;max-height:470px;overflow:auto;padding:2px;scrollbar-width:thin}
+#mount-ov .mount-card{flex:none;display:grid;grid-template-columns:62px minmax(0,1fr);gap:8px;align-items:center;padding:6px 8px 6px 6px;border:0;text-align:left;color:var(--ink);background:linear-gradient(180deg,#fffdf6,#f3e3bf);box-shadow:inset 0 0 0 1.5px var(--rule),0 2px 0 #c9ab76;clip-path:polygon(0 6px,6px 0,calc(100% - 6px) 0,100% 6px,100% calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,0 calc(100% - 6px));transition:transform .15s}
+#mount-ov .mount-card:hover{transform:translateX(3px)}
+#mount-ov .mount-card.mount-on{background:linear-gradient(180deg,#fff3cf,#f5d98c);box-shadow:inset 0 0 0 2px var(--gold-1),0 2px 0 #b8892f}
+#mount-ov .mount-card .mount-pic{width:62px;height:62px;display:grid;place-items:center;background:url(/ui/mount/ui_slot.png) center/100% 100%}
+#mount-ov .mount-card canvas{width:54px;height:54px;image-rendering:pixelated}
+#mount-ov .mount-card b{display:block;font-size:14px;line-height:1.25}
+#mount-ov .mount-card span{display:block;font-size:12px;font-weight:700;color:var(--ink-2);line-height:1.4}
+#mount-ov .mount-card em{font-style:normal;font-size:11px;font-weight:800;color:#fff;background:var(--ok);padding:0 7px;border-radius:999px;display:inline-block;margin-top:2px;line-height:1.5}
+#mount-ov .mount-card em.mount-main{background:var(--gold-0)}
+#mount-ov .mount-card.mount-lock{filter:grayscale(.9);opacity:.6}
+#mount-ov .mount-card.mount-lock .mount-pic svg{width:26px;opacity:.7}
+#mount-ov .mount-count{font-size:12px;font-weight:700;color:var(--ink-2);text-align:center}
+
+/* ---- เวที ---- */
+#mount-ov .mount-stagecol{display:flex;flex-direction:column;gap:10px;min-width:0}
+#mount-ov .mount-stage{position:relative;aspect-ratio:1/0.92;max-height:440px;border-radius:4px;overflow:hidden;touch-action:none;background:radial-gradient(ellipse at 50% 78%,rgba(255,214,120,.38),transparent 46%),radial-gradient(ellipse at 50% 40%,#7a1f1c,#3a0c0d 75%);box-shadow:inset 0 0 0 2px var(--gold-1),inset 0 0 0 5px var(--red-0),inset 0 0 40px rgba(0,0,0,.6)}
+#mount-ov .mount-stage::before{content:"";position:absolute;inset:0;background:url(/ui/mount/kranok_cream_tile.jpg) 0 0/180px;mix-blend-mode:soft-light;opacity:.18;pointer-events:none}
+#mount-ov .mount-stage canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;image-rendering:pixelated;cursor:grab}
+#mount-ov .mount-name{position:absolute;left:50%;top:2px;transform:translateX(-50%);z-index:2}
+#mount-ov .mount-name .mount-h{--k:.085;min-width:130px;font-size:14px;padding-inline:6px}
+#mount-ov .mount-rot{position:absolute;top:50%;z-index:2;width:46px;aspect-ratio:687/841;margin-top:-28px;border:0;padding:0;background:center/100% 100% no-repeat;filter:drop-shadow(0 3px 3px rgba(0,0,0,.5));transition:filter .15s,transform .1s}
+#mount-ov .mount-rot:hover{filter:drop-shadow(0 3px 3px rgba(0,0,0,.5)) brightness(1.15)}
+#mount-ov .mount-rot:active{transform:translateY(2px) scale(.95)}
+#mount-ov .mount-rot.mount-l{left:12px;background-image:url(/ui/mount/btn_rot_l.png)}
+#mount-ov .mount-rot.mount-r{right:12px;background-image:url(/ui/mount/btn_rot_r.png)}
+#mount-ov .mount-tog{position:absolute;left:12px;bottom:12px;z-index:2;display:flex;gap:6px}
+#mount-ov .mount-pill{border:0;font-size:12px;font-weight:800;line-height:1.5;padding:4px 12px;border-radius:999px;color:var(--gold-3);background:rgba(30,6,6,.75);box-shadow:inset 0 0 0 1.5px var(--gold-0)}
+#mount-ov .mount-pill.mount-on{background:var(--red-2);box-shadow:inset 0 0 0 1.5px var(--gold-2)}
+#mount-ov .mount-dir{position:absolute;right:14px;bottom:14px;z-index:2;font-size:12px;font-weight:800;color:#f3dca6;text-shadow:0 1px 0 #000;pointer-events:none}
+#mount-ov .mount-acts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+#mount-ov .mount-btn{white-space:nowrap;height:56px;border:solid transparent;border-width:0 34px 0 36px;border-image:url(/ui/mount/ui_btn.png) 0 160 0 165 fill / 0 34px 0 36px;background:none;color:var(--red-0);font-weight:800;font-size:17px;line-height:1;padding:0 4px;text-shadow:0 1px 0 rgba(255,240,200,.6)}
+#mount-ov .mount-btn:active{transform:translateY(2px)}
+#mount-ov .mount-btn.mount-red{border-image:url(/ui/mount/ui_btn_red.png) 0 90 fill / 0 30px;border-width:0 30px;color:var(--gold-3);text-shadow:0 1px 0 var(--red-0)}
+#mount-ov .mount-btn[disabled]{filter:grayscale(.75) brightness(.85);cursor:default;transform:none}
+#mount-ov .mount-btn.mount-wear{height:50px;width:100%}
+#mount-ov .mount-hint{margin:0;overflow-wrap:anywhere;font-size:12px;font-weight:700;color:var(--ink-2);text-align:center}
+#mount-ov .mount-hint kbd{font:inherit;font-weight:800;padding:0 6px;border-radius:3px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--rule);color:var(--ink)}
+
+/* ---- ขวา ---- */
+#mount-ov .mount-side{display:flex;flex-direction:column;gap:10px;min-width:0}
+#mount-ov .mount-box{padding:10px 12px;background:rgba(255,250,236,.85);box-shadow:inset 0 0 0 1.5px var(--rule)}
+#mount-ov .mount-speed{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;align-items:center}
+#mount-ov .mount-speed .mount-ic{width:56px;height:56px;object-fit:contain;filter:drop-shadow(0 2px 2px rgba(0,0,0,.35))}
+#mount-ov .mount-speed span{display:block;font-size:13px;font-weight:700;color:var(--ink-2)}
+#mount-ov .mount-speed b{display:block;font-size:28px;line-height:1.1;color:var(--ok);font-variant-numeric:tabular-nums}
+
+/* ---- ชุดอาน ---- */
+#mount-ov .mount-skins{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;padding:3px 3px 0 0}
+#mount-ov .mount-skin{position:relative;border:0;padding:0 0 3px;display:flex;flex-direction:column;align-items:center;gap:1px;background:none;color:var(--ink);font-size:11px;font-weight:800;line-height:1.15;text-align:center}
+#mount-ov .mount-skin .mount-pic{width:100%;aspect-ratio:1;display:grid;place-items:center;background:url(/ui/mount/ui_slot.png) center/100% 100%}
+#mount-ov .mount-skin canvas{width:78%;height:78%;image-rendering:pixelated}
+#mount-ov .mount-skin.mount-on .mount-pic{filter:drop-shadow(0 0 5px rgba(255,200,80,.95))}
+#mount-ov .mount-skin.mount-on{color:var(--red-2)}
+#mount-ov .mount-skin.mount-lock canvas{filter:grayscale(.45) brightness(.6)}
+#mount-ov .mount-skin.mount-lock{color:var(--ink-2)}
+#mount-ov .mount-skin .mount-tag{position:absolute;top:-3px;right:-3px;font-size:9px;padding:0 4px;border-radius:999px;color:#fff;background:var(--ok);line-height:1.5}
+#mount-ov .mount-skin.mount-lock .mount-tag{background:#7a6a5a}
+#mount-ov .mount-skininfo{font-size:13px;font-weight:600;color:var(--ink-2);margin:0}
+#mount-ov .mount-skininfo b{color:var(--ink)}
+
+/* ---- ป๊อปอัป ---- */
+#mount-ov .mount-toast{position:absolute;left:50%;bottom:22px;z-index:30;transform:translate(-50%,20px);opacity:0;transition:.25s;padding:8px 18px;border-radius:4px;background:rgba(30,8,8,.92);color:var(--gold-3);font-weight:800;box-shadow:0 0 0 1.5px var(--gold-1);white-space:nowrap;pointer-events:none;max-width:calc(100% - 40px);overflow:hidden;text-overflow:ellipsis}
+#mount-ov .mount-toast.mount-on{opacity:1;transform:translate(-50%,0)}
+
+/* ---- จอกลาง: ฝั่งขวาลงไปอยู่ล่าง ---- */
+@media (max-width:960px){
+  #mount-ov .mount-inner{grid-template-columns:200px minmax(0,1fr)}
+  #mount-ov .mount-side{grid-column:1/-1}
+}
+/* ---- มือถือแนวตั้ง: เวทีบน · คอกเลื่อนแนวนอน · ชุดอานล่าง ---- */
+@media (max-width:640px){
+  #mount-ov{padding-left:max(6px,env(safe-area-inset-left,0px));padding-right:max(6px,env(safe-area-inset-right,0px))}
+  #mount-ov .mount-plaque{width:210px;font-size:17px}
+  #mount-ov .mount-close{right:-2px}
+  #mount-ov .mount-inner{grid-template-columns:minmax(0,1fr);margin:46px 32px 40px}
+  #mount-ov .mount-skins{grid-template-columns:repeat(4,minmax(0,1fr))}
+  #mount-ov .mount-btn{font-size:15px;border-width:0 24px 0 26px;border-image-width:0 24px 0 26px;height:48px}
+  #mount-ov .mount-btn.mount-red{border-width:0 22px;border-image-width:0 22px}
+  #mount-ov .mount-acts{gap:6px}
+  #mount-ov .mount-stable{order:2}
+  #mount-ov .mount-list{flex-direction:row;overflow-x:auto;overflow-y:hidden;max-height:none}
+  #mount-ov .mount-card{min-width:190px}
+  #mount-ov .mount-card:hover{transform:none}
+  #mount-ov .mount-side{order:3}
+}

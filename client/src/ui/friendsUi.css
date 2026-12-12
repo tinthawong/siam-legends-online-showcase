@@ -1,0 +1,51 @@
+/* UI เพื่อน (เปิดด้วย ?friends=1) — โหลดพร้อม friendsUi.ts เท่านั้น (ไม่อยู่ใน main chunk) · หน้าตาเดียวกับแผงปาร์ตี้ (.pp) กระดาษ+ทอง+แดงเข้ม
+   ชั้น z: ใช้ตัวแปรของ index.html เท่านั้น — แผง = --z-win (เหมือนหน้าต่างอื่น) · เมนูแตะผู้เล่น = --z-popup · ตำแหน่ง/ขนาดแผงตั้งจาก friendsPanel.ts (place → partyLayout.pickSlot) */
+.fp, #friends-menu {
+  --pt-gold2: #a8782a; --pt-gold3: #fbe3a0; --pt-ink: #2a0d10; --pt-paper: #f3e3bd; --pt-red1: #8e2327; --pt-red2: #5e1519; --fp-green: #3f8f4a;
+  font-family: var(--font-ui, Sarabun, system-ui, sans-serif); color: var(--pt-ink); -webkit-tap-highlight-color: transparent;
+}
+.fp { position: fixed; z-index: var(--z-win, 6); left: 12px; top: 12px; width: min(340px, calc(100vw - 24px)); max-height: calc(100vh - 24px); box-sizing: border-box; display: flex; flex-direction: column;
+  border-radius: 14px; background: var(--pt-paper); border: 3px solid var(--pt-gold2); box-shadow: 0 0 0 2px var(--pt-red2), 0 12px 30px rgba(0, 0, 0, 0.5); overflow: hidden; }
+.fp[hidden] { display: none; }
+.fp *, .fp *::before, .fp *::after, #friends-menu * { box-sizing: border-box; }
+.fp button, .fp input, #friends-menu button { font-family: inherit; }
+.fp button:focus-visible, .fp input:focus-visible, #friends-menu button:focus-visible { outline: 3px solid var(--pt-red1); outline-offset: 2px; }
+.fp-head { flex: none; display: flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 4px 0 14px; background: linear-gradient(180deg, #a82b30, #6e1a1e); border-bottom: 3px solid var(--pt-gold2); }
+.fp-head b { font: 700 18px/1.2 Pridi, var(--font-title, serif); color: var(--pt-gold3); }
+.fp-count { flex: 1 1 auto; font-size: 13px; font-weight: 700; color: var(--pt-gold3); opacity: 0.85; }
+.fp-x { flex: none; width: 44px; height: 44px; border: 0; border-radius: 10px; background: transparent; color: var(--pt-gold3); font-size: 20px; line-height: 1; cursor: pointer; touch-action: manipulation; }
+.fp-body { flex: 1 1 auto; min-height: 0; overflow-x: hidden; overflow-y: auto; padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px; scrollbar-width: thin; }
+.fp-off { margin: 0; padding: 8px 10px; border-radius: 10px; background: rgba(142, 35, 39, 0.14); border: 1px solid var(--pt-red1); font-size: 13.5px; font-weight: 600; color: var(--pt-red1); }
+.fp-off[hidden], .fp [hidden] { display: none; }
+.fp-form { display: flex; gap: 8px; }
+.fp-input { flex: 1 1 auto; min-width: 0; height: 44px; padding: 0 10px; border: 2px solid var(--pt-gold2); border-radius: 10px; background: #fffaf0; color: var(--pt-ink); font-size: 16px; }
+.fp-btn { flex: none; min-width: 56px; height: 44px; padding: 0 12px; border-radius: 10px; border: 2px solid #f8dc92; background: linear-gradient(#e8bb5c, #b98a30); color: var(--pt-ink); font-size: 14.5px; font-weight: 700; white-space: nowrap; cursor: pointer; touch-action: manipulation; }
+.fp-btn:disabled { cursor: not-allowed; filter: grayscale(0.6) brightness(0.9); opacity: 0.65; }
+.fp-no, .fp-del { background: #223662; border-color: #6f84b8; color: #dbe4fb; }
+.fp-del.sure { background: linear-gradient(#c8343a, #8e2327); border-color: #f2a5a5; color: #fff; }
+.fp-err { min-height: 0; font-size: 12.5px; font-weight: 600; color: var(--pt-red1); }
+.fp-err:empty { display: none; }
+.fp-sub { margin: 4px 0 0; font-size: 13px; font-weight: 700; color: var(--pt-red1); }
+.fp-list { display: flex; flex-direction: column; gap: 6px; }
+.fp-row { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 4px 4px 10px; border-radius: 10px; background: rgba(168, 120, 42, 0.12); }
+.fp-row.off { opacity: 0.8; }
+.fp-main { flex: 1 1 auto; min-width: 0; display: flex; flex-direction: column; gap: 1px; }
+.fp-l1 { display: flex; align-items: center; gap: 6px; min-width: 0; }
+.fp-nm { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 15px; font-weight: 700; }
+.fp-lv { flex: none; font-size: 12.5px; color: #7a5a30; font-weight: 600; }
+.fp-sub2 { font-size: 12px; color: #6b4a22; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fp-dot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: #9a9a9a; border: 1px solid rgba(0, 0, 0, 0.45); }
+.fp-dot.on { background: var(--fp-green); box-shadow: 0 0 0 2px rgba(63, 143, 74, 0.35); }
+.fp-acts { flex: none; display: flex; gap: 6px; }
+.fp-acts .fp-btn { min-width: 52px; padding: 0 10px; font-size: 13.5px; }
+.fp-empty { margin: 4px 0; font-size: 13px; color: #6b4a22; text-align: center; }
+@media (max-width: 420px) { .fp-fr { flex-wrap: wrap; } .fp-fr .fp-acts { width: 100%; justify-content: flex-end; padding-bottom: 2px; } }
+@media (max-height: 450px) { .fp-head { min-height: 44px; } .fp-body { padding: 8px 10px 10px; gap: 6px; } }
+
+/* ---------- เมนูแตะผู้เล่น (เมื่อไม่ได้เปิด ?party=1) ---------- */
+#friends-menu { position: fixed; z-index: var(--z-popup, 10); width: 232px; max-width: calc(100vw - 12px); border-radius: 12px; background: var(--pt-paper); border: 3px solid var(--pt-gold2); box-shadow: 0 0 0 2px var(--pt-red2), 0 12px 30px rgba(0, 0, 0, 0.5); overflow: hidden; }
+.fm-head { min-height: 44px; display: flex; align-items: center; padding: 0 14px; background: linear-gradient(180deg, #a82b30, #6e1a1e); border-bottom: 3px solid var(--pt-gold2); font: 700 17px/1.2 Pridi, var(--font-title, serif); color: var(--pt-gold3); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fm-item { width: 100%; min-height: 46px; display: flex; align-items: center; padding: 0 14px; background: none; border: 0; border-bottom: 1px solid rgba(168, 120, 42, 0.35); font-size: 16px; font-weight: 600; color: var(--pt-ink); text-align: left; cursor: pointer; touch-action: manipulation; }
+.fm-item:last-child { border-bottom: 0; }
+.fm-item:active:not(:disabled) { background: rgba(232, 187, 92, 0.3); }
+.fm-item:disabled { opacity: 0.55; cursor: not-allowed; }

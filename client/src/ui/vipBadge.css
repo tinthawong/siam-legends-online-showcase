@@ -1,0 +1,69 @@
+/* ===== VIP badge component (prefix vipb-) =====
+   Plate art: 3-slice border-image (left 173 | middle stretch | right 79) from a 695x160 PNG.
+   --k = display height / 160  (PC 58px -> .3625, mobile 46px -> .2875) */
+.vipb{--k:.3625;--fs:14px;--red-0:#3a0a0c;--red-1:#6e1417;--red-2:#a3231f;--gold-0:#7a4d14;--gold-1:#c8932f;--gold-2:#e9bd55;--gold-3:#fbe6a0;--cream:#f8eed6;--ink:#3b1f14;--ink-2:#6a4630;
+ position:relative;display:inline-block;font-family:'Sarabun',system-ui,sans-serif}
+@media (max-width:900px),(max-height:520px){.vipb{--k:.2875;--fs:12px}}
+.vipb[hidden]{display:none}
+.vipb-chip{position:relative;isolation:isolate;display:flex;align-items:center;height:calc(160px*var(--k));padding:0 calc(79px*var(--k) + 4px) 0 calc(173px*var(--k) + 6px);
+ font:inherit;font-size:var(--fs);font-weight:800;line-height:1;cursor:pointer;border:0;color:var(--cream);background:none}
+.vipb-chip::before{content:"";position:absolute;inset:0;z-index:-2;border-style:solid;border-color:transparent;border-width:0 calc(79px*var(--k)) 0 calc(173px*var(--k));
+ border-image-source:url("/ui/vip-badge/vip_plate.png");border-image-slice:0 79 0 173 fill;border-image-width:1;border-image-repeat:round;filter:drop-shadow(0 3px 0 rgba(20,4,6,.7))}
+.vipb-chip::after{content:"";position:absolute;z-index:-1;left:calc(173px*var(--k));right:calc(79px*var(--k));top:30%;bottom:30%;pointer-events:none;
+ background:linear-gradient(100deg,transparent 40%,rgba(255,240,190,.45) 50%,transparent 60%) no-repeat;background-size:40% 100%;animation:vipb-sheen 4.2s ease-in-out infinite}
+@keyframes vipb-sheen{0%,60%{background-position:-60% 0}100%{background-position:160% 0}}
+.vipb-chip:hover::before{filter:drop-shadow(0 3px 0 rgba(20,4,6,.7)) brightness(1.08)}.vipb-chip:active{transform:translateY(1px)}
+.vipb-chip:focus-visible{outline:2px solid var(--gold-2);outline-offset:2px}
+.vipb-spark{position:absolute;left:calc(160px*var(--k)*.47);top:calc(160px*var(--k)*.18);width:8px;height:8px;animation:vipb-tw 3s ease-in-out infinite}
+.vipb-spark::before,.vipb-spark::after{content:"";position:absolute;left:50%;top:50%;width:14px;height:2px;background:linear-gradient(90deg,transparent,#fff7d6,transparent);transform:translate(-50%,-50%)}
+.vipb-spark::after{transform:translate(-50%,-50%) rotate(90deg)}
+@keyframes vipb-tw{0%,70%,100%{opacity:0;transform:scale(.3)}80%{opacity:1;transform:scale(1)}}
+.vipb-lbl{letter-spacing:.06em;background:linear-gradient(180deg,#fff7d6,var(--gold-2) 55%,var(--gold-1));-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 1px 0 var(--red-0))}
+.vipb-sep{width:6px;height:6px;flex:none;transform:rotate(45deg);background:var(--gold-2);margin:0 calc(var(--fs)*.6);box-shadow:0 0 0 1.5px var(--red-0)}
+.vipb-body{display:flex;align-items:center}
+.vipb-perk,.vipb-time{white-space:nowrap;text-shadow:0 1px 0 var(--red-0)}.vipb-perk b{color:var(--gold-3)}
+.vipb-time{display:flex;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.vipb-time svg{width:calc(var(--fs)*.95);height:calc(var(--fs)*1.1);flex:none;animation:vipb-flip 6s ease-in-out infinite}
+@keyframes vipb-flip{0%,88%{transform:rotate(0)}100%{transform:rotate(180deg)}}
+/* under 24 h */
+.vipb.is-soon .vipb-time{color:#ffd2a8}
+.vipb.is-soon .vipb-chip::before{animation:vipb-pulse 1.6s ease-in-out infinite}
+@keyframes vipb-pulse{50%{filter:drop-shadow(0 3px 0 rgba(20,4,6,.7)) drop-shadow(0 0 8px rgba(255,138,61,.95)) brightness(1.12)}}
+/* expired */
+.vipb.is-off .vipb-chip{color:#e4dcd4}
+.vipb.is-off .vipb-chip::before{filter:grayscale(1) brightness(.78) drop-shadow(0 3px 0 rgba(20,4,6,.7))}
+.vipb.is-off .vipb-chip::after,.vipb.is-off .vipb-spark{display:none}
+.vipb.is-off .vipb-lbl{background:linear-gradient(180deg,#eee,#a9a09a);-webkit-background-clip:text;background-clip:text}
+.vipb-renew{margin-left:calc(var(--fs)*.7);padding:3px 10px;border-radius:3px;font-size:calc(var(--fs) - 1px);color:var(--red-0);background:linear-gradient(180deg,var(--gold-3),var(--gold-2) 55%,var(--gold-1));box-shadow:0 2px 0 var(--gold-0);text-shadow:none;white-space:nowrap}
+/* perks popover */
+.vipb-pop{position:absolute;right:0;top:calc(160px*var(--k) + 4px);z-index:50;width:min(290px,calc(100vw - 24px));padding:14px 14px 12px;color:var(--ink);background:var(--cream);border:2px solid var(--gold-1);
+ box-shadow:0 0 0 2px var(--red-1),0 0 0 4px var(--gold-0),0 12px 26px rgba(0,0,0,.55);clip-path:polygon(0 6px,6px 0,calc(100% - 6px) 0,100% 6px,100% calc(100% - 6px),calc(100% - 6px) 100%,6px 100%,0 calc(100% - 6px));
+ animation:vipb-in .22s cubic-bezier(.2,1.4,.4,1) both;transform-origin:90% 0}
+@keyframes vipb-in{from{transform:scale(.9) translateY(-6px);opacity:0}}
+.vipb-pop h2{margin:0 0 8px;font-size:15px;font-weight:800;color:var(--red-2);display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.vipb-pop h2 small{font-size:12px;color:var(--ink-2);font-weight:700}
+.vipb-pop ul{list-style:none;margin:0 0 10px;padding:0;display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:700}
+.vipb-pop li{display:flex;gap:8px;align-items:center}
+.vipb-pop li::before{content:"";width:9px;height:9px;flex:none;transform:rotate(45deg);background:linear-gradient(135deg,var(--gold-3),var(--gold-1));border:1.5px solid var(--red-1)}
+.vipb-exp{font-size:12.5px;color:var(--ink-2);font-weight:600;margin:0 0 10px;font-variant-numeric:tabular-nums}
+.vipb-go{width:100%;min-height:40px;font:inherit;font-weight:800;font-size:15px;cursor:pointer;color:var(--red-0);border:2px solid var(--gold-0);border-radius:4px;
+ background:linear-gradient(180deg,var(--gold-3),var(--gold-2) 50%,var(--gold-1));box-shadow:inset 0 2px 0 rgba(255,255,255,.55),0 3px 0 var(--gold-0)}
+.vipb-go:active{transform:translateY(2px)}
+/* phone landscape: shorter popover so it doesn't cover the game */
+@media (orientation:landscape) and (max-height:520px){
+ .vipb-pop{width:250px;padding:10px 12px 10px}
+ .vipb-pop h2{font-size:14px;margin-bottom:6px}
+ .vipb-pop ul{font-size:12.5px;gap:4px;margin-bottom:6px}
+ .vipb-exp{font-size:11.5px;margin-bottom:8px}
+ .vipb-go{min-height:34px;font-size:14px}
+}
+/* notch / rounded corners: keep the badge inside the safe area when it sits at the screen edge */
+.vipb.at-edge{margin-top:env(safe-area-inset-top,0px);margin-right:env(safe-area-inset-right,0px)}
+@media (prefers-reduced-motion:reduce){.vipb *{animation:none!important}}
+
+/* ===== Siam Legends: วางใต้การ์ดตัวละคร (ผู้ใช้สั่ง 2026-10-30) — หน้าต่างสิทธิ์เปิดไปทางขวา (ป้ายอยู่ชิดซ้ายจอ) ===== */
+.vipb.under{position:fixed;z-index:5;--k:.24;--fs:11.5px}   /* ย่อ (ผู้ใช้สั่ง 2026-10-30 "บังเควส ย่อให้เล็ก") PC สูง ~38px · ชั้น 5 = ใต้หน้าต่าง (--z-win 6 · เดิม 41 ทับกระเป๋า) */
+.vipb.under:has(.vipb-pop:not([hidden])){z-index:41}   /* เปิดหน้าต่างสิทธิ์: ขึ้นเหนือป้ายกิจกรรม */
+@media (max-width:900px),(max-height:520px){.vipb.under{--k:.2;--fs:10px}}   /* มือถือ ~32px */   /* เหนือป้ายกิจกรรม (#exp-event 40) — หน้าต่างสิทธิ์ไม่ถูกบัง */
+.vipb.under .vipb-pop{left:0;right:auto;transform-origin:10% 0}
+.vipb-go.vipb-all{margin-top:6px;min-height:34px;font-size:13px;color:var(--gold-0);background:transparent;box-shadow:none}

@@ -1,0 +1,94 @@
+/* แถบติดตามเควสต์ข้างจอ (ผู้ใช้สั่ง 2026-10-30 · แพ็กสำเร็จรูป quest_tracker_pack: ต้นฉบับ art/ui/quest_tracker/ · ห้ามแก้ข้อความ/ภาพ)
+   ยกจาก design-reference.html (.qt .qhead .qframe .qbg .list .row) · ทุกคลาสขึ้นต้น qtk- · ภาพ /ui/quest-tracker/ + กรอบ/ป้ายหัวชุดเดียวกับหน้าต่างเตือน FPS (/ui/fps-warning/assets/)
+   ขนาด: PC กว้าง 370 (แพ็กรุ่น 2 · 2026-10-31) · มือถือแนวนอน (สูง ≤ 520) 250 · มือถือแนวตั้ง (กว้าง ≤ 560) ไม่เกิน 86% สูงสุด 280 */
+#qb-track.qtk-qt { --w: 370px; --fs: 14px; --s: .1;
+  --red-0: #2a0709; --red-1: #6e1417; --red-2: #a3231f; --red-3: #c9382c; --gold-0: #7a4d14; --gold-1: #c8932f; --gold-2: #e9bd55; --gold-3: #fbe6a0;
+  --cream: #f8eed6; --cream-2: #e8d6b4; --main: #e9bd55; --daily: #ff7a5c; --train: #5fd0b0;
+  position: fixed; z-index: 4; width: var(--w); max-width: calc(100vw - 16px); font-size: var(--fs); display: flex; flex-direction: column; gap: 0;
+  font-family: 'Sarabun', system-ui, sans-serif; line-height: 1.5; color: var(--cream); -webkit-tap-highlight-color: transparent; }
+@media (max-height: 520px) and (orientation: landscape) { #qb-track.qtk-qt { --w: 250px; --fs: 12px; --s: .075; } }
+@media (max-width: 560px) and (orientation: portrait) { #qb-track.qtk-qt { --w: min(86vw, 280px); --fs: 13px; --s: .085; } }
+#qb-track.qtk-qt[hidden] { display: none; }
+#qb-track.qtk-qt * { box-sizing: border-box; }
+#qb-track.qtk-qt button { font: inherit; }
+#qb-track.qtk-qt button:focus-visible { outline: 2px solid var(--gold-2); outline-offset: 2px; }
+
+/* ป้ายหัว "เควสต์" (title_plaque) + ลูกศรพับ + อัญมณีตัวเลข */
+.qtk-qhead { position: relative; z-index: 3; align-self: flex-start; margin-left: calc(300px * var(--s) * .35); height: auto; aspect-ratio: 2094/443; width: calc(var(--w) * .62); min-width: 150px;
+  padding: 0 15%; display: flex; align-items: center; justify-content: center; gap: 6px; cursor: pointer; border: 0;
+  background: url("/ui/fps-warning/assets/title_plaque.png") center/100% 100% no-repeat; color: var(--gold-3); font-weight: 800; font-size: calc(var(--fs) + 1px); text-shadow: 0 1px 0 #000; }
+.qtk-chev { width: 14px; height: auto; transition: transform .25s; }
+.qtk-qt.closed .qtk-chev { transform: rotate(-90deg); }
+.qtk-badge { display: grid; place-items: center; width: 26px; height: 26px; min-width: 26px; padding: 0; background: url("/ui/quest-tracker/qtk_badge.png") center/100% 100% no-repeat;
+  color: #fff; font-size: 12px; font-weight: 800; text-shadow: 0 1px 0 #3a0a0c; animation: qtk-bump 1.8s ease-in-out infinite; }
+.qtk-badge[hidden] { display: none; }
+@keyframes qtk-bump { 0%, 80%, 100% { transform: scale(1); } 88% { transform: scale(1.18); } }
+
+/* กรอบกนก 9-slice + พื้น */
+.qtk-qframe { position: relative; border: solid transparent; border-width: calc(300px * var(--s)); border-image: url("/ui/fps-warning/assets/frame_9slice.png") 150 round; margin-top: -6px; }
+.qtk-qt.closed .qtk-qframe { display: none; }
+.qtk-qbg { position: absolute; left: calc(-114px * var(--s)); right: calc(-114px * var(--s)); top: calc(-113px * var(--s)); bottom: calc(-99px * var(--s));
+  background: linear-gradient(180deg, rgba(36, 6, 8, .86), rgba(36, 6, 8, .72)); box-shadow: inset 0 0 18px rgba(0, 0, 0, .5); }
+.qtk-qbg::before { content: ""; position: absolute; inset: 0; opacity: .08; background: repeating-linear-gradient(135deg, #e9bd55 0 1px, transparent 1px 9px); }
+.qtk-list { position: relative; display: flex; flex-direction: column; gap: 6px; margin: calc(-114px * var(--s) + 5px) calc(-114px * var(--s) + 5px) calc(-99px * var(--s) + 5px);
+  padding-top: calc(var(--s) * 60px); max-height: min(var(--qtk-max, 2000px), var(--qb-room, 2000px)); overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; scrollbar-color: var(--gold-1) transparent; }
+
+/* แถวเควสต์ (พื้นแถวแยกไว้ที่ .qtk-row / .qtk-row.is-ready — จะมีภาพพื้นแถวมาแทนทีหลัง) */
+.qtk-row { --tc: var(--main); position: relative; flex: none; display: grid; grid-template-columns: 36px minmax(0, 1fr) auto; gap: 8px; align-items: center; padding: 8px 8px 8px 10px;
+  cursor: pointer; text-align: left; width: 100%; color: var(--cream); border: 0; border-radius: 2px; overflow: hidden; transition: transform .15s, background .2s;
+  box-shadow: inset 0 0 0 1px rgba(122, 77, 20, .9), inset 0 0 0 2px rgba(233, 189, 85, .55), inset 4px 0 0 var(--tc);
+  background: linear-gradient(90deg, rgba(70, 14, 16, .92), rgba(52, 10, 12, .85) 70%, rgba(52, 10, 12, .7)); }
+.qtk-row:hover { transform: translateX(3px); background: linear-gradient(90deg, rgba(60, 12, 14, .95), rgba(60, 12, 14, .7)); }
+.qtk-row.is-ready { box-shadow: inset 0 0 0 1px var(--gold-0), inset 0 0 0 2px var(--gold-2), inset 4px 0 0 var(--tc), 0 0 10px rgba(233, 189, 85, .35);
+  background: linear-gradient(90deg, rgba(110, 20, 23, .95), rgba(110, 20, 23, .8) 70%, rgba(110, 20, 23, .65)); }
+.qtk-row.daily { --tc: var(--daily); } .qtk-row.train { --tc: var(--train); }
+.qtk-row.is-ready::after { content: ""; position: absolute; top: 0; bottom: 0; width: 30%; left: -40%; background: linear-gradient(100deg, transparent, rgba(255, 236, 170, .35), transparent); animation: qtk-sweep 2.6s ease-in-out infinite; pointer-events: none; }
+@keyframes qtk-sweep { 0%, 50% { left: -40%; } 100% { left: 130%; } }
+
+/* พื้นแถวจากภาพ 9-slice (แพ็กรุ่น 2 · qtk_row_plate / qtk_row_plate_ready) แทนพื้น CSS ด้านบน */
+.qtk-row, .qtk-row.is-ready { border: 0 solid transparent; background: none; box-shadow: none; border-radius: 0; padding: 11px 16px 11px 24px;
+  border-image: url("/ui/quest-tracker/qtk_row_plate.png") 17 75 11 75 fill / 8px 34px 5px 34px stretch; }
+.qtk-row.is-ready { border-image: url("/ui/quest-tracker/qtk_row_plate_ready.png") 28 80 26 80 fill / 13px 36px 12px 36px stretch; border-image-outset: 6px 0; }
+.qtk-row:hover { background: none; filter: brightness(1.08); }
+.qtk-row.is-ready:hover { background: none; }
+.qtk-cn { display: none; }
+.qtk-row.is-ready::after { top: 4px; bottom: 4px; }
+#qb-track.qtk-qt .qtk-list { gap: 10px; padding-bottom: 6px; }   /* กนกแถวรับได้ยื่นออก 6px ไม่ให้ถูกตัด */
+.qtk-cn { position: absolute; width: 16px; height: 16px; pointer-events: none; opacity: .95;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M1 15V6c0-3 2-5 5-5h9' fill='none' stroke='%23e9bd55' stroke-width='1.6'/%3E%3Cpath d='M4 12V7c0-1.7 1.3-3 3-3h5' fill='none' stroke='%237a4d14' stroke-width='1.2'/%3E%3Ccircle cx='4.5' cy='4.5' r='1.5' fill='%23fbe6a0'/%3E%3C/svg%3E") no-repeat; }
+.qtk-cn.tl { left: 2px; top: 2px; } .qtk-cn.br { right: 2px; bottom: 2px; transform: rotate(180deg); }
+.qtk-seal { width: 36px; height: auto; display: block; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .45)); }
+.qtk-txt { min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+.qtk-kind { font-size: calc(var(--fs) - 3px); font-weight: 800; color: var(--tc); letter-spacing: .02em; }
+.qtk-tt { font-weight: 800; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 0 #000; }
+.qtk-obj { display: flex; align-items: center; gap: 6px; font-size: calc(var(--fs) - 1px); color: var(--cream-2); font-weight: 600; min-width: 0; }
+.qtk-obj span:first-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.qtk-row.is-ready .qtk-obj { color: var(--gold-3); }
+.qtk-cnt { margin-left: auto; font-weight: 800; color: var(--gold-3); font-variant-numeric: tabular-nums; flex: none; }
+.qtk-pips { display: flex; height: 14px; align-items: center; gap: 2px; margin-top: 4px; padding: 0; border: solid transparent; border-width: 0 9.3px;
+  border-image: url("/ui/quest-tracker/qtk_bar_track.png") 0 32 0 32 fill / 0 9.3px 0 9.3px stretch; }
+.qtk-pip { flex: 1; height: 9px; background: url("/ui/quest-tracker/qtk_pip_off.png") center/100% 100% no-repeat; }
+.qtk-pip.on { background-image: url("/ui/quest-tracker/qtk_pip_on.png"); filter: drop-shadow(0 0 3px rgba(255, 215, 110, .7)); }
+.qtk-pip.just { animation: qtk-pipin .5s ease-out; }
+@keyframes qtk-pipin { from { transform: scaleY(2.2); filter: brightness(2); } }
+img.qtk-go { width: 34px; height: 34px; filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .45)); }
+.qtk-claim { position: relative; height: 34px; min-width: 72px; padding: 0 18px; cursor: pointer; font-weight: 800; font-size: var(--fs); color: #5a1408; text-shadow: 0 1px 0 rgba(255, 240, 190, .7);
+  border: solid transparent; border-width: 0 15.6px; border-image: url("/ui/quest-tracker/qtk_btn_claim.png") 0 44 0 44 fill / 0 15.6px 0 15.6px stretch; background: none; border-radius: 0;
+  filter: drop-shadow(0 2px 0 rgba(0, 0, 0, .45)); animation: qtk-nudge 2s ease-in-out infinite; }
+@keyframes qtk-nudge { 0%, 75%, 100% { transform: translateY(0); } 82% { transform: translateY(-3px); } 90% { transform: translateY(0); } 95% { transform: translateY(-1px); } }
+.qtk-claim:active { transform: translateY(2px); }
+.qtk-row.leaving { animation: qtk-leave .45s ease-in forwards; pointer-events: none; }
+@keyframes qtk-leave { to { transform: translateX(-110%); opacity: 0; height: 0; padding-block: 0; margin-top: -6px; } }
+.qtk-coin { position: fixed; width: 10px; height: 10px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #fff7d6, var(--gold-2, #e9bd55) 55%, var(--gold-0, #7a4d14)); pointer-events: none; z-index: 9999; animation: qtk-fly .7s cubic-bezier(.2, .8, .4, 1) forwards; }
+@keyframes qtk-fly { to { transform: translate(var(--dx), var(--dy)) scale(.5); opacity: 0; } }
+
+/* มือถือแนวนอน: แถว/ปุ่มเล็กลง (เดิม .land ในต้นแบบ) */
+@media (max-height: 520px) and (orientation: landscape) {
+  #qb-track.qtk-qt .qtk-list { gap: 8px; }
+  .qtk-row, .qtk-row.is-ready { grid-template-columns: 30px minmax(0, 1fr) auto; padding: 8px 12px 8px 18px; gap: 8px; border-image-width: 6px 26px 4px 26px; }
+  .qtk-row.is-ready { border-image-width: 10px 28px 9px 28px; border-image-outset: 5px 0; }
+  .qtk-seal { width: 30px; }
+  img.qtk-go { width: 28px; height: 28px; }
+  .qtk-claim { height: 28px; min-width: 58px; padding: 0 10px; border-width: 0 12.8px; border-image-width: 0 12.8px 0 12.8px; }
+}
+@media (prefers-reduced-motion: reduce) { #qb-track.qtk-qt * { animation: none !important; transition: none !important; } }

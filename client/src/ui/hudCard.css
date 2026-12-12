@@ -1,0 +1,101 @@
+/* การ์ดตัวละคร (HP/SP) — เปิดเป็นค่าเริ่มต้น ปิดด้วย ?hudcard=0 (ดู main.ts) · ภาพที่ /ui/hud-card/ · 9-slice ผ่าน .nineslice
+   ฟอนต์: Sarabun 600/700 เท่านั้น (typography.css) · ขนาดคูณด้วย --s (เต็ม 1 / กะทัดรัด,มินิ .84) */
+body.hudcard #hud-status { display: none !important; }
+body.card-off #hud-card { display: none !important; }
+
+#hud-card {
+  --s: 1; --gold: #e8bb5c; --gold3: #fbe3a0; --cream: #f9efda;
+  position: fixed; left: calc(18px + env(safe-area-inset-left)); top: calc(var(--top-pad, 12px) + env(safe-area-inset-top)); z-index: 3;
+  font-family: var(--font-ui, Sarabun, system-ui, sans-serif); font-weight: 700; line-height: 1.2;
+  user-select: none; -webkit-user-select: none; pointer-events: none;
+}
+#hud-card[data-size="compact"], #hud-card[data-size="mini"] { --s: 0.84; }
+#hud-card .hc {
+  --ns-url: url(/ui/hud-card/card-frame.webp); --ns-slice: 104 fill; --ns-width: calc(24px * var(--s)); --ns-bw: calc(21px * var(--s));
+  position: relative; box-sizing: border-box; width: calc(340px * var(--s)); padding: 0 0 0 calc(70px * var(--s));
+  font-size: calc(14px * var(--s)); color: var(--cream);
+  filter: drop-shadow(0 calc(5px * var(--s)) calc(8px * var(--s)) rgba(0, 0, 0, 0.55));
+}
+#hud-card[data-size="mini"] .hc { width: calc(262px * var(--s)); }
+/* มือถือแนวตั้ง: มินิแมพอยู่มุมขวาบน (กว้าง ~100px) → การ์ดไม่ยาวไปชน · จอแคบมาก (< 420) ซ่อนเหรียญ (ดูที่แถบเบี้ยในกระเป๋า) ให้ชื่อมีที่ */
+#hud-card[data-size="compact"] .hc { width: min(calc(340px * var(--s)), calc(100vw - 150px - env(safe-area-inset-left) - env(safe-area-inset-right))); }
+#hud-card[data-narrow="1"] .hc-coin { display: none; }
+
+/* พอร์เทรต: ภาพอยู่เหนือพื้นกรมท่าของวงแหวน (z 2) วงแหวนอยู่ใต้ (z 1) · วงกลม 68% */
+#hud-card .hc-por { position: absolute; left: calc(-8px * var(--s)); top: 50%; transform: translateY(-52%); width: calc(92px * var(--s)); height: calc(92px * var(--s)); }
+#hud-card .hc-ph { position: absolute; z-index: 2; left: 16%; top: 20.5%; width: 68%; height: 68%; border-radius: 50%; overflow: hidden; background: #0e1830; }
+#hud-card .hc-ph canvas, #hud-card .hc-ph svg { display: block; width: 106%; height: 106%; margin: -3% 0 0 -3%; image-rendering: pixelated; }
+#hud-card .hc-rg { position: absolute; z-index: 1; inset: 0; background: url(/ui/hud-card/portrait-ring.webp) center / 100% 100% no-repeat; }
+#hud-card .hc-lv { position: absolute; z-index: 3; left: 50%; bottom: calc(-9px * var(--s)); transform: translateX(-50%); height: calc(23px * var(--s)); min-width: calc(78px * var(--s)); padding: 0 calc(16px * var(--s)); box-sizing: border-box;
+  display: grid; place-items: center; background: url(/ui/hud-card/level-plaque.webp) center / 100% 100% no-repeat; font-size: max(12px, calc(13px * var(--s))); font-weight: 700; line-height: 1; color: var(--gold3); text-shadow: 0 1px 0 rgba(0, 0, 0, 0.65); white-space: nowrap; }
+
+/* แถวบน: ชื่อ (ใช้ที่ของช่องคลาสที่ซ่อนไว้) + เหรียญ */
+#hud-card .hc-top { display: flex; align-items: center; gap: calc(8px * var(--s)); min-height: calc(26px * var(--s)); }
+#hud-card .hc-nm { flex: 1; min-width: 0; font-size: max(12px, calc(15px * var(--s))); font-weight: 700; color: var(--cream); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; text-shadow: 0 1px 0 rgba(0, 0, 0, 0.65); }
+#hud-card .hc-coin { flex: none; box-sizing: border-box; height: calc(26px * var(--s)); padding: 0 calc(20px * var(--s)) 0 calc(34px * var(--s)); display: flex; align-items: center;
+  background: url(/ui/hud-card/coin-pill.webp) center / 100% 100% no-repeat; font-size: max(12px, calc(13px * var(--s))); font-weight: 700; color: var(--gold3); text-shadow: 0 1px 0 rgba(0, 0, 0, 0.65); font-variant-numeric: tabular-nums; }
+#hud-card[data-size="mini"] .hc-coin { display: none; }
+/* ไอคอนเบี้ย (หอยเบี้ย) แทนเหรียญทอง: ปิดจานทองในกรอบด้วยวงกลมกรมท่า แล้ววางภาพเบี้ยทับ (พิกัดจานในภาพกรอบ 258×67: กึ่งกลาง x35 y33.5 · วงในกว้าง ~43) */
+#hud-card .hc-coin { --k: calc(26px * var(--s) / 67); position: relative; }
+#hud-card .hc-coin::before { content: ""; position: absolute; width: calc(44 * var(--k)); height: calc(44 * var(--k)); left: calc(35 * var(--k) - 22 * var(--k)); top: calc(33.5 * var(--k) - 22 * var(--k)); border-radius: 50%;
+  background: url(/assets/ui/currency/cowrie_128.png) center / 80% auto no-repeat, radial-gradient(circle at 50% 40%, #27386a, #141f3c); box-shadow: inset 0 0 0 calc(1px * var(--s)) rgba(0, 0, 0, 0.55); }
+
+
+/* แถบ HP/SP */
+#hud-card .hc-bars { margin-top: calc(3px * var(--s)); display: grid; gap: calc(3px * var(--s)); }
+#hud-card .hc-bar { position: relative; height: calc(25px * var(--s)); display: flex; align-items: center; }
+#hud-card .hc-ic { flex: none; width: calc(25px * var(--s)); height: calc(25px * var(--s)); margin-right: calc(-3px * var(--s)); z-index: 2; display: grid; place-items: center;
+  background: url(/ui/hud-card/socket-a.webp) center / 100% 100% no-repeat; }
+#hud-card .hc-ic svg { width: 56%; height: 56%; display: block; }
+#hud-card .hc-t { font-size: calc(10px * var(--s)); font-weight: 800; line-height: 1; letter-spacing: -0.2px; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.7); }
+#hud-card .hp .hc-ic { color: #ff4d57; }
+#hud-card .sp .hc-ic { color: #6fc3ff; }
+#hud-card .hc-track { --ns-url: url(/ui/hud-card/bar-track.webp); --ns-slice: 0 25 fill; --ns-width: 0 calc(12px * var(--s)); --ns-bw: 0 calc(12px * var(--s));
+  position: relative; flex: 1; height: 100%; box-sizing: border-box; }
+#hud-card .hc-in { position: absolute; left: calc(-8px * var(--s)); right: calc(-8px * var(--s)); top: 19%; bottom: 19%; }
+#hud-card .hc-fill { --ns-slice: 0 22 fill; --ns-width: 0 calc(7px * var(--s)); --ns-bw: 0 calc(7px * var(--s));
+  position: absolute; left: 0; top: 0; bottom: 0; box-sizing: border-box; min-width: 0; transition: width 0.2s ease-out; }
+#hud-card .hp .hc-fill { --ns-url: url(/ui/hud-card/bar-fill-red.webp); }
+#hud-card .sp .hc-fill { --ns-url: url(/ui/hud-card/bar-fill-blue.webp); }
+/* HP ที่เพิ่งเสีย: ชิ้นสีทึบ ยืดด้วย transform (ไม่แตะ layout) ค้างครู่แล้วหดตาม · .snap = ตามทันที */
+#hud-card .hc-trail { position: absolute; left: calc(7px * var(--s)); right: calc(7px * var(--s)); top: 14%; bottom: 14%; border-radius: 99px; background: #ffe9a8; opacity: 0.9; transform-origin: 0 50%; transform: scaleX(var(--p, 1)); transition: transform 0.9s ease 0.25s; will-change: transform; }
+#hud-card .hc-trail.snap { transition: none; }
+#hud-card .hc-val { position: absolute; inset: 0; z-index: 3; display: grid; place-items: center; font-size: max(12px, calc(12px * var(--s))); font-weight: 700; line-height: 1; color: #fff;
+  text-shadow: 0 1px 0 #000, 0 0 calc(3px * var(--s)) #000; font-variant-numeric: tabular-nums; }
+.hc-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* HP ต่ำ (< 25%): ขอบเรืองแดง (กะพริบด้วย opacity เท่านั้น) + แถบกะพริบ + ไอคอน ⚠ + ลายเฉียงบนแถบ · ไม่พึ่งสีอย่างเดียว */
+#hud-card .hc::after { content: ""; position: absolute; inset: calc(-3px * var(--s)); border-radius: calc(14px * var(--s)); pointer-events: none; opacity: 0; box-shadow: 0 0 calc(10px * var(--s)) calc(2px * var(--s)) rgba(255, 59, 59, 0.9); }
+#hud-card.low .hc::after { opacity: 0.85; animation: hc-glow 1s ease-in-out infinite; }
+#hud-card.low .hp .hc-fill::after { content: ""; position: absolute; inset: 0 calc(7px * var(--s)); background: repeating-linear-gradient(135deg, rgba(0, 0, 0, 0.3) 0 calc(4px * var(--s)), transparent calc(4px * var(--s)) calc(8px * var(--s))); }
+#hud-card .hp .hc-in::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none; background: rgba(255, 255, 255, 0.45); opacity: 0; border-radius: 99px; }
+#hud-card.low .hp .hc-in::after { animation: hc-flash 1s ease-in-out infinite; }
+#hud-card.low .hp .hc-ic { color: #ffd84a; }
+@keyframes hc-glow { 50% { opacity: 0.4; } }
+@keyframes hc-flash { 50% { opacity: 0.6; } }
+/* ลดการเคลื่อนไหว (ระบบ หรือสวิตช์ในตั้งค่า): หยุดกะพริบ เหลือขอบเรืองคงที่ + ไอคอน + ลายเฉียง */
+@media (prefers-reduced-motion: reduce) {
+  #hud-card.low .hc::after, #hud-card.low .hp .hc-in::after { animation: none; }
+  #hud-card .hc-fill, #hud-card .hc-trail { transition: none; }
+}
+body.reduce-motion #hud-card.low .hc::after, body.reduce-motion #hud-card.low .hp .hc-in::after { animation: none; }
+body.reduce-motion #hud-card .hc-fill, body.reduce-motion #hud-card .hc-trail { transition: none; }
+/* EXP% ใต้การ์ด: เฉพาะจอสัมผัส (หลอด EXP ล่างจอถูกซ่อน) */
+#hud-card .hc-xp { display: none; }
+@media (pointer: coarse) { #hud-card { position: fixed; } #hud-card .hc-xp { display: block; position: absolute; left: calc(52px * var(--s)); top: calc(100% + 2px); padding: 1px 10px; border-radius: 10px; background: rgba(20, 12, 40, 0.75); border: 1px solid #8b6a24; color: #ffe9a8; font-size: 12px; font-weight: 700; white-space: nowrap; pointer-events: none; } }
+/* โหมด HUD กะทัดรัด (มือถือ) มีแถบ EXP ของตัวเองใต้การ์ด (#ch-exp) อยู่แล้ว → ไม่แสดงซ้ำ */
+body.compact-hud #hud-card .hc-xp { display: none !important; }
+
+/* ป้ายบัตร VIP ข้างชื่อ (EXP +20%) · วิบวับ: แสงวิ่งผ่านป้าย + เรืองแสงเต้น + ประกาย ✦ กะพริบสองจุด (วิบวับเสมอ แม้เปิดลดการเคลื่อนไหว) */
+#hud-card .hc-vip { position: relative; flex: none; box-sizing: border-box; height: max(15px, calc(18px * var(--s))); padding: 0 max(5px, calc(7px * var(--s))); margin-left: 4px; border-radius: 999px; display: inline-flex; align-items: center; overflow: visible;
+  background: linear-gradient(105deg, #e9b949 0%, #ffe9a8 38%, #fffbe8 50%, #ffe9a8 62%, #e9b949 100%) 0 0 / 250% 100%; border: 1px solid #7a4a10; color: #3a1a05; font-size: max(9px, calc(11px * var(--s))); font-weight: 800; line-height: 1; white-space: nowrap;
+  box-shadow: 0 0 6px rgba(255, 214, 120, .6); animation: hc-vip-shine 2.4s linear infinite, hc-vip-glow 1.6s ease-in-out infinite; }
+#hud-card .hc-vip::before, #hud-card .hc-vip::after { content: "✦"; position: absolute; color: #fffbe0; text-shadow: 0 0 4px #ffd35a, 0 0 8px #fff; pointer-events: none; line-height: 1; animation: hc-vip-twinkle 1.6s ease-in-out infinite; }
+#hud-card .hc-vip::before { left: -5px; top: -6px; font-size: 10px; }
+#hud-card .hc-vip::after { right: -4px; bottom: -6px; font-size: 8px; animation-delay: .8s; }
+#hud-card .hc-vip[hidden] { display: none; }
+body.compact-hud #hud-card .hc-vip { height: 13px; padding: 0 4px; font-size: 9px; }
+@keyframes hc-vip-shine { from { background-position: 100% 0; } to { background-position: -150% 0; } }
+@keyframes hc-vip-glow { 0%, 100% { box-shadow: 0 0 5px rgba(255, 214, 120, .5); } 50% { box-shadow: 0 0 12px 2px rgba(255, 226, 140, .95); } }
+@keyframes hc-vip-twinkle { 0%, 100% { opacity: 0; transform: scale(.4) rotate(0deg); } 50% { opacity: 1; transform: scale(1.15) rotate(35deg); } }
+/* ป้าย VIP วิบวับเสมอ ไม่ขึ้นกับตั้งค่าลดการเคลื่อนไหว (ผู้ใช้สั่ง) */
